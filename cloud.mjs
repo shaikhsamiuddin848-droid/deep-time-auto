@@ -6,6 +6,8 @@
 //   node projects/deep-time-auto/cloud.mjs wait <slug>         wait for that render, download the final mp4 + srt into output/deep-time/
 //   node projects/deep-time-auto/cloud.mjs preview <slug>      720p draft preview → release (watch the draft on the phone)
 //   node projects/deep-time-auto/cloud.mjs pull <slug>         PC: restore a cloud video's project files (release project.tgz) for Claude Code
+//   node projects/deep-time-auto/cloud.mjs approve|reject <slug> <gate> [note]   PC: same as the dashboard button
+//   node projects/deep-time-auto/cloud.mjs pc-voice [slug]     PC: voice with the root .env key while the AI33_API_KEY repo secret is missing (sync does it too)
 //   node projects/deep-time-auto/cloud.mjs runs                last cloud runs
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, copyFileSync, statSync, rmSync, cpSync } from "node:fs";
 import { execFileSync, spawnSync, spawn } from "node:child_process";
@@ -148,7 +150,7 @@ export async function sync() {
   git("pull", "--rebase", "--autostash", "origin", "main");
   engine(); git("add", "-A", "engine");
   if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); }
-  if (cfg.runIn !== "pc") { console.log("cloud mode: videos run in GitHub Actions"); return; }
+  if (cfg.runIn !== "pc") { await pcVoice(); console.log("cloud mode: videos run in GitHub Actions"); return; }
   await loadPacket();
   const go = await applyInbox();
   for (const t of readJson(queueFile).topics.filter((t) => t.status === "active" && !t.manual)) {
@@ -170,6 +172,49 @@ export function pull(slug) {
   execFileSync("tar", ["-xzf", path.basename(tgz)], { cwd: ROOT, stdio: "inherit" }); // relative path: Windows tar reads "C:" as a host
   rmSync(tgz, { force: true });
   console.log(`✓ projects/deep-time/${slug} restored from the cloud`);
+}
+
+// send a cloud video's project + state back up and let pipeline.yml carry on (after a step done on the PC)
+function pushBack(slug, msg) {
+  packProject(slug);
+  exportState();
+  git("add", "-A", "state", "queue.json", "cloud/applied.json");
+  if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `${msg} ${new Date().toISOString().slice(0, 16)}`); pushRetry(); }
+  gh("/actions/workflows/pipeline.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug } } });
+  console.log(`✓ ${slug}: pushed, cloud pipeline started`);
+}
+// approve / send back a gate of a cloud video from the PC (same effect as the dashboard button)
+export async function approveCloud(slug, gate, ok, note) {
+  await loadPacket();
+  pull(slug);
+  const { approve } = await import("./studio.mjs");
+  approve(slug, gate, ok, note);
+  pushBack(slug, `${ok ? "approve" : "reject"} ${gate} ${slug} (PC)`);
+}
+// Fallback while the AI33_API_KEY repo secret is missing: a cloud video whose voice failed only on that key
+// (or, with a slug, one approved and waiting for voice) gets its voice on the PC with the root .env key,
+// then goes back to the release and the cloud pipeline continues (photos, renders → scene-plan gate).
+export async function pcVoice(only) {
+  const rootEnv = path.join(ROOT, ".env");
+  if (!existsSync(rootEnv) || !/^AI33_API_KEY=\S+/m.test(readFileSync(rootEnv, "utf8"))) { if (only) console.log("· no AI33_API_KEY in the root .env"); return []; }
+  await loadPacket();
+  const done = [];
+  for (const t of readJson(queueFile).topics.filter((t) => t.status === "active" && !t.manual && (!only || t.slug === only))) {
+    const st = readJson(path.join(STATE, t.slug, "auto.json"), null);
+    if (!st) continue;
+    const v = st.stages.voice || {};
+    const missing = v.status === "failed" && /AI33_API_KEY is missing/.test(v.error || "");
+    const ready = only && st.stages.approve_script?.status === "done" && !["done", "running"].includes(v.status);
+    if (!missing && !ready) continue;
+    console.log(`▶ ${t.slug}: voice on the PC (repo secret AI33_API_KEY missing)`);
+    pull(t.slug);
+    setStage(t.slug, "voice", { status: "todo", error: null, note: "run on the PC (repo secret AI33_API_KEY missing)" });
+    const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "run", "voice", t.slug], { cwd: ROOT, stdio: "inherit" });
+    if (r.status) { console.log(`✗ ${t.slug}: voice failed on the PC`); continue; }
+    pushBack(t.slug, `voice ${t.slug} (PC)`);
+    done.push(t.slug);
+  }
+  return done;
 }
 
 // ---------------------------------------------------------------- releases (bundles, scene renders, previews, finals)
@@ -269,6 +314,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.met
     else if (cmd === "engine") console.log("engine →", engine());
     else if (cmd === "export") { await loadPacket(); exportState(); console.log("state/ written"); }
     else if (cmd === "pull") pull(a);
+    else if (cmd === "approve" || cmd === "reject") await approveCloud(a, b, cmd === "approve", process.argv.slice(5).join(" "));
+    else if (cmd === "pc-voice") console.log("voice on the PC:", (await pcVoice(a)).join(", ") || "nothing to do");
     else if (cmd === "render") render(a, b || "delivery", process.argv.slice(5));
     else if (cmd === "wait") console.log("✓", await waitRender(a));
     else if (cmd === "preview") console.log(preview(a));
