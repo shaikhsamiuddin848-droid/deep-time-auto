@@ -39,8 +39,8 @@
   "voice": {
    "status": "failed",
    "error": "AI33_API_KEY is missing: add it on GitHub → deep-time-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY, value from the .env file on the PC), then press Run next automatic step",
-   "started": "2026-12-11T13:41:42.963Z",
-   "at": "2026-12-11T13:41:42.964Z"
+   "started": "2026-12-11T14:07:12.919Z",
+   "at": "2026-12-11T14:07:12.921Z"
   },
   "photos": {
    "status": "todo"
@@ -84,5 +84,5 @@
    "note": "approved online"
   }
  ],
- "updated": "2026-12-11T13:41:42.964Z"
+ "updated": "2026-12-11T14:07:12.921Z"
 }
