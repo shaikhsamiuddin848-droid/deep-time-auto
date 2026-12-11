@@ -104,6 +104,7 @@ async function state(gh, env) {
   const all = runs?.workflow_runs || [], active = all.filter((r) => r.status !== "completed");
   const mine = (r, slug) => (r.display_title || "").endsWith(" " + slug) || (r.display_title || "").includes(" " + slug + " ");
   const runningOf = (slug) => { const r = active.find((x) => mine(x, slug)); return r ? (r.name === "render" ? "final render (cloud)" : "cloud run") : null; };
+  const runStarted = (slug) => { const r = active.find((x) => mine(x, slug)); return r ? r.run_started_at || r.created_at : null; };
   const failedRun = (slug) => { const r = all.find((x) => mine(x, slug)); return r && r.status === "completed" && r.conclusion === "failure" ? r.html_url : null; };
   const [tree, queue, inbox, applied] = await Promise.all([gh(`/git/trees/${ref}?recursive=1`), readJson(gh, env, "state/queue.json", null), readJson(gh, env, "state/inbox.json", []), readJson(gh, env, "cloud/applied.json", [])]);
   const q = queue || (await readJson(gh, env, "queue.json", { topics: [] }));
@@ -112,14 +113,15 @@ async function state(gh, env) {
   const topics = await Promise.all(q.topics.map(async (t) => {
     const pend = pending.filter((a) => a.slug === t.slug);
     if (t.manual || !paths.has(`state/${t.slug}/auto.json`)) return { ...t, pending: pend, running: runningOf(t.slug), failedRun: failedRun(t.slug) };
-    const [st, rel] = await Promise.all([readJson(gh, env, `state/${t.slug}/auto.json`, null), readJson(gh, env, `state/${t.slug}/release.json`, {})]);
+    const live = runningOf(t.slug) && paths.has(`state/${t.slug}/progress.json`);
+    const [st, rel, prog] = await Promise.all([readJson(gh, env, `state/${t.slug}/auto.json`, null), readJson(gh, env, `state/${t.slug}/release.json`, {}), live ? readJson(gh, env, `state/${t.slug}/progress.json`, null) : null]);
     const S = (f) => `state/${t.slug}/${f}`, files = [];
     const add = (label, f) => { if (paths.has(S(f))) files.push({ label, path: S(f) }); };
     add("Script", "script.md"); add("Claude fact check", "factcheck.md"); add("Sources", "sources.json"); add("Draft frame sheet", "sheet-draft.jpg");
     if (rel.draftPreview) files.push({ label: "Draft video", url: rel.draftPreview });
     for (const f of [...paths].filter((p) => p.startsWith(S("")) && /^(thumb-\d\.jpg|description\.txt|credits-comment-\d\.txt|srt)$/.test(p.slice(S("").length)))) files.push({ label: "Final: " + f.slice(S("").length), path: f });
     if (rel.final) files.push({ label: "Final: video (mp4)", url: rel.final });
-    return { ...t, state: st, files, pending: pend, running: runningOf(t.slug), failedRun: failedRun(t.slug) };
+    return { ...t, state: st, files, pending: pend, running: runningOf(t.slug), runStarted: runStarted(t.slug), progress: prog, failedRun: failedRun(t.slug) };
   }));
   const adds = pending.filter((a) => a.type === "add" && !q.topics.some((t) => t.slug === a.slug)).map((a) => ({ slug: a.slug, topic: a.topic, title: a.title, status: "idea", pending: [a] }));
   return { ...q, topics: [...topics, ...adds], stages: STAGE_LIST, online: true, cloudRuns: active.map((r) => r.display_title) };

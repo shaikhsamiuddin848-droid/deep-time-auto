@@ -44,7 +44,27 @@ export function loadState(slug) {
   return s;
 }
 export function saveState(s) { s.updated = new Date().toISOString(); writeJson(stateFile(s.slug), s); }
+// live progress for the online dashboard (cloud runs only): state/<slug>/progress.json via the GitHub contents API,
+// at most once every 2 minutes (each write is a small commit), forced when a stage starts. Never fails a stage.
+let lastBeat = 0;
+const beatSha = {};
+export function beat(slug, stage, line, force = false) {
+  const repo = process.env.GITHUB_REPOSITORY, token = process.env.DT_GH_TOKEN;
+  if (!process.env.DT_CLOUD || !repo || !token) return;
+  const now = Date.now(); if (!force && now - lastBeat < 120000) return; lastBeat = now;
+  const p = `state/${slug}/progress.json`, api = `https://api.github.com/repos/${repo}/contents/${p}`;
+  const H = ["-H", `Authorization: Bearer ${token}`, "-H", "Accept: application/vnd.github+json", "-H", "X-GitHub-Api-Version: 2022-11-28"];
+  try {
+    if (beatSha[p] === undefined) { const r = spawnSync("curl", ["-s", "-m", "20", ...H, api]); try { beatSha[p] = JSON.parse(r.stdout.toString()).sha || null; } catch { beatSha[p] = null; } }
+    const content = Buffer.from(JSON.stringify({ stage, line: String(line).slice(0, 300), at: new Date().toISOString() })).toString("base64");
+    const body = JSON.stringify({ message: `progress ${slug}: ${stage}`, content, ...(beatSha[p] ? { sha: beatSha[p] } : {}) });
+    const r = spawnSync("curl", ["-s", "-m", "20", "-X", "PUT", ...H, "-H", "Content-Type: application/json", "--data-binary", "@-", api], { input: body });
+    try { beatSha[p] = JSON.parse(r.stdout.toString()).content?.sha ?? undefined; } catch { beatSha[p] = undefined; }
+  } catch {}
+}
+
 export function setStage(slug, id, patch) {
+  if (patch.status === "running") beat(slug, id, "started", true);
   const s = loadState(slug);
   s.stages[id] = { ...s.stages[id], ...patch, at: new Date().toISOString() };
   if (patch.note) s.log.push({ at: s.stages[id].at, stage: id, note: patch.note });
@@ -127,6 +147,6 @@ export async function webSearch(q, n = 6) {
 export function logTo(slug, stage) {
   const f = path.join(dirOf(slug), "work", `auto-${stage}.log`);
   mkdirSync(path.dirname(f), { recursive: true });
-  return (...a) => { const line = a.join(" "); console.log(line); appendFileSync(f, line + "\n"); };
+  return (...a) => { const line = a.join(" "); console.log(line); appendFileSync(f, line + "\n"); beat(slug, stage, line); };
 }
 export { spawn };

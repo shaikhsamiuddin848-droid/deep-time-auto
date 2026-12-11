@@ -52,6 +52,22 @@ video, .sheet { width:100%; max-width:960px; border-radius:8px; border:1px solid
 .pill.w { border-color:var(--iron); color:var(--bad); }
 .empty { color:var(--lime2); padding:40px 0; }
 a.l { color:var(--lich); }
+.prog { border:1px solid var(--lich); border-radius:10px; background:linear-gradient(180deg,#171a12,var(--bas)); padding:16px 18px; margin-bottom:16px; }
+.prog .top { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; }
+.prog .pct { font:500 34px/1 'IBM Plex Mono',monospace; color:var(--lich); }
+.prog .now { font-weight:600; font-size:17px; } .prog .who2 { font:11px 'IBM Plex Mono',monospace; letter-spacing:.14em; text-transform:uppercase; padding:3px 9px; border-radius:20px; border:1px solid var(--lich); color:var(--lich); }
+.prog .who2.you { background:var(--lich); color:var(--obs); } .prog .who2.stop { border-color:var(--iron); color:var(--bad); }
+.segs { display:flex; gap:3px; margin:14px 0 6px; } .segs i { flex:1; height:10px; border-radius:2px; background:var(--line); position:relative; }
+.segs i.done { background:var(--ok); } .segs i.running { background:var(--lich); animation:pulse 1.4s ease-in-out infinite; } .segs i.waiting { background:var(--lich); }
+.segs i.failed, .segs i.rejected { background:var(--iron); }
+@keyframes pulse { 50% { opacity:.35; } }
+.seglb { display:flex; gap:3px; } .seglb span { flex:1; font:9px 'IBM Plex Mono',monospace; color:var(--lime2); text-align:center; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.prog .live { font:13px 'IBM Plex Mono',monospace; color:var(--lime); background:var(--obs); border:1px dashed var(--line); border-radius:7px; padding:8px 11px; margin-top:10px; }
+.prog .facts { display:flex; gap:22px; flex-wrap:wrap; margin-top:10px; font:12px 'IBM Plex Mono',monospace; color:var(--lime2); } .prog .facts b { color:var(--lime); }
+.ov { padding:12px; } .ov .nums { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin:6px 0 10px; }
+.ov .nums div { background:var(--obs); border:1px solid var(--line); border-radius:7px; padding:6px 8px; font:10px 'IBM Plex Mono',monospace; color:var(--lime2); text-transform:uppercase; letter-spacing:.08em; }
+.ov .nums b { display:block; font:500 20px 'IBM Plex Mono',monospace; color:var(--lich); }
+.ov .vid { font-size:13px; padding:6px 0; border-top:1px dashed var(--line); cursor:pointer; } .ov .vid:hover { color:var(--lich); }
 #toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--lich); color:var(--obs); padding:10px 18px; border-radius:8px; font-weight:600; display:none; z-index:9; max-width:90vw; }
 </style>
 </head>
@@ -90,9 +106,55 @@ function stageNow(t) {
   const n = S.stages.find((x) => t.state.stages[x.id].status !== "done");
   return n ? "next: " + n.label : "✓ ready to upload";
 }
+// ---------------------------------------------------------------- progress (per video + overview)
+const TYP = { research: 6, script: 1, voice: 15, photos: 80, renders: 90, draft: 40, delivery: 60, mix: 10, finish: 5 }; // typical minutes per automatic stage
+const mins = (ms) => { const m = Math.max(0, Math.round(ms / 60000)); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${m % 60} min`; };
+const ago = (iso) => (iso ? (Date.now() - Date.parse(iso) < 60000 ? "just now" : mins(Date.now() - Date.parse(iso)) + " ago") : "");
+function turnOf(t) {
+  const st = t.state.stages, L = S.stages, cur = L.find((x) => st[x.id].status !== "done");
+  if (!cur) return { cur: null, who: "you", cls: "you", text: "Finished: upload it to YouTube" };
+  const fail = L.find((x) => ["failed", "rejected"].includes(st[x.id].status));
+  if (fail && !t.running) return { cur: fail, who: "stopped", cls: "stop", text: `${fail.label} ${st[fail.id].status === "rejected" ? "was sent back" : "failed"}: see below` };
+  if (t.running || (t.pending || []).length) return { cur, who: "cloud", cls: "", text: t.running ? `Cloud is working: ${cur.label}` : "Sent to the cloud, starting…" };
+  if (cur.who === "claude") return { cur, who: "Claude", cls: "", text: `Waiting for Claude: ${cur.label}` };
+  if (cur.who === "user") return { cur, who: "you", cls: "you", text: `Your turn: ${cur.label}` };
+  return { cur, who: "cloud", cls: "", text: `Next: ${cur.label} (press Run next automatic step)` };
+}
+function etaOf(t, cur) { // minutes of automatic work left until the next gate
+  if (!cur || cur.who !== "auto") return null;
+  const L = S.stages, st = t.state.stages; let left = 0;
+  for (let i = L.indexOf(cur); i < L.length && L[i].who === "auto"; i++) left += st[L[i].id].status === "done" ? 0 : TYP[L[i].id] || 5;
+  if (t.runStarted) left -= (Date.now() - Date.parse(t.runStarted)) / 60000;
+  const gate = L.slice(L.indexOf(cur)).find((x) => x.who !== "auto");
+  return { left: Math.max(left, 2), gate: gate ? gate.label : "done" };
+}
+function progressCard(t) {
+  const st = t.state.stages, L = S.stages, pct = progress(t), turn = turnOf(t);
+  const step = turn.cur ? L.indexOf(turn.cur) + 1 : L.length, eta = t.running ? etaOf(t, turn.cur) : null;
+  const live = t.running && t.progress && (!t.runStarted || t.progress.at >= t.runStarted) ? t.progress : null;
+  const last = (t.state.log || []).slice(-1)[0];
+  return `<div class="prog"><div class="top"><span class="pct">${pct}%</span><span class="now">${esc(turn.text)}</span><span class="who2 ${turn.cls}">${esc(turn.who === "you" ? "your turn" : turn.who)}</span></div>
+    <div class="segs">${L.map((x) => `<i class="${t.running && x === turn.cur ? "running" : st[x.id].status}" title="${esc(x.label)}: ${st[x.id].status}"></i>`).join("")}</div>
+    <div class="seglb">${L.map((x) => `<span title="${esc(x.label)}">${esc(x.label.split(" ")[0])}</span>`).join("")}</div>
+    ${live ? `<div class="live">▶ live · ${esc(live.stage)} · ${esc(live.line)} <span style="color:var(--lime2)">(${ago(live.at)})</span></div>` : ""}
+    <div class="facts"><span>step <b>${step}</b> of ${L.length}</span>
+      ${t.runStarted ? `<span>cloud run started <b>${ago(t.runStarted)}</b></span>` : ""}
+      ${eta ? `<span>up to ~<b>${mins(eta.left * 60000)}</b> left until <b>${esc(eta.gate)}</b></span>` : ""}
+      ${last ? `<span>last update <b>${ago(last.at)}</b> · ${esc(last.stage)}</span>` : ""}
+      ${t.state.stages.voice.result?.minutes ? `<span>video length <b>${t.state.stages.voice.result.minutes} min</b></span>` : ""}</div></div>`;
+}
+function overview() {
+  const ts = S.topics.filter((t) => !t.manual);
+  const prod = ts.filter((t) => t.status === "active" && t.state), turns = prod.map((t) => ({ t, turn: turnOf(t) }));
+  const n = (f) => turns.filter(f).length;
+  const nums = [["ideas", ts.filter((t) => (t.status || "idea") === "idea").length], ["in production", prod.length], ["cloud working", n((x) => x.turn.who === "cloud")],
+    ["your turn", n((x) => x.turn.who === "you")], ["Claude's turn", n((x) => x.turn.who === "Claude")], ["uploaded", S.topics.filter((t) => t.status === "uploaded").length]];
+  return `<div class="card ov"><h3 style="margin-bottom:4px">Progress</h3><div class="nums">${nums.map(([k, v]) => `<div><b>${v}</b>${k}</div>`).join("")}</div>
+    ${turns.map(({ t, turn }) => `<div class="vid" data-s="${t.slug}"><b>${progress(t)}%</b> · ${esc(t.state.title || t.title || t.topic)}<br><span class="sub">${esc(turn.text)}</span><div class="bar"><i style="width:${progress(t)}%"></i></div></div>`).join("") || '<div class="sub">No video in production. Pick a topic and press Start.</div>'}</div>`;
+}
 function renderList() {
   const groups = { active: "In production", idea: "Topic queue", done: "Done · not uploaded", uploaded: "Uploaded" };
-  let h = `<div class="card" style="padding:12px"><div class="row"><input id="newTopic" placeholder="New topic, e.g. The Zanclean flood" style="flex:1;margin:0"><button id="addT">Add</button></div></div>`;
+  let h = overview() + `<div class="card" style="padding:12px"><div class="row"><input id="newTopic" placeholder="New topic, e.g. The Zanclean flood" style="flex:1;margin:0"><button id="addT">Add</button></div></div>`;
   for (const [g, label] of Object.entries(groups)) {
     const ts = S.topics.filter((t) => (t.manual && g === "uploaded" && t.status === "uploaded") || (!t.manual && (t.status || "idea") === g) || (t.manual && t.status === g && g !== "uploaded")); if (!ts.length) continue;
     h += `<div class="grp">${label} (${ts.length})</div>`;
@@ -101,7 +163,7 @@ function renderList() {
       ${t.state ? `<div class="bar"><i style="width:${progress(t)}%"></i></div>` : ""}</div>`;
   }
   $("#list").innerHTML = h;
-  $("#list").querySelectorAll(".t").forEach((e) => (e.onclick = () => { SEL = e.dataset.s; try { localStorage.setItem("dt-sel", SEL); } catch {} render(); }));
+  $("#list").querySelectorAll(".t, .vid").forEach((e) => (e.onclick = () => { SEL = e.dataset.s; try { localStorage.setItem("dt-sel", SEL); } catch {} render(); }));
   $("#addT").onclick = async () => { const v = $("#newTopic").value.trim(); if (v.length < 4) return toast("Write the topic first"); try { const r = await api("/api/add", { topic: v }); toast("Added to the queue" + (r.queued ? " (the cloud saves it in a minute)" : "")); } catch (e) { toast("Failed: " + e.message); } load(true); };
   const wk = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
   const up = S.topics.filter((t) => t.uploadedAt && t.uploadedAt >= wk).length;
@@ -143,7 +205,7 @@ function renderDetail() {
   }
   const st = t.state.stages, F = Object.fromEntries((t.files || []).map((f) => [f.label, f.path]));
   const sent = (gate) => (pend.some((x) => x.gate === gate && (x.type === "approve" || x.type === "reject")) ? "disabled title=\"Already sent\"" : "");
-  h += stageCard(t);
+  h += progressCard(t) + stageCard(t);
   if (t.failedRun && !t.running) h += `<div class="card"><h3>The last cloud run failed</h3><p class="sub">See the stage marked failed; the full log is <a class="l" href="${esc(t.failedRun)}" target="_blank" rel="noopener">here</a>. Fix the cause (often a missing repo secret), then press "Run again".</p></div>`;
   for (const x of S.stages.filter((x) => st[x.id].status === "failed")) h += `<div class="card"><h3>✗ ${esc(x.label)} failed</h3><div class="err">${esc(st[x.id].error)}</div><div class="row" style="margin-top:10px"><button data-run="1">Run again</button></div></div>`;
   if (st.factcheck.status === "waiting") h += claudeCard(t, "factcheck");
@@ -208,7 +270,7 @@ async function act(p, body, msg) { $("#detail").querySelectorAll("button").forEa
 function render() { if (!S) return; const typing = document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName); if (!typing) { renderList(); renderDetail(); } }
 let lastJson = "";
 async function load(force) { try { const j = await api("/api/state"); const k = JSON.stringify(j); if (!force && k === lastJson) return; lastJson = k; S = j; render(); } catch (e) { $("#detail").innerHTML = `<div class="err">Could not load: ${esc(e.message)}</div>`; } }
-load(); setInterval(load, 10000);
+load(); setInterval(load, 10000); setInterval(render, 60000); // re-draw the "… min ago" times
 </script>
 </body>
 </html>
