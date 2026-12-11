@@ -278,6 +278,1732 @@
     "Perucetus"
    ],
    "status": "idea"
+  },
+  {
+   "slug": "chicxulub-crater",
+   "topic": "Chicxulub crater discovery",
+   "title": "How They Found the Crater That Killed the Dinosaurs",
+   "angle": "the iridium layer (1980), the buried crater found in old oil-survey data, and the 2016 drilling of its peak ring",
+   "wiki": [
+    "Chicxulub crater",
+    "Alvarez hypothesis"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "vredefort-crater",
+   "topic": "Vredefort impact structure, South Africa",
+   "title": "The Biggest Crater on Earth Is Almost Invisible",
+   "angle": "the oldest and largest confirmed impact structure, eroded almost flat, and how shocked rock gave it away",
+   "wiki": [
+    "Vredefort impact structure"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "sudbury-basin",
+   "topic": "Sudbury Basin impact, Canada",
+   "title": "The Asteroid That Made a Mining Fortune",
+   "angle": "a 1.85-billion-year-old impact whose melt sheet holds one of the world's richest nickel ores",
+   "wiki": [
+    "Sudbury Basin"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "hiawatha-crater",
+   "topic": "Hiawatha impact crater, Greenland",
+   "title": "The Crater Hidden Under Greenland's Ice",
+   "angle": "radar flights found a crater under the ice in 2018; the 2022 dating made it far older than first thought",
+   "wiki": [
+    "Hiawatha crater"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "meteor-crater",
+   "topic": "Meteor Crater, Arizona",
+   "title": "How Arizona's Crater Proved Asteroids Hit Earth",
+   "angle": "the long argument over volcano vs impact and the shocked minerals that settled it",
+   "wiki": [
+    "Meteor Crater",
+    "Coesite"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "chesapeake-impact",
+   "topic": "Chesapeake Bay impact crater",
+   "title": "The Crater Under Chesapeake Bay",
+   "angle": "a 35-million-year-old buried crater found by drilling and seismic data, still shaping the region's groundwater",
+   "wiki": [
+    "Chesapeake Bay impact crater"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "popigai-crater",
+   "topic": "Popigai crater, Siberia",
+   "title": "The Crater Full of Diamonds",
+   "angle": "an impact that turned graphite into diamonds 35 million years ago",
+   "wiki": [
+    "Popigai crater"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "giant-impact-theia",
+   "topic": "Giant-impact hypothesis (Theia)",
+   "title": "The Planet That Crashed Into Earth",
+   "angle": "how the Moon may have formed from a collision, and the Apollo rocks behind the idea",
+   "wiki": [
+    "Giant-impact hypothesis",
+    "Theia (planet)"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "late-heavy-bombardment",
+   "topic": "Late Heavy Bombardment",
+   "title": "When Earth Was Under Constant Attack",
+   "angle": "lunar samples that suggested a storm of impacts ~4 billion years ago, and why some scientists now doubt it",
+   "wiki": [
+    "Late Heavy Bombardment"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "younger-dryas-impact",
+   "topic": "Younger Dryas impact hypothesis",
+   "title": "The Comet Theory Scientists Keep Arguing About",
+   "angle": "a sudden return to ice-age cold 12,900 years ago and the disputed claim that an impact caused it (both sides)",
+   "wiki": [
+    "Younger Dryas impact hypothesis",
+    "Younger Dryas"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "australasian-tektites",
+   "topic": "Australasian strewnfield",
+   "title": "The Missing Crater Behind a Million Glass Stones",
+   "angle": "glass from an impact ~790,000 years ago scattered over a tenth of Earth, and the hunt for its crater",
+   "wiki": [
+    "Australasian strewnfield",
+    "Tektite"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "great-dying",
+   "topic": "Permian–Triassic extinction",
+   "title": "When Nearly All Life on Earth Died",
+   "angle": "the worst extinction ever and the evidence for what caused it (keep the Siberian Traps part short: Strange Earth #33)",
+   "wiki": [
+    "Permian–Triassic extinction event",
+    "Lystrosaurus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "end-ordovician",
+   "topic": "Late Ordovician mass extinction",
+   "title": "The First Mass Extinction Was Caused by Ice",
+   "angle": "an ice age in a warm world that wiped out most marine species",
+   "wiki": [
+    "Late Ordovician mass extinction",
+    "Hirnantian glaciation"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "late-devonian",
+   "topic": "Late Devonian extinction",
+   "title": "When the Oceans Suffocated",
+   "angle": "black shales, dead reefs and the possible role of the first forests",
+   "wiki": [
+    "Late Devonian extinction",
+    "Kellwasser event"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "end-triassic",
+   "topic": "Triassic–Jurassic extinction",
+   "title": "The Extinction That Handed the World to Dinosaurs",
+   "angle": "volcanoes as Pangaea split and why dinosaurs came out on top",
+   "wiki": [
+    "Triassic–Jurassic extinction event",
+    "Central Atlantic magmatic province"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "carnian-pluvial",
+   "topic": "Carnian pluvial event",
+   "title": "When It Rained for a Million Years",
+   "angle": "a wet episode in a dry Triassic world that may have opened the way for dinosaurs",
+   "wiki": [
+    "Carnian pluvial episode"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "petm-warming",
+   "topic": "Paleocene–Eocene Thermal Maximum",
+   "title": "The Ancient Warming That Looks Like Today",
+   "angle": "a burst of carbon 56 million years ago, what it did to oceans and life, and what it says about now",
+   "wiki": [
+    "Paleocene–Eocene Thermal Maximum"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "great-unconformity",
+   "topic": "Great Unconformity",
+   "title": "The Billion Years Missing From the Rocks",
+   "angle": "the gap in the Grand Canyon's rocks and the competing explanations (Snowball Earth erosion vs older events)",
+   "wiki": [
+    "Great Unconformity"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "deccan-traps",
+   "topic": "Deccan Traps",
+   "title": "The Volcanoes That Rivaled the Asteroid",
+   "angle": "lava floods in India at the end of the Cretaceous and the debate over their role in the extinction",
+   "wiki": [
+    "Deccan Traps"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "megafauna-extinction",
+   "topic": "Late Pleistocene megafauna extinction",
+   "title": "Where Did All the Giant Animals Go?",
+   "angle": "climate vs humans: what the evidence on each continent says",
+   "wiki": [
+    "Late Pleistocene extinctions",
+    "Pleistocene megafauna"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "chengjiang-biota",
+   "topic": "Chengjiang biota",
+   "title": "What They Found in China's 518-Million-Year-Old Fossils",
+   "angle": "soft-bodied fossils older than the Burgess Shale and the first animals with eyes and brains",
+   "wiki": [
+    "Chengjiang biota",
+    "Maotianshan Shales"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "spinosaurus",
+   "topic": "Spinosaurus",
+   "title": "We Were Wrong About Spinosaurus",
+   "angle": "the original fossils destroyed in 1944, the new Moroccan finds, and the swimming-dinosaur debate",
+   "wiki": [
+    "Spinosaurus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "feathered-dinosaurs",
+   "topic": "Feathered dinosaurs",
+   "title": "When Dinosaurs Grew Feathers",
+   "angle": "the 1996 Chinese fossil that showed feathers on a dinosaur and how it changed the picture",
+   "wiki": [
+    "Feathered dinosaur",
+    "Sinosauropteryx"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "archaeopteryx",
+   "topic": "Archaeopteryx",
+   "title": "The Fossil That Linked Dinosaurs and Birds",
+   "angle": "the 1861 find two years after Darwin's book and why it is still argued over",
+   "wiki": [
+    "Archaeopteryx",
+    "Solnhofen Limestone"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "dinosaur-colors",
+   "topic": "Dinosaur colour from melanosomes",
+   "title": "How Scientists Found the Colors of Dinosaurs",
+   "angle": "fossil pigment cells that revealed real feather colours",
+   "wiki": [
+    "Melanosome",
+    "Anchiornis"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "borealopelta",
+   "topic": "Borealopelta",
+   "title": "The Dinosaur Mummy Found in a Mine",
+   "angle": "a armoured dinosaur found by a miner in Alberta in 2011, preserved so well it looks like a statue",
+   "wiki": [
+    "Borealopelta"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "t-rex-sue",
+   "topic": "Sue the T. rex",
+   "title": "What They Learned From the Most Complete T. rex",
+   "angle": "the 1990 find, the court fight, and what her bones say about how T. rex lived",
+   "wiki": [
+    "Sue (dinosaur)",
+    "Tyrannosaurus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "biggest-dinosaur",
+   "topic": "Giant sauropods",
+   "title": "We Still Don't Know the Biggest Dinosaur",
+   "angle": "why the largest animals that walked are known from a handful of bones",
+   "wiki": [
+    "Argentinosaurus",
+    "Patagotitan"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "dinosaur-eggs",
+   "topic": "Embryo in a dinosaur egg",
+   "title": "What They Found Inside a Dinosaur Egg",
+   "angle": "a curled embryo found in 2021 that tucks like a bird before hatching",
+   "wiki": [
+    "Baby Yingliang",
+    "Dinosaur egg"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "dinosaur-warm-blooded",
+   "topic": "Dinosaur physiology",
+   "title": "Were Dinosaurs Warm-Blooded?",
+   "angle": "bone growth rings, eggshell chemistry and the slow overturn of the cold-blooded picture",
+   "wiki": [
+    "Physiology of dinosaurs"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "lyme-regis-ichthyosaur",
+   "topic": "Lyme Regis ichthyosaur and Mary Anning",
+   "title": "What Was Found on an English Beach in 1811",
+   "angle": "the ichthyosaur and plesiosaur finds that shaped early paleontology (real people: archive images only)",
+   "wiki": [
+    "Mary Anning",
+    "Jurassic Coast"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "maiasaura",
+   "topic": "Maiasaura and Egg Mountain",
+   "title": "The Dinosaurs That Raised Their Young",
+   "angle": "a nesting colony in Montana that showed dinosaurs cared for their babies",
+   "wiki": [
+    "Maiasaura",
+    "Egg Mountain"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "microraptor",
+   "topic": "Microraptor",
+   "title": "The Dinosaur With Four Wings",
+   "angle": "a crow-sized dinosaur with feathered arms and legs, and how it may have glided",
+   "wiki": [
+    "Microraptor"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "quetzalcoatlus",
+   "topic": "Quetzalcoatlus",
+   "title": "When Giraffe-Sized Reptiles Flew",
+   "angle": "the largest flying animal known and how something that big got off the ground",
+   "wiki": [
+    "Quetzalcoatlus",
+    "Pterosaur"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "mosasaurs",
+   "topic": "Mosasaurs",
+   "title": "The Lizards That Ruled the Dinosaur Seas",
+   "angle": "giant marine reptiles related to monitor lizards, first found in a Dutch quarry",
+   "wiki": [
+    "Mosasaur"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "pliosaurs",
+   "topic": "Pliosaurs",
+   "title": "We Were Wrong About the Biggest Sea Reptiles",
+   "angle": "bite force, size estimates and the shrinking of an exaggerated monster",
+   "wiki": [
+    "Pliosauridae",
+    "Kronosaurus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "hell-creek",
+   "topic": "Hell Creek Formation",
+   "title": "The Last Days of the Dinosaurs",
+   "angle": "the rock layers that record the final dinosaur world in Montana and the Dakotas",
+   "wiki": [
+    "Hell Creek Formation"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "polar-dinosaurs",
+   "topic": "Alaska's polar dinosaurs",
+   "title": "The Dinosaurs That Lived Through Polar Night",
+   "angle": "dinosaurs that lived through months of darkness in Arctic Alaska and southern Australia",
+   "wiki": [
+    "Prince Creek Formation",
+    "Dinosaur Cove"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "repenomamus",
+   "topic": "Repenomamus",
+   "title": "The Mammal That Attacked a Dinosaur",
+   "angle": "a fossil frozen mid-fight, and why early mammals were not all tiny",
+   "wiki": [
+    "Repenomamus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "dimetrodon",
+   "topic": "Dimetrodon and synapsids",
+   "title": "The Animal That Looked Like a Dinosaur but Was Closer to Us",
+   "angle": "the sail-backed predator that belongs on our side of the family tree",
+   "wiki": [
+    "Dimetrodon",
+    "Synapsid"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "gorgonopsians",
+   "topic": "Gorgonopsia",
+   "title": "The Saber-Toothed Hunters Before the Dinosaurs",
+   "angle": "the top predators of the Permian and what wiped them out",
+   "wiki": [
+    "Gorgonopsia"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "lystrosaurus",
+   "topic": "Lystrosaurus",
+   "title": "The Animal That Survived the Worst Extinction Ever",
+   "angle": "a stocky plant-eater that took over the world after the Great Dying, and what Antarctic fossils showed",
+   "wiki": [
+    "Lystrosaurus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "tiktaalik",
+   "topic": "Tiktaalik",
+   "title": "The Fish That Walked Onto Land",
+   "angle": "predicting where a transitional fossil should be and finding it in Arctic Canada in 2004",
+   "wiki": [
+    "Tiktaalik"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "dunkleosteus",
+   "topic": "Dunkleosteus",
+   "title": "The Armored Fish That Ruled the Seas",
+   "angle": "a Devonian predator with bony blades for jaws, and new studies of its true size",
+   "wiki": [
+    "Dunkleosteus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "trilobites",
+   "topic": "Trilobites",
+   "title": "The Animals That Ruled the Seas for 270 Million Years",
+   "angle": "crystal eyes, molting and survival through extinctions until the Great Dying",
+   "wiki": [
+    "Trilobite"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "sea-scorpions",
+   "topic": "Eurypterids",
+   "title": "When Sea Scorpions Were Bigger Than Humans",
+   "angle": "the largest arthropods ever and the claw that revealed their size",
+   "wiki": [
+    "Eurypterid",
+    "Jaekelopterus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "gilboa-forest",
+   "topic": "Earliest forests",
+   "title": "What They Found in Earth's Oldest Forest",
+   "angle": "fossil tree stumps in New York and the first forests that changed the air and soil",
+   "wiki": [
+    "Gilboa Fossil Forest",
+    "Archaeopteris"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "prototaxites",
+   "topic": "Prototaxites",
+   "title": "The Giant Fungus Towers Before Trees",
+   "angle": "26-foot trunks that puzzled scientists for 150 years",
+   "wiki": [
+    "Prototaxites"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "rhynie-chert",
+   "topic": "Rhynie chert",
+   "title": "The 400-Million-Year-Old Ecosystem Frozen in Stone",
+   "angle": "early plants, fungi and animals preserved cell by cell in a Scottish hot spring",
+   "wiki": [
+    "Rhynie chert"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "earliest-life",
+   "topic": "Earliest known life",
+   "title": "What They Found in Earth's Oldest Fossils",
+   "angle": "stromatolites and microfossils over 3.4 billion years old, and the fights over what counts as life",
+   "wiki": [
+    "Earliest known life forms",
+    "Stromatolite"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "luca",
+   "topic": "Last universal common ancestor",
+   "title": "The Ancestor of Every Living Thing",
+   "angle": "how genes point back to one single-celled ancestor and what it may have lived like",
+   "wiki": [
+    "Last universal common ancestor"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "boring-billion",
+   "topic": "Boring Billion",
+   "title": "The Boring Billion Years That Changed Everything",
+   "angle": "a long, quiet era when complex cells quietly appeared",
+   "wiki": [
+    "Boring Billion"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "complex-cells",
+   "topic": "Origin of eukaryotes",
+   "title": "The Merger That Made Complex Life",
+   "angle": "the idea that mitochondria were once free bacteria and the microbes found near a deep vent in 2015",
+   "wiki": [
+    "Symbiogenesis",
+    "Asgard (archaea)"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "paraceratherium",
+   "topic": "Paraceratherium",
+   "title": "The Biggest Land Mammal That Ever Lived",
+   "angle": "a hornless rhino taller than a giraffe and the expeditions that found it",
+   "wiki": [
+    "Paraceratherium"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "walking-whales",
+   "topic": "Evolution of whales",
+   "title": "When Whales Had Legs",
+   "angle": "fossils from Pakistan and Egypt showing whales walked before they swam",
+   "wiki": [
+    "Evolution of cetaceans",
+    "Pakicetus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "terror-birds",
+   "topic": "Terror birds",
+   "title": "When Giant Birds Hunted Horses",
+   "angle": "flightless predators of South America that reached North America",
+   "wiki": [
+    "Phorusrhacidae"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "la-brea-tar-pits",
+   "topic": "La Brea Tar Pits",
+   "title": "What the Tar Pits of Los Angeles Reveal",
+   "angle": "millions of ice-age fossils trapped in asphalt in the middle of a city",
+   "wiki": [
+    "La Brea Tar Pits",
+    "Smilodon"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "megatherium",
+   "topic": "Megatherium",
+   "title": "The Ground Sloth as Big as an Elephant",
+   "angle": "the giant sloth that puzzled early naturalists and how it lived",
+   "wiki": [
+    "Megatherium"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "glyptodon",
+   "topic": "Glyptodon",
+   "title": "The Armadillo the Size of a Car",
+   "angle": "ancient DNA that placed it in the armadillo family, and its disappearance",
+   "wiki": [
+    "Glyptodon"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "woolly-rhino",
+   "topic": "Woolly rhinoceros and permafrost finds",
+   "title": "What Siberia's Permafrost Is Giving Back",
+   "angle": "frozen ice-age animals melting out and the DNA inside them",
+   "wiki": [
+    "Woolly rhinoceros",
+    "Yuka (mammoth)"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "lyuba-mammoth",
+   "topic": "Lyuba the mammoth calf",
+   "title": "The Baby Mammoth That Looked Asleep",
+   "angle": "a calf found by reindeer herders in 2007 and what her body showed",
+   "wiki": [
+    "Lyuba"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "cave-bears",
+   "topic": "Cave bear",
+   "title": "The Caves Full of Bear Bones",
+   "angle": "caves holding thousands of skeletons and what ended the species",
+   "wiki": [
+    "Cave bear"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "irish-elk",
+   "topic": "Irish elk",
+   "title": "The Deer With Antlers 12 Feet Wide",
+   "angle": "the giant deer found in Irish bogs and the old wrong ideas about its extinction",
+   "wiki": [
+    "Irish elk"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "diprotodon",
+   "topic": "Diprotodon and Australian megafauna",
+   "title": "When Australia Had Giant Marsupials",
+   "angle": "a wombat relative the size of a rhino and the debate over why they vanished",
+   "wiki": [
+    "Diprotodon",
+    "Australian megafauna"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "titanoboa",
+   "topic": "Titanoboa",
+   "title": "The Snake as Long as a Bus",
+   "angle": "a giant snake from a Colombian coal mine and what its size says about ancient heat",
+   "wiki": [
+    "Titanoboa",
+    "Cerrejón Formation"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "gigantopithecus",
+   "topic": "Gigantopithecus",
+   "title": "The Giant Ape That Lived Beside Our Ancestors",
+   "angle": "an ape known mostly from teeth and the 2024 study of why it died out",
+   "wiki": [
+    "Gigantopithecus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "livyatan",
+   "topic": "Livyatan",
+   "title": "The Whale That Hunted Whales",
+   "angle": "a sperm-whale relative with huge teeth, found in Peru's desert in 2008",
+   "wiki": [
+    "Livyatan"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "horse-evolution",
+   "topic": "Evolution of the horse",
+   "title": "When Horses Were the Size of Dogs",
+   "angle": "a classic fossil series from small forest browsers to grassland runners",
+   "wiki": [
+    "Evolution of the horse",
+    "Eohippus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "american-interchange",
+   "topic": "Great American Interchange",
+   "title": "When Two Continents Collided and Animals Invaded",
+   "angle": "the land bridge that let animals cross between the Americas, and who won",
+   "wiki": [
+    "Great American Interchange",
+    "Isthmus of Panama"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "messel-pit",
+   "topic": "Messel pit",
+   "title": "The Lake That Preserved Animals for 47 Million Years",
+   "angle": "early horses, a primate fossil and insects with their colours, saved from becoming a landfill",
+   "wiki": [
+    "Messel pit"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "ashfall-fossil-beds",
+   "topic": "Ashfall Fossil Beds",
+   "title": "The Rhinos Buried by a Volcano in Nebraska",
+   "angle": "whole herds killed by ash from a distant eruption 12 million years ago",
+   "wiki": [
+    "Ashfall Fossil Beds"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "dmanisi-skulls",
+   "topic": "Dmanisi skulls",
+   "title": "The Skulls That Changed the Human Story",
+   "angle": "1.8-million-year-old human fossils in Georgia, far from Africa (skulls and sites only, no AI people)",
+   "wiki": [
+    "Dmanisi skulls"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "homo-floresiensis",
+   "topic": "Homo floresiensis",
+   "title": "The Tiny Humans of Flores",
+   "angle": "the 2003 find of a small human species and the revised dates (fossils and cave only, no AI people)",
+   "wiki": [
+    "Homo floresiensis",
+    "Liang Bua"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "homo-naledi",
+   "topic": "Homo naledi",
+   "title": "What They Found Deep in a South African Cave",
+   "angle": "hundreds of bones in a hard-to-reach chamber and the disputed burial claims (both sides)",
+   "wiki": [
+    "Homo naledi",
+    "Rising Star Cave"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "denisovans",
+   "topic": "Denisovans",
+   "title": "The Lost Humans Known From a Finger Bone",
+   "angle": "a new human group identified from DNA in 2010 (fossils and cave only, no AI people)",
+   "wiki": [
+    "Denisovan",
+    "Denisova Cave"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "neanderthal-dna",
+   "topic": "Neanderthal genome",
+   "title": "The Neanderthal DNA Inside Us",
+   "angle": "how ancient DNA showed interbreeding (fossils and tools only, no AI people)",
+   "wiki": [
+    "Neanderthal genetics",
+    "Neanderthal"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "lucy-skeleton",
+   "topic": "Lucy (Australopithecus)",
+   "title": "The Skeleton That Changed Human Origins",
+   "angle": "the 1974 find in Ethiopia and what walking upright meant (fossils only)",
+   "wiki": [
+    "Lucy (Australopithecus)",
+    "Australopithecus afarensis"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "laetoli-footprints",
+   "topic": "Laetoli footprints",
+   "title": "The Oldest Human Footprints",
+   "angle": "3.66-million-year-old footprints in volcanic ash (footprints and site only)",
+   "wiki": [
+    "Laetoli"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "chauvet-cave",
+   "topic": "Chauvet Cave",
+   "title": "The Cave Paintings Sealed for Thousands of Years",
+   "angle": "ice-age animal paintings found in 1994 and how they were dated",
+   "wiki": [
+    "Chauvet Cave"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "beringia",
+   "topic": "Beringia",
+   "title": "The Land Bridge That Connected Two Continents",
+   "angle": "the ice-age land between Asia and America and how people and animals crossed",
+   "wiki": [
+    "Beringia"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "sundaland",
+   "topic": "Sundaland",
+   "title": "The Lost Land Under Southeast Asia",
+   "angle": "a flooded ice-age landmass the size of a continent",
+   "wiki": [
+    "Sundaland"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "sahul",
+   "topic": "Sahul",
+   "title": "The Lost Continent of Sahul",
+   "angle": "Australia and New Guinea joined in the ice age, and the first crossings to it",
+   "wiki": [
+    "Sahul"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "kerguelen-plateau",
+   "topic": "Kerguelen Plateau",
+   "title": "The Sunken Land in the Indian Ocean",
+   "angle": "a huge volcanic plateau that was partly above water and had forests",
+   "wiki": [
+    "Kerguelen Plateau"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "continental-drift",
+   "topic": "Continental drift to plate tectonics",
+   "title": "How Scientists Proved the Continents Move",
+   "angle": "the idea mocked for decades and the seafloor evidence that won (real people: archive images only)",
+   "wiki": [
+    "Continental drift",
+    "Plate tectonics"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "supercontinents-before-pangaea",
+   "topic": "Rodinia and Columbia",
+   "title": "The Supercontinents Before Pangaea",
+   "angle": "how geologists rebuild continents that broke up a billion years ago",
+   "wiki": [
+    "Rodinia",
+    "Columbia (supercontinent)"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "future-supercontinent",
+   "topic": "Future supercontinents",
+   "title": "The Supercontinent of the Future",
+   "angle": "competing models of where the continents go in 250 million years",
+   "wiki": [
+    "Pangaea Ultima",
+    "Amasia (continent)"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "tethys-ocean",
+   "topic": "Tethys Ocean",
+   "title": "The Ocean That Disappeared",
+   "angle": "an ocean that closed as Africa and India moved north, leaving fossils in mountains",
+   "wiki": [
+    "Tethys Ocean"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "iapetus-ocean",
+   "topic": "Iapetus Ocean",
+   "title": "The Ocean That Once Split Scotland and England",
+   "angle": "fossils on either side of a lost ocean and the line where it closed",
+   "wiki": [
+    "Iapetus Ocean"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "india-asia-collision",
+   "topic": "India–Asia collision and the Himalayas",
+   "title": "When India Crashed Into Asia",
+   "angle": "India's fast journey north and how it raised the highest mountains",
+   "wiki": [
+    "Indian Plate",
+    "Geology of the Himalayas"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "everest-sea-fossils",
+   "topic": "Marine limestone at Everest's summit",
+   "title": "Why There Are Sea Fossils on Top of Everest",
+   "angle": "ocean-floor limestone at the top of the world and how it got there",
+   "wiki": [
+    "Mount Everest"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "grand-canyon-age",
+   "topic": "Age of the Grand Canyon",
+   "title": "How Old Is the Grand Canyon Really?",
+   "angle": "the long-running young vs old canyon debate and the evidence on both sides",
+   "wiki": [
+    "Geology of the Grand Canyon area",
+    "Grand Canyon"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "great-lakes-ice",
+   "topic": "Laurentide Ice Sheet and the Great Lakes",
+   "title": "How Ice Made the Great Lakes",
+   "angle": "a two-mile-thick ice sheet that carved the lakes and is still lifting the land",
+   "wiki": [
+    "Laurentide Ice Sheet",
+    "Great Lakes"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "ice-age-causes",
+   "topic": "Milankovitch cycles",
+   "title": "What Really Causes Ice Ages",
+   "angle": "orbital rhythms found in seafloor cores (1976) and the CO₂ link",
+   "wiki": [
+    "Milankovitch cycles",
+    "Ice age"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "last-glacial-maximum",
+   "topic": "Last Glacial Maximum",
+   "title": "When Ice Covered New York",
+   "angle": "the world 20,000 years ago: sea level 400 feet lower, ice to the Midwest",
+   "wiki": [
+    "Last Glacial Maximum"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "azolla-event",
+   "topic": "Azolla event",
+   "title": "The Fern That Cooled the Planet",
+   "angle": "an Arctic Ocean covered in ferns 49 million years ago and the core that found it (2004)",
+   "wiki": [
+    "Azolla event",
+    "Eocene"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "kap-kobenhavn",
+   "topic": "Kap København Formation eDNA",
+   "title": "What They Found in 2-Million-Year-Old Greenland Dirt",
+   "angle": "the oldest DNA ever read (2022): mastodons and forests in northern Greenland",
+   "wiki": [
+    "Kap København Formation",
+    "Environmental DNA"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "canfield-ocean",
+   "topic": "Canfield ocean",
+   "title": "When the Oceans Turned Toxic",
+   "angle": "sulfide-rich seas in Earth's middle age and the evidence in old rocks",
+   "wiki": [
+    "Canfield ocean",
+    "Euxinia"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "faint-young-sun",
+   "topic": "Faint young Sun paradox",
+   "title": "Why the Early Earth Didn't Freeze",
+   "angle": "a dimmer young Sun but liquid water anyway: the competing explanations",
+   "wiki": [
+    "Faint young Sun paradox"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "hadean-earth",
+   "topic": "Hadean eon",
+   "title": "What Earth Looked Like in Its First Billion Years",
+   "angle": "from a magma ocean to the first oceans: what little evidence survives",
+   "wiki": [
+    "Hadean"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "oldest-rocks",
+   "topic": "Acasta Gneiss and Nuvvuagittuq",
+   "title": "The Oldest Rocks on Earth",
+   "angle": "the race for the oldest rock and the disputed dates in Canada's north",
+   "wiki": [
+    "Acasta Gneiss",
+    "Nuvvuagittuq Greenstone Belt"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "inner-core",
+   "topic": "Discovery of the inner core",
+   "title": "How Earth's Inner Core Was Discovered",
+   "angle": "earthquake waves that revealed a solid core in 1936 (real people: archive images only)",
+   "wiki": [
+    "Inner core",
+    "Inge Lehmann"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "magnetic-reversals",
+   "topic": "Geomagnetic reversals",
+   "title": "When Earth's Magnetic Field Flipped",
+   "angle": "magnetic stripes on the seafloor and a brief flip 41,000 years ago",
+   "wiki": [
+    "Geomagnetic reversal",
+    "Laschamp event"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "seafloor-map",
+   "topic": "Mapping the Mid-Atlantic Ridge",
+   "title": "The Map That Proved the Continents Move",
+   "angle": "the 1950s seafloor map that revealed a rift valley (real people: archive images only)",
+   "wiki": [
+    "Marie Tharp",
+    "Mid-Atlantic Ridge"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "yellowstone-past",
+   "topic": "Yellowstone hotspot eruptions",
+   "title": "The Supereruptions in Yellowstone's Past",
+   "angle": "the hotspot track across Idaho and the ash beds of ancient eruptions (past eruptions, not hot-spring deaths: Strange Earth #6)",
+   "wiki": [
+    "Yellowstone hotspot",
+    "Huckleberry Ridge Tuff"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "columbia-river-basalts",
+   "topic": "Columbia River Basalt Group",
+   "title": "The Lava Floods That Buried the Pacific Northwest",
+   "angle": "lava sheets thousands of feet thick erupted 17–15 million years ago",
+   "wiki": [
+    "Columbia River Basalt Group"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "ontong-java",
+   "topic": "Ontong Java Plateau",
+   "title": "The Biggest Volcanic Outpouring You've Never Heard Of",
+   "angle": "an undersea plateau the size of Alaska built by eruptions 120 million years ago",
+   "wiki": [
+    "Ontong Java Plateau"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "tamu-massif",
+   "topic": "Tamu Massif",
+   "title": "The Giant Volcano Hidden Under the Pacific",
+   "angle": "a 2013 claim of the largest volcano on Earth and the later challenge to it",
+   "wiki": [
+    "Tamu Massif",
+    "Shatsky Rise"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "minoan-eruption",
+   "topic": "Minoan eruption of Thera",
+   "title": "The Eruption That Buried a Bronze Age Town",
+   "angle": "ash, tsunami deposits and the long fight over the date (no AI people)",
+   "wiki": [
+    "Minoan eruption",
+    "Akrotiri (prehistoric city)"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "black-sea-deluge",
+   "topic": "Black Sea deluge hypothesis",
+   "title": "Did the Black Sea Flood 8,000 Years Ago?",
+   "angle": "the 1997 flood theory, the evidence for and against",
+   "wiki": [
+    "Black Sea deluge hypothesis"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "bonneville-flood",
+   "topic": "Bonneville flood",
+   "title": "The Flood That Drained a Giant Lake in Utah",
+   "angle": "an ice-age lake that broke through Red Rock Pass and the boulders it left",
+   "wiki": [
+    "Lake Bonneville",
+    "Bonneville flood"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "post-glacial-rebound",
+   "topic": "Post-glacial rebound",
+   "title": "The Land Still Rising After the Ice Age",
+   "angle": "Scandinavia and Canada still springing up after the ice melted",
+   "wiki": [
+    "Post-glacial rebound",
+    "Hudson Bay"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "trans-saharan-seaway",
+   "topic": "Trans-Saharan Seaway",
+   "title": "When the Sahara Was a Sea",
+   "angle": "a shallow sea across West Africa with giant catfish and sea snakes (2019 study)",
+   "wiki": [
+    "Trans-Saharan Seaway"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "western-interior-seaway",
+   "topic": "Western Interior Seaway",
+   "title": "When an Ocean Split North America",
+   "angle": "a sea from the Gulf to the Arctic full of mosasaurs and giant fish",
+   "wiki": [
+    "Western Interior Seaway"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "amber-fossils",
+   "topic": "Fossils in amber",
+   "title": "What They Found Trapped in Amber",
+   "angle": "insects, feathers and a dinosaur tail in amber, and the ethics debate over Myanmar amber",
+   "wiki": [
+    "Amber",
+    "Burmese amber"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "dinosaur-soft-tissue",
+   "topic": "Soft tissue in dinosaur fossils",
+   "title": "The Dinosaur Bone That Still Had Soft Tissue",
+   "angle": "flexible tissue in a T. rex bone (2005) and the arguments about how it survived",
+   "wiki": [
+    "Mary Higby Schweitzer",
+    "Brachylophosaurus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "tully-monster",
+   "topic": "Tully monster",
+   "title": "The Fossil Nobody Can Identify",
+   "angle": "a state fossil of Illinois that no one can place on the tree of life",
+   "wiki": [
+    "Tully monster",
+    "Mazon Creek fossils"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "first-footprints-land",
+   "topic": "Zachelmie trackways",
+   "title": "The First Footprints on Land",
+   "angle": "tracks in Poland older than the first known four-legged fossils",
+   "wiki": [
+    "Zachelmie trackways"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "first-flowers",
+   "topic": "Origin of flowering plants",
+   "title": "Where Flowers Came From",
+   "angle": "Darwin's \"abominable mystery\" and the oldest flower fossils",
+   "wiki": [
+    "Flowering plant",
+    "Archaefructus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "origin-of-water",
+   "topic": "Origin of water on Earth",
+   "title": "Where Earth's Water Came From",
+   "angle": "comets, asteroids or the rocks themselves: what isotopes say",
+   "wiki": [
+    "Origin of water on Earth"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "hawaiian-emperor-chain",
+   "topic": "Hawaiian–Emperor seamount chain",
+   "title": "The Bend in the Pacific That Records a Moving Hotspot",
+   "angle": "a chain of volcanoes with a 47-million-year-old bend, and what caused it",
+   "wiki": [
+    "Hawaiian–Emperor seamount chain"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "mammoth-steppe",
+   "topic": "Mammoth steppe",
+   "title": "The Grassland That Covered the Ice-Age World",
+   "angle": "the biggest ecosystem on Earth during the ice age and why it vanished",
+   "wiki": [
+    "Mammoth steppe"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "dire-wolf",
+   "topic": "Dire wolf",
+   "title": "We Were Wrong About Dire Wolves",
+   "angle": "the 2021 DNA study that showed they were not close cousins of grey wolves",
+   "wiki": [
+    "Dire wolf"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "short-faced-bear",
+   "topic": "Short-faced bear",
+   "title": "The Biggest Bear That Ever Lived",
+   "angle": "giant bears of the Americas and how big they really got",
+   "wiki": [
+    "Arctodus",
+    "Arctotherium"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "frozen-cave-lion-cubs",
+   "topic": "Cave lion cubs in permafrost",
+   "title": "The Ice-Age Lion Cubs Found Frozen",
+   "angle": "cubs found in Siberian permafrost with fur and whiskers intact",
+   "wiki": [
+    "Cave lion"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "deinosuchus",
+   "topic": "Deinosuchus",
+   "title": "The Crocodile That Hunted Dinosaurs",
+   "angle": "a giant alligator relative and the bite marks on dinosaur bones",
+   "wiki": [
+    "Deinosuchus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "helicoprion",
+   "topic": "Helicoprion",
+   "title": "The Shark With a Buzzsaw Jaw",
+   "angle": "a spiral of teeth that puzzled scientists for a century until CT scans (2013)",
+   "wiki": [
+    "Helicoprion"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "ammonites",
+   "topic": "Ammonites",
+   "title": "The Shells That Tell Time",
+   "angle": "how ammonite fossils became one of geology's clocks, and why they died out",
+   "wiki": [
+    "Ammonoidea",
+    "Biostratigraphy"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "foraminifera-climate",
+   "topic": "Foraminifera and climate records",
+   "title": "The Tiny Shells That Record Earth's Climate",
+   "angle": "how microscopic shells in seafloor cores reconstruct millions of years of temperature",
+   "wiki": [
+    "Foraminifera",
+    "Oxygen isotope ratio cycle"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "age-of-earth",
+   "topic": "Age of Earth",
+   "title": "How Scientists Found the Age of the Earth",
+   "angle": "from Kelvin's cooling estimate to the 1956 meteorite date of 4.55 billion years (real people: archive images only)",
+   "wiki": [
+    "Age of Earth",
+    "Clair Cameron Patterson"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "amazon-reversed",
+   "topic": "Amazon river reversal",
+   "title": "When the Amazon Flowed the Other Way",
+   "angle": "the ancient lake-wetland in western Amazonia and how the Andes flipped the river",
+   "wiki": [
+    "Amazon River",
+    "Pebas Formation"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "paratethys",
+   "topic": "Paratethys",
+   "title": "The Biggest Lake That Ever Existed",
+   "angle": "a sea-lake across Europe and Asia, its crises and the dwarf whales that lived in it",
+   "wiki": [
+    "Paratethys"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "eromanga-sea",
+   "topic": "Eromanga Sea",
+   "title": "The Inland Sea That Covered Australia",
+   "angle": "a Cretaceous sea over inland Australia and its marine reptiles",
+   "wiki": [
+    "Eromanga Sea"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "antarctica-freezes",
+   "topic": "Eocene–Oligocene transition",
+   "title": "The Moment Antarctica Froze",
+   "angle": "ocean gateways, falling CO₂ and the birth of the Antarctic ice sheet 34 million years ago",
+   "wiki": [
+    "Eocene–Oligocene extinction event",
+    "Drake Passage"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "oldest-meteorites",
+   "topic": "Allende meteorite and early solar system",
+   "title": "What the Oldest Meteorites Reveal About Earth's Birth",
+   "angle": "grains older than Earth that date the birth of the solar system",
+   "wiki": [
+    "Allende meteorite",
+    "Calcium–aluminium-rich inclusion"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "murchison-meteorite",
+   "topic": "Murchison meteorite",
+   "title": "The Meteorite Full of Ingredients for Life",
+   "angle": "amino acids and stardust older than the Sun in a 1969 fall in Australia",
+   "wiki": [
+    "Murchison meteorite"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "iron-banded-rocks",
+   "topic": "Banded iron formations",
+   "title": "The Rocks That Rusted the Oceans",
+   "angle": "striped rocks that record oxygen appearing in the seas (deeper than the Great Oxidation topic: the iron itself)",
+   "wiki": [
+    "Banded iron formation"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "cretaceous-sea-level",
+   "topic": "Cretaceous high sea levels",
+   "title": "When the Seas Were 800 Feet Higher",
+   "angle": "a greenhouse world with drowned continents and the chalk cliffs it left",
+   "wiki": [
+    "Cretaceous",
+    "Chalk"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "ice-age-hunters-america",
+   "topic": "Clovis culture and the peopling of America",
+   "title": "The Clovis Puzzle",
+   "angle": "the Clovis-first idea and the older sites that challenged it (tools and sites only, no AI people)",
+   "wiki": [
+    "Clovis culture",
+    "Settlement of the Americas"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "monte-verde",
+   "topic": "Monte Verde",
+   "title": "The Site That Broke the Clovis Rule",
+   "angle": "a 14,500-year-old camp in Chile that was doubted for 20 years (site and finds only)",
+   "wiki": [
+    "Monte Verde"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "jurassic-coast",
+   "topic": "Jurassic Coast",
+   "title": "What 185 Million Years of Cliffs Reveal",
+   "angle": "a coastline where walking east moves you forward through time",
+   "wiki": [
+    "Jurassic Coast"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "karoo-fossils",
+   "topic": "Karoo Supergroup",
+   "title": "The Desert That Records the Rise of Mammals",
+   "angle": "South African rocks with the ancestors of mammals before and after the Great Dying",
+   "wiki": [
+    "Karoo Supergroup",
+    "Beaufort Group"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "liaoning-fossils",
+   "topic": "Jehol Biota",
+   "title": "The Ash That Preserved a Feathered World",
+   "angle": "volcanic ash that kept feathers, fur and stomach contents in China",
+   "wiki": [
+    "Jehol Biota",
+    "Yixian Formation"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "sahara-dinosaurs",
+   "topic": "Kem Kem beds",
+   "title": "The Dinosaurs of the Sahara",
+   "angle": "a river system full of giant predators in Morocco's desert",
+   "wiki": [
+    "Kem Kem Group",
+    "Carcharodontosaurus"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "madagascar-elephant-bird",
+   "topic": "Elephant birds",
+   "title": "The Bird That Laid Eggs Bigger Than a Football",
+   "angle": "the heaviest birds known and how DNA from eggshells helped",
+   "wiki": [
+    "Elephant bird",
+    "Vorombe"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "ice-age-britain",
+   "topic": "Ice-age Britain",
+   "title": "When Britain Was a Frozen Desert",
+   "angle": "ice sheets, permafrost and lions in Britain's last ice age",
+   "wiki": [
+    "Devensian glaciation"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "little-foot",
+   "topic": "Little Foot",
+   "title": "The Skeleton That Took 20 Years to Dig Out",
+   "angle": "an almost complete australopith freed from rock in a South African cave (fossil and cave only)",
+   "wiki": [
+    "Little Foot",
+    "Sterkfontein"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "taung-child",
+   "topic": "Taung Child",
+   "title": "The Skull That Was Ignored for 20 Years",
+   "angle": "a 1924 fossil skull from South Africa doubted until the evidence piled up (fossil only)",
+   "wiki": [
+    "Taung Child"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "turkana-boy",
+   "topic": "Turkana Boy",
+   "title": "The Boy Who Lived 1.5 Million Years Ago",
+   "angle": "one of the most complete early human skeletons, found in Kenya in 1984 (fossil only)",
+   "wiki": [
+    "Turkana Boy"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "blombos-cave",
+   "topic": "Blombos Cave",
+   "title": "The Oldest Drawing in the World",
+   "angle": "a 73,000-year-old crosshatch on stone and the debate about early symbols",
+   "wiki": [
+    "Blombos Cave"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
+  },
+  {
+   "slug": "siberian-unicorn",
+   "topic": "Elasmotherium",
+   "title": "The Siberian Unicorn",
+   "angle": "a giant one-horned rhino that survived much later than thought (2018 dating)",
+   "wiki": [
+    "Elasmotherium"
+   ],
+   "status": "idea",
+   "added": "2026-12-11"
   }
  ]
 }
