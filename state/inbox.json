@@ -13,5 +13,14 @@
   "slug": "messinian-salinity-crisis",
   "gate": "factcheck",
   "at": "2026-12-11T13:37:22.543Z"
+ },
+ {
+  "id": "09f4dc22-82f2-4ee8-b26d-e8f143cce35c",
+  "type": "approve",
+  "slug": "messinian-salinity-crisis",
+  "gate": "approve_script",
+  "note": "",
+  "url": "",
+  "at": "2026-12-11T13:41:04.212Z"
  }
 ]
