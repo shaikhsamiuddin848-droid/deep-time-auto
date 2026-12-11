@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- Deep Time thumbnail (1280x720). Rendered by projects/deep-time/<video>/thumbs.mjs via headless Chrome:
+     thumb.html?img=<file url>&pos=50% 50%&zoom=120%&l1=NOT A&hl=GREAT WHITE&side=left&era=23–3.6 MILLION YEARS AGO
+     Premium, quiet: one big cinematic visual, dark obsidian edges, 2–4 words in wide-spaced Cinzel (limestone + one
+     lichen-green line), optional tiny Plex Mono era tag. No arrows, circles, logos, news bars. Bottom-right stays free. -->
+<html lang="en"><head><meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=IBM+Plex+Mono:wght@500&display=block" rel="stylesheet" />
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1280px; height:720px; overflow:hidden; background:#0b0c0e; }
+#bg { position:absolute; inset:0; background-size:cover; background-position:50% 50%; filter:saturate(1.12) contrast(1.12) brightness(1.02); }
+#shade { position:absolute; inset:0; }
+#vig { position:absolute; inset:0; background:radial-gradient(ellipse at 55% 50%,rgba(0,0,0,0) 45%,rgba(11,12,14,.75) 100%); }
+#text { position:absolute; top:0; bottom:0; display:flex; flex-direction:column; justify-content:center; font-family:'Cinzel',Georgia,serif; font-weight:700; line-height:1.02; letter-spacing:.08em; }
+#l1 { font-size:92px; color:#ece6d9; text-shadow:0 4px 24px rgba(0,0,0,.9),0 2px 0 rgba(0,0,0,.6); }
+#hl { font-size:92px; color:#c5d36a; text-shadow:0 4px 24px rgba(0,0,0,.9),0 2px 0 rgba(0,0,0,.6); }
+#era { margin-top:22px; font-family:'IBM Plex Mono',monospace; font-weight:500; font-size:26px; letter-spacing:.28em; color:#ece6d9; opacity:.85; }
+#rule { width:120px; height:3px; background:#c5d36a; margin:22px 0 0; }
+</style></head>
+<body>
+<div id="bg"></div><div id="shade"></div><div id="vig"></div>
+<div id="text"><div id="l1"></div><div id="hl"></div><div id="rule"></div><div id="era"></div></div>
+<script>
+const q = new URLSearchParams(location.search);
+const $ = (id) => document.getElementById(id);
+$("bg").style.backgroundImage = `url("${q.get("img")}")`;
+if (q.get("zoom")) $("bg").style.backgroundSize = q.get("zoom");
+if (q.get("pos")) $("bg").style.backgroundPosition = q.get("pos");
+if (q.get("size")) ["l1", "hl"].forEach((i) => $(i).style.fontSize = q.get("size") + "px");
+$("l1").textContent = q.get("l1") || ""; $("hl").textContent = q.get("hl") || "";
+$("era").textContent = q.get("era") || ""; if (!q.get("era")) $("era").style.display = "none";
+if (q.get("v") === "top") { $("text").style.justifyContent = "flex-start"; $("text").style.paddingTop = "58px"; }
+const side = q.get("side") || "left";
+$("text").style[side] = "64px"; $("text").style.textAlign = side; $("text").style.alignItems = side === "left" ? "flex-start" : "flex-end";
+$("shade").style.background = side === "left" ? "linear-gradient(90deg,rgba(11,12,14,.85),rgba(11,12,14,.35) 45%,rgba(11,12,14,0) 70%)" : "linear-gradient(270deg,rgba(11,12,14,.85),rgba(11,12,14,.35) 45%,rgba(11,12,14,0) 70%)";
+</script>
+</body></html>

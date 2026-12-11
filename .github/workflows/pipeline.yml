@@ -1,0 +1,53 @@
+# Deep Time Auto: the whole pipeline in the cloud (the PC can be off).
+# Started by the dashboard (Cloudflare Worker deep-time-studio) after every action: Start, Approve, Request changes, Claude answer, Run again, Add topic.
+# One run = apply that video's dashboard actions → run the automatic stages until the next gate (Claude or you) → save everything:
+#   project files (script, voice, photos, renders, scenes) → release dt-<slug>/project.tgz · small state → state/ in the repo.
+name: pipeline
+run-name: pipeline ${{ inputs.slug }}
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: 'video slug from queue.json, e.g. messinian-salinity-crisis', required: true }
+concurrency: { group: 'pipeline-${{ inputs.slug }}', cancel-in-progress: false }
+permissions: { contents: write, actions: write }
+defaults: { run: { shell: bash } }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu > /dev/null
+      - name: Kaggle CLI (AI renders; used only when the KAGGLE_* secrets exist)
+        run: pip install -q kaggle || true
+      - name: Restore this video's project files
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cd engine
+          if gh release download "dt-${{ inputs.slug }}" -p project.tgz -R "${{ github.repository }}" 2>/dev/null; then tar xzf project.tgz && rm project.tgz && echo "restored"; else echo "new video"; fi
+      - name: Keys (only for this run, never committed)
+        env:
+          AI33_API_KEY: '${{ secrets.AI33_API_KEY }}'
+          KAGGLE_USERNAME: '${{ secrets.KAGGLE_USERNAME }}'
+        run: |
+          umask 077
+          { [ -n "$AI33_API_KEY" ] && printf 'AI33_API_KEY=%s\n' "$AI33_API_KEY"; [ -n "$KAGGLE_USERNAME" ] && printf 'KAGGLE_USERNAME=%s\n' "$KAGGLE_USERNAME"; true; } > engine/.env
+      - name: Run the pipeline
+        env:
+          DT_CLOUD: '1'
+          DT_ROOT: '${{ github.workspace }}/engine'
+          DT_GH_TOKEN: '${{ github.token }}'
+          GROQ_API_KEY: '${{ secrets.GROQ_API_KEY }}'
+          GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}'
+          OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}'
+          KAGGLE_USERNAME: '${{ secrets.KAGGLE_USERNAME }}'
+          KAGGLE_KEY: '${{ secrets.KAGGLE_KEY }}'
+        run: |
+          git config user.name "Deep Time Auto"
+          git config user.email "deep-time-auto@users.noreply.github.com"
+          node cloud.mjs job "${{ inputs.slug }}"
+      - name: Remove keys
+        if: always()
+        run: rm -f engine/.env

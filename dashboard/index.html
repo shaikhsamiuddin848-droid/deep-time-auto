@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Time Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --obs:#0b0c0e; --bas:#15171a; --bas2:#1c1f22; --line:#2a2e32; --lime:#ece6d9; --lime2:#a9a293; --lich:#c5d36a; --iron:#b2462f; --ok:#9fbf6a; --bad:#e8907e; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--obs); color:var(--lime); font:15px/1.55 'IBM Plex Sans',Arial,sans-serif; }
+header { display:flex; align-items:center; gap:18px; padding:14px 24px; border-bottom:1px solid var(--line); background:var(--bas); position:sticky; top:0; z-index:5; flex-wrap:wrap; }
+h1 { font:600 24px/1 Cinzel,Georgia,serif; letter-spacing:.24em; color:var(--lime); }
+h1 small { display:block; font:11px 'IBM Plex Mono',monospace; letter-spacing:.35em; color:var(--lich); margin-top:6px; }
+.strata { display:flex; gap:3px; margin-top:8px } .strata i { height:3px; display:block }
+.sub { color:var(--lime2); font-size:13px; }
+.week { margin-left:auto; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--lime2); text-align:right; }
+.week b { color:var(--lich); font-size:17px; }
+main { display:grid; grid-template-columns:minmax(260px,340px) 1fr; min-height:calc(100vh - 70px); }
+@media (max-width:860px) { main { grid-template-columns:1fr; } aside { max-height:none !important; border-right:0 !important; border-bottom:1px solid var(--line); } }
+aside { border-right:1px solid var(--line); padding:14px; overflow:auto; max-height:calc(100vh - 70px); }
+.grp { font:12px 'IBM Plex Mono',monospace; color:var(--lich); text-transform:uppercase; letter-spacing:.18em; margin:16px 4px 8px; }
+.t { padding:10px 12px; border:1px solid var(--line); border-radius:8px; margin-bottom:6px; cursor:pointer; background:var(--bas); }
+.t:hover { border-color:var(--lime2); } .t.sel { border-color:var(--lich); background:var(--bas2); }
+.t .nm { font-weight:600; } .t .mt { font-size:12px; color:var(--lime2); display:flex; gap:8px; align-items:center; margin-top:3px; flex-wrap:wrap; }
+.bar { height:3px; background:var(--line); border-radius:2px; margin-top:7px; overflow:hidden; } .bar i { display:block; height:100%; background:var(--lich); }
+section { padding:22px 28px; min-width:0; }
+h2 { font:600 30px/1.15 Cinzel,Georgia,serif; letter-spacing:.06em; }
+.angle { color:var(--lime2); margin:8px 0 18px; max-width:880px; }
+.pipe { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:8px; margin-bottom:20px; }
+.st { border:1px solid var(--line); border-radius:8px; padding:9px 11px; background:var(--bas); font-size:13px; }
+.st .who { font:10px 'IBM Plex Mono',monospace; text-transform:uppercase; letter-spacing:.14em; color:var(--lime2); }
+.st .lb { font-weight:600; margin:2px 0; } .st .s { font:12px 'IBM Plex Mono',monospace; }
+.st.done { border-color:#3c4a2c; } .st.done .s { color:var(--ok); }
+.st.running { border-color:var(--lich); } .st.running .s { color:var(--lich); }
+.st.waiting { border-color:var(--lich); background:#1d2112; } .st.waiting .s { color:var(--lich); }
+.st.failed, .st.rejected { border-color:var(--iron); } .st.failed .s, .st.rejected .s { color:var(--bad); }
+.card { border:1px solid var(--line); border-radius:10px; background:var(--bas); padding:16px 18px; margin-bottom:16px; }
+.card h3 { font:600 16px/1.2 Cinzel,Georgia,serif; letter-spacing:.14em; color:var(--lich); margin-bottom:10px; text-transform:uppercase; }
+button { font:600 14px 'IBM Plex Sans',sans-serif; border-radius:7px; border:1px solid var(--line); background:var(--bas2); color:var(--lime); padding:8px 14px; cursor:pointer; }
+button:hover { border-color:var(--lime2); } button:disabled { opacity:.45; cursor:default; }
+button.go { background:var(--lich); color:var(--obs); border-color:var(--lich); } button.no { border-color:var(--iron); color:var(--bad); }
+.row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+textarea, input { width:100%; background:var(--obs); color:var(--lime); border:1px solid var(--line); border-radius:7px; padding:9px 11px; font:14px 'IBM Plex Sans',sans-serif; margin:6px 0; }
+.files a { display:inline-block; margin:0 12px 6px 0; color:var(--lich); text-decoration:none; font-size:14px; } .files a:hover { text-decoration:underline; }
+pre { white-space:pre-wrap; font:14px/1.6 'IBM Plex Sans',sans-serif; background:var(--obs); border:1px solid var(--line); border-radius:8px; padding:14px 16px; max-height:560px; overflow:auto; margin-top:8px; }
+.err { color:var(--bad); font-family:'IBM Plex Mono',monospace; font-size:12px; white-space:pre-wrap; margin:6px 0; }
+.log div { font:12px 'IBM Plex Mono',monospace; color:var(--lime2); padding:3px 0; border-bottom:1px dashed var(--line); }
+video, .sheet { width:100%; max-width:960px; border-radius:8px; border:1px solid var(--line); display:block; margin:8px 0; }
+.kv { font:12px 'IBM Plex Mono',monospace; color:var(--lime2); } .kv b { color:var(--lime); }
+.pill { font:10px 'IBM Plex Mono',monospace; padding:2px 7px; border-radius:20px; border:1px solid var(--line); letter-spacing:.05em; }
+.pill.w { border-color:var(--iron); color:var(--bad); }
+.empty { color:var(--lime2); padding:40px 0; }
+a.l { color:var(--lich); }
+#toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--lich); color:var(--obs); padding:10px 18px; border-radius:8px; font-weight:600; display:none; z-index:9; max-width:90vw; }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>DEEP TIME<small>STUDIO · @DEEPTIMEDOCS</small></h1>
+    <div class="strata"><i style="width:30px;background:#5b6b3a"></i><i style="width:56px;background:#7d6a3f"></i><i style="width:20px;background:#8a5a3a"></i><i style="width:76px;background:#c5d36a"></i><i style="width:36px;background:#4f5e6e"></i><i style="width:46px;background:#3f6a63"></i></div></div>
+  <div class="sub">topic → research → Claude script ✓ → you ✓ → George voice → real photos + AI renders → Claude plan ✓ → draft → you ✓ → final · 25–35 min, real ≥ ⅓, every fact sourced</div>
+  <div class="week" id="week"></div>
+</header>
+<main>
+  <aside id="list"></aside>
+  <section id="detail"><div class="empty">Pick a topic on the left.</div></section>
+</main>
+<div id="toast"></div>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let S = null, SEL = (() => { try { return localStorage.getItem("dt-sel"); } catch { return null; } })(), openText = {};
+const WHO = { auto: "auto", claude: "Claude", user: "you" };
+async function api(p, body) {
+  const r = await fetch(p, body ? { method: "POST", headers: { "content-type": "application/json", "x-dt": "1" }, body: JSON.stringify(body) } : {});
+  if (r.status === 401) { location.reload(); throw new Error("login"); }
+  const j = await r.json(); if (!r.ok) throw new Error(j.error || r.status); return j;
+}
+function toast(t) { const e = $("#toast"); e.textContent = t; e.style.display = "block"; clearTimeout(e._t); e._t = setTimeout(() => (e.style.display = "none"), 4500); }
+const fileUrl = (p) => "/file?path=" + encodeURIComponent(p);
+const href = (f) => f.url || fileUrl(f.path);
+function progress(t) { if (!t.state) return 0; const v = Object.values(t.state.stages); return Math.round(100 * v.filter((x) => x.status === "done").length / v.length); }
+function stageNow(t) {
+  if (t.running) return "▶ " + t.running;
+  if ((t.pending || []).length) return "… sent to the cloud";
+  if (!t.state) return t.hold ? "on hold" : "idea";
+  const w = S.stages.find((x) => ["waiting", "failed", "rejected", "running"].includes(t.state.stages[x.id].status));
+  if (w) { const s = t.state.stages[w.id].status; return (s === "waiting" ? "⏸ " : s === "failed" ? "✗ " : "") + w.label; }
+  const n = S.stages.find((x) => t.state.stages[x.id].status !== "done");
+  return n ? "next: " + n.label : "✓ ready to upload";
+}
+function renderList() {
+  const groups = { active: "In production", idea: "Topic queue", done: "Done · not uploaded", uploaded: "Uploaded" };
+  let h = `<div class="card" style="padding:12px"><div class="row"><input id="newTopic" placeholder="New topic, e.g. The Zanclean flood" style="flex:1;margin:0"><button id="addT">Add</button></div></div>`;
+  for (const [g, label] of Object.entries(groups)) {
+    const ts = S.topics.filter((t) => (t.manual && g === "uploaded" && t.status === "uploaded") || (!t.manual && (t.status || "idea") === g) || (t.manual && t.status === g && g !== "uploaded")); if (!ts.length) continue;
+    h += `<div class="grp">${label} (${ts.length})</div>`;
+    for (const t of ts) h += `<div class="t ${t.slug === SEL ? "sel" : ""}" data-s="${t.slug}"><div class="nm">${esc(t.state?.title || t.title || t.topic)}</div>
+      <div class="mt">${t.manual ? '<span class="pill">by hand</span>' : ""}${t.hold ? '<span class="pill w">overlap</span>' : ""}<span>${esc(t.manual ? (t.note || t.status) : stageNow(t))}</span></div>
+      ${t.state ? `<div class="bar"><i style="width:${progress(t)}%"></i></div>` : ""}</div>`;
+  }
+  $("#list").innerHTML = h;
+  $("#list").querySelectorAll(".t").forEach((e) => (e.onclick = () => { SEL = e.dataset.s; try { localStorage.setItem("dt-sel", SEL); } catch {} render(); }));
+  $("#addT").onclick = async () => { const v = $("#newTopic").value.trim(); if (v.length < 4) return toast("Write the topic first"); try { const r = await api("/api/add", { topic: v }); toast("Added to the queue" + (r.queued ? " (the cloud saves it in a minute)" : "")); } catch (e) { toast("Failed: " + e.message); } load(true); };
+  const wk = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  const up = S.topics.filter((t) => t.uploadedAt && t.uploadedAt >= wk).length;
+  $("#week").innerHTML = `this week <b>${up}</b> / ${S.weeklyTarget || 1} uploaded<br>${S.online ? `cloud runs now: ${(S.cloudRuns || []).length}` : "local"}`;
+}
+function stageCard(t) {
+  return `<div class="pipe">${S.stages.map((x) => { const v = t.state.stages[x.id];
+    return `<div class="st ${v.status}"><div class="who">${WHO[x.who]}</div><div class="lb">${esc(x.label)}</div><div class="s">${v.status}${v.seconds ? ` · ${Math.max(1, Math.round(v.seconds / 60))} min` : ""}</div></div>`; }).join("")}</div>`;
+}
+async function loadText(p) { if (openText[p] !== undefined) return; openText[p] = "loading…"; try { openText[p] = await (await fetch(fileUrl(p))).text(); } catch { openText[p] = "(could not load)"; } render(); }
+function claudeCard(t, gate) {
+  const err = t.state.stages[gate].error, req = t.state.stages[gate].request;
+  const what = gate === "factcheck" ? `<b>Gate 1 · script + fact check.</b> Claude writes the ${"16–22"}-scene narration (~4,000 words, 25–30 min) from the research sources${t.state.stages.script.result?.draft ? " and the free-AI draft" : ""}, checks every fact, and lists the photo searches and AI render prompts. Nothing paid happens before you approve it.` : `<b>Gate 2 · scene plan.</b> Claude looks at every contact sheet and picks the picture for every sentence (real ≥ ⅓), numbers, era strips, music and 3 thumbnails. Then the draft renders by itself.`;
+  return `<div class="card"><h3>Waiting for Claude</h3><p class="sub">${what}${req ? `<br><br><b>Your change request:</b> ${esc(req)}` : ""}</p>
+    <p class="sub" style="margin-top:10px"><b>With Claude Code</b> (subscription): ask Claude "do the Deep Time ${gate === "factcheck" ? "fact check" : "scene plan"} for ${esc(t.slug)}" (CLAUDE-TASK.md). <b>With free claude.ai:</b> 1) Copy packet 2) paste it into <a class="l" href="https://claude.ai/new" target="_blank" rel="noopener">claude.ai</a>${gate === "plan" ? " and attach the contact sheets below" : ""} 3) paste Claude's whole answer here → Submit. The answer is checked against the channel rules before anything uses it.</p>
+    <div class="row" style="margin:10px 0"><button class="go" data-packet="${gate}">Copy packet</button><span class="kv" id="pk-${gate}"></span></div>
+    ${gate === "plan" ? `<div class="files" id="pkimg-${gate}"></div>` : ""}
+    ${err ? `<div class="err">${esc(err)}</div>` : ""}
+    <textarea id="ans-${gate}" rows="6" placeholder="Paste Claude's whole answer here"></textarea>
+    <div class="row"><button data-answer="${gate}">Submit Claude's answer</button></div></div>`;
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch {}
+  const ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
+  let ok = false; try { ok = document.execCommand("copy"); } catch {} ta.remove(); return ok;
+}
+function renderDetail() {
+  const t = S.topics.find((x) => x.slug === SEL);
+  if (!t) { $("#detail").innerHTML = '<div class="empty">Pick a topic on the left. One video a week at most: quality over quantity.</div>'; return; }
+  let h = `<h2>${esc(t.state?.title || t.title || t.topic)}</h2><div class="angle">${esc(t.topic)}${t.angle ? " · " + esc(t.angle) : ""}</div>`;
+  if (t.manual) { $("#detail").innerHTML = h + `<div class="card">Made by hand in a Claude session (${esc(t.note || t.status)}). Folder: projects/deep-time/${esc(t.slug)}</div>`; return; }
+  const pend = (t.pending || []);
+  if (pend.length) h += `<div class="card"><h3>Sent to the cloud</h3><p class="sub">${pend.map((a) => esc(a.type + (a.gate ? " " + a.gate.replace("_", " ") : "") + " · " + a.at.slice(0, 16).replace("T", " "))).join("<br>")}<br>GitHub Actions runs it now (your PC can be off); this card goes away when the run has applied it.</p></div>`;
+  if (t.running) h += `<div class="card"><h3>Working in the cloud</h3><p class="sub">${esc(t.running)} is running on GitHub. This page updates by itself.</p></div>`;
+  if (!t.state) {
+    h += `<div class="card"><h3>Start this video</h3>${t.hold ? `<p class="err">${esc(t.hold)}</p>` : ""}<p class="sub">Research (Wikipedia + the papers, agencies and museums it cites) → Claude writes and fact-checks the script → you approve it before any paid voice is made.</p>
+      <div class="row" style="margin-top:10px"><button class="go" id="start" ${pend.length || t.running ? "disabled" : ""}>Start research</button></div></div>`;
+    $("#detail").innerHTML = h; if ($("#start")) $("#start").onclick = () => act("/api/start", { slug: t.slug }, "Started: research (~5–10 min)"); return;
+  }
+  const st = t.state.stages, F = Object.fromEntries((t.files || []).map((f) => [f.label, f.path]));
+  const sent = (gate) => (pend.some((x) => x.gate === gate && (x.type === "approve" || x.type === "reject")) ? "disabled title=\"Already sent\"" : "");
+  h += stageCard(t);
+  if (t.failedRun && !t.running) h += `<div class="card"><h3>The last cloud run failed</h3><p class="sub">See the stage marked failed; the full log is <a class="l" href="${esc(t.failedRun)}" target="_blank" rel="noopener">here</a>. Fix the cause (often a missing repo secret), then press "Run again".</p></div>`;
+  for (const x of S.stages.filter((x) => st[x.id].status === "failed")) h += `<div class="card"><h3>✗ ${esc(x.label)} failed</h3><div class="err">${esc(st[x.id].error)}</div><div class="row" style="margin-top:10px"><button data-run="1">Run again</button></div></div>`;
+  if (st.factcheck.status === "waiting") h += claudeCard(t, "factcheck");
+  if (st.approve_script.status !== "done" && st.factcheck.status === "done") {
+    const r = st.factcheck.result || {};
+    h += `<div class="card"><h3>Approve the script</h3><p class="sub">${esc(st.factcheck.note || "")}<br>Approving starts the paid ai33 George voice (~1.25 credits per character, ~30,000 credits for 4,000 words), the real-photo search and the free Kaggle AI renders.</p>
+      <div class="row" style="margin:10px 0">${F["Script"] ? `<button data-text="${F["Script"]}">Read script</button>` : ""}${F["Claude fact check"] ? `<button data-text="${F["Claude fact check"]}">Fact check notes</button>` : ""}</div>
+      ${F["Script"] && openText[F["Script"]] ? `<pre>${esc(openText[F["Script"]])}</pre>` : ""}${F["Claude fact check"] && openText[F["Claude fact check"]] ? `<pre>${esc(openText[F["Claude fact check"]])}</pre>` : ""}
+      <textarea id="note" placeholder="What should change? (only for Request changes)"></textarea>
+      <div class="row"><button class="go" data-gate="approve_script" data-ok="1" ${sent("approve_script")}>Approve script → make voice</button><button class="no" data-gate="approve_script" data-ok="" ${sent("approve_script")}>Request changes</button></div></div>`;
+  }
+  if (st.plan.status === "waiting") h += claudeCard(t, "plan");
+  if (st.draft.status === "done" && st.approve_draft.status !== "done") {
+    const dm = (t.files || []).find((f) => f.label === "Draft video");
+    h += `<div class="card"><h3>Approve the draft</h3><p class="kv">${esc(st.draft.result?.summary || "")}</p>
+      ${dm ? `<video controls preload="metadata" src="${href(dm)}"></video>` : ""}
+      ${F["Draft frame sheet"] ? `<img class="sheet" src="${fileUrl(F["Draft frame sheet"])}">` : ""}
+      <textarea id="note" placeholder="Which shots are wrong? e.g. scene 04 @ 0:31 wrong fossil, scene 07 too dark"></textarea>
+      <div class="row"><button class="go" data-gate="approve_draft" data-ok="1" ${sent("approve_draft")}>Approve draft → final render</button><button class="no" data-gate="approve_draft" data-ok="" ${sent("approve_draft")}>Request changes</button></div></div>`;
+  }
+  const finals = (t.files || []).filter((f) => f.label.startsWith("Final"));
+  if (finals.length) {
+    h += `<div class="card"><h3>Upload-ready files</h3><p class="sub">Description (&lt; 5,000 characters) + the full photo credits as pinned comment(s) + 3 thumbnails (YouTube Test &amp; Compare). Tick "altered or synthetic content" when the description says so.</p><div class="files">${finals.map((f) => `<a href="${href(f)}" target="_blank">${esc(f.label.replace("Final: ", ""))}</a>`).join("")}</div>
+      <div class="row">${finals.filter((f) => /thumb-\d\.jpg$/.test(f.path || "")).map((f) => `<img src="${fileUrl(f.path)}" style="width:300px;border-radius:6px;border:1px solid var(--line)">`).join("")}</div>
+      ${t.status !== "uploaded" && st.finish.status === "done" ? `<input id="yt" placeholder="YouTube link (optional)"><button class="go" id="up">Mark as uploaded</button>` : t.youtube ? `<p class="kv">Uploaded ${esc(t.uploadedAt)} · <a class="l" href="${esc(t.youtube)}" target="_blank">${esc(t.youtube)}</a></p>` : ""}</div>`;
+  }
+  const busy = pend.some((x) => x.type === "run") || t.running || Object.values(st).some((v) => v.status === "running");
+  h += `<div class="card"><h3>Files</h3><div class="files">${(t.files || []).filter((f) => !f.label.startsWith("Final")).map((f) => `<a href="${href(f)}" target="_blank">${esc(f.label)}</a>`).join("") || '<span class="sub">none yet</span>'}</div>
+    <div class="row" style="margin-top:8px"><button id="next" ${busy ? "disabled" : ""}>Run next automatic step</button></div></div>`;
+  h += `<div class="card"><h3>Log</h3><div class="log">${(t.state.log || []).slice(-15).reverse().map((l) => `<div>${esc(l.at.slice(0, 16).replace("T", " "))} · ${esc(l.stage)} · ${esc(l.note)}</div>`).join("") || "<div>nothing yet</div>"}</div></div>`;
+  $("#detail").innerHTML = h;
+  $("#detail").querySelectorAll("[data-text]").forEach((b) => (b.onclick = () => { const p = b.dataset.text; if (openText[p] !== undefined) { delete openText[p]; render(); } else loadText(p); }));
+  $("#detail").querySelectorAll("[data-run]").forEach((b) => (b.onclick = () => act("/api/run", { slug: t.slug, stage: "next" }, "Running again")));
+  $("#detail").querySelectorAll("[data-packet]").forEach((b) => (b.onclick = async () => {
+    const g = b.dataset.packet; b.disabled = true;
+    try {
+      const p = await api(`/api/packet?slug=${encodeURIComponent(t.slug)}&gate=${g}`);
+      const ok = await copyText(p.text);
+      $("#pk-" + g).textContent = ok ? `Copied (${Math.round(p.text.length / 1000)}k characters). Paste it into claude.ai.` : "Copy failed: the packet is in the box below; select it and copy it by hand.";
+      if (!ok) { const ta = $("#ans-" + g); ta.value = p.text; ta.select(); }
+      if (p.images && p.images.length && $("#pkimg-" + g)) $("#pkimg-" + g).innerHTML = "Contact sheets to attach: " + p.images.map((u, i) => `<a href="${u}" download="contact-${i + 1}.jpg" target="_blank">sheet ${i + 1}</a>`).join("");
+    } catch (e) { toast("Packet: " + e.message); }
+    b.disabled = false;
+  }));
+  $("#detail").querySelectorAll("[data-answer]").forEach((b) => (b.onclick = async () => {
+    const g = b.dataset.answer, text = ($("#ans-" + g) || {}).value || "";
+    if (text.trim().length < 50) return toast("Paste Claude's whole answer first");
+    b.disabled = true;
+    try { const r = await api("/api/answer", { slug: t.slug, gate: g, text }); toast(r.queued ? "Sent. The cloud checks it now; if it fails the check, the reason shows here in a few minutes." : "Checked and saved"); }
+    catch (e) { toast("Not used: " + e.message.slice(0, 200)); }
+    b.disabled = false; load(true);
+  }));
+  $("#detail").querySelectorAll("[data-gate]").forEach((b) => (b.onclick = () => {
+    const note = ($("#note") || {}).value || "";
+    if (!b.dataset.ok && !note.trim()) return toast("Write what should change first");
+    act("/api/approve", { slug: t.slug, gate: b.dataset.gate, ok: !!b.dataset.ok, note }, b.dataset.ok ? "Approved, next steps started" : "Sent back with your notes");
+  }));
+  if ($("#next")) $("#next").onclick = () => act("/api/run", { slug: t.slug, stage: "next" }, "Running the next steps");
+  if ($("#up")) $("#up").onclick = () => act("/api/uploaded", { slug: t.slug, url: $("#yt").value.trim() }, "Marked as uploaded");
+}
+async function act(p, body, msg) { $("#detail").querySelectorAll("button").forEach((x) => (x.disabled = true)); try { const r = await api(p, body); toast(r.queued ? "Sent. The cloud is starting it now (status updates in a few minutes)." : msg); } catch (e) { toast("Failed: " + e.message); } load(true); }
+function render() { if (!S) return; const typing = document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName); if (!typing) { renderList(); renderDetail(); } }
+let lastJson = "";
+async function load(force) { try { const j = await api("/api/state"); const k = JSON.stringify(j); if (!force && k === lastJson) return; lastJson = k; S = j; render(); } catch (e) { $("#detail").innerHTML = `<div class="err">Could not load: ${esc(e.message)}</div>`; } }
+load(); setInterval(load, 10000);
+</script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+// Deep Time Auto ↔ GitHub (its OWN repo, see PLAN.md "Online"). Token: DT_GH_TOKEN in projects/deep-time-auto/.env (never printed).
+//   node projects/deep-time-auto/cloud.mjs sync               PC: refresh engine/ (+ in "pc" mode: apply dashboard actions, run stages, push state)
+//   node projects/deep-time-auto/cloud.mjs engine             copy the render engine (scripts, kits, profile, music) into engine/
+//   node projects/deep-time-auto/cloud.mjs job <slug>          GitHub Actions (pipeline.yml): one video, PC off
+//   node projects/deep-time-auto/cloud.mjs render <slug> [draft|delivery]   bundle → release dt-<slug> → render.yml (one job per scene + mix)
+//   node projects/deep-time-auto/cloud.mjs wait <slug>         wait for that render, download the final mp4 + srt into output/deep-time/
+//   node projects/deep-time-auto/cloud.mjs preview <slug>      720p draft preview → release (watch the draft on the phone)
+//   node projects/deep-time-auto/cloud.mjs pull <slug>         PC: restore a cloud video's project files (release project.tgz) for Claude Code
+//   node projects/deep-time-auto/cloud.mjs runs                last cloud runs
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, copyFileSync, statSync, rmSync, cpSync } from "node:fs";
+import { execFileSync, spawnSync, spawn } from "node:child_process";
+import path from "node:path";
+import { ROOT, AUTO, CH, OUT, STAGES, readJson, writeJson, loadState, setStage, saveState, queueFile, dirOf, sleep } from "./lib.mjs";
+
+const env = Object.fromEntries((existsSync(path.join(AUTO, ".env")) ? readFileSync(path.join(AUTO, ".env"), "utf8") : "").split(/\r?\n/).filter((l) => /^\w+=/.test(l)).map((l) => [l.slice(0, l.indexOf("=")), l.slice(l.indexOf("=") + 1).trim()]));
+const cfg = readJson(path.join(AUTO, "cloud/config.json"), {});
+const REPO = cfg.repo;
+const TOKEN = env.DT_GH_TOKEN || process.env.DT_GH_TOKEN;
+const TAG = (slug) => `dt-${slug}`;
+const need = () => { if (!TOKEN || !REPO) { console.error("DT_GH_TOKEN (projects/deep-time-auto/.env) or repo (cloud/config.json) missing"); process.exit(1); } };
+
+// ---------------------------------------------------------------- GitHub (curl: Node fetch times out on the PC)
+export function gh(p, { method = "GET", body, file, accept = "application/vnd.github+json", upload = false, raw = false, tries = 5 } = {}) {
+  need();
+  const url = upload ? p : `https://api.github.com/repos/${REPO}${p}`;
+  for (let i = 1; ; i++) {
+    const args = ["-s", "-L", "-m", upload ? "3600" : "90", "-X", method, "-H", `Authorization: Bearer ${TOKEN}`, "-H", `Accept: ${accept}`, "-H", "X-GitHub-Api-Version: 2022-11-28", "-w", "\n%{http_code}"];
+    if (body !== undefined) args.push("-H", "Content-Type: application/json", "--data-binary", "@-");
+    if (file) args.push("-H", "Content-Type: application/octet-stream", "--data-binary", `@${file}`);
+    const r = spawnSync("curl", [...args, url], { input: body !== undefined ? JSON.stringify(body) : undefined, maxBuffer: 1 << 30 });
+    const buf = r.stdout || Buffer.alloc(0), cut = buf.lastIndexOf(10), code = +buf.subarray(cut + 1).toString(), out = buf.subarray(0, cut);
+    if (code >= 200 && code < 300) return raw ? out : out.length ? JSON.parse(out.toString()) : {};
+    if (code === 404 && method === "GET") return null;
+    if (i >= tries || (code >= 400 && code < 500 && code !== 429)) throw new Error(`GitHub ${method} ${p.slice(0, 80)} → ${code}: ${out.toString().slice(0, 300)}`);
+    spawnSync(process.execPath, ["-e", `setTimeout(()=>{},${6000 * i})`]);
+  }
+}
+function git(...a) {
+  for (let i = 1; ; i++) {
+    try {
+      if (process.env.GITHUB_ACTIONS) return execFileSync("git", a, { cwd: AUTO, stdio: ["ignore", "pipe", "pipe"] }).toString();
+      need();
+      return execFileSync("git", ["-c", "credential.helper=", "-c", `http.extraHeader=Authorization: Basic ${Buffer.from("x-access-token:" + TOKEN).toString("base64")}`, ...a], { cwd: AUTO, stdio: ["ignore", "pipe", "pipe"] }).toString();
+    } catch (e) {
+      const msg = String(e.stderr || e.message);
+      if (i >= 5 || !/Failed to connect|Could not resolve|timed out|Connection reset|early EOF|unexpected disconnect|RPC failed|SSL/i.test(msg)) throw new Error(msg.replace(/Authorization: Basic \S+/g, "Authorization: ***").trim());
+      execFileSync(process.execPath, ["-e", `setTimeout(()=>{},${10000 * i})`]);
+    }
+  }
+}
+function pushRetry() {
+  for (let i = 1; ; i++) {
+    try { git("push", "-q", "origin", "main"); return; }
+    catch (e) { if (i >= 4) throw e; git("pull", "--rebase", "--autostash", "origin", "main"); }
+  }
+}
+
+// ---------------------------------------------------------------- engine/ = what the cloud needs, laid out like the AI Video folder
+export function engine() {
+  const E = path.join(AUTO, "engine");
+  const files = ["scripts/render-scenes.sh", "scripts/mix-explainer.mjs", "scripts/explainer.mjs", "scripts/ai33-tts.mjs", "scripts/publish-kit.mjs", "scripts/lib.mjs", "scripts/llm.mjs", "scripts/kaggle.mjs",
+    `channels/${CH}/profile.json`, `channels/${CH}/rules.md`, "graphics/package.json", "graphics/hyperframes.json", "graphics/meta.json", "graphics/index.html",
+    "graphics/assets/explainer/kit.js", "graphics/assets/deep-time/dt.js", "graphics/compositions/deep-time-brand/thumb.html"];
+  for (const f of files) { const d = path.join(E, f); mkdirSync(path.dirname(d), { recursive: true }); copyFileSync(path.join(ROOT, f), d); }
+  mkdirSync(path.join(E, "music", CH), { recursive: true });
+  for (const f of readdirSync(path.join(ROOT, "music", CH))) copyFileSync(path.join(ROOT, "music", CH, f), path.join(E, "music", CH, f));
+  return E;
+}
+
+// ---------------------------------------------------------------- state/ = small files the online dashboard reads
+const STATE = path.join(AUTO, "state");
+export function exportState() {
+  mkdirSync(STATE, { recursive: true });
+  const q = readJson(queueFile);
+  writeJson(path.join(STATE, "queue.json"), q);
+  for (const t of q.topics) {
+    if (t.manual || !existsSync(path.join(dirOf(t.slug), "auto.json"))) continue;
+    const d = dirOf(t.slug), S = path.join(STATE, t.slug); mkdirSync(S, { recursive: true });
+    const cp = (src, dst = path.basename(src)) => { if (existsSync(src)) copyFileSync(src, path.join(S, dst)); };
+    cp(path.join(d, "auto.json")); cp(path.join(d, "script.md")); cp(path.join(d, "factcheck.md")); cp(path.join(d, "publish.json")); cp(path.join(d, "research/sources.json"), "sources.json");
+    const sheet = path.join(d, "work/check/sheet-draft.jpg");
+    if (existsSync(sheet)) spawnSync("ffmpeg", ["-v", "error", "-y", "-i", sheet, "-vf", "scale=1600:-2", "-q:v", "5", path.join(S, "sheet-draft.jpg")]);
+    for (const f of existsSync(OUT) ? readdirSync(OUT).filter((f) => f.startsWith(t.slug + ".") && /\.(jpg|txt|srt)$/.test(f)) : []) cp(path.join(OUT, f), f.slice(t.slug.length + 1));
+    const rel = readJson(path.join(d, "work/release.json"), null); if (rel) writeJson(path.join(S, "release.json"), rel);
+    // free claude.ai packets for a waiting Claude gate (the online dashboard copies them)
+    const st = readJson(path.join(d, "auto.json"), { stages: {} });
+    for (const gate of ["factcheck", "plan"]) {
+      const pf = path.join(S, `packet-${gate}.txt`);
+      if (st.stages[gate]?.status !== "waiting") { rmSync(pf, { force: true }); continue; }
+      try { writeFileSync(pf, buildPacketSync(t.slug, gate)); } catch (e) { console.log(`· no ${gate} packet for ${t.slug}: ${e.message.slice(0, 100)}`); }
+      if (gate === "plan" && existsSync(path.join(d, "work/photos"))) for (const f of readdirSync(path.join(d, "work/photos")).filter((f) => /^contact-\d+\.jpg$/.test(f))) spawnSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(d, "work/photos", f), "-q:v", "4", path.join(S, f)]);
+    }
+    if (st.stages.plan?.status === "done") for (const f of readdirSync(S).filter((f) => /^contact-\d+\.jpg$/.test(f))) rmSync(path.join(S, f));
+  }
+}
+let buildPacketSync = () => { throw new Error("packet module not loaded"); };
+const loadPacket = async () => { const m = await import("./packet.mjs"); buildPacketSync = (s, g) => m.buildPacket(s, g).text; return m; };
+
+// ---------------------------------------------------------------- dashboard actions (state/inbox.json, written by the Worker)
+const appliedFile = path.join(AUTO, "cloud/applied.json");
+export function addTopic(a) {
+  const q = readJson(queueFile);
+  const slug = String(a.slug || a.topic || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50);
+  if (!slug || q.topics.some((t) => t.slug === slug)) throw new Error("topic exists or has no name");
+  q.topics.push({ slug, topic: String(a.topic).slice(0, 200), title: a.title ? String(a.title).slice(0, 80) : undefined, angle: a.angle ? String(a.angle).slice(0, 400) : undefined, status: "idea", added: new Date().toISOString().slice(0, 10) });
+  writeJson(queueFile, q);
+  return slug;
+}
+export async function applyInbox(onlySlug) {
+  const { applyAnswer } = await loadPacket();
+  const { approve } = await import("./studio.mjs");
+  const inbox = readJson(path.join(STATE, "inbox.json"), []), applied = new Set(readJson(appliedFile, []));
+  const started = [];
+  for (const a of inbox) {
+    if (applied.has(a.id) || (onlySlug && a.slug !== onlySlug)) continue;
+    applied.add(a.id);
+    try {
+      if (a.type === "add") { addTopic(a); console.log(`✓ added topic ${a.slug}`); continue; }
+      const q = readJson(queueFile), t = q.topics.find((x) => x.slug === a.slug);
+      if (!t) continue;
+      if (a.type === "start") { t.status = "active"; writeJson(queueFile, q); saveState(loadState(a.slug)); started.push(a.slug); }
+      else if (a.type === "approve" || a.type === "reject") { approve(a.slug, a.gate, a.type === "approve", a.type === "approve" ? `approved online${a.note ? ": " + a.note : ""}` : a.note || "sent back online"); if (a.type === "approve") started.push(a.slug); }
+      else if (a.type === "uploaded") { t.status = "uploaded"; t.uploadedAt = a.at.slice(0, 10); if (a.url) t.youtube = a.url; writeJson(queueFile, q); }
+      else if (a.type === "run") { // a failed stage is run again
+        const st = loadState(a.slug); for (const x of STAGES) if (st.stages[x.id].status === "failed") setStage(a.slug, x.id, { status: "todo", error: null });
+        started.push(a.slug);
+      }
+      else if (a.type === "redo") {
+        const i = STAGES.findIndex((x) => x.id === a.stage); if (i < 0) throw new Error("unknown stage " + a.stage);
+        for (const x of STAGES.slice(i)) setStage(a.slug, x.id, { status: "todo", result: null, error: null, request: null, note: x.id === a.stage ? "redo: " + (a.note || "") : null });
+        started.push(a.slug);
+      }
+      else if (a.type === "answer") {
+        const f = path.join(STATE, a.slug, `answer-${a.gate}.txt`);
+        try { await applyAnswer(a.slug, a.gate, readFileSync(f, "utf8")); if (a.gate === "plan") started.push(a.slug); }
+        catch (e) { setStage(a.slug, a.gate, { status: "waiting", error: e.message.slice(0, 1500) }); }
+      }
+      console.log(`✓ applied ${a.type} ${a.slug}${a.gate ? " " + a.gate : ""}`);
+    } catch (e) { console.log(`✗ ${a.type} ${a.slug}: ${e.message}`); }
+  }
+  writeJson(appliedFile, [...applied]);
+  return [...new Set(started)];
+}
+
+// ---------------------------------------------------------------- PC
+export async function sync() {
+  if (!existsSync(path.join(AUTO, ".git"))) throw new Error("projects/deep-time-auto is not a git repo yet (see PLAN.md → Setup)");
+  git("pull", "--rebase", "--autostash", "origin", "main");
+  engine(); git("add", "-A", "engine");
+  if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); }
+  if (cfg.runIn !== "pc") { console.log("cloud mode: videos run in GitHub Actions"); return; }
+  await loadPacket();
+  const go = await applyInbox();
+  for (const t of readJson(queueFile).topics.filter((t) => t.status === "active" && !t.manual)) {
+    const st = loadState(t.slug), nxt = STAGES.find((x) => st.stages[x.id].status !== "done");
+    if (!nxt || nxt.who !== "auto" || Object.values(st.stages).some((v) => v.status === "running")) continue;
+    if (go.includes(t.slug) || nxt.id !== "draft") { console.log(`▶ ${t.slug}: ${nxt.label}`); spawn(process.execPath, [path.join(AUTO, "studio.mjs"), "next", t.slug], { cwd: ROOT, detached: true, stdio: "ignore", windowsHide: true }).unref(); }
+  }
+  exportState();
+  git("add", "-A");
+  if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `sync ${new Date().toISOString().slice(0, 16)}`); pushRetry(); console.log("pushed"); }
+}
+// restore a cloud video on the PC (for Claude Code at a gate, or a hand fix): project files from the release, state from the repo
+export function pull(slug) {
+  git("pull", "--rebase", "--autostash", "origin", "main");
+  const tgz = path.join(ROOT, `project-${slug}.tgz`);
+  const rel = gh(`/releases/tags/${TAG(slug)}`), a = (rel?.assets || []).find((x) => x.name === "project.tgz");
+  if (!a) throw new Error(`no project.tgz in release ${TAG(slug)} yet`);
+  execFileSync("curl", ["-s", "-f", "-L", "-m", "900", "--retry", "5", "-o", tgz, a.browser_download_url]);
+  execFileSync("tar", ["-xzf", path.basename(tgz)], { cwd: ROOT, stdio: "inherit" }); // relative path: Windows tar reads "C:" as a host
+  rmSync(tgz, { force: true });
+  console.log(`✓ projects/deep-time/${slug} restored from the cloud`);
+}
+
+// ---------------------------------------------------------------- releases (bundles, scene renders, previews, finals)
+function release(slug) {
+  return gh(`/releases/tags/${TAG(slug)}`) || gh("/releases", { method: "POST", body: { tag_name: TAG(slug), name: `Deep Time: ${slug}`, body: "Project + render files (made by Deep Time Auto).", prerelease: true } });
+}
+function uploadAsset(rel, file, name = path.basename(file)) {
+  const old = (gh(`/releases/${rel.id}/assets?per_page=100`) || []).find((a) => a.name === name);
+  if (old) gh(`/releases/assets/${old.id}`, { method: "DELETE" });
+  const a = gh(rel.upload_url.replace(/\{.*\}$/, "") + `?name=${encodeURIComponent(name)}`, { method: "POST", file, upload: true });
+  console.log(`✓ uploaded ${name} (${(statSync(file).size / 1e6).toFixed(0)} MB)`);
+  return a;
+}
+function noteRelease(slug, patch) { const f = path.join(dirOf(slug), "work/release.json"); writeJson(f, { ...readJson(f, {}), ...patch, repo: REPO, tag: TAG(slug) }); }
+export function preview(slug) {
+  const src = path.join(dirOf(slug), "work/draft/draft-mix.mp4"), dst = path.join(dirOf(slug), "work/draft/draft-preview.mp4");
+  spawnSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-vf", "scale=1280:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "30", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", dst]);
+  const a = uploadAsset(release(slug), dst);
+  noteRelease(slug, { draftPreview: a.browser_download_url });
+  return a.browser_download_url;
+}
+export function render(slug, quality = "delivery", only = []) {
+  const tmp = path.join(dirOf(slug), "work/bundle"); rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true });
+  const put = (r) => { const s = path.join(ROOT, r); if (existsSync(s)) cpSync(s, path.join(tmp, r), { recursive: true }); };
+  put(`graphics/compositions/${slug}`); put(`graphics/assets/${slug}`);
+  for (const f of ["vo", "video.json", "work/music-bed.mp3", "script.md", "publish.json"]) put(`projects/${CH}/${slug}/${f}`);
+  const tgz = path.join(dirOf(slug), "work/bundle.tgz");
+  execFileSync("tar", ["-czf", "../bundle.tgz", "."], { cwd: tmp, stdio: "inherit" });
+  const rel = release(slug);
+  uploadAsset(rel, tgz, "bundle.tgz");
+  const scenes = only.length ? only : readdirSync(path.join(ROOT, "graphics/compositions", slug)).filter((f) => /^scene-\d\d\.html$/.test(f)).map((f) => f.slice(6, 8));
+  gh("/actions/workflows/render.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug, quality, scenes: JSON.stringify(scenes) } } });
+  noteRelease(slug, { renderStarted: new Date().toISOString(), quality });
+  console.log(`started cloud ${quality} render of ${slug} (${scenes.length} scenes)`);
+}
+export async function waitRender(slug, { maxHours = 5 } = {}) {
+  const since = readJson(path.join(dirOf(slug), "work/release.json"), {}).renderStarted || new Date(Date.now() - 3600e3).toISOString();
+  const t0 = Date.now();
+  for (;;) {
+    const runs = gh(`/actions/workflows/render.yml/runs?per_page=10`)?.workflow_runs || [];
+    const run = runs.find((r) => r.created_at >= since.slice(0, 19) && (r.display_title || "").includes(slug));
+    if (run && run.status === "completed") {
+      if (run.conclusion !== "success") throw new Error(`cloud render ${run.conclusion}: ${run.html_url}`);
+      const assets = gh(`/releases/${release(slug).id}/assets?per_page=100`) || [];
+      mkdirSync(OUT, { recursive: true });
+      for (const a of assets.filter((a) => a.name.startsWith(slug + "."))) {
+        execFileSync("curl", ["-s", "-L", "-m", "3600", "--retry", "5", "-o", path.join(OUT, a.name), a.browser_download_url]);
+        console.log(`✓ downloaded ${a.name}`);
+        if (a.name.endsWith(".mp4")) noteRelease(slug, { final: a.browser_download_url });
+      }
+      return run.html_url;
+    }
+    if (Date.now() - t0 > maxHours * 3600e3) throw new Error("cloud render still not finished after " + maxHours + " h");
+    await sleep(60000);
+  }
+}
+
+// ---------------------------------------------------------------- GitHub Actions job (pipeline.yml): one video, PC off
+function packProject(slug) {
+  const parts = [`projects/${CH}/${slug}`, `graphics/compositions/${slug}`, `graphics/assets/${slug}`].filter((p) => existsSync(path.join(ROOT, p)));
+  if (!parts.length) return;
+  const tgz = path.join(ROOT, `project-${slug}.tgz`);
+  execFileSync("tar", ["-czf", path.basename(tgz), "--exclude=work/draft/*.mp4", "--exclude=work/delivery", "--exclude=work/bundle", "--exclude=*.tgz", "--exclude=work/kaggle-*", "--exclude=work/photos/t", ...parts], { cwd: ROOT, stdio: "inherit" });
+  uploadAsset(release(slug), tgz, "project.tgz");
+  rmSync(tgz, { force: true });
+}
+function uploadOutputs(slug) {
+  if (!existsSync(OUT)) return;
+  const files = readdirSync(OUT).filter((f) => f.startsWith(slug + ".") && !f.endsWith(".mp4"));
+  if (files.length) { const rel = release(slug); for (const f of files) uploadAsset(rel, path.join(OUT, f)); }
+}
+export async function job(slug) {
+  await loadPacket();
+  let failure = null;
+  try {
+    await applyInbox(slug);
+    const t = readJson(queueFile).topics.find((x) => x.slug === slug);
+    if (!t) console.log(`${slug} is not in the queue (yet): nothing to run`);
+    else if (t.manual) console.log(`${slug} is made by hand: nothing to run`);
+    else if (t.status === "active" && existsSync(path.join(dirOf(slug), "auto.json"))) {
+      const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "next", slug], { cwd: ROOT, stdio: "inherit", env: process.env });
+      if (r.status) failure = new Error("a stage failed (see the log above and the dashboard)");
+    } else console.log(`${slug}: status ${t.status}, nothing to run`);
+  } catch (e) { failure = e; }
+  try { if (existsSync(dirOf(slug))) { packProject(slug); uploadOutputs(slug); } } catch (e) { console.log("✗ could not upload the project: " + e.message); failure ||= e; }
+  exportState();
+  git("add", "-A", "state", "queue.json", "cloud/applied.json");
+  if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `cloud: ${slug} ${new Date().toISOString().slice(0, 16)}`); pushRetry(); console.log("state pushed"); }
+  if (failure) throw failure;
+}
+
+const [cmd, a, b] = process.argv.slice(2);
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.meta.filename)) {
+  try {
+    if (cmd === "sync") await sync();
+    else if (cmd === "job") await job(a);
+    else if (cmd === "engine") console.log("engine →", engine());
+    else if (cmd === "export") { await loadPacket(); exportState(); console.log("state/ written"); }
+    else if (cmd === "pull") pull(a);
+    else if (cmd === "render") render(a, b || "delivery", process.argv.slice(5));
+    else if (cmd === "wait") console.log("✓", await waitRender(a));
+    else if (cmd === "preview") console.log(preview(a));
+    else if (cmd === "runs") for (const r of gh("/actions/runs?per_page=8").workflow_runs) console.log(`${r.created_at} ${r.name.padEnd(10)} ${r.status} ${r.conclusion || ""} ${r.display_title} ${r.html_url}`);
+    else console.log(readFileSync(new URL(import.meta.url), "utf8").split("\n").slice(0, 10).join("\n"));
+  } catch (e) { console.error("✗", e.message); process.exit(1); }
+}

@@ -1,0 +1,283 @@
+{
+ "note": "Deep Time Auto topic queue (from channels/deep-time/topics.md). status: idea | active | done | uploaded; manual = made by hand. Optional per topic: wiki [titles], urls [papers], photoQueries, photoExclude, scenes, words. One video a week at most (rules.md).",
+ "weeklyTarget": 1,
+ "topics": [
+  {
+   "slug": "megalodon",
+   "topic": "Megalodon (new studies 2021–2025)",
+   "title": "We Were Wrong About Megalodon",
+   "status": "uploaded",
+   "manual": true,
+   "note": "video #1, made by hand 2026-12-10"
+  },
+  {
+   "slug": "tanis",
+   "topic": "Tanis fossil site, North Dakota (Chicxulub impact day)",
+   "title": "What They Found at the Site Where the Dinosaurs Died",
+   "angle": "a fossil bed said to record the first hour after the Chicxulub impact (DePalma et al. 2019), the debate around it, and the worst day in Earth's history",
+   "wiki": [
+    "Tanis (fossil site)",
+    "Chicxulub crater",
+    "Cretaceous–Paleogene extinction event"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "messinian-salinity-crisis",
+   "topic": "Messinian Salinity Crisis",
+   "title": "When the Mediterranean Dried Up",
+   "angle": "a sea turned into a salt desert a mile deep ~5.6 million years ago, found by the 1970 Glomar Challenger drill ship, and the Zanclean flood that may have refilled it in under two years",
+   "wiki": [
+    "Messinian salinity crisis",
+    "Zanclean flood",
+    "Glomar Challenger"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "antarctica-rainforest",
+   "topic": "Cretaceous Antarctica rainforest (Pine Island core)",
+   "title": "When Antarctica Was a Jungle",
+   "angle": "the 2017 drill core with 90-million-year-old rainforest soil and roots (Klages et al. 2020), polar dinosaurs, and where today's warming leads. ⚠ also on Strange Earth's list (#29): make it on one channel only",
+   "wiki": [
+    "Antarctica",
+    "Cretaceous Thermal Maximum",
+    "Polar forests of the Cretaceous"
+   ],
+   "status": "idea",
+   "hold": "overlaps Strange Earth #29: agree with the user first"
+  },
+  {
+   "slug": "missoula-floods",
+   "topic": "Missoula Floods and J Harlen Bretz",
+   "title": "The Flood Scientists Said Was Impossible",
+   "angle": "Bretz claimed in the 1920s that one giant flood carved eastern Washington, was mocked for 40 years and proved right; Channeled Scablands and giant ripple marks",
+   "wiki": [
+    "Missoula floods",
+    "J Harlen Bretz",
+    "Channeled Scablands"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "snowball-earth",
+   "topic": "Snowball Earth",
+   "title": "When the Whole Earth Froze",
+   "angle": "ice to the equator ~700 million years ago, the glacial rocks in the tropics, and how life survived",
+   "wiki": [
+    "Snowball Earth",
+    "Cryogenian"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "carboniferous-giants",
+   "topic": "Carboniferous giant insects and oxygen",
+   "title": "When Insects Were the Size of Hawks",
+   "angle": "Meganeura, Arthropleura, oxygen near 30%, and the first forests that made the coal we burn",
+   "wiki": [
+    "Carboniferous",
+    "Meganeura",
+    "Arthropleura"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "oldest-ice",
+   "topic": "The oldest ice cores (Beyond EPICA, Allan Hills)",
+   "title": "What They Found Inside the Oldest Ice on Earth",
+   "angle": "Beyond EPICA's 1.2-million-year core (2025), Allan Hills blue ice, and what ancient air bubbles say about CO2",
+   "wiki": [
+    "Ice core",
+    "Beyond EPICA",
+    "Allan Hills"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "nadir-crater",
+   "topic": "Nadir crater off West Africa",
+   "title": "The Crater That Shouldn't Exist",
+   "angle": "a second impact crater from about the time of Chicxulub, found in seismic data (2022, 3D images 2024)",
+   "wiki": [
+    "Nadir crater"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "ichthyotitan",
+   "topic": "Ichthyotitan and the giant ichthyosaurs",
+   "title": "We Were Wrong About the Biggest Animal Ever",
+   "angle": "Ichthyotitan (2024) and the jawbones found by a father and daughter on a UK beach; was anything bigger than the blue whale?",
+   "wiki": [
+    "Ichthyotitan",
+    "Shastasaurus",
+    "Ichthyosaur"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "wrangel-mammoths",
+   "topic": "The last mammoths of Wrangel Island",
+   "title": "The Mammoths That Lived When the Pyramids Were Built",
+   "angle": "the last mammoths ~4,000 years ago and the DNA that shows why they vanished",
+   "wiki": [
+    "Wrangel Island",
+    "Woolly mammoth"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "white-sands-footprints",
+   "topic": "White Sands footprints",
+   "title": "We Were Wrong About When Humans Reached America",
+   "angle": "21,000–23,000-year-old footprints beside giant sloth and mammoth tracks (2021, re-dated 2023); people only as footprints/silhouettes",
+   "wiki": [
+    "White Sands National Park",
+    "Settlement of the Americas"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "hippos-in-london",
+   "topic": "Hippos in London (last interglacial)",
+   "title": "When Hippos Lived in London",
+   "angle": "Trafalgar Square fossils from the warm interglacial ~125,000 years ago and what a slightly warmer world looked like",
+   "wiki": [
+    "Eemian",
+    "Hippopotamus antiquus"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "greater-adria",
+   "topic": "Greater Adria, the lost continent",
+   "title": "The Lost Continent Under Europe",
+   "angle": "a Greenland-sized landmass that slid under southern Europe; its rocks are now in the Alps (2019 reconstruction)",
+   "wiki": [
+    "Greater Adria",
+    "Adriatic Plate"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "jack-hills-zircons",
+   "topic": "Jack Hills zircons",
+   "title": "What They Found in the Oldest Crystals on Earth",
+   "angle": "4.4-billion-year-old grains that suggest oceans much earlier than thought",
+   "wiki": [
+    "Jack Hills",
+    "Hadean zircon"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "great-oxidation",
+   "topic": "The Great Oxidation Event",
+   "title": "The Poison That Nearly Killed Everything",
+   "angle": "bacteria filled the air with oxygen ~2.4 billion years ago; banded iron formations as the evidence",
+   "wiki": [
+    "Great Oxidation Event",
+    "Banded iron formation"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "burgess-shale",
+   "topic": "The Burgess Shale",
+   "title": "The Sea Creatures That Shouldn't Exist",
+   "angle": "Hallucigenia, Opabinia, Anomalocaris; the 1909 discovery and the 1970s re-study",
+   "wiki": [
+    "Burgess Shale",
+    "Hallucigenia",
+    "Opabinia"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "ediacaran-life",
+   "topic": "Ediacaran life and Dickinsonia",
+   "title": "The First Animals Didn't Look Like Animals",
+   "angle": "Dickinsonia and the 2018 cholesterol test that proved it was an animal",
+   "wiki": [
+    "Ediacaran biota",
+    "Dickinsonia"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "toba",
+   "topic": "The Toba eruption and the human bottleneck",
+   "title": "We Were Wrong About the Volcano That Nearly Ended Humanity",
+   "angle": "the 74,000-year eruption, the bottleneck idea, and newer evidence that people came through fine",
+   "wiki": [
+    "Youngest Toba eruption",
+    "Toba catastrophe theory"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "gamburtsev-mountains",
+   "topic": "The Gamburtsev Mountains under Antarctica",
+   "title": "The Mountains Under Antarctica That Shouldn't Exist",
+   "angle": "Alps-sized peaks under 2 miles of ice, found by survey flights, and the birth of the ice sheet 34 million years ago",
+   "wiki": [
+    "Gamburtsev Mountain Range"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "early-moon",
+   "topic": "The early Moon and 6-hour days",
+   "title": "When a Day on Earth Lasted 6 Hours",
+   "angle": "the Moon much closer, giant tides, and the tidal rock layers that record it",
+   "wiki": [
+    "Tidal acceleration",
+    "Tidal rhythmite"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "lake-agassiz",
+   "topic": "Lake Agassiz and the 8.2-kiloyear event",
+   "title": "The Lake That Changed the World's Climate Overnight",
+   "angle": "an ice-age lake bigger than all the Great Lakes draining ~8,200 years ago and cooling the planet",
+   "wiki": [
+    "Lake Agassiz",
+    "8.2-kiloyear event"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "green-sahara",
+   "topic": "The Green Sahara (African Humid Period)",
+   "title": "When the Sahara Was Green",
+   "angle": "hippos, lakes and rock art in the desert and why it ended fast. ⚠ Strange Earth has an old short video on this",
+   "wiki": [
+    "African humid period"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "mass-extinctions",
+   "topic": "Earth's five mass extinctions (compilation)",
+   "title": "Earth's Five Mass Extinctions, and the Sixth",
+   "angle": "what killed life each time and what the rocks say about now (keep the Siberian Traps part short: Strange Earth #33)",
+   "wiki": [
+    "Extinction event",
+    "Holocene extinction"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "perucetus",
+   "topic": "Perucetus and the heaviest animal",
+   "title": "The Whale That Might Have Outweighed the Blue Whale",
+   "angle": "the 2023 claim, the 2024 re-weigh, and how scientists weigh a skeleton",
+   "wiki": [
+    "Perucetus"
+   ],
+   "status": "idea"
+  }
+ ]
+}

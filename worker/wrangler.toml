@@ -1,0 +1,14 @@
+name = "deep-time-studio"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+REPO = "shaikhsamiuddin848-droid/deep-time-auto"
+BRANCH = "main"
+
+# the dashboard page (../dashboard/index.html) is bundled as text
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = false

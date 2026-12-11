@@ -1,0 +1,8 @@
+Deep Time music (Kevin MacLeod, incompetech.com, Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/)
+Used only by the Deep Time channel (Epidemic Sound MCP returned HTTP 401 on 2026-12-09). Credit line per track used, in the video description:
+Music: "<Track Name>" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License
+deep-haze.mp3 = "Deep Haze" (main bed, slow mystery)
+dreams-become-real.mp3 = "Dreams Become Real" (wonder, openings)
+the-descent.mp3 = "The Descent" (tension: predators, extinction)
+dark-fog.mp3 = "Dark Fog" (low mystery, the deep / myth)
+ossuary-1.mp3 = "Ossuary 1 - A Beginning" (reflective, endings)

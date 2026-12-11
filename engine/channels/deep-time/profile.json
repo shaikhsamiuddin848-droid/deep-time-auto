@@ -1,0 +1,119 @@
+{
+  "id": "deep-time",
+  "displayName": "Deep Time",
+  "handle": "@DeepTimeDocs (check availability when creating the channel)",
+  "tagline": "The Earth you never knew.",
+  "audience": "United States first (English-speaking worldwide second)",
+  "style": "footage",
+  "niche": "Earth-discovery documentaries about the planet's lost past and the evidence that rewrote it: when Antarctica was a jungle, when the Mediterranean dried up, giant animals, impacts, ice ages, ancient oceans, the oldest rocks, ice and water. Every video = a real discovery (a fossil, a core, a crater, a dig) + how we found out + why it matters today.",
+  "laneVsStrangeEarth": "Strange Earth = strange real places as they are today. Deep Time = Earth's deep past and the discoveries about it. If a topic is on both topic lists, make it on one channel only.",
+  "description": "Faceless, voiceover-only (no AI avatar or presenter, user decision 2026-12-09) cinematic discovery films, 25–35 min. Full-screen photoreal AI renders of past worlds + real expedition, NASA/NOAA/USGS and museum material + paleo-maps. Calm British narrator, slow and premium. Separate from Strange Earth (present-day places, field-journal look), Decoded Planet (dark news cards), Mega Machines (warm gold machines) and Last Light (cold teal survival film).",
+  "referenceChannel": "Astrum Earth, Mr. Science, New Nature (studied 2026-12-09, see channels/_research/discovery-niche.md)",
+  "language": "English (American spelling; miles/feet/°F first, metric in brackets; 'million years ago' spelled out in narration)",
+  "minMinutes": 25,
+  "targetMinutes": [
+    25,
+    35
+  ],
+  "script": {
+    "wordsTarget": 4000,
+    "wordsRange": [
+      3000,
+      5000
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_JBFqnCBsd6RMkjVDRZzb",
+    "name": "George - Warm, Captivating Storyteller (British, ElevenLabs via ai33.pro)",
+    "speed": 0.95,
+    "note": "Chosen by the user 2026-12-09. Speed 0.95 since video #1 (George reads ~165 wpm at 1.0; slower = calmer and reaches 25 min with ~4,000 words). Used only by Deep Time (Adam = Strange Earth, Christian = Last Light, David = Bell to Bell, Pierre = Dernier Souffle). Key AI33_API_KEY in .env; ~1.25 credits per character, so a 4,000-word script is roughly 30K characters: check credits (node scripts/ai33-tts.mjs --credits) before voicing.",
+    "fallback": {
+      "engine": "edge-tts",
+      "id": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    }
+  },
+  "music": {
+    "folder": "music/deep-time",
+    "file": "music/deep-time/main.mp3",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/): \"Deep Haze\", \"The Descent\", \"Dreams Become Real\", \"Dark Fog\", \"Ossuary 1 - A Beginning\"",
+    "note": "Own set to build for video #1 in music/deep-time/ (slow ambient / cinematic wonder / low tension, no vocals): Epidemic Sound if its MCP works (it returned 401 on 2026-12-09), else Kevin MacLeod CC BY with credit. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "look": {
+    "feel": "premium museum-film: vast, calm, awe; the past rendered like a nature documentary that was filmed millions of years ago",
+    "grade": "deep, natural colour with crushed obsidian blacks and soft limestone highlights; slight film halation; never Strange Earth's sulphur field-journal look, Last Light's cold teal or Mega Machines' gold",
+    "shotSeconds": [
+      5,
+      7
+    ],
+    "motion": "every still gets a slow push/pan (slower than other channels); real clips full screen; occasional slow parallax on AI renders",
+    "text": "very little: the era strip when the story jumps in time, a big Plex Mono number on 4–6 key facts, a small source/AI tag; no headline cards, no news bars, no logos",
+    "transitions": "hard cuts inside a chapter; a 1.5 s 'strata wipe' (layers sliding) between chapters",
+    "realShare": "at least a third of every video is real material (expedition footage, fossils/cores/sites, NASA/NOAA/USGS imagery, museum photos, maps). AI renders show what no camera could: the past, the deep, cut-aways; tagged AI RECONSTRUCTION when they could pass for a photo."
+  },
+  "thumbnail": "one big cinematic visual (photoreal past-world render or a real striking photo), dark obsidian edges, 2–4 words in wide-spaced Cinzel, limestone white with one word in lichen green; optional tiny Plex Mono era tag ('66 MILLION YEARS AGO'). No arrows, circles, faces of real people, logos or news bars.",
+  "titleFormula": "honest curiosity, short: 'When <place> Was <surprising past>' / 'We Were Wrong About <thing>' / 'What They Found <in/under/inside> <extreme place>' / 'The <thing> That Shouldn't Exist'. Never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS.",
+  "footageSources": [
+    "npm run archive (Wikimedia Commons + NASA: fossils, sites, cores, expedition photos, paleo-maps under free licences)",
+    "NOAA Ocean Exploration, USGS, NASA Earth Observatory, NSF/USAP Antarctic media (public domain US government)",
+    "npm run footage (Pexels/Pixabay: landscapes, oceans, ice, rock, labelled honestly)",
+    "npm run kaggle (free photoreal AI renders of past worlds, animals, cut-aways)",
+    "npm run clip (photo moves, short fair-use excerpts ≤8 s, webm→mp4)"
+  ],
+  "projectsDir": "projects/deep-time",
+  "outputDir": "output/deep-time",
+  "publish": {
+    "tags": [
+      "earth history",
+      "prehistoric earth",
+      "science documentary",
+      "geology",
+      "discovery",
+      "Deep Time"
+    ],
+    "hashtags": [
+      "#DeepTime",
+      "#EarthHistory",
+      "#Documentary"
+    ],
+    "footer": "DEEP TIME: the Earth you never knew. Voiceover documentaries about the discoveries that rewrote our planet's past.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "Scenes of the distant past are AI reconstructions based on the scientific papers listed below; photos, maps and footage of real sites and fossils are credited. Where scientists still disagree, the video says so."
+  },
+  "brand": {
+    "colors": {
+      "obsidian": "#0b0c0e",
+      "basalt": "#1c1f22",
+      "limestone": "#ece6d9",
+      "lichen": "#c5d36a",
+      "ironOxide": "#b2462f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "text": "IBM Plex Sans",
+      "data": "IBM Plex Mono"
+    },
+    "signature": [
+      "Era strip: thin geologic-time ribbon (coloured strata) along the bottom, a lichen-green marker slides to the era, label in Plex Mono ('66 MILLION YEARS AGO')",
+      "Core sample: vertical ice/rock core cut-away with labelled layers (how we know)",
+      "Then/now globe: continents drifting from the past position to today",
+      "Chapter card: 'LAYER I' in small Plex Mono + chapter name in wide-spaced Cinzel on obsidian, strata wipe in/out",
+      "Big numbers: Plex Mono count-up in lichen green, unit in limestone"
+    ],
+    "files": [
+      "brand/logo.png",
+      "brand/avatar.png",
+      "brand/banner.png",
+      "brand/watermark.png"
+    ],
+    "note": "Brand files + own kit graphics/assets/deep-time/dt.js (era strip, core sample, globe, chapter card, count-up) on the shot engine of graphics/assets/explainer/kit.js are built with video #1. Logo idea: a thin limestone ring cut by horizontal strata lines with a lichen-green layer, DEEP TIME in wide-spaced Cinzel.",
+    "kit": "graphics/assets/deep-time/dt.js (to build)"
+  }
+}
