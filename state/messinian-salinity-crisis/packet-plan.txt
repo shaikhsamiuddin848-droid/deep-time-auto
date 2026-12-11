@@ -1,0 +1,695 @@
+You are the picture editor for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs). Video: "When the Mediterranean Dried Up".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least ONE THIRD of the running time must be REAL material (cNNN photos: fossils, cores, sites, ships, museum specimens, maps). AI renders (aNN) show what no camera could: the past, extinct animals, the deep, cut-aways. Never show a real photo of a DIFFERENT site/fossil while the narration names this one; mark wrong-place, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds (never under 3.5 s, never over 9 s); every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; vary render / real photo / graphic; reuse a picture at most 3 times in the whole video.
+- Scene 01 = the strongest pictures for the cold open.
+- Big numbers on 4–8 key facts the narration says: on a picture beat add "num": {"big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "short line", "to": 6.5 (optional count-up, plain number)}.
+- Era strip when the story jumps in time: {"t": …, "s": "g:era", "era": {"label": "66 MILLION YEARS AGO", "pos": 0.0-1.0 (where on the strip; 1 = today), "left": "OLDEST POINT", "right": "TODAY", "title": "SHORT TITLE"}}.
+- Timeline for a sequence of dated discoveries: {"s": "g:timeline", "timeline": [["1909", "the giant jaw"], ["2022", "3D model"]], "hi": index of the item to light}.
+- A short quote the narration reads from a paper/interview: {"s": "g:quote", "quote": {"text": "…", "by": "WHO · PAPER YEAR"}}.
+- "note": "SHORT TRUE CAPTION" on real photos where it adds information (what, where, year); not on every shot. "pos": "50% 20%" to keep the top of a portrait photo.
+- music: 4–7 sections [track, first scene] from: dark-fog, deep-haze, dreams-become-real, ossuary-1, the-descent (slow ambient / wonder / low tension; switch at chapters).
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "era": "66 MILLION YEARS AGO" (optional), "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words total that do NOT repeat the title, one big focal subject, no real people.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{
+ "kinds": { "c001": "real", "c002": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "MEGALODON TOOTH · FLORIDA", "num": { "big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "three times a great white's" } }, { "t": 11.9, "s": "g:era", "era": { "label": "23 MILLION YEARS AGO", "pos": 0.6, "left": "66 MYA", "right": "TODAY", "title": "THE MIOCENE" } } ],
+  "02": [ { "t": 0, "s": "c019" } ]
+ },
+ "music": [["deep-haze", "01"], ["the-descent", "05"]],
+ "thumbs": [ { "img": "a03", "l1": "NOT A", "hl": "GREAT WHITE", "side": "left", "era": "23–3.6 MILLION YEARS AGO", "pos": "90% 10%", "zoom": "118%", "size": "96" } ]
+}
+```
+"kinds": give "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Gibraltar Barbary Macaque.jpg | A Barbary Macaque (Macaca sylvanus) by the Upper Rock Nature Reserve in Gibraltar. Although the species is commonly refe | 2007-01-20 | scene 16
+c002 | real | Stromatolithe Paléoarchéen - MNHT.PAL.2009.10.1.jpg | Stromatolite Stromatolites are formed over the years by mats (1-10 mm in thickness) of microorganisms (cynobacteria amon | Taken on 3 | scene 12
+c003 | real | Turquoise Swirls in the Black Sea.jpg | Most summers, jewel-toned hues appear in the Black Sea. The turquoise swirls are not the brushstrokes of a painting; the | 2017-05-29 | scene 1
+c004 | real | Dead Sea salt formation (Aerial view, 2007).jpg | Crater-like salt formation near the Dead Sea surface shot from a helicopter at approximately 400 feet (120m). | 2007-04-02 | scene 1
+c005 | real | Atlantis seen over the Mediterranean Sea, near the Algerian coast.jpeg | Seen over the Mediterranean Sea, near the Algerian coast (Skikda city), the space shuttle Atlantis is featured in this i | Taken on 2 | scene 2
+c006 | real | Kasbah-de-chefchaouen-with-rif-mountains-in-chefchaouen.jpg | Kasbah de Chefchaouen in Chefchaouen during midday, from place Outa El-Hammam, with the rif mountains view behind it and | 2025-03-27 | scene 2
+c007 | real | Katip Çelebi 1656 Mediterranean Sea map from Asfar il-bihar.jpg | Katip Çelebi 1656 Mediterranean Sea map from Asfar il-bihar | 1656 | scene 4
+c008 | real | Blue halite (Prairie Evaporite Formation, Middle Devonian; Potash Saskatchewan-L | Blue halite from the Devonian of Canada. (~2.5 centimeters across at its widest) A mineral is a naturally-occurring, sol | 2020-12-10 | scene 4
+c009 | real | The Dead Sea near Ein Gedi 1.jpg | Salt Deposits on the shore of the Dead Sea near Ein Gedi | 2023-03-13 | scene 5
+c010 | real | Anhydrite HMNH1.jpg | Anhydrite from Naica Mine, Chihuahua, Mexico. Exposed in the Harvard Museum of Natural History | scene 5
+c011 | real | Visitors on the salt flats of Badwater Basin, Death Valley National Park, Califo | Visitors walking on the salt flats of Badwater Basin below the steep wall of the Black Mountains. | 2026-04-25 | scene 5
+c012 | real | Model of the Egyptian Nile valley - Nubian Museum - Lake Nasser and Aswan.jpg | Lake Nasser and Aswan in the model of the Egyptian Nile valley in the Nubian Museum in Aswan, Egypt | 2024-03-07 | scene 6
+c013 | real | Overview of Les Menuires and the Belleville valley.jpg | Overview of the Belleville valley in Savoie, France, during winter sports season, with the large ski town Les Menuires a | 2022-01-06 | scene 6
+c014 | real | Antonello da Messina - Portrait of a Man (Il Condottiere) cleaned version.jpg | Portrait of a Man (possibly Giorgio Corner, 1454–1527), known as Il Condottiere, painted by Antonello da Messina in 1475 | 2024-01-29 | scene 7
+c015 | real | (UAZ) AB.1.0636 Mayer-Eymar.tif |  | before 188 | scene 7
+c016 | real | Erastosthenes seamount bathymetry.png | A map showing the bathymetry of the Eratosthenes Seamount in the Mediterranean. Created using PyGMT and the GEBCO databa | 2023-02-02 | scene 8
+c017 | real | Gordon Lill.jpg | Dr. Gordon Lill, Deputy Director of the National Ocean Survey, and head of the American Miscellaneous Society, the found | 2018-11-26 | scene 9
+c018 | real | Challenger H2017 82 2.jpg | Drawn by Royal Navy sub-lieutenant navigator Swire on the HMS Challenger during the scientific voyage of 1872-1876. His  | 1874-02-16 | scene 9
+c019 | real | Cay sand.JPG | Cay foraminifera sand under a microscope, from Warraber Island - Torres Strait . Photo by DE Hart 2003. | 2003 | scene 11
+c020 | real | Rock salt (halitite) (Billianwala Salt Member, Salt Range Formation, Ediacaran t | Rock salt (halitite) from the Precambrian-Cambrian of Pakistan. This rock is halitite, also called rock salt. As its nam | 2017-03-13 | scene 11
+c021 | real | Lautertal Hopfmannsfeld VV Schalksbachteiche desiccation cracking mud NR 165358  | Schalksbachteich (desiccation cracking - mud) near Hopfmannsfeld, Lautertal, Hesse, Germany | 2026-05-09 | scene 11
+c022 | real | Chickenwire Gypsum anhydrite.jpg | Hand sample of gypsum and anhydrite showing nodule "chicken wire" texture. | 2024-01-25 | scene 12
+c023 | real | Paisaje desértico en Tabernas.jpg | Paisaje del desierto de Tabernas, Almería, en la ruta PR-A 269. | 2020-03-01 | scene 14
+c024 | real | Alm10KarstEnYesosFilabres.jpg | Karst en Yesos de Sorbas | 2014-10-17 | scene 14
+c025 | real | Gastropods and Leperditicopid ostracods Pogonip Group Fossil Mountain Utah.jpg | Fossils of Leperditicopids and unidentified gastropods from the Pogonip Group, Fossil Mountain, Utah. Largest Leperditic | 2004-10-28 | scene 15
+c026 | real | The Strait of Gibraltar, April 2023.jpg | The Strait of Gibraltar, April 2023 | 2023-04-14 | scene 16
+c027 | real | Clouds over the Alboran Sea (MODIS 2020-02-20).jpg | The Alboran Sea was covered with dense sea fog on February 16, 2020, when the Moderate Resolution Spectroradiometer (MOD | Taken on 1 | scene 17
+c028 | real | Myotragus balearicus mount.jpg | Mounted skeleton of Myotragus balearicus at the NHM London, mounted by Dorothea Bate | 2022-12-05 | scene 19
+c029 | real | Adrien-manglard-a-mediterranean-harbour-with-stevedores-unloading-their-ships,-f |  | late 1750s | scene 19
+c030 | real | A sunset on the Mediterranean sea, Pigeon Rocks, Beirut, Lebanon.jpg | Beirut, Lebanon. The shores near Raouche have yielded the area's oldest evidence of human existence. | 2008-09-06 | scene 20
+c031 | real | The Mediterranean Sea of Alexandria.jpg | The sea of Alexandria stretches endlessly,and the horizon blurs into a dreamy haze. Here, time slows down, inviting you  | 2025-06-28 | scene 21
+c032 | real | Africa and Europe from a Million Miles Away.png | July 29, 2015 Africa and Europe from a Million Miles Away http://www.nasa.gov/image-feature/africa-and-europe-from-a-mil | 2015-07-29 | scene 1
+c033 | real | Dead Sea Halite Terraces and Salt Crust Formations 01.jpg | This image set documents natural halite terraces and salt-crust formations along the shoreline of the Dead Sea at Ein Bo | 2024-11-23 | scene 1
+c034 | real | Strait of Gibraltar (MODIS 2026-01-11).jpg | The narrow Strait of Gibraltar, separating Europe from Africa, acts as the gatekeeper for water exchange between the Atl | Taken on 6 | scene 2
+c035 | real | Mediterranean-sea-from-spaceMediterranean sea from space.png | Digital rendering of the satellite view of the Mediterranean Sea. This globe rendering is a screenshot from the Globe Ma | 2015-11-24 | scene 2
+c036 | real | Chefchaouen, Rif Mountains, Morocco.jpg | Chefchaouen, Rif Mountains, Morocco | 2019-04-06 | scene 2
+c037 | real | Blue halite (Prairie Evaporite Formation, Middle Devonian; Potash Saskatchewan-L | Blue halite from the Devonian of Canada. (~2.9 centimeters across at its widest) A mineral is a naturally-occurring, sol | 2020-12-10 | scene 4
+c038 | real | Bristol Lake Salt Evaporation Pans.jpg | Aerial photograph of Bristol Lake Salt Evaporation Pans | 2013-10-07 | scene 4
+c039 | real | Boardwalk at Badwater Basin, Death Valley National Park, California.jpg | The boardwalk leading onto the salt flats of Badwater Basin, the lowest point in North America at 86 m (282 ft) below se | 2026-04-25 | scene 5
+c040 | real | Model of the Egyptian Nile valley - Nubian Museum.jpg | model of the Egyptian Nile valley in the Nubian Museum in Aswan, Egypt | 2024-03-07 | scene 6
+c041 | real | Crupi, Giovanni (1861-1925) - n. 0740 - Panorama - Messina.jpg | Giovanni Crupi (1861-1925), "View of - Messina". Catalogue # 0740. Cm 15x23. | before 189 | scene 7
+c042 | real | GSI Mariner beached on banks of the Mackenzie River, Inuvik, NT.jpg | The GSI Mariner, a former seismic survey ship, on the banks of the Mackenzie River's east channel south of Inuvik, NT, C | 2015-06-30 | scene 8
+c043 | real | Bohrkrone Glomar Challenger Basel 27102013.jpg | Drill bit of the Glomar Challenger, Naturhistorisches Museum, Basel. | 2013-10-27 | scene 9
+c044 | real | Deep Sea Drilling Project microfossils.jpg | Microfossils from a sediment core of the Deep Sea Drilling Project (DSDP), Sediment sample with microfossils | 2008-08-26 | scene 9
+c045 | real | H.M.S. Challenger - ILN 1872.jpg | HMS Challenger. Illustration for The Illustrated London News, 14 December 1872. (launched 1858) To prepare the ship for  | 14 Decembe | scene 9
+c046 | real | Rock salt (halitite) (Klodawa Salt Dome, Zechstein Formation, Upper Permian; Klo | Rock salt (sedimentary halitite) from the Permian of Poland (4.8 cm across at its widest). This interesting rock is hali | 2014-12-08 | scene 11
+c047 | real | Stromatolite Fossil on Pitamakan Pass (29305962428).jpg | Stromatolite Fossil on Pitamakan Pass | Taken on 3 | scene 12
+c048 | real | Halite-Egypt.jpg | Halite from Fayum, Egypt. Collected 1989 by Wm. Revell Phillips Mineral collection of Brigham Young University Departmen | scene 13
+c049 | real | TheTabernasDesert.jpg | The Tabernas Desert in Almeria Spain | 2017-06-25 | scene 14
+c050 | real | Tesoro 2014-04-17 17-20-48 (13920519798).jpg | Cueva del Tesoro Karst en Yeso de Sorbas Sorbas (Almería) | 2014-04-17 | scene 14
+c051 | real | Romania Mraconia Monastery.jpg | The Mraconia Monastery is located in Duhova commune, Mehedinti county, at a distance of 15 kilometers west from the city | 2016-08-05 | scene 15
+c052 | real | Morena del Mediterráneo (Muraena helena), Regga, Gozo, Malta, 2021-08-23, DD 14. | Mediterranean moray (Muraena helena), Reqqa Point, Gozo, Malta. Mediterranean moray or Roman eel (Muraena helena) is a f | 2021-08-23 | scene 19
+c053 | real | 2011 satellite picture of Istanbul and the Bosphorus.jpg | 2011 satellite picture of Istanbul and the Bosphorus | 2011-12-13 | scene 15
+c054 | real | Fossil ostracods and trilobites Pogonip Group Fossil Mountain Utah.jpg | Fossils of Leperditicopid ostracods and unidentified trilobites from the Pogonip Group, Fossil Mountain, Utah. Largest L | 2004-10-28 | scene 15
+c055 | real | The sun's glint beams off the Strait of Gibraltar (iss073e0032281).jpg | iss073e0032281 (May 15, 2025) --- The sun's glint beams off the Strait of Gibraltar at the top of this photograph as the | Taken on 1 | scene 16
+c056 | real | Douglas DC-3 of BOAC at Gibraltar, silhouetted by searchlights on the Rock.jpg | A Douglas Dakota of BOAC at Gibraltar, silhouetted by searchlights on the Rock. A Douglas Dakota of BOAC, silhouetted by | between 19 | scene 16
+c057 | real | Aerial View Camas Prairie Ripples Montana.jpg | Aerial view of giant ripple marks near Camas Hot Springs, Montana, U.S. Created using Global Mapper 22.1 using public do | 2024-07-09 | scene 17
+c058 | real | Mytragus skeleton (39821732424).jpg | An extinct goat-sheep - London, 2017, | 2017-11-07 | scene 19
+c059 | real | Mediterranean sea at sunset.jpg | Mediterranian sea at sunset | 2024-07-10 | scene 20
+c060 | real | ISS-40 Strait of Gibraltar (3).jpg | One of the Expedition 40 crew members aboard the Earth-orbiting International Space Station recorded this oblique panora | 2014-06-20 | scene 20
+c061 | real | A red-yellow airglow blankets Earth's horizon above southwestern Europe and Nort | iss073e1198911 (Nov. 28, 2025) --- A red-yellow airglow blankets Earth's horizon as the city lights of southwestern Euro | Taken on 2 | scene 21
+c062 | real | ISS035-E-007148 Nile - Sinai - Dead Sea - Wide Angle View.jpg | (left -) Egypt and the river Nile, northerly: the mediterranean sea, northerly again: parts of south Greece, Armenia, Tu | 2013-03-20 | scene 1
+c063 | real | Dead Sea Halite Terraces and Salt Crust Formations 03.jpg | This image set documents natural halite terraces and salt-crust formations along the shoreline of the Dead Sea at Ein Bo | 2024-11-23 | scene 1
+c064 | real | Strait of Gibraltar (MODIS 2016-12-30).jpg | The Strait of Gibraltar is a narrow waterway which separates Spain from Morocco, Europe from Africa, and which exchanges | Taken on 2 | scene 2
+c065 | real | Chefchaouen, Rif Mountains, Morocco, Blue City.jpg | Chefchaouen, Rif Mountains, Morocco, Blue City | 2019-04-06 | scene 2
+c066 | real | 1569 map of the Mediterranean Sea.jpg | 1569 map of the Mediterranean Sea | 1569 | scene 4
+c067 | real | Blue halite (Prairie Evaporite Formation, Middle Devonian; Potash Saskatchewan-L | Blue halite from the Devonian of Canada. (Left: 2.6 cm across; right: 2.9 cm across) A mineral is a naturally-occurring, | 2017-01-10 | scene 4
+c068 | real | Renewable Bangladesh.jpg | An aerial view shows a solar power plant beside farmland and salt pans in Ukhiya, Cox's Bazar, Bangladesh. The landscape | 2026-07-17 | scene 4
+c069 | real | Salt crust on the Dead Sea shore, Jordan, 2023.jpg | White salt crust along the edge of the turquoise Dead Sea, Jordan, 12 March 2023. | Taken on 1 | scene 5
+c070 | real | Badwater salt formations.jpg | Salt flats in the Badwater Basin form these hexagonal formations. | 2019-11-29 | scene 5
+c071 | real | Model of the Egyptian Nile valley - Nubian Museum - Lake Nasser.jpg | Lake Nasser in the model of the Egyptian Nile valley in the Nubian Museum in Aswan, Egypt | 2024-03-07 | scene 6
+c072 | real | Nile delta fog tmo 20240107 lrg.jpg | Terra Satellite image of morning fog over the Nile River Delta on January 7, 2024NASA Earth Observatory Image of the Day | 2024-01-10 | scene 6
+c073 | real | Panorama Messina.JPG |  | scene 7
+c074 | real | Bill Woodward with seismic plotter.jpg | Bill Woodward with seismic plotter aboard the USNS Kane. Collection of images taken aboard the maiden voyage of the USNS | 1968 | scene 8
+c075 | real | Aegean Sea map bathymetry-es.png | Bathymetric map in French of the Aegean Sea, Mediterranean Sea.Note: The background map is a raster image embedded in th | 2009-08-01 | scene 8
+c076 | real | JRH on Challenger.jpg | Jim Heirtzler on Glomar Challenger, 1976 | 2022-08-07 | scene 9
+c077 | real | Analyse de carottes de sédiment (Ifremer 00380-49181 - 32638).jpg | Coring involves taking samples from the seabed using a corer, in order to obtain a cylinder of sediment, called a core.  | 28 August  | scene 10
+c078 | real | Rock salt (halitite) (Billianwala Salt Member, Salt Range Formation, Ediacaran t | Rock salt (halite) from the Precambrian-Cambrian of Pakistan. This rock is halite, also called rock salt. As its name su | 2020-09-24 | scene 11
+c079 | real | 2015-03-07 Pakistanisches, sogenanntes Himalaya-Salz 0399.jpg | red rock salt from the Khewra Salt Mine in northern Pakistan, falsely known and sold as Himalaya salt. The large piece w | 2015-03-07 | scene 13
+c080 | real | MTN25-1030c3-2000-Tabernas.jpg | Fragment 1030c3 of the National Topographic Map of Spain in 2000 at a scale of 1:25000 printed and scanned with a resolu | 2000 | scene 14
+c081 | real | Tesoro 2014-04-17 17-19-45 (13920481257).jpg | Cueva del Tesoro Karst en Yeso de Sorbas Sorbas (Almería) | 2014-04-17 | scene 14
+c082 | real | Strait of Gibraltar (sl2-05-370).jpg | SL2-05-370 (22 June 1973) --- Gateway to the Atlantic, since ancient times the Strait of Gibraltar (36.5N, 4.5W) is also | Taken on 2 | scene 16
+c083 | real | View of La Línea de la Concepción, from the Rock of Gibraltar.jpg |  | scene 16
+c084 | real | Cloud Whirlpool over the Alboran Sea (4742).jpg | This true-color image shows a giant whirlpool cloud, coaxed into shape by high-altitude winds, swirling above the sea be | Taken on 2 | scene 17
+c085 | real | Strait of Gibraltar from Plane.jpg | This is the Strait of Gibraltar, seen from a plane flying southwest of the strait. Europe with Gibraltar, Algeciras and  | 6.2.2019 | scene 17
+c086 | real | Hungate Canyon, Moses Coulee, Columbia River Plateau (26961312422).jpg | About 15,000 years ago, an ice dam holding in a glacial lake repeatedly failed, causing immense flooding across Oregon a | Taken on 1 | scene 17
+c087 | real | Doncella (Coris julis), Cabo de Palos, España, 2022-07-17, DD 69.jpg | Male Mediterranean rainbow wrasse (Coris julis) of a length of approx 20 cm (7.9 in), Cape Palos, Spain. This colourful  | Taken on 1 | scene 19
+c088 | real | The Mediterranean sea.png | The Mediterranean sea - sunset | 2019-07-10 | scene 20
+c089 | real | Panorama from Gibraltar.jpg | Panorama made up of four different photos swinging from East, to South, to West. On the right is the Iberian Peninsula ( | 2009-04-08 | scene 20
+c090 | real | ISS065-E-114723 - View of Mediterranean Sea - Italy and the long peninsula finge | View of Earth taken during ISS Expedition 65. Mediterranean Sea, some clouds, Italy and the long peninsula finger, Garga | 2021-06-14 | scene 21
+c091 | real | Mediterranean Sea 16.61811E 38.99124N.jpg | Satellite caption of the Mediterranean Sea. | 2007-06 | scene 1
+c092 | real | Dead Sea Halite Terraces and Salt Crust Formations 02.jpg | This image set documents natural halite terraces and salt-crust formations along the shoreline of the Dead Sea at Ein Bo | 2024-11-23 | scene 1
+c093 | real | Strait of Gibraltar (MODIS 2019-03-14).jpg | The narrow Strait of Gibraltar is the gatekeeper for water exchange between the Atlantic Ocean and Mediterranean Sea. Th | Taken on 1 | scene 2
+c094 | real | Chefchaouen, Rif Mountains, Morocco, Mosque Sebbanin.jpg | Chefchaouen, Rif Mountains, Morocco, Mosque Sebbanin | 2019-04-06 | scene 2
+c095 | real | Port Adelaide aerial view.jpg | Aerial view looking west-southwest of part of the Port River area, showing the Globe Derby Park Trotting track, some of  | 2008-10-10 | scene 4
+c096 | real | Visitors on the ridge at Dante's View, Death Valley National Park, California.jp | Visitors walking along the ridge at Dante's View, on the crest of the Black Mountains, looking down over the salt flats  | 2026-04-25 | scene 5
+c097 | real | Karl Mayer-Eymar in Vienna 1903.jpg | Karl Mayer-Eymar during a congress in Vienna | 1903 | scene 7
+c098 | real | Data reading from seismic plotter.jpg | Data reading from seismic plotter, taken aboard the USNS Kane. Collection of images taken aboard the maiden voyage of th | 1968 | scene 8
+c099 | real | Erastosthenes seamount bathymetry3d.png | A 3D map showing the bathymetry of the Eratosthenes Seamount in the Mediterranean. Viewed from a perspective of azimuth  | 2023-02-02 | scene 8
+c100 | real | Analyse de carottes de sédiment (Ifremer 00380-49181 - 2074).jpg | Coring involves taking samples from the seabed using a corer, in order to obtain a cylinder of sediment, called a core.  | 28 August  | scene 10
+c101 | real | Stromatolite Fossils near Grinnell Glacier (41130797360).jpg | Stromatolite Fossils near Grinnell Glacier | Taken on 2 | scene 12
+c102 | real | MTN25-1030c3-2009-Tabernas.jpg | Fragment 1030c3 of the National Topographic Map of Spain in 2009 at a scale of 1:25000 printed and scanned with a resolu | 2009 | scene 14
+c103 | real | Tesoro 2014-04-17 17-19-07 (13920494459).jpg | Cueva del Tesoro Karst en Yeso de Sorbas Sorbas (Almería) | 2014-04-17 | scene 14
+c104 | real | The Bosphorus Strait splits the city of Istanbul, Türkiye (iss072e574770).jpg | GMT029_EHDC2 - iss072e574770 (Jan. 29, 2025) --- The Bosphorus Strait splits the city of Istanbul, Türkiye, and connects | Taken on 2 | scene 15
+c105 | real | Top of the Rock of Gibraltar.jpg | A panoramic view from the top of the Rock of Gibraltar (Gibraltar), looking north. | 2007-06-02 | scene 16
+c106 | real | 1730 map of Andalusia and Gibraltar by Matthaus Seutter.jpg | 1730 map of Andalusia and Gibraltar by Matthaus Seutter | 1730 | scene 17
+c107 | real | Hungate Canyon, Moses Coulee, Columbia River Plateau (26451905693).jpg | About 15,000 years ago, an ice dam holding in a glacial lake repeatedly failed, causing immense flooding across Oregon a | Taken on 1 | scene 17
+c108 | real | Crete satellite.jpg | Crete satellite | 2016-05-31 | scene 19
+c109 | real | Morena del Mediterráneo (Muraena helena), Catania, Sicilia, Italia, 2025-04-05,  | Mediterranean moray (Muraena helena), Catania, Sicily, Italy | 2025-04-05 | scene 19
+c110 | real | Sunset in Beirut, Mediterranean Sea, Lebanon.jpg | Sunset, Mediterranean Sea, Corniche Beirut, Beirut, Lebanon. Arabic couple. | 2008-08-31 | scene 20
+c111 | real | Straße von gibraltar panorama V1.jpg | Strait of Gibraltar as seen from the "Mirador del Estrecho" | 2007-06-22 | scene 20
+c112 | real | ISS065-E-114723 - View of Mediterranean Sea - Italy and the long peninsula finge | View of Earth taken during ISS Expedition 65. Mediterranean Sea, some clouds, Italy and the long peninsula finger, Garga | 2021-06-14 | scene 21
+c113 | real | Eastern Mediterranean Sea Satellite View.jpg | Eastern Meditteranean Sea showing Turkey, Syria, Lebanon, Israel, Jordan, Egypt, Libya, Crete, Cyprus etc from the Terra | 10 Septemb | scene 1
+c114 | real | Dead Sea salt formation (Aerial view, 2007) 05.jpg | Salt formations on the Dead Sea surface shot from a helicopter. | 2007-04-02 | scene 1
+c115 | real | Strait of Gibraltar (MODIS 2017-08-21).jpg | The narrow Strait of Gibraltar separates the southern tip of the Iberian Peninsula from northwestern Africa. At the narr | Taken on 4 | scene 2
+c116 | real | Egypt and the Mediterranean Sea (iss071e207494).jpg | iss071e207494 (June 24, 2024) -- Soaring 263 miles above Egypt, NASA astronaut Butch Wilmore captured this photo from th | Taken on 2 | scene 2
+c117 | real | RifMountainsInTheChefchaouenProvince.jpg | The Grand Rif Mountains in the province of Chefchaouen. Friday, April 16, 2007. | 27 April 2 | scene 2
+c118 | real | Gypsum cones.jpg | Gypsum of the Yesares member of the Sorbas basin, formed in association with the Messinian salinity crisis. The gypsum c | 2008-03-29 | scene 3
+c119 | real | Map of the Sea People invasions in the Aegean Sea and Eastern Mediterranean at t | Map of the Sea People invasions in the Aegean Sea and Eastern Mediterranean at the end of the Late Bronze Age | 2019-05-11 | scene 4
+c120 | real | Halite salt casts (Carrara Formation, Cambrian) 4.jpg | One of the most distinctive and environmentally diagnostic (and rare, in my experience) features in the sedimentary reco | 2020-10-08 | scene 4
+c121 | real | Manly Beacon and the salt flats from Zabriskie Point, Death Valley National Park | Manly Beacon rising above the badlands, with the Badwater salt flats and the Panamint Range in the distance, seen from Z | 2026-04-25 | scene 5
+c122 | real | Nile River Delta (MODIS 2020-06-19).jpg | On June 15, 2020, the Moderate Resolution Imaging Spectroradiomter (MODIS) on board NASA’s Terra satellite acquired a st | Taken on 1 | scene 6
+c123 | real | Monnaie - Argent, fonds celtique, Vallée du Rhône, Type BRI-COMA - btv1b11287863 | Sujet : Numismatique celtique Ancien possesseur : Luynes, Honoré d'Albert de (1802-1867). Ancien possesseur | scene 6
+c124 | real | Messina Strait.jpg | Messina Strait seen from Messina towards the Italian Mainland Panorama 1/320sec at f/8 ISO 100 EF-S 15-85 f3.5-5.6 IS US | 2012-07-16 | scene 7
+c125 | real | Portr Karl Mayer-Eymar.jpg | Karl Mayer-Eymar | between 18 | scene 7
+c126 | real | Seismic plotter aboard the USNS Kane.jpg | Seismic plotter, used during research, aboard the USNS Kane. Collection of images taken aboard the maiden voyage of the  | 1968 | scene 8
+c127 | real | Relief Map of Mediterranean Sea.png | Физическая карта Средиземного моря. | 2012-09-01 | scene 8
+c128 | real | Analyse de carottes de sédiment (Ifremer 00380-49181 - 32639).jpg | Coring involves taking samples from the seabed using a corer, in order to obtain a cylinder of sediment, called a core.  | 28 August  | scene 10
+c129 | real | Gatineau stromatolites.jpg | Stromatolites exposed on the bank of the Ottawa River. | 2020-07-10 | scene 12
+c130 | real | Rock salt. Wieliczka, Poland-8851.jpg | Halite (also rock salt) – Place of discovery: Wieliczka (also Wieliczka Mine), Poland | 2023-03-11 | scene 13
+c131 | real | Halite crystal with orange inclusions.JPG | Halite crystal with orange inclusions | 2009-02-08 | scene 13
+c132 | real | Djerdap (Iron Gate) gorge.JPG | Part of the Djerdap (Iron Gate) gorge, known as Kazan, as viewed from the Serbian side. | 2015-08-26 | scene 15
+c133 | real | Dust over Europe (MODIS 2021-02-24).jpg | A sand-colored river of Saharan dust stretched from northern Africa to Scandinavia—a distance of more than 1,800 miles ( | Taken on 2 | scene 17
+c134 | real | Straits-of-Gibraltar-2011.jpg | View of the Strait of Gibraltar in February 2011 | 2011-02-03 | scene 17
+c135 | real | Hungate Canyon, Moses Coulee, Columbia River Plateau (26961331242).jpg | About 15,000 years ago, an ice dam holding in a glacial lake repeatedly failed, causing immense flooding across Oregon a | Taken on 1 | scene 17
+c136 | real | Tropical-Like Cyclone Headed for Crete and Greece (NESDIS 2018-09-28).png | A tropical-like cyclone, also known as a medicane, has now fully developed in the Mediterranean. The medicane, seen here | 28 Septemb | scene 19
+c137 | real | Fish market.png | The fish market in Ras El-Bar with fresh catch from the Nile and the Mediterranean. | 2025-09-18 | scene 19
+c138 | real | Sunset on the Mediterranean Sea, Tripoli, Lebanon.jpg | Tripoli, Lebanon. Tripoli is the largest city in northern Lebanon and overlooks the eastern Mediterranean Sea. | 2008-09-08 | scene 20
+c139 | real | 1998 satellite picture of the Eastern Mediterranean and the Black Sea Region.png | 1998 satellite picture of the Eastern Mediterranean and the Black Sea Region | 1998-07-15 | scene 1
+c140 | real | Dead Sea salt formation (Aerial view, 2007) 04.jpg | Salt formations on the Dead Sea surface shot from a helicopter. | 2007-04-02 | scene 1
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 78.1s)
+  0.49  Imagine standing on the floor of the Mediterranean Sea,
+  3.86  not diving to it, standing on it, in dry air, under an open sky.
+  9.38  Around you,
+  10.41  a white plain of salt runs to the horizon.
+  13.42  Behind you,
+  14.41  a wall of rock climbs two to three miles toward a coastline you cannot see.
+  19.69  Somewhere far above that wall,
+  21.61  the Atlantic Ocean is still where it has always been.
+  25.28  But here,
+  26.31  at the bottom of an enormous hole in the Earth,
+  29.12  the sea is gone.
+  30.56  A few shrinking lakes of brine,
+  32.88  saltier than anything alive could stand, shimmer in the heat.
+  37.03  Rivers fall into the basin through canyons as deep as the Grand Canyon,
+  41.20  and vanish into the glare.
+  43.12  This is not a thought experiment.
+  45.05  Around six million years ago,
+  46.95  the Mediterranean was cut off from the ocean, and most of it evaporated.
+  51.59  Geologists have estimated that, once the water stopped coming in,
+  55.58  the basin could have dried out in roughly a thousand years.
+  59.25  The salt it left behind still lies under the seafloor today,
+  63.57  more than a million cubic kilometers of it.
+  66.38  So how could an entire sea disappear?
+  69.10  How did anyone find out, millions of years later, under miles of water?
+  74.22  And when the ocean came back, how did it get in?
+SCENE 02 (chapter card: THE DRYING) (length 80.4s)
+  0.42  To understand how it happened,
+  2.34  start with the sea as it is now.
+  4.74  The Mediterranean is nearly enclosed.
+  7.46  Africa pushes north against Europe,
+  9.78  and the only link to the open ocean is the Strait of Gibraltar,
+  13.78  a narrow channel between Spain and Morocco.
+  16.74  The sea loses more water to evaporation than its rivers and rain give back.
+  21.90  Only the inflow of Atlantic water keeps it full.
+  25.28  That is why, even today,
+  27.54  the Mediterranean is noticeably saltier than the North Atlantic.
+  31.49  Its story goes back much further.
+  34.02  Over a hundred million years ago, in the time of the dinosaurs,
+  38.11  this water was part of the Tethys,
+  40.47  a great ocean connected to both the Atlantic and the Indo-Pacific.
+  45.20  As the African and Arabian plates closed in on Eurasia,
+  48.65  the Tethys shrank, and its western part became the Mediterranean.
+  52.97  The eastern gateway to the Indian Ocean closed first.
+  56.41  By the late Miocene, the sea hung on to the Atlantic by a few narrow seaways.
+  61.66  One ran through what is now southern Spain,
+  64.50  the Betic corridor,
+  66.09  where the Sierra Nevada rises today.
+  69.04  Others crossed northern Morocco,
+  71.13  where the Rif mountains stand.
+  73.45  Those passages sat on one of the most restless plate boundaries in Europe,
+  77.91  and they were about to close.
+SCENE 03 (length 82.4s)
+  0.49  The first sign of trouble was salt.
+  2.97  As the seaways were squeezed shallower by tectonic uplift,
+  6.50  and the region's climate stayed dry,
+  8.96  the water inside the Mediterranean grew saltier.
+  12.15  Marine life was already suffering before any salt fell to the bottom.
+  16.33  Then, about five point nine six million years ago,
+  20.13  give or take twenty thousand years,
+  22.41  something changed across the entire basin at once.
+  25.61  Dating of the rock layers,
+  27.44  using the record of Earth's flipping magnetic field,
+  30.60  shows the crisis started at the same moment,
+  33.39  from Spain to the eastern Mediterranean.
+  36.27  Gypsum, the first mineral to come out of evaporating seawater,
+  40.39  began to pile up in thick, glittering beds.
+  43.51  Geologists call this the first stage of what they
+  46.49  named the Messinian salinity crisis.
+  49.23  What caused it is still debated.
+  51.39  Most researchers agree that two forces worked together.
+  54.93  Tectonics raised and lowered the sills at the gateway,
+  58.14  the rock thresholds the ocean had to cross.
+  60.94  Climate did the rest.
+  62.71  From about six point one four million years ago,
+  65.79  global sea level rose and fell by around thirty feet,
+  69.33  about ten meters, as ice sheets grew and shrank,
+  72.77  and each fall could choke the narrow connection a little more.
+  76.45  Cooler phases of Earth's orbital cycles also brought less rain to
+  80.48  the Mediterranean.
+SCENE 04 (length 85.2s)
+  0.49  Then the gateway was lifted again,
+  2.72  and this time the deep heavy brine could no longer flow out,
+  6.28  even while ocean water still trickled in.
+  9.22  Massive layers of rock salt began to form.
+  12.21  Finally, around five point six million years ago, the inflow stopped too.
+  17.82  The Mediterranean was landlocked.
+  20.22  Now the arithmetic of evaporation took over.
+  23.54  With no ocean feeding it,
+  25.46  the sea lost roughly three thousand three hundred cubic kilometers of water a year,
+  30.76  about seven hundred ninety cubic miles.
+  33.91  The basin held around three point seven million cubic kilometers.
+  38.14  At that rate, it would be gone in little more than a thousand years.
+  42.26  As the water left the Mediterranean, it had to go somewhere.
+  45.96  Estimates suggest it raised global sea level by about thirty nine feet,
+  50.92  roughly twelve meters.
+  52.80  A recent study by García- Castellanos and colleagues,
+  56.18  published in twenty twenty five,
+  58.26  adds a startling scale.
+  60.29  During this drawdown, about fifteen percent of Earth's land surface,
+  64.90  including the Mediterranean and the Great Lakes to its north,
+  68.68  drained into basins with no outlet to the ocean.
+  72.34  And about five percent of all the salt dissolved in the world's oceans
+  76.44  ended up locked away as rock under the Mediterranean floor.
+  80.66  One sea,
+  81.71  quietly holding a twentieth of the ocean's salt.
+SCENE 05 (length 82.2s)
+  0.47  If you stood on that floor,
+  2.26  what would it have felt like?
+  4.18  Nobody can say for certain,
+  5.94  because there is nothing on Earth today quite like a dried out Mediterranean.
+  10.82  But physics gives some clues.
+  13.17  Air heats as it sinks,
+  15.12  by about eighteen degrees Fahrenheit for every kilometer it falls.
+  20.10  Push that to the lowest points, more than two miles down,
+  24.03  and one simple estimate gives summer highs near one hundred
+  27.78  seventy six degrees Fahrenheit,
+  30.02  eighty degrees Celsius,
+  31.80  hot enough to allow only extremophile microbes.
+  35.54  The air would be thick too, at roughly one and a half times normal pressure.
+  40.74  Scientists think that estimate is far too extreme.
+  43.91  A climate model by Murphy and colleagues in two thousand nine
+  47.54  found that a completely dry basin would
+  49.94  warm by up to twenty seven degrees Fahrenheit in summer,
+  53.37  and much less if water still filled part of it.
+  56.50  Still, the rocks agree it was hot.
+  59.31  Anhydrite, one of the minerals found in the salt layers,
+  62.91  only forms in water warmer than about ninety five degrees Fahrenheit,
+  67.69  and the floor was probably never entirely dry.
+  70.98  Most researchers think at least three or four large brine lakes
+  74.42  survived on the abyssal plains,
+  76.49  like scattered versions of today's Dead Sea,
+  79.38  glittering at the bottom of the world.
+SCENE 06 (length 78.9s)
+  0.97  The rivers had the strangest fate of all.
+  3.84  A river cuts its bed down toward the level of the water it flows into.
+  8.33  When the Mediterranean dropped by thousands of feet,
+  11.42  every river around it suddenly had a much longer way to fall,
+  15.28  and they began to carve.
+  17.06  During the very dry early stage,
+  19.65  roughly five point six to five point five million years ago,
+  23.58  huge canyon systems formed around the basin,
+  26.78  some of them similar in scale to the Grand Canyon.
+  29.92  The Nile is the clearest example.
+  32.45  Its old bed lies about six hundred sixty feet below sea level at Aswan,
+  37.00  and just north of Cairo,
+  38.71  the buried canyon reaches about eight thousand two hundred feet below sea level,
+  43.27  two and a half kilometers.
+  45.10  Today that canyon is filled with younger sediment, and the city sits on top of it.
+  50.29  The Rhône in France cut a deep gorge as well.
+  53.43  These canyons were one of the first strong hints that this was more than
+  57.18  just a salty sea.
+  58.76  In nineteen sixty seven,
+  60.46  the geologist Ivan Chumakov found marine fossils from the Pliocene,
+  65.01  the age after the crisis, at Aswan, deep in the Nile's buried valley.
+  70.25  Somehow, the sea had once reached far into Egypt,
+  73.80  along a canyon cut when the Mediterranean stood far below today's level.
+SCENE 07 (chapter card: THE CLUE) (length 75.8s)
+  0.49  The story of how this was discovered begins
+  2.98  long before anyone could drill the deep sea.
+  5.62  In the nineteenth century, the Swiss geologist and paleontologist, Karl,
+  10.09  Mayer-Eymar, studied fossils trapped between layers of gypsum,
+  14.17  brackish sediment, and freshwater mud.
+  17.09  He recognized that they had been laid down just before the end of the Miocene epoch.
+  22.00  In eighteen sixty seven, he named that slice of time, the Messinian,
+  26.85  after the city of Messina in Sicily.
+  29.67  Across the Mediterranean region, more and more beds of salt and gypsum turned up,
+  35.04  that dated to the same short interval.
+  37.84  On land, in Sicily, in southern Spain, in the hills of Italy,
+  42.31  the evidence was there in plain sight,
+  44.77  bright white layers of evaporites,
+  47.27  minerals that form when salty water dries out.
+  50.46  But layers on land could have formed in shallow lagoons and coastal basins.
+  55.18  They did not prove anything about the deep sea.
+  57.90  In nineteen fifty two,
+  59.50  the researcher Denizot suggested that the salt belonged to the late Miocene.
+  64.46  In nineteen sixty seven,
+  66.22  the Italian geologist Ruggieri,
+  68.69  argued the same,
+  70.05  and gave the event the name it carries today,
+  72.78  the Messinian salinity crisis.
+SCENE 08 (length 74.6s)
+  0.48  The first look came not from a drill but from sound.
+  4.28  In nineteen sixty one, ships surveying the Mediterranean sent sound waves
+  9.22  down through the water and listened for the echoes.
+  12.82  Something bounced back strongly from a buried layer,
+  15.94  some three hundred thirty to six hundred sixty feet below the seafloor.
+  20.64  It followed the shape of the seabed above it, almost perfectly,
+  24.31  as if it had been laid down evenly across the whole basin at
+  27.86  some moment in the past.
+  29.57  Geologists named it the M reflector.
+  32.75  Most thought it had to do with salt,
+  34.90  but a layer of salt under the deep sea raised awkward questions.
+  39.00  How old was it?
+  40.35  How did it get there?
+  41.85  Had it formed under deep water or under something else entirely?
+  46.00  Better seismic data arrived in nineteen seventy,
+  49.24  sharper images of the same mysterious surface.
+  52.39  By then though,
+  53.44  a new kind of tool was ready,
+  55.55  one that could go and fetch the answer directly.
+  58.54  Instead of listening to echoes from the buried layer, scientists
+  62.02  could now bring a piece of it up to the deck of a ship and hold it in their hands.
+  66.70  The ship that could do it had been launched just two years earlier, in Texas,
+  71.45  and was already rewriting geology.
+SCENE 09 (length 78.7s)
+  0.48  Her name was Glomar Challenger. She was a drilling ship built by
+  4.25  the Levingston Shipbuilding Company in Orange, Texas,
+  7.38  and launched on March twenty third, nineteen sixty eight.
+  10.79  Her owners, Global Marine, ran her under a contract with the National Science
+  15.38  Foundation and the Scripps Institution of Oceanography in California,
+  19.68  for a program called the Deep Sea Drilling Project.
+  23.12  Her name honored the nineteenth century survey ship HMS Challenger.
+  27.85  Glomar Challenger had been built to help test one of the boldest ideas in geology,
+  32.91  that the seafloor spreads apart at mid-ocean ridges,
+  36.14  so rocks should get older the farther they lie from the ridge.
+  39.72  On her third leg,
+  40.98  the ship drilled seventeen holes at ten sites between South America and Africa.
+  45.97  When the cores were dated, they gave strong proof of seafloor spreading,
+  50.18  and with it, plate tectonics.
+  52.47  The ship could hang a string of drill pipe, miles long from her deck,
+  56.66  and bring up cores of sediment and rock, thirty feet long,
+  60.42  and two and a half inches wide.
+  62.66  In June nineteen seventy, off New York,
+  65.46  her crew even managed to thread a new drill bit back into the same hole,
+  69.88  in ten thousand feet of water,
+  72.02  using sonar and a steel cone on the seafloor.
+  75.32  That summer, she was in the Mediterranean.
+SCENE 10 (length 75.8s)
+  0.98  In the summer of nineteen seventy,
+  3.06  Glomar, Challenger sailed on Leg thirteen of the Deep Sea Drilling Project.
+  8.38  The co-chief scientists were the geologists William, Ryan and Kenneth, Hsu.
+  13.74  Their job was to drill into the deep
+  16.02  Mediterranean floor and find out what the M reflector really was.
+  20.85  The cores they pulled up were not what a deep sea should hold.
+  24.85  There were gravels of the kind found in desert stream beds,
+  28.33  called arroyos.
+  29.92  There were red and green silts,
+  31.89  the kind that settle on river floodplains.
+  34.72  And there were minerals that only form when brine or seawater dries out, gypsum,
+  39.77  anhydrite, rock salt,
+  41.70  and in a few places, potash,
+  43.93  the bitter salts left where the very last water evaporated.
+  47.61  Deep sea mud has a gentle even look.
+  50.26  These layers looked like a. For the first time,
+  53.09  the buried salt was dated and read
+  55.42  as something that formed in the deep basin itself,
+  58.62  during the Messinian.
+  60.24  As the Glomar, Challenger's history puts it,
+  62.97  these cores were the first solid evidence
+  65.44  for the ancient drying of the Mediterranean Sea.
+  68.48  But one core in particular would become
+  70.88  famous, because it seemed to record weather on the bottom of the sea.
+SCENE 11 (length 81.2s)
+  0.58  Inside that core, sandwiched between two layers of rock salt,
+  4.50  was a deposit that made no sense for the deep ocean.
+  7.78  It was made of foraminiferal ooze,
+  10.25  the fine sediment built from the tiny shells of marine plankton
+  14.09  that normally drifts down onto the seafloor.
+  16.82  But this ooze had dried into dust.
+  19.22  It showed cross bedding,
+  20.86  the sloping layers that form when wind piles up sand into dunes.
+  25.38  It was mixed with grains of quartz sand that had blown
+  28.42  in from the surrounding continents.
+  30.46  The picture was astonishing.
+  32.32  Old seafloor mud had dried out under the sun,
+  35.54  been whipped up by sandstorms,
+  37.62  carried across a hot, dry abyssal plain,
+  40.55  and finally dropped into a brine lake where new salt buried it.
+  44.91  Elsewhere in the Mediterranean, geologists found fossilized cracks,
+  49.22  the polygon pattern that forms when mud dries and shrinks in drought.
+  53.46  And the salt layers did not sit alone.
+  55.94  They alternated with layers holding marine fossils,
+  59.02  the remains of creatures that only live in open seawater.
+  62.42  In the western Mediterranean,
+  64.39  oozes from the open sea are interleaved with the evaporites,
+  68.66  suggesting the area was flooded and dried out again and again.
+  73.54  The deep basin had not simply dried once.
+  76.34  It seemed to have drowned and dried,
+  78.73  drowned and dried.
+SCENE 12 (length 84.5s)
+  0.47  Kenneth Hsus studied one core from Hole one hundred twenty four closely
+  5.91  and described the cycle it recorded layer by layer.
+  9.67  Each cycle began with fine sediment laid down in a deep sea
+  14.09  or a great brackish lake
+  16.17  with perfectly even layers because nothing stirred the quiet bottom.
+  21.04  As the basin dried and the water got shallower,
+  23.81  the layers turned irregular, churned by waves.
+  27.35  Then stromatolites appeared,
+  29.45  mats built by microbes, a sign the spot had become a tidal flat.
+  34.47  Next, the flat was exposed completely.
+  37.60  Salty groundwater under the dry surface,
+  40.47  in what geologists call a sabkha,
+  42.87  left behind anhydrite with a distinctive pattern known as chicken wire.
+  47.44  And then, suddenly,
+  49.19  water returned,
+  50.57  either seawater spilling over from the Atlantic or a rush of brackish
+  54.63  water from the lakes of eastern Europe.
+  57.03  In Hsu's words, the Balearic abyssal plain would then again be under water,
+  62.39  and the chicken wire anhydrite would be abruptly buried under the fine muds
+  66.94  brought in by the next deluge.
+  69.16  Hsu, Ryan and their colleagues argued that the Mediterranean had dried out.
+  73.98  To many geologists at the time, it sounded impossible.
+  77.74  The idea that a deep sea could become a desert and then fill again
+  81.82  would take decades to test.
+SCENE 13 (chapter card: THE ARGUMENT) (length 83.1s)
+  0.47  The first objection was simple.
+  2.61  A thick layer of salt does not,
+  5.03  on its own, prove a sea dried out.
+  8.06  Salt can also form at the bottom of a deep,
+  10.74  very salty sea,
+  12.41  where water keeps flowing in and evaporating at the surface.
+  16.37  So geologists asked a harder question.
+  19.36  How much salt is there?
+  21.16  The answer is staggering.
+  23.32  Estimates put the Messinian salt at more than one million cubic kilometers,
+  27.69  around two hundred forty thousand cubic miles, about fifty times
+  31.52  the salt that is dissolved in the entire Mediterranean today.
+  35.19  One estimate of its mass is four billion billion kilograms,
+  39.20  though that number may shrink by half or more as new data arrives.
+  43.68  A single filling of the sea could never leave that much.
+  46.83  Either the basin dried and refilled many times,
+  50.07  or it spent a long time as a giant brine pan,
+  53.27  with Atlantic water pouring in and evaporating.
+  56.48  Research after the drilling suggested the drying and flooding cycle
+  60.42  may have repeated several times during the last six
+  63.27  hundred thirty thousand years of the Miocene.
+  66.26  That would explain the huge volume.
+  68.71  But here is the twist.
+  70.39  More recent studies argue that repeated, complete drying and flooding
+  75.10  is unlikely from a geodynamic point of view.
+  78.38  The salt is real.
+  79.98  How it got there is still argued over.
+SCENE 14 (length 79s)
+  0.48  A second argument is about timing,
+  2.88  and whether the deep basin and its shallow edges dried together.
+  7.04  Some of the best Messinian rocks are now on land, lifted by tectonics,
+  11.62  in places like the Sorbas Basin and the Tabernas Desert in southern Spain.
+  16.60  Did their gypsum form at the same time as the salt in the deep center,
+  20.87  or at a different time?
+  22.75  One group of geologists says the first evaporites formed everywhere at once.
+  27.61  They use cyclostratigraphy,
+  29.61  counting rhythmic bands in the rock that track the slow wobbles of Earth's orbit,
+  34.40  and they argue the beds below the gypsum
+  36.80  match exactly between the small basins and the big one.
+  40.48  That is a strong argument.
+  42.43  Their opponents point to an apparent break in the rock at Sorbas.
+  46.31  They argue that the Sorbas Basin was exposed and
+  49.16  eroding while the main sea was depositing salt, which would put its gypsum
+  53.57  around five point five million years ago instead of five point nine six.
+  58.47  A third school says the whole sea dropped together,
+  61.27  but only the shallower basins dried enough to lay down gypsum.
+  65.08  Others, like the geologist van Dijk in the nineteen nineties,
+  68.93  questioned whether the basins we see as deep today were even deep at the time.
+  73.80  Every model has to explain the same rocks, and none has won outright.
+SCENE 15 (length 87.7s)
+  0.48  The deepest puzzle comes at the end of the crisis.
+  3.55  After the great drawdown,
+  5.22  from about five point five five to five point three three million years ago,
+  10.10  the Mediterranean became a chain of lakes, that geologists call the Lago Mare,
+  15.70  the lake sea.
+  17.12  Its marls are full of fossils of brackish water creatures,
+  20.55  that came from the Paratethys,
+  22.49  a huge system of lakes to the north,
+  24.94  whose remains include today's Black Sea and Caspian.
+  28.56  Here is the problem.
+  30.01  Shallow water Lago Mare deposits
+  32.25  have been found in boreholes as deep as eight thousand five hundred feet.
+  36.74  That suggests a sea level far below today's.
+  40.01  Yet the same kind of shallow deposits also turn up on the coasts,
+  44.24  near Málaga in Spain,
+  46.23  as high as three hundred thirty feet above today's sea level.
+  50.05  How can the Mediterranean be nearly empty, and nearly full in the same period?
+  55.20  The twenty twenty five study by García-Castellanos and colleagues
+  59.12  offers an answer.
+  60.59  Their model suggests the outlets of the northern lakes,
+  63.74  at the Bosphorus, the Aegean and the Iron Gate gorge on the Danube,
+  68.16  were cut down by erosion,
+  70.08  by seventy four and fifty meters.
+  72.24  As they eroded,
+  73.44  those lakes shrank by around two hundred forty five thousand square miles,
+  77.84  and their water drained into the Mediterranean,
+  80.63  which rose from about five thousand nine hundred feet below today's sea level,
+  85.04  to close to the ocean's level.
+SCENE 16 (chapter card: THE FLOOD) (length 83.7s)
+  0.49  Then, about five point three three million years ago,
+  4.53  the barrier at Gibraltar broke for the last time.
+  7.97  The Atlantic came back.
+  10.14  This moment marks the end the Miocene and the start of the Pliocene.
+  15.28  And the flood is named after its first age, the Zanclean.
+  19.74  What triggered it is not known for certain.
+  22.75  Tectonic sinking of the Gibraltar region,
+  25.44  faulting and rising sea level have all been suggested.
+  29.11  The most widely accepted idea is surprisingly simple.
+  33.12  A stream flowing down into the dry Mediterranean
+  36.30  ate its way backward into the land,
+  38.63  the way a river can capture another one,
+  40.95  until it cut all the way through and let the Atlantic in.
+  44.92  In that view, the Strait of Gibraltar did not exist before the flood.
+  49.11  The flood made it.
+  50.55  The ancient world had its own story about the strait.
+  53.66  The Roman writer Pliny the Elder
+  55.82  mentions a legend that Hercules dug it to join the two seas.
+  59.74  The real theory of the Zanclean flood only appeared in the nineteen seventies,
+  64.82  after the drilling.
+  66.30  For a long time,
+  67.51  people pictured the refill as a giant waterfall higher than Angel Falls,
+  72.29  which drops three thousand two hundred twelve feet.
+  75.33  But studies of the buried structures under the strait now suggest
+  78.93  something different.
+  80.13  A long steep ramp of racing water.
+SCENE 17 (length 86.4s)
+  0.49  The numbers modeled for the flood are almost impossible to picture.
+  4.67  According to the estimates of García-Castellanos and colleagues,
+  8.65  water rushed down a drop of more than three thousand three hundred feet,
+  12.75  about a kilometer.
+  14.33  At its peak,
+  15.59  the flow may have reached around one hundred million cubic meters every second,
+  20.74  three and a half billion cubic feet.
+  23.58  That is hundreds of times the flow of the Amazon River,
+  26.88  and about ten times the Missoula floods, among the largest floods known on land.
+  32.37  Water may have moved at more than eighty nine miles an hour.
+  36.08  Sea level in the basin may at times have risen by more than thirty feet a day.
+  40.87  In this view, after a long trickle that could have lasted thousands of years,
+  45.85  about ninety percent of the flooding happened in a burst lasting somewhere
+  50.18  between a few months and two years.
+  52.85  The torrent tore a channel across the Strait of Gibraltar
+  56.23  and into the floor of the Alboran Sea,
+  58.70  moving roughly two hundred forty cubic miles of rock,
+  62.14  a thousand cubic kilometers,
+  64.15  and dumping it as giant underwater bars.
+  67.17  As the Atlantic poured in,
+  69.01  the rest of the world's oceans dropped by about thirty three feet to fill it.
+  73.46  Not everyone accepts a catastrophe.
+  75.96  Some evidence along the Alboran Sea's southern margin
+  79.17  points to a gentler refill,
+  81.17  and higher water levels before the breach would have meant a much smaller flood.
+SCENE 18 (length 84.7s)
+  0.47  The flood had a second act.
+  2.53  At first it filled only the western Mediterranean, because a high
+  6.42  barrier near Sicily and Malta separated the western basin from the eastern one.
+  11.49  When the western sea reached the top, the water spilled over.
+  15.25  In twenty eighteen,
+  16.66  a team led by the geologist Micallef published evidence of where it went.
+  21.38  Under the floor of the Ionian Sea,
+  23.59  off southeastern Sicily,
+  25.55  seismic surveys show a huge chaotic body of sediment,
+  29.45  lying directly on top of the Messinian salt,
+  32.26  and below the calm marine muds that came after.
+  35.21  It covers an area about one hundred by sixty miles,
+  38.69  and is up to two thousand eight hundred feet thick.
+  41.77  The researchers ruled out a landslide from the Malta escarpment,
+  45.61  which shows no large collapse scars,
+  48.27  and a collapse of Mount Etna, which is only about half a million years old.
+  53.05  They argue it is the debris of the flood, which poured through the Noto canyon,
+  58.21  whose head is a cliff walled amphitheater nearly four miles wide,
+  62.56  with slopes of up to seventy degrees.
+  65.35  If they are right, it is the largest known megaflood deposit on Earth.
+  69.71  The refill may also have shaken the region.
+  72.51  Landslides triggered by the rising water
+  75.20  could have caused tsunamis with waves around three hundred thirty feet high,
+  79.76  and evidence of them has been found near Algeciras in Spain.
+SCENE 19 (chapter card: WHAT IT LEFT) (length 82.7s)
+  0.48  The crisis left its mark on life too.
+  3.46  As the sea shrank into salty lakes,
+  6.03  many of its marine fish and other sea creatures died out.
+  9.75  A study of Mediterranean fish families by Meynard and colleagues in twenty twelve
+  14.87  describes it as a major extinction crisis for the fish fauna.
+  18.97  When the Atlantic returned, new species swept in from the ocean,
+  22.88  and the pattern we still see today began to form,
+  26.38  with marine diversity falling from west to east.
+  29.94  Whales and seals, or their ancestors,
+  32.78  could now colonize the sea from the Atlantic.
+  35.69  On land,
+  36.74  the dry years had joined Spain to North Africa,
+  39.86  and animals crossed between them.
+  42.04  Some reached remote places, like the Balearic Islands.
+  46.13  One of them,
+  47.10  a small goat antelope called Myotragus,
+  50.18  stayed isolated there after the flood for more than five million years,
+  54.49  until the Holocene.
+  56.09  The new strait cut that land route for good,
+  58.82  and the rising water isolated islands like Crete,
+  62.09  where plants and animals went on to evolve into new species.
+  66.17  In Egypt, the sea flooded into the Nile's deep canyon,
+  69.75  turning it into a long arm of the sea, reaching as far as Aswan,
+  74.25  about five hundred sixty miles from today's coast. Some researchers even think
+  78.89  the sudden refill may have affected the global climate.
+SCENE 20 (chapter card: THE NEXT TIME) (length 80.3s)
+  0.47  Today, the Atlantic still flows in,
+  3.24  through a strait that the flood itself may have carved.
+  6.56  The shallowest crossing,
+  8.17  the Camarinal sill,
+  9.82  is only about nine hundred thirty two feet deep.
+  13.14  That thin threshold, is all that stands between the Mediterranean as we know it,
+  18.31  and the Mediterranean of six million years ago.
+  21.77  And the forces that closed it before have not stopped.
+  24.79  Africa is still moving north toward Europe.
+  27.82  Geologists note that if the Strait of Gibraltar closes again,
+  31.84  which is likely in the near future by geological standards,
+  35.44  the Mediterranean would mostly evaporate in about a thousand years.
+  39.68  Further ahead,
+  40.94  Africa's slow movement may close the basin altogether.
+  44.63  None of this is a threat to anyone alive, or to anyone for countless generations,
+  49.58  but it shows how fragile this sea really is.
+  52.70  And there is still much we do not know.
+  55.13  Scientists are still debating how far the water fell,
+  58.37  whether the drying happened once or many times,
+  61.25  and whether the end came as a single catastrophic flood, or a gentler return.
+  66.45  The buried flood deposit off Sicily has never been drilled.
+  70.44  Every answer so far has come from cores,
+  73.33  echoes and models, slowly piecing together a sea that is sitting on
+  77.28  the evidence of its own disappearance.
+SCENE 21 (length 30.4s)
+  0.47  So the next time you look out over the blue water of the Mediterranean,
+  4.18  remember what lies beneath it.
+  6.27  Under the mud, under the ships and the dolphins and the warm summer swell,
+  10.83  there is a layer of salt more than a million cubic kilometers deep,
+  14.90  left behind by a sea that once disappeared.
+  18.06  The water came back, and it has stayed for more than five million years.
+  22.61  But the salt is a reminder that oceans are not permanent.
+  26.36  They are only borrowed from the land, for a while.
