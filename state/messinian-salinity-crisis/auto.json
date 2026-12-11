@@ -1,0 +1,62 @@
+{
+ "slug": "messinian-salinity-crisis",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-11T13:12:25.103Z",
+   "at": "2026-12-11T13:14:58.069Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 153
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-11T13:14:58.070Z",
+   "at": "2026-12-11T13:14:58.071Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-11T13:14:58.072Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-11T13:14:58.072Z"
+}

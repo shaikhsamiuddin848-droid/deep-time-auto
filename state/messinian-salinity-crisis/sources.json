@@ -1,0 +1,58 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Messinian salinity crisis",
+  "url": "https://en.wikipedia.org/wiki/Messinian_salinity_crisis",
+  "file": "wiki-Messinian_salinity_crisis.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Zanclean flood",
+  "url": "https://en.wikipedia.org/wiki/Zanclean_flood",
+  "file": "wiki-Zanclean_flood.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Glomar Challenger",
+  "url": "https://en.wikipedia.org/wiki/Glomar_Challenger",
+  "file": "wiki-Glomar_Challenger.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "A Phylogenetic Perspective on the Evolution of Mediterranean Teleost Fishes",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3348158",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Evidence of the Zanclean megaflood in the eastern Mediterranean Basin",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773550",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Conservation hints for Pinna nobilis from a century-old genetic time capsule",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12569023",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Kilometric sea level changes during the Messinian salinity crisis caused by river erosion and climate",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12248288",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Ocean Drilling Program: Glomar Challenger drillship",
+  "url": "http://www-odp.tamu.edu/glomar.html",
+  "file": "web-8.md"
+ }
+]
