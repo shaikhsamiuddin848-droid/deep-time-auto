@@ -31,11 +31,16 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-11T13:38:05.690Z"
+   "status": "done",
+   "at": "2026-12-11T13:41:42.907Z",
+   "note": "approved online",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "AI33_API_KEY is missing: add it on GitHub → deep-time-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY, value from the .env file on the PC), then press Run next automatic step",
+   "started": "2026-12-11T13:41:42.963Z",
+   "at": "2026-12-11T13:41:42.964Z"
   },
   "photos": {
    "status": "todo"
@@ -72,7 +77,12 @@
    "at": "2026-12-11T13:38:05.636Z",
    "stage": "factcheck",
    "note": "Claude: 4344 words, 21 scenes"
+  },
+  {
+   "at": "2026-12-11T13:41:42.907Z",
+   "stage": "approve_script",
+   "note": "approved online"
   }
  ],
- "updated": "2026-12-11T13:38:05.690Z"
+ "updated": "2026-12-11T13:41:42.964Z"
 }
