@@ -73,14 +73,29 @@
    "seconds": 9
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-11T14:38:29.049Z"
+   "status": "done",
+   "at": "2026-12-11T15:16:52.201Z",
+   "note": "Claude: 287 shots · 27.6 min · real 97% · AI 0% · graphics 3% (real ≥ 33% required) · 3 warnings",
+   "request": null,
+   "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-11T15:16:52.244Z",
+   "at": "2026-12-11T17:00:28.252Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-messinian-salinity-crisis/draft-preview.mp4",
+    "realPct": 97,
+    "aiPct": 0,
+    "warnings": 3,
+    "summary": "287 shots · 27.6 min · real 97% · AI 0% · graphics 3% (real ≥ 33% required)"
+   },
+   "seconds": 6214
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-11T17:00:28.328Z"
   },
   "delivery": {
    "status": "todo"
@@ -112,7 +127,12 @@
    "at": "2026-12-11T14:07:49.297Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-11T15:16:52.201Z",
+   "stage": "plan",
+   "note": "Claude: 287 shots · 27.6 min · real 97% · AI 0% · graphics 3% (real ≥ 33% required) · 3 warnings"
   }
  ],
- "updated": "2026-12-11T14:38:29.049Z"
+ "updated": "2026-12-11T17:00:28.328Z"
 }
