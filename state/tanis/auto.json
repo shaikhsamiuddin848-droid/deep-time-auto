@@ -1,0 +1,62 @@
+{
+ "slug": "tanis",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T11:45:04.754Z",
+   "at": "2026-12-12T11:45:57.210Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 51
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T11:45:57.211Z",
+   "at": "2026-12-12T11:45:58.350Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-12T11:45:58.351Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-12T11:45:58.351Z"
+}

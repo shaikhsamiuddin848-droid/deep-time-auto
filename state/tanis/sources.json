@@ -1,0 +1,65 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Tanis (fossil site)",
+  "url": "https://en.wikipedia.org/wiki/Tanis_(fossil_site)",
+  "file": "wiki-Tanis_fossil_site_.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Chicxulub crater",
+  "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+  "file": "wiki-Chicxulub_crater.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Cretaceous–Paleogene extinction event",
+  "url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event",
+  "file": "wiki-Cretaceous_Paleogene_extinction_event.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "National Natural Landmarks - National Natural Landmarks (U.S. National Park Service)",
+  "url": "https://www.nps.gov/subjects/nnlandmarks/site.htm?Site=HECR-MT",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "'Dinosaur asteroid' wrought springtime devastation",
+  "url": "https://www.bbc.co.uk/news/science-environment-60495951",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "A seismically induced onshore surge deposit at the KPg boundary, North Dakota",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6486721/pdf/pnas.201817407.pdf",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "ABSTRACT",
+  "url": "https://scicolloq.gsfc.nasa.gov/DePalma_2022.html",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "The Mesozoic terminated in boreal spring",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8891016",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Tanis: Fossil found of dinosaur killed in asteroid strike, scientists claim",
+  "url": "https://www.bbc.co.uk/news/science-environment-61013740",
+  "file": "web-9.md"
+ }
+]
