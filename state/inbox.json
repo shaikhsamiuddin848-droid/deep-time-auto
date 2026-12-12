@@ -37,5 +37,14 @@
   "slug": "messinian-salinity-crisis",
   "gate": "plan",
   "at": "2026-12-11T15:16:09.760Z"
+ },
+ {
+  "id": "4915186f-7343-48cc-a97a-ef9a731a0c82",
+  "type": "approve",
+  "slug": "messinian-salinity-crisis",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-12T08:21:49.661Z"
  }
 ]
