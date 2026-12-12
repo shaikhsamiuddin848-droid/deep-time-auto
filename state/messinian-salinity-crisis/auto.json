@@ -94,17 +94,42 @@
    "seconds": 6214
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-11T17:00:28.328Z"
+   "status": "done",
+   "at": "2026-12-12T08:22:23.222Z",
+   "note": "approved online",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T08:22:23.266Z",
+   "at": "2026-12-12T08:43:10.228Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/48951953314"
+   },
+   "seconds": 1245
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/messinian-salinity-crisis.mp4"
+   },
+   "at": "2026-12-12T08:43:10.227Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T08:43:10.228Z",
+   "at": "2026-12-12T08:43:15.622Z",
+   "result": {
+    "descriptionChars": 2321,
+    "chapters": 7,
+    "pinnedComments": 3,
+    "thumbs": 3
+   },
+   "seconds": 4
   }
  },
  "log": [
@@ -132,7 +157,17 @@
    "at": "2026-12-11T15:16:52.201Z",
    "stage": "plan",
    "note": "Claude: 287 shots · 27.6 min · real 97% · AI 0% · graphics 3% (real ≥ 33% required) · 3 warnings"
+  },
+  {
+   "at": "2026-12-12T08:22:23.222Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-12T08:43:10.227Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-11T17:00:28.328Z"
+ "updated": "2026-12-12T08:43:15.622Z"
 }
