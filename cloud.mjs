@@ -205,6 +205,7 @@ export async function pcStage(stage, only) {
   const S = PC_STAGES[stage]; if (!S) throw new Error("pc stage must be " + Object.keys(PC_STAGES).join(" or "));
   if (!(await S.ready())) { if (only) console.log(`· ${stage}: no key / login for it on this PC`); return []; }
   await loadPacket();
+  git("pull", "-q", "--rebase", "--autostash", "origin", "main"); // read the cloud's latest state, not the PC's old copy
   const done = [];
   for (const t of readJson(queueFile).topics.filter((t) => t.status === "active" && !t.manual && (!only || t.slug === only))) {
     const st = readJson(path.join(STATE, t.slug, "auto.json"), null);
