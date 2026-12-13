@@ -37,10 +37,16 @@
    "error": null
   },
   "voice": {
-   "status": "failed",
-   "error": "AI33_API_KEY is missing: add it on GitHub → deep-time-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY, value from the .env file on the PC), then press Run next automatic step",
-   "started": "2026-12-13T14:36:56.393Z",
-   "at": "2026-12-13T14:36:57.627Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-13T14:38:07.483Z",
+   "at": "2026-12-13T14:40:05.031Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "result": {
+    "credits": 29652,
+    "minutes": 26
+   },
+   "seconds": 118
   },
   "photos": {
    "status": "todo"
@@ -82,7 +88,12 @@
    "at": "2026-12-13T06:07:29.484Z",
    "stage": "approve_script",
    "note": "approved online: <<<TITLE>>>\nWhat They Found at the Site Where the Dinosaurs Died\n<<<ALT TITLES>>>\nThe Fossil Bed That Claims to Hold the Impact's First Hour\nThe Day the Dinosaurs Died, Buried in North Dakota\nWhen a River Ran Backward at the End of the Cretaceous\n<<<HOOK>>>\nIn a private quarry in North Dakota, scientists say they have found fish that died within an hour of the Chicxulub asteroid impact, with glass from the crater still lodged in their gills. This is the story of Tanis, the evidence behind the claim, and the scientists who are still arguing over it.\n<<<TAGS>>>\nTanis, Tanis fossil site, Chicxulub, dinosaur extinction, asteroid impact, Hell Creek Formation, K-Pg extinction, the day the dinosaurs died, North Dakota fossils, paleontology documentary, Cretaceous, mass extinction, Robert DePalma, Walter Alvarez, Deep Time\n<<<CHAPTERS>>>\n2 | THE LAST WORLD\n4 | THE IRIDIUM LINE\n5 | THE BURIED CRATER\n9 | THE QUARRY\n13 | THE WAVE\n17 | THE SEASON\n18 | THE DOUBT\n19 | AFTER THE WAVE\n<<<PHOTOS>>>\n1: Tanis fossil site North Dakota; paddlefish fossil; Hell Creek Formation badlands North Dakota\n2: Western Interior Seaway map; Hell Creek Formation outcrop; Cretaceous paleogeography North America\n3: Tyrannosaurus rex skeleton museum; Triceratops skull Hell Creek; Hell Creek Formation Montana badlands\n4: Gubbio Italy K-Pg boundary clay; Cretaceous Paleogene boundary iridium layer; Caravaca Spain K-Pg boundary\n5: Chicxulub crater gravity map; Yucatan Peninsula gravity anomaly; Pemex Yucatan drill core; Society of Exploration Geophysicists\n6: Yucatan cenote ring map; Chicxulub crater satellite cenotes; Chicxulub Pueblo Yucatan; shocked quartz sample\n7: Chicxulub crater diagram; Chicxulub impact artist concept NASA; Mount Everest summit; tektite glass sample\n8: K-Pg boundary layer outcrop; Hornerstown Formation New Jersey; Hell Creek Formation K-Pg boundary tonstein\n9: Field Museum Chicago; University of Kansas Natural History Museum; fossil field jacket plaster excavation\n10: Tanis fossil"
+  },
+  {
+   "at": "2026-12-13T14:38:07.349Z",
+   "stage": "voice",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-13T14:36:57.627Z"
+ "updated": "2026-12-13T14:40:05.031Z"
 }
