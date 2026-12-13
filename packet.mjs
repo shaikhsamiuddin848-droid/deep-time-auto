@@ -120,7 +120,7 @@ function applyFactcheck(slug, ans) {
     const who = people.find((p) => new RegExp(`\\b${p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(r.prompt));
     if (who) errs.push(`render "${r.name}" names a real person (${who}): never AI real people`);
     else if (/\b(portrait|selfie|face of|faces of)\b/i.test(r.prompt)) errs.push(`render "${r.name}" asks for a portrait/face`);
-    else if (/\b(man|woman|men|women|person|people|scientists?|explorers?|crew|sailors?|researchers?|hunters?|child|children|family)\b/i.test(r.prompt) && !/silhouett|from behind|back view|seen from the back|no faces?|faceless|tiny figure|distant figure/i.test(r.prompt))
+    else if (/\b(man|woman|men|women|person|people|scientists?|explorers?|crew|sailors?|researchers?|geologists?|pal(?:a)?eontologists?|workers?|divers?|miners?|hunters?|child|children|family)\b/i.test(r.prompt.replace(/\b(?:no|without|empty of|devoid of|free of)\s+(?:any\s+)?(?:people|persons?|humans?|figures?|crew|men|women)\b/gi, "")) && !/silhouett|from behind|back view|seen from the back|no faces?|faceless|tiny figure|distant figure/i.test(r.prompt))
       errs.push(`render "${r.name}" shows people: only anonymous silhouettes / from behind ("no faces")`);
   }
   const sources = sec("SOURCES").split("\n").map((l) => l.replace(/^\s*[-•*]\s*/, "").trim()).filter((l) => /https?:\/\//.test(l));
