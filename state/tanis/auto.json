@@ -16,19 +16,23 @@
    "status": "done",
    "error": null,
    "started": "2026-12-12T11:45:57.211Z",
-   "at": "2026-12-12T11:45:58.350Z",
+   "at": "2026-12-13T06:04:41.460Z",
    "result": {
     "byClaude": true
    },
-   "seconds": 0
+   "seconds": 0,
+   "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-12T12:02:55.019Z",
-   "error": "Claude's answer was not used: render \"drill-core-trays-impactite\" shows people: only anonymous silhouettes / from behind (\"no faces\"); render \"badlands-excavation-landscape\" shows people: only anonymous silhouettes / from behind (\"no faces\"); render \"plaster-field-jackets-rock\" shows people: only anonymous silhouettes / from behind (\"no faces\"). Paste this back to Claude and ask for the full answer again in the exact format."
+   "status": "done",
+   "at": "2026-12-13T06:04:41.460Z",
+   "error": null,
+   "note": "Claude: 3903 words, 20 scenes",
+   "request": null
   },
   "approve_script": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-13T06:04:41.501Z"
   },
   "voice": {
    "status": "todo"
@@ -58,6 +62,17 @@
    "status": "todo"
   }
  },
- "log": [],
- "updated": "2026-12-12T12:02:55.019Z"
+ "log": [
+  {
+   "at": "2026-12-13T06:04:41.460Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-13T06:04:41.460Z",
+   "stage": "factcheck",
+   "note": "Claude: 3903 words, 20 scenes"
+  }
+ ],
+ "updated": "2026-12-13T06:04:41.502Z"
 }
