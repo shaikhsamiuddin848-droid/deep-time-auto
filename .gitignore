@@ -12,3 +12,4 @@ engine/graphics/assets/*/
 !engine/graphics/assets/explainer/
 !engine/graphics/assets/deep-time/
 *.tgz
+cloud/*.lock

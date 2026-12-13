@@ -8,6 +8,7 @@
 //   node projects/deep-time-auto/cloud.mjs pull <slug>         PC: restore a cloud video's project files (release project.tgz) for Claude Code
 //   node projects/deep-time-auto/cloud.mjs approve|reject <slug> <gate> [note]   PC: same as the dashboard button
 //   node projects/deep-time-auto/cloud.mjs pc-voice [slug]     PC: voice with the root .env key while the AI33_API_KEY repo secret is missing (sync does it too)
+//   node projects/deep-time-auto/cloud.mjs pc-renders [slug]   PC: AI renders on the PC's Kaggle login while the KAGGLE_* repo secrets are missing (sync too)
 //   node projects/deep-time-auto/cloud.mjs runs                last cloud runs
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, copyFileSync, statSync, rmSync, cpSync } from "node:fs";
 import { execFileSync, spawnSync, spawn } from "node:child_process";
@@ -150,7 +151,7 @@ export async function sync() {
   git("pull", "--rebase", "--autostash", "origin", "main");
   engine(); git("add", "-A", "engine");
   if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); }
-  if (cfg.runIn !== "pc") { await pcVoice(); console.log("cloud mode: videos run in GitHub Actions"); return; }
+  if (cfg.runIn !== "pc") { await pcStage("voice"); await pcStage("renders"); console.log("cloud mode: videos run in GitHub Actions"); return; }
   await loadPacket();
   const go = await applyInbox();
   for (const t of readJson(queueFile).topics.filter((t) => t.status === "active" && !t.manual)) {
@@ -191,31 +192,43 @@ export async function approveCloud(slug, gate, ok, note) {
   approve(slug, gate, ok, note);
   pushBack(slug, `${ok ? "approve" : "reject"} ${gate} ${slug} (PC)`);
 }
-// Fallback while the AI33_API_KEY repo secret is missing: a cloud video whose voice failed only on that key
-// (or, with a slug, one approved and waiting for voice) gets its voice on the PC with the root .env key,
-// then goes back to the release and the cloud pipeline continues (photos, renders → scene-plan gate).
-export async function pcVoice(only) {
-  const rootEnv = path.join(ROOT, ".env");
-  if (!existsSync(rootEnv) || !/^AI33_API_KEY=\S+/m.test(readFileSync(rootEnv, "utf8"))) { if (only) console.log("· no AI33_API_KEY in the root .env"); return []; }
+// PC fallbacks while a repo secret is missing (PC on, key on the PC): a cloud video whose stage failed only on that key
+// (or, with a slug, one that is ready for it) is restored from the release, the stage runs here, and the project goes back
+// up and the cloud pipeline continues.  voice: AI33_API_KEY in the root .env.  renders: the PC's Kaggle login (free GPU, up to ~4.5 h).
+const PC_STAGES = {
+  voice: { missing: /AI33_API_KEY is missing/, after: "approve_script", why: "repo secret AI33_API_KEY missing",
+    ready: () => existsSync(path.join(ROOT, ".env")) && /^AI33_API_KEY=\S+/m.test(readFileSync(path.join(ROOT, ".env"), "utf8")) },
+  renders: { missing: /Kaggle login is missing in the cloud/, after: "photos", why: "repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing",
+    ready: async () => (await import("./stages/renders.mjs")).kaggleReady() },
+};
+export async function pcStage(stage, only) {
+  const S = PC_STAGES[stage]; if (!S) throw new Error("pc stage must be " + Object.keys(PC_STAGES).join(" or "));
+  if (!(await S.ready())) { if (only) console.log(`· ${stage}: no key / login for it on this PC`); return []; }
   await loadPacket();
   const done = [];
   for (const t of readJson(queueFile).topics.filter((t) => t.status === "active" && !t.manual && (!only || t.slug === only))) {
     const st = readJson(path.join(STATE, t.slug, "auto.json"), null);
     if (!st) continue;
-    const v = st.stages.voice || {};
-    const missing = v.status === "failed" && /AI33_API_KEY is missing/.test(v.error || "");
-    const ready = only && st.stages.approve_script?.status === "done" && !["done", "running"].includes(v.status);
+    const v = st.stages[stage] || {};
+    const missing = v.status === "failed" && S.missing.test(v.error || "");
+    const ready = only && st.stages[S.after]?.status === "done" && !["done", "running"].includes(v.status);
     if (!missing && !ready) continue;
-    console.log(`▶ ${t.slug}: voice on the PC (repo secret AI33_API_KEY missing)`);
-    pull(t.slug);
-    setStage(t.slug, "voice", { status: "todo", error: null, note: "run on the PC (repo secret AI33_API_KEY missing)" });
-    const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "run", "voice", t.slug], { cwd: ROOT, stdio: "inherit" });
-    if (r.status) { console.log(`✗ ${t.slug}: voice failed on the PC`); continue; }
-    pushBack(t.slug, `voice ${t.slug} (PC)`);
-    done.push(t.slug);
+    const lock = path.join(AUTO, `cloud/pc-${stage}-${t.slug}.lock`); // one PC run at a time (sync may fire again while Kaggle works)
+    if (existsSync(lock) && Date.now() - statSync(lock).mtimeMs < 6 * 3600e3) { console.log(`… ${t.slug}: ${stage} already running on the PC`); continue; }
+    writeFileSync(lock, String(process.pid));
+    try {
+      console.log(`▶ ${t.slug}: ${stage} on the PC (${S.why})`);
+      pull(t.slug);
+      setStage(t.slug, stage, { status: "todo", error: null, note: `run on the PC (${S.why})` });
+      const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "run", stage, t.slug], { cwd: ROOT, stdio: "inherit" });
+      if (r.status) { console.log(`✗ ${t.slug}: ${stage} failed on the PC`); continue; }
+      pushBack(t.slug, `${stage} ${t.slug} (PC)`);
+      done.push(t.slug);
+    } finally { rmSync(lock, { force: true }); }
   }
   return done;
 }
+export const pcVoice = (only) => pcStage("voice", only);
 
 // ---------------------------------------------------------------- releases (bundles, scene renders, previews, finals)
 function release(slug) {
@@ -315,7 +328,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.met
     else if (cmd === "export") { await loadPacket(); exportState(); console.log("state/ written"); }
     else if (cmd === "pull") pull(a);
     else if (cmd === "approve" || cmd === "reject") await approveCloud(a, b, cmd === "approve", process.argv.slice(5).join(" "));
-    else if (cmd === "pc-voice") console.log("voice on the PC:", (await pcVoice(a)).join(", ") || "nothing to do");
+    else if (cmd === "pc-voice" || cmd === "pc-renders") { const sg = cmd.slice(3); console.log(`${sg} on the PC:`, (await pcStage(sg, a)).join(", ") || "nothing to do"); }
     else if (cmd === "render") render(a, b || "delivery", process.argv.slice(5));
     else if (cmd === "wait") console.log("✓", await waitRender(a));
     else if (cmd === "preview") console.log(preview(a));

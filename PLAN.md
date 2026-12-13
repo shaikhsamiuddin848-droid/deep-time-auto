@@ -50,7 +50,7 @@ Project files of a cloud video live in the release `dt-<slug>/project.tgz` (not 
 2. Fine-grained token for ONLY that repo (Contents, Actions, Workflows: read/write) → `projects/deep-time-auto/.env` as `DT_GH_TOKEN`.
 3. `cloud/config.json` "repo" + `worker/wrangler.toml` REPO = `<owner>/deep-time-auto`; `git init` here, push.
 4. Worker: `wrangler deploy` in `worker/`, secrets `GH_TOKEN` (the same token) and `DASH_PASSWORD` (also in `.env`).
-5. Repo secrets the user adds (Settings → Secrets and variables → Actions): `AI33_API_KEY` (voice; needed from stage 5), Until it exists, the PC does the voice: `node cloud.mjs pc-voice <slug>` (or `sync`) uses the root .env key, uploads, and restarts the cloud run; the PC must be on for that step.
+5. Repo secrets the user adds (Settings → Secrets and variables → Actions): `AI33_API_KEY` (voice; needed from stage 5), Until it exists, the PC does the voice: `node cloud.mjs pc-voice <slug>` (or `sync`) uses the root .env key, uploads, and restarts the cloud run; the PC must be on for that step. Same for AI renders while `KAGGLE_USERNAME` + `KAGGLE_KEY` are missing: the cloud stops at "AI renders" and `node cloud.mjs pc-renders <slug>` (or `sync`) makes them with the PC's Kaggle login (up to ~4.5 h), then the cloud carries on to the scene-plan gate. `"aiRenders": false` on a topic skips them.
    optional `KAGGLE_USERNAME` + `KAGGLE_KEY` (AI renders), optional `GEMINI_API_KEY` / `GROQ_API_KEY` (free draft).
 
 ## Commands

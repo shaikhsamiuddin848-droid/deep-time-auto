@@ -1,19 +1,21 @@
 // Stage "renders": the AI stills Claude listed in the script answer (research/outline.json "renders": past worlds, extinct animals,
 // cut-aways; never real people) → free Kaggle GPU run (scripts/kaggle.mjs images, FLUX) → footage/ai/<name>.png, added to
 // footage/index.json as aNN (kind "ai"), then numbered contact sheets of ALL pictures (real cNNN + AI aNN) for the Claude plan gate.
-// Needs Kaggle: KAGGLE_USERNAME + KAGGLE_KEY (repo secrets in the cloud; .env / kaggle login on the PC). Without it the stage is
-// skipped and the video uses real photos + Deep Time graphics only.
+// Needs Kaggle: KAGGLE_USERNAME + KAGGLE_KEY (repo secrets in the cloud; .env / kaggle login on the PC). In the cloud without them
+// the stage stops with "Kaggle login is missing in the cloud" and the PC makes the renders (cloud.mjs pc-renders / sync, PC on).
+// A topic with "aiRenders": false in queue.json (or no Kaggle anywhere on the PC) skips them: real photos + graphics only.
 import { writeFileSync, existsSync, mkdirSync, readdirSync, rmSync, readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import path from "node:path";
-import { ROOT, CH, dirOf, readJson, writeJson, logTo, sleep, run } from "../lib.mjs";
+import { homedir } from "node:os";
+import { ROOT, CH, dirOf, readJson, writeJson, logTo, sleep, run, cloud, topicOf } from "../lib.mjs";
 
 const SUFFIX = ", cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, 35mm, highly detailed, no text, no watermark, no identifiable people";
 const font = process.platform === "win32" ? "fontfile='C\\:/Windows/Fonts/arialbd.ttf':" : "";
-function kaggleReady() {
+export function kaggleReady() {
   const env = existsSync(path.join(ROOT, ".env")) ? readFileSync(path.join(ROOT, ".env"), "utf8") : "";
   const user = process.env.KAGGLE_USERNAME || /^KAGGLE_USERNAME=\S+/m.test(env);
-  const key = process.env.KAGGLE_KEY || process.env.KAGGLE_API_TOKEN || /^KAGGLE_(KEY|API_TOKEN)=\S+/m.test(env) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/kaggle.json")) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/access_token"));
+  const key = process.env.KAGGLE_KEY || process.env.KAGGLE_API_TOKEN || /^KAGGLE_(KEY|API_TOKEN)=\S+/m.test(env) || ["kaggle.json", "access_token", "credentials.json"].some((f) => existsSync(path.join(homedir(), ".kaggle", f)));
   return !!(user && key);
 }
 
@@ -25,7 +27,10 @@ export default async function renders(slug) {
   const have = new Set(readdirSync(aiDir).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4)));
   const todo = want.filter((r) => !have.has(r.name));
   let skipped = null;
-  if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only.`); }
+  const off = (topicOf(slug) || {}).aiRenders === false;
+  if (todo.length && !off && !kaggleReady() && cloud()) throw new Error("Kaggle login is missing in the cloud: the PC makes the AI renders (node projects/deep-time-auto/cloud.mjs pc-renders " + slug + "; keep the PC on). To skip AI renders set \"aiRenders\": false for this topic.");
+  if (todo.length && off) { skipped = "aiRenders: false for this topic"; log("· AI renders skipped (aiRenders: false)"); }
+  else if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only.`); }
   else if (todo.length) {
     const pf = path.join(dir, "work/renders.txt"); mkdirSync(path.dirname(pf), { recursive: true });
     writeFileSync(pf, todo.map((r) => `${r.name} | ${r.prompt.replace(/\s*\|\s*/g, ", ").replace(/,?\s*no text\.?$/i, "")}${SUFFIX}`).join("\n") + "\n");
