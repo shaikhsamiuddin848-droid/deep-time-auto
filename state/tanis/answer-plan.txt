@@ -1,0 +1,1652 @@
+```json
+{
+ "kinds": {
+  "c001": "real",
+  "c002": "real",
+  "c003": "junk",
+  "c004": "real",
+  "c005": "real",
+  "c006": "real",
+  "c007": "real",
+  "c008": "real",
+  "c009": "real",
+  "c010": "real",
+  "c011": "real",
+  "c012": "real",
+  "c013": "junk",
+  "c014": "real",
+  "c015": "real",
+  "c016": "real",
+  "c017": "real",
+  "c018": "real",
+  "c019": "real",
+  "c020": "real",
+  "c021": "real",
+  "c022": "real",
+  "c023": "real",
+  "c024": "real",
+  "c025": "real",
+  "c026": "junk",
+  "c027": "real",
+  "c028": "real",
+  "c029": "real",
+  "c030": "real",
+  "c031": "real",
+  "c032": "real",
+  "c033": "real",
+  "c034": "junk",
+  "c035": "real",
+  "c036": "real",
+  "c037": "junk",
+  "c038": "real",
+  "c039": "junk",
+  "c040": "junk",
+  "c041": "real",
+  "c042": "real",
+  "c043": "real",
+  "c044": "real",
+  "c045": "real",
+  "c046": "real",
+  "c047": "real",
+  "c048": "real",
+  "c049": "real",
+  "c050": "real",
+  "c051": "junk",
+  "c052": "junk",
+  "c053": "real",
+  "c054": "real",
+  "c055": "real",
+  "c056": "real",
+  "c057": "real",
+  "c058": "real",
+  "c059": "junk",
+  "c060": "junk",
+  "c061": "junk",
+  "c062": "real",
+  "c063": "real",
+  "c064": "real",
+  "c065": "real",
+  "c066": "real",
+  "c067": "junk",
+  "c068": "real",
+  "c069": "real",
+  "c070": "junk",
+  "c071": "real",
+  "c072": "real",
+  "c073": "real",
+  "c074": "real",
+  "c075": "real",
+  "c076": "real",
+  "c077": "real",
+  "c078": "real",
+  "c079": "junk",
+  "c080": "junk",
+  "c081": "real",
+  "c082": "real",
+  "c083": "real",
+  "c084": "real",
+  "c085": "real",
+  "c086": "real",
+  "c087": "real",
+  "c088": "real",
+  "c089": "real",
+  "c090": "junk",
+  "c091": "junk",
+  "c092": "real",
+  "c093": "real",
+  "c094": "real",
+  "c095": "real",
+  "c096": "junk",
+  "c097": "real",
+  "c098": "real",
+  "c099": "junk",
+  "c100": "real",
+  "c101": "junk",
+  "c102": "real",
+  "c103": "junk",
+  "c104": "real",
+  "c105": "real",
+  "c106": "junk",
+  "c107": "real",
+  "c108": "real",
+  "c109": "real",
+  "c110": "real",
+  "c111": "real",
+  "c112": "real",
+  "c113": "real",
+  "c114": "real",
+  "c115": "real",
+  "c116": "real",
+  "c117": "junk",
+  "c118": "real",
+  "c119": "junk",
+  "c120": "real",
+  "c121": "real",
+  "c122": "junk",
+  "c123": "real",
+  "c124": "real",
+  "c125": "real",
+  "c126": "junk",
+  "c127": "junk",
+  "c128": "real",
+  "c129": "junk",
+  "c130": "real",
+  "c131": "real",
+  "c132": "real",
+  "c133": "junk",
+  "c134": "real",
+  "c135": "real",
+  "c136": "real",
+  "c137": "junk",
+  "c138": "real",
+  "c139": "junk",
+  "c140": "real"
+ },
+ "scenes": {
+  "10": [
+   {
+    "t": 0,
+    "s": "a21"
+   },
+   {
+    "t": 7.68,
+    "s": "a22"
+   },
+   {
+    "t": 15.45,
+    "s": "c036",
+    "note": "FIELD MUSEUM OF NATURAL HISTORY, CHICAGO"
+   },
+   {
+    "t": 20.42,
+    "s": "c071",
+    "note": "ROBERT DEPALMA"
+   },
+   {
+    "t": 28.34,
+    "s": "c088"
+   },
+   {
+    "t": 34.1,
+    "s": "c102"
+   },
+   {
+    "t": 41.22,
+    "s": "g:timeline",
+    "timeline": [
+     [
+      "2008",
+      "site first noticed"
+     ],
+     [
+      "2012",
+      "DePalma's dig begins"
+     ],
+     [
+      "2017",
+      "first conference papers"
+     ],
+     [
+      "2019",
+      "the PNAS paper"
+     ]
+    ],
+    "hi": 2
+   },
+   {
+    "t": 46.74,
+    "s": "c092"
+   },
+   {
+    "t": 52.67,
+    "s": "c068"
+   },
+   {
+    "t": 57.78,
+    "s": "g:timeline",
+    "timeline": [
+     [
+      "29 MAR 2019",
+      "the story breaks in the press"
+     ],
+     [
+      "1 APR 2019",
+      "DePalma et al., PNAS, online"
+     ]
+    ],
+    "hi": 1
+   },
+   {
+    "t": 63.29,
+    "s": "c007",
+    "note": "WALTER ALVAREZ · A CO-AUTHOR IN 2019"
+   },
+   {
+    "t": 69.17,
+    "s": "c075"
+   },
+   {
+    "t": 72.9,
+    "s": "c024"
+   },
+   {
+    "t": 79.14,
+    "s": "c053"
+   }
+  ],
+  "11": [
+   {
+    "t": 0,
+    "s": "c131"
+   },
+   {
+    "t": 6.07,
+    "s": "a23"
+   },
+   {
+    "t": 12.69,
+    "s": "g:num",
+    "num": {
+     "big": "1.3 M",
+     "unit": "THE EVENT DEPOSIT",
+     "note": "about four feet thick"
+    }
+   },
+   {
+    "t": 16.66,
+    "s": "a23"
+   },
+   {
+    "t": 21.67,
+    "s": "c048"
+   },
+   {
+    "t": 27.7,
+    "s": "c057",
+    "note": "BOUNDARY CLAY · COLORADO (FOR COMPARISON)"
+   },
+   {
+    "t": 34.99,
+    "s": "c022",
+    "note": "K–PG BOUNDARY · HELL CREEK BADLANDS, MONTANA"
+   },
+   {
+    "t": 42.02,
+    "s": "a43"
+   },
+   {
+    "t": 45.78,
+    "s": "a24"
+   },
+   {
+    "t": 51.41,
+    "s": "a37"
+   },
+   {
+    "t": 56.77,
+    "s": "a40"
+   },
+   {
+    "t": 63.19,
+    "s": "a29"
+   },
+   {
+    "t": 69.22,
+    "s": "c012"
+   }
+  ],
+  "12": [
+   {
+    "t": 0,
+    "s": "c081",
+    "note": "A LIVING STURGEON"
+   },
+   {
+    "t": 4.27,
+    "s": "a25"
+   },
+   {
+    "t": 11.08,
+    "s": "a02"
+   },
+   {
+    "t": 19.37,
+    "s": "a35"
+   },
+   {
+    "t": 24.8,
+    "s": "a36"
+   },
+   {
+    "t": 28.25,
+    "s": "c027",
+    "note": "A FOSSIL PADDLEFISH · CHINA (FOR COMPARISON)"
+   },
+   {
+    "t": 34.42,
+    "s": "c002",
+    "note": "A LIVING PADDLEFISH · A FILTER FEEDER"
+   },
+   {
+    "t": 41.84,
+    "s": "a38"
+   },
+   {
+    "t": 49.21,
+    "s": "a26"
+   },
+   {
+    "t": 54.69,
+    "s": "a25"
+   },
+   {
+    "t": 60.85,
+    "s": "c134"
+   },
+   {
+    "t": 64.64,
+    "s": "c038"
+   },
+   {
+    "t": 68.45,
+    "s": "a28"
+   }
+  ],
+  "13": [
+   {
+    "t": 0,
+    "s": "c004"
+   },
+   {
+    "t": 5.99,
+    "s": "g:num",
+    "num": {
+     "big": "18–26 HRS",
+     "unit": "FOR A TSUNAMI TO ARRIVE",
+     "note": "the authors' calculation"
+    }
+   },
+   {
+    "t": 12.98,
+    "s": "a03"
+   },
+   {
+    "t": 20.66,
+    "s": "a27"
+   },
+   {
+    "t": 29.37,
+    "s": "a19"
+   },
+   {
+    "t": 37.52,
+    "s": "a20",
+    "num": {
+     "big": "10–11 M",
+     "unit": "WATER MOVEMENT AT TANIS",
+     "note": "33–36 feet · Richards' estimate"
+    }
+   },
+   {
+    "t": 44.66,
+    "s": "a26"
+   },
+   {
+    "t": 51.66,
+    "s": "a04"
+   },
+   {
+    "t": 59.53,
+    "s": "c028"
+   },
+   {
+    "t": 64.65,
+    "s": "c071"
+   }
+  ],
+  "14": [
+   {
+    "t": 0,
+    "s": "a29"
+   },
+   {
+    "t": 5.64,
+    "s": "c131"
+   },
+   {
+    "t": 10.55,
+    "s": "a25"
+   },
+   {
+    "t": 15.9,
+    "s": "a23"
+   },
+   {
+    "t": 23.32,
+    "s": "a31",
+    "num": {
+     "big": "12–16 IN",
+     "unit": "FEATHERS IN THE DEPOSIT",
+     "note": "30–40 cm · the team's report"
+    }
+   },
+   {
+    "t": 30.22,
+    "s": "c074"
+   },
+   {
+    "t": 34.88,
+    "s": "c041",
+    "note": "A FOSSIL PTEROSAUR EGG (CAST) · CHINA"
+   },
+   {
+    "t": 39.12,
+    "s": "a03"
+   },
+   {
+    "t": 44.18,
+    "s": "a30"
+   },
+   {
+    "t": 50.32,
+    "s": "a42"
+   },
+   {
+    "t": 58.06,
+    "s": "a44"
+   },
+   {
+    "t": 63.35,
+    "s": "c092"
+   },
+   {
+    "t": 69.75,
+    "s": "c068"
+   },
+   {
+    "t": 73.77,
+    "s": "c030"
+   }
+  ],
+  "15": [
+   {
+    "t": 0,
+    "s": "a32"
+   },
+   {
+    "t": 5.38,
+    "s": "c016",
+    "note": "FOR COMPARISON: A PTEROSAUR EGG FROM CHINA"
+   },
+   {
+    "t": 12.88,
+    "s": "a32"
+   },
+   {
+    "t": 21.75,
+    "s": "c041"
+   },
+   {
+    "t": 26.01,
+    "s": "a33",
+    "num": {
+     "big": "30+ FT",
+     "unit": "ADULT WINGSPAN",
+     "note": "more than 10 m · azhdarchids"
+    }
+   },
+   {
+    "t": 33.28,
+    "s": "c104",
+    "note": "THESCELOSAURUS · MUSEUM OF THE ROCKIES"
+   },
+   {
+    "t": 39.9,
+    "s": "c120",
+    "note": "THESCELOSAURUS SKIN · ANOTHER SPECIMEN"
+   },
+   {
+    "t": 44.02,
+    "s": "c125",
+    "note": "NATURAL HISTORY MUSEUM, LONDON"
+   },
+   {
+    "t": 50.29,
+    "s": "c135"
+   },
+   {
+    "t": 57.94,
+    "s": "a34"
+   },
+   {
+    "t": 66.33,
+    "s": "c082"
+   },
+   {
+    "t": 70.02,
+    "s": "c042"
+   }
+  ],
+  "16": [
+   {
+    "t": 0,
+    "s": "c105",
+    "note": "A CARBONACEOUS CHONDRITE · ALLENDE"
+   },
+   {
+    "t": 8.66,
+    "s": "a35"
+   },
+   {
+    "t": 14.42,
+    "s": "a36"
+   },
+   {
+    "t": 18.17,
+    "s": "c045",
+    "note": "DIAMOND LIGHT SOURCE · OXFORDSHIRE, UK"
+   },
+   {
+    "t": 25.89,
+    "s": "c043",
+    "note": "MURCHISON · A CM-TYPE CHONDRITE"
+   },
+   {
+    "t": 29.61,
+    "s": "c021",
+    "note": "UNIVERSITY OF MANCHESTER"
+   },
+   {
+    "t": 34.41,
+    "s": "c083"
+   },
+   {
+    "t": 39.29,
+    "s": "c121"
+   },
+   {
+    "t": 47.03,
+    "s": "c064"
+   },
+   {
+    "t": 54,
+    "s": "g:timeline",
+    "timeline": [
+     [
+      "RUTHENIUM",
+      "an asteroid, not a comet"
+     ],
+     [
+      "2021",
+      "CM or CR type"
+     ],
+     [
+      "2026",
+      "nickel: CO group"
+     ]
+    ],
+    "hi": 2
+   },
+   {
+    "t": 60.24,
+    "s": "c136"
+   },
+   {
+    "t": 66.18,
+    "s": "c044"
+   },
+   {
+    "t": 72.39,
+    "s": "a17"
+   }
+  ],
+  "17": [
+   {
+    "t": 0,
+    "s": "a38"
+   },
+   {
+    "t": 6.36,
+    "s": "c086",
+    "note": "UPPSALA UNIVERSITY, SWEDEN"
+   },
+   {
+    "t": 15.22,
+    "s": "c027"
+   },
+   {
+    "t": 22.62,
+    "s": "a39"
+   },
+   {
+    "t": 28.52,
+    "s": "c124",
+    "note": "GRENOBLE, FRANCE · HOME OF THE ESRF SYNCHROTRON"
+   },
+   {
+    "t": 33.03,
+    "s": "a39"
+   },
+   {
+    "t": 37.27,
+    "s": "g:num",
+    "num": {
+     "big": "SPRING",
+     "unit": "THE SEASON OF THE IMPACT",
+     "note": "Northern Hemisphere · Nature, 2022"
+    }
+   },
+   {
+    "t": 44.57,
+    "s": "a42"
+   },
+   {
+    "t": 51.28,
+    "s": "a32"
+   },
+   {
+    "t": 57.96,
+    "s": "a06"
+   },
+   {
+    "t": 64.67,
+    "s": "c021"
+   },
+   {
+    "t": 71.44,
+    "s": "a05"
+   },
+   {
+    "t": 76.16,
+    "s": "c081"
+   }
+  ],
+  "18": [
+   {
+    "t": 0,
+    "s": "c109"
+   },
+   {
+    "t": 5.84,
+    "s": "c053"
+   },
+   {
+    "t": 11.43,
+    "s": "c012"
+   },
+   {
+    "t": 18.49,
+    "s": "g:timeline",
+    "timeline": [
+     [
+      "2021",
+      "Tanis team: spring to summer"
+     ],
+     [
+      "2022",
+      "During et al.: spring"
+     ],
+     [
+      "2024",
+      "During et al. reassess 2021"
+     ]
+    ],
+    "hi": 2
+   },
+   {
+    "t": 25.85,
+    "s": "c046",
+    "note": "UPPSALA, SWEDEN"
+   },
+   {
+    "t": 34.35,
+    "s": "a39"
+   },
+   {
+    "t": 37.92,
+    "s": "g:quote",
+    "quote": {
+     "text": "An absolute calling card for the asteroid.",
+     "by": "STEVE BRUSATTE · UNIVERSITY OF EDINBURGH · BBC"
+    }
+   },
+   {
+    "t": 45.6,
+    "s": "a02"
+   },
+   {
+    "t": 50.3,
+    "s": "g:quote",
+    "quote": {
+     "text": "Circumstantial evidence not yet presented to the jury.",
+     "by": "STEVE BRUSATTE · BBC"
+    }
+   },
+   {
+    "t": 54.23,
+    "s": "c048"
+   },
+   {
+    "t": 61.07,
+    "s": "c016"
+   },
+   {
+    "t": 67.74,
+    "s": "c088"
+   },
+   {
+    "t": 73.98,
+    "s": "c047"
+   }
+  ],
+  "19": [
+   {
+    "t": 0,
+    "s": "c089"
+   },
+   {
+    "t": 7.38,
+    "s": "c110",
+    "note": "K–PG BOUNDARY SITE · TRINIDAD LAKE, COLORADO"
+   },
+   {
+    "t": 12.53,
+    "s": "g:num",
+    "num": {
+     "big": "~75%",
+     "unit": "OF ALL SPECIES LOST",
+     "note": "roughly three quarters"
+    }
+   },
+   {
+    "t": 17.73,
+    "s": "a41",
+    "num": {
+     "big": "55 LB",
+     "unit": "NO LARGER LAND ANIMAL SURVIVED",
+     "note": "about 25 kg · except some cold-blooded ones"
+    }
+   },
+   {
+    "t": 26.54,
+    "s": "a18"
+   },
+   {
+    "t": 31.83,
+    "s": "c008",
+    "note": "K–PG BOUNDARY · STEVNS KLINT, DENMARK"
+   },
+   {
+    "t": 37.37,
+    "s": "c023",
+    "note": "THORACOSAURUS JAW · HORNERSTOWN FORMATION, NEW JERSEY"
+   },
+   {
+    "t": 46.14,
+    "s": "c062",
+    "note": "ANCHIORNIS · A FEATHERED DINOSAUR FOSSIL"
+   },
+   {
+    "t": 50.22,
+    "s": "a42"
+   },
+   {
+    "t": 58.17,
+    "s": "c054"
+   },
+   {
+    "t": 64.81,
+    "s": "a19"
+   },
+   {
+    "t": 68.25,
+    "s": "c130"
+   },
+   {
+    "t": 74.26,
+    "s": "a43"
+   }
+  ],
+  "20": [
+   {
+    "t": 0,
+    "s": "c112",
+    "note": "NORTH DAKOTA TODAY"
+   },
+   {
+    "t": 5.28,
+    "s": "c128"
+   },
+   {
+    "t": 13.81,
+    "s": "c056"
+   },
+   {
+    "t": 17.4,
+    "s": "a44"
+   },
+   {
+    "t": 22.02,
+    "s": "c049"
+   },
+   {
+    "t": 28.45,
+    "s": "g:end"
+   }
+  ],
+  "01": [
+   {
+    "t": 0,
+    "s": "a01"
+   },
+   {
+    "t": 7.67,
+    "s": "a04"
+   },
+   {
+    "t": 14.58,
+    "s": "a37"
+   },
+   {
+    "t": 18.49,
+    "s": "c033",
+    "note": "CHICXULUB CRATER RIM · YUCATÁN, MEXICO",
+    "num": {
+     "big": "1,900 MI",
+     "unit": "FROM THE CRATER",
+     "note": "about 3,000 km to this river"
+    }
+   },
+   {
+    "t": 26.16,
+    "s": "a24"
+   },
+   {
+    "t": 31.93,
+    "s": "a29"
+   },
+   {
+    "t": 38.89,
+    "s": "a26"
+   },
+   {
+    "t": 46.01,
+    "s": "a02"
+   },
+   {
+    "t": 51.85,
+    "s": "c053",
+    "note": "TANIS RESEARCH PRESENTED AT NASA GODDARD"
+   },
+   {
+    "t": 56.97,
+    "s": "c022",
+    "num": {
+     "big": "4 FT",
+     "unit": "ONE BED OF SAND AND SILT",
+     "note": "about 1.3 meters thick"
+    }
+   },
+   {
+    "t": 62.73,
+    "s": "a16"
+   },
+   {
+    "t": 67.74,
+    "s": "c028"
+   }
+  ],
+  "02": [
+   {
+    "t": 0,
+    "s": "a03"
+   },
+   {
+    "t": 7.22,
+    "s": "c004",
+    "note": "THE WESTERN INTERIOR SEAWAY · LATE CRETACEOUS"
+   },
+   {
+    "t": 12.75,
+    "s": "g:era",
+    "era": {
+     "label": "66 MILLION YEARS AGO",
+     "pos": 0.02,
+     "left": "66 MYA",
+     "right": "TODAY",
+     "title": "THE END OF THE CRETACEOUS"
+    }
+   },
+   {
+    "t": 16.97,
+    "s": "a37"
+   },
+   {
+    "t": 25.44,
+    "s": "c054",
+    "note": "HELL CREEK FORMATION · MONTANA"
+   },
+   {
+    "t": 30.8,
+    "s": "c109"
+   },
+   {
+    "t": 37.69,
+    "s": "g:num",
+    "num": {
+     "big": "39–43°F",
+     "unit": "WINTER AIR, ROUGHLY",
+     "note": "4–6 °C · summer days near 66 °F (19 °C)"
+    }
+   },
+   {
+    "t": 46.11,
+    "s": "a01"
+   },
+   {
+    "t": 52.37,
+    "s": "a04"
+   },
+   {
+    "t": 59.35,
+    "s": "c131",
+    "note": "RIVER SANDS OF THE HELL CREEK FORMATION"
+   },
+   {
+    "t": 64.3,
+    "s": "c048"
+   },
+   {
+    "t": 69.18,
+    "s": "a44"
+   }
+  ],
+  "03": [
+   {
+    "t": 0,
+    "s": "c028",
+    "note": "HELL CREEK FORMATION BADLANDS · MONTANA"
+   },
+   {
+    "t": 4.91,
+    "s": "c102",
+    "note": "BADLANDS · NORTH DAKOTA"
+   },
+   {
+    "t": 11.52,
+    "s": "c109",
+    "note": "HELL CREEK FORMATION · SOUTH DAKOTA"
+   },
+   {
+    "t": 17.29,
+    "s": "c054",
+    "num": {
+     "big": "1966",
+     "unit": "NATIONAL NATURAL LANDMARK",
+     "note": "the Hell Creek Fossil Area"
+    }
+   },
+   {
+    "t": 23.99,
+    "s": "c094",
+    "note": "T. REX 'SUE' · FROM THE HELL CREEK FORMATION"
+   },
+   {
+    "t": 28.34,
+    "s": "c005",
+    "num": {
+     "big": "95%+",
+     "unit": "OF T. REX MUSEUM SPECIMENS",
+     "note": "came from Hell Creek (National Park Service)"
+    }
+   },
+   {
+    "t": 34.65,
+    "s": "c074"
+   },
+   {
+    "t": 41.61,
+    "s": "c095"
+   },
+   {
+    "t": 45.89,
+    "s": "a05"
+   },
+   {
+    "t": 51.86,
+    "s": "a06"
+   },
+   {
+    "t": 57.04,
+    "s": "g:num",
+    "num": {
+     "big": "45 → 12",
+     "unit": "DINOSAUR SPECIES IN ALBERTA",
+     "note": "one reading: a slow decline over 10 million years"
+    }
+   },
+   {
+    "t": 64.38,
+    "s": "c073"
+   },
+   {
+    "t": 68.05,
+    "s": "g:num",
+    "num": {
+     "big": "628–1,078",
+     "unit": "SPECIES STILL ALIVE AT THE END",
+     "note": "another estimate: then a sudden death"
+    }
+   },
+   {
+    "t": 76.65,
+    "s": "c068"
+   },
+   {
+    "t": 80.63,
+    "s": "c088",
+    "note": "T. REX QUARRY · HELL CREEK, MONTANA"
+   },
+   {
+    "t": 86.72,
+    "s": "a40"
+   }
+  ],
+  "04": [
+   {
+    "t": 0,
+    "s": "c024"
+   },
+   {
+    "t": 6.58,
+    "s": "c007",
+    "note": "WALTER ALVAREZ AT THE GUBBIO BOUNDARY · 2010"
+   },
+   {
+    "t": 11.62,
+    "s": "a07"
+   },
+   {
+    "t": 16.42,
+    "s": "c024",
+    "note": "K–PG BOUNDARY CLAY · GUBBIO, ITALY"
+   },
+   {
+    "t": 21.85,
+    "s": "c097",
+    "num": {
+     "big": "160×",
+     "unit": "THE NORMAL IRIDIUM LEVEL",
+     "note": "in the boundary clay"
+    }
+   },
+   {
+    "t": 28.46,
+    "s": "c018",
+    "note": "A CARBONACEOUS CHONDRITE METEORITE"
+   },
+   {
+    "t": 32.73,
+    "s": "a08"
+   },
+   {
+    "t": 38.01,
+    "s": "g:timeline",
+    "timeline": [
+     [
+      "JUNE 1980",
+      "Alvarez et al., Science"
+     ],
+     [
+      "1980",
+      "Smit & Hertogen, Nature"
+     ]
+    ],
+    "hi": 0
+   },
+   {
+    "t": 42.73,
+    "s": "c075",
+    "note": "THE SAME BOUNDARY CLAY · AGOST, SPAIN"
+   },
+   {
+    "t": 48.93,
+    "s": "c031",
+    "note": "K–PG BOUNDARY · ZUMAIA, SPAIN"
+   },
+   {
+    "t": 54.24,
+    "s": "a28"
+   },
+   {
+    "t": 61.49,
+    "s": "c049",
+    "note": "K–PG BOUNDARY · TRINIDAD LAKE, COLORADO",
+    "num": {
+     "big": "3 M",
+     "unit": "THE 'THREE METER PROBLEM'",
+     "note": "about 10 feet with few fossils"
+    }
+   },
+   {
+    "t": 68.08,
+    "s": "c057"
+   },
+   {
+    "t": 73.28,
+    "s": "g:num",
+    "num": {
+     "big": "2,000+",
+     "unit": "PAPERS IN THE 1980S",
+     "note": "but no crater of the right age or size"
+    }
+   },
+   {
+    "t": 80.23,
+    "s": "a09"
+   }
+  ],
+  "05": [
+   {
+    "t": 0,
+    "s": "c032"
+   },
+   {
+    "t": 8.82,
+    "s": "c009",
+    "note": "GULF OF MEXICO · NORTH OF THE YUCATÁN"
+   },
+   {
+    "t": 13.54,
+    "s": "a10"
+   },
+   {
+    "t": 19.58,
+    "s": "c116"
+   },
+   {
+    "t": 24.57,
+    "s": "g:num",
+    "num": {
+     "big": "110 MI",
+     "unit": "ACROSS, THE BULLSEYE",
+     "note": "about 180 km"
+    }
+   },
+   {
+    "t": 31.37,
+    "s": "c058"
+   },
+   {
+    "t": 35.94,
+    "s": "c098"
+   },
+   {
+    "t": 40.62,
+    "s": "g:timeline",
+    "timeline": [
+     [
+      "1978",
+      "Pemex survey: a bullseye"
+     ],
+     [
+      "1981",
+      "Penfield & Camargo present it"
+     ],
+     [
+      "1981",
+      "same week: Snowbird meeting"
+     ]
+    ],
+    "hi": 1
+   },
+   {
+    "t": 49.6,
+    "s": "c076"
+   },
+   {
+    "t": 54.87,
+    "s": "c132"
+   },
+   {
+    "t": 60.32,
+    "s": "a09"
+   },
+   {
+    "t": 64.32,
+    "s": "g:num",
+    "num": {
+     "big": "4,300 FT",
+     "unit": "DOWN, THE OLD WELL",
+     "note": "about 1.3 km · 'andesite'"
+    }
+   },
+   {
+    "t": 69.59,
+    "s": "a12"
+   },
+   {
+    "t": 75.11,
+    "s": "c007"
+   },
+   {
+    "t": 79.99,
+    "s": "c009"
+   }
+  ],
+  "06": [
+   {
+    "t": 0,
+    "s": "c069",
+    "note": "K–PG BOUNDARY · COLORADO"
+   },
+   {
+    "t": 5.75,
+    "s": "c115",
+    "note": "IMPACT-RICH CLAY JUST ABOVE THE BOUNDARY"
+   },
+   {
+    "t": 12.9,
+    "s": "a35"
+   },
+   {
+    "t": 19.4,
+    "s": "a40"
+   },
+   {
+    "t": 26.42,
+    "s": "c032"
+   },
+   {
+    "t": 33.06,
+    "s": "a12"
+   },
+   {
+    "t": 39.05,
+    "s": "g:timeline",
+    "timeline": [
+     [
+      "1978",
+      "the Pemex bullseye"
+     ],
+     [
+      "1990",
+      "Hildebrand hears of it"
+     ],
+     [
+      "1991",
+      "the crater is named"
+     ]
+    ],
+    "hi": 1
+   },
+   {
+    "t": 46.49,
+    "s": "a11"
+   },
+   {
+    "t": 55.29,
+    "s": "c033",
+    "note": "THE RING OF CENOTES · SHUTTLE RADAR, 2000"
+   },
+   {
+    "t": 60.84,
+    "s": "c116"
+   },
+   {
+    "t": 66.02,
+    "s": "a10"
+   },
+   {
+    "t": 73.05,
+    "s": "a09",
+    "num": {
+     "big": "120 MI",
+     "unit": "WIDE, THE CRATER",
+     "note": "about 200 km, buried under ~1 km of rock"
+    }
+   },
+   {
+    "t": 79.37,
+    "s": "a13"
+   },
+   {
+    "t": 86.81,
+    "s": "a08"
+   }
+  ],
+  "07": [
+   {
+    "t": 0,
+    "s": "c058"
+   },
+   {
+    "t": 4.41,
+    "s": "a12"
+   },
+   {
+    "t": 9.38,
+    "s": "g:timeline",
+    "timeline": [
+     [
+      "1991",
+      "the crater is named"
+     ],
+     [
+      "2016",
+      "IODP Expedition 364 drills the peak ring"
+     ]
+    ],
+    "hi": 1
+   },
+   {
+    "t": 17.06,
+    "s": "g:num",
+    "num": {
+     "big": "4,380 FT",
+     "unit": "BELOW THE SEAFLOOR",
+     "note": "1,335 m · the peak-ring borehole"
+    }
+   },
+   {
+    "t": 25.53,
+    "s": "a13"
+   },
+   {
+    "t": 31.12,
+    "s": "a10"
+   },
+   {
+    "t": 36,
+    "s": "a28"
+   },
+   {
+    "t": 44.17,
+    "s": "a14"
+   },
+   {
+    "t": 50.87,
+    "s": "c132"
+   },
+   {
+    "t": 54.39,
+    "s": "c049"
+   },
+   {
+    "t": 57.87,
+    "s": "g:num",
+    "num": {
+     "big": "41",
+     "unit": "EXPERTS, 2010 REVIEW",
+     "note": "the impact triggered the extinction"
+    }
+   },
+   {
+    "t": 66.11,
+    "s": "c050",
+    "note": "DECCAN TRAPS · WESTERN INDIA"
+   },
+   {
+    "t": 69.82,
+    "s": "c111",
+    "note": "DECCAN TRAPS FROM ORBIT · MAHARASHTRA"
+   },
+   {
+    "t": 76.03,
+    "s": "a08"
+   },
+   {
+    "t": 82.06,
+    "s": "c022"
+   }
+  ],
+  "08": [
+   {
+    "t": 0,
+    "s": "a15"
+   },
+   {
+    "t": 5.53,
+    "s": "g:num",
+    "num": {
+     "big": "6 MI",
+     "unit": "ACROSS, THE ASTEROID",
+     "note": "about 10 km · taller than Everest"
+    }
+   },
+   {
+    "t": 14.3,
+    "s": "a15",
+    "num": {
+     "big": "12 MI/S",
+     "unit": "ITS SPEED",
+     "note": "roughly 20 km a second"
+    }
+   },
+   {
+    "t": 20.91,
+    "s": "c032",
+    "note": "THE IMPACT SITE · YUCATÁN TODAY"
+   },
+   {
+    "t": 25.94,
+    "s": "a16"
+   },
+   {
+    "t": 30.52,
+    "s": "g:num",
+    "num": {
+     "big": "600 MPH",
+     "unit": "WINDS NEAR THE CENTER",
+     "note": "about 1,000 km/h"
+    }
+   },
+   {
+    "t": 34.32,
+    "s": "a13",
+    "num": {
+     "big": "60 MI",
+     "unit": "WIDE, THE FIRST CAVITY",
+     "note": "about 20 miles deep, then it collapsed"
+    }
+   },
+   {
+    "t": 41.06,
+    "s": "a17",
+    "num": {
+     "big": "25 TRILLION",
+     "unit": "METRIC TONS THROWN UP",
+     "note": "as much as"
+    }
+   },
+   {
+    "t": 46.53,
+    "s": "a18",
+    "num": {
+     "big": "~70%",
+     "unit": "OF THE WORLD'S FORESTS",
+     "note": "may have burned (estimate)"
+    }
+   },
+   {
+    "t": 54.7,
+    "s": "a20"
+   },
+   {
+    "t": 59.58,
+    "s": "c077",
+    "note": "A REAL SEISMOGRAM · 2011 TŌHOKU EARTHQUAKE",
+    "num": {
+     "big": "M 9–11.5",
+     "unit": "THE IMPACT EARTHQUAKE",
+     "note": "range of estimates"
+    }
+   },
+   {
+    "t": 66.21,
+    "s": "c011"
+   },
+   {
+    "t": 70.74,
+    "s": "a01"
+   }
+  ],
+  "09": [
+   {
+    "t": 0,
+    "s": "a19"
+   },
+   {
+    "t": 5.5,
+    "s": "a20"
+   },
+   {
+    "t": 9.62,
+    "s": "c118",
+    "note": "KODIAK, ALASKA · AFTER THE 1964 EARTHQUAKE"
+   },
+   {
+    "t": 15.3,
+    "s": "g:timeline",
+    "timeline": [
+     [
+      "1964",
+      "Alaska → seiches in Puerto Rico"
+     ],
+     [
+      "2010",
+      "Chile → seiches in Louisiana"
+     ],
+     [
+      "2011",
+      "Tōhoku → seiches in Norway"
+     ]
+    ],
+    "hi": 1
+   },
+   {
+    "t": 19.63,
+    "s": "c035",
+    "note": "MITO, JAPAN · AFTER THE 2011 TŌHOKU EARTHQUAKE"
+   },
+   {
+    "t": 23.82,
+    "s": "c077"
+   },
+   {
+    "t": 31.2,
+    "s": "g:num",
+    "num": {
+     "big": "5–6 FT",
+     "unit": "SEICHES IN NORWAY",
+     "note": "after Tōhoku, 2011"
+    }
+   },
+   {
+    "t": 34.78,
+    "s": "a16",
+    "num": {
+     "big": "4,000×",
+     "unit": "THE ENERGY OF TŌHOKU",
+     "note": "the Tanis team's upper estimate"
+    }
+   },
+   {
+    "t": 41.68,
+    "s": "c011"
+   },
+   {
+    "t": 45.66,
+    "s": "c102",
+    "num": {
+     "big": "≤10 MIN",
+     "unit": "FOR THE SHAKING TO ARRIVE",
+     "note": "the team's estimate"
+    }
+   },
+   {
+    "t": 54.18,
+    "s": "a27",
+    "num": {
+     "big": "10–100 M",
+     "unit": "POSSIBLE WAVES IN THE SEAWAY",
+     "note": "33 to 300+ feet · an estimate"
+    }
+   },
+   {
+    "t": 62.86,
+    "s": "c004"
+   },
+   {
+    "t": 70.97,
+    "s": "a24"
+   }
+  ]
+ },
+ "music": [
+  [
+   "dark-fog",
+   "01"
+  ],
+  [
+   "deep-haze",
+   "02"
+  ],
+  [
+   "dreams-become-real",
+   "04"
+  ],
+  [
+   "the-descent",
+   "08"
+  ],
+  [
+   "ossuary-1",
+   "11"
+  ],
+  [
+   "dreams-become-real",
+   "17"
+  ],
+  [
+   "deep-haze",
+   "19"
+  ]
+ ],
+ "thumbs": [
+  {
+   "img": "a02",
+   "l1": "GLASS IN",
+   "hl": "THEIR GILLS",
+   "side": "left",
+   "era": "66 MILLION YEARS AGO",
+   "pos": "60% 50%",
+   "zoom": "115%",
+   "size": "96"
+  },
+  {
+   "img": "a24",
+   "l1": "THE RIVER",
+   "hl": "RAN BACKWARD",
+   "side": "right",
+   "pos": "40% 50%",
+   "zoom": "115%",
+   "size": "92"
+  },
+  {
+   "img": "a15",
+   "l1": "EARTH'S WORST",
+   "hl": "DAY",
+   "side": "left",
+   "era": "66 MILLION YEARS AGO",
+   "pos": "70% 50%",
+   "zoom": "112%",
+   "size": "96"
+  }
+ ],
+ "title": {
+  "l1": "WHAT THEY FOUND AT THE SITE",
+  "l2": "WHERE THE DINOSAURS DIED"
+ }
+}
+```
