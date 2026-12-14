@@ -74,14 +74,29 @@
    "seconds": 16
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-14T05:33:18.274Z"
+   "status": "done",
+   "at": "2026-12-14T05:59:53.078Z",
+   "note": "Claude: 259 shots · 26.0 min · real 48% · AI 41% · graphics 11% (real ≥ 33% required)",
+   "request": null,
+   "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-14T05:59:53.130Z",
+   "at": "2026-12-14T07:10:00.731Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-tanis/draft-preview.mp4",
+    "realPct": 48,
+    "aiPct": 41,
+    "warnings": 0,
+    "summary": "259 shots · 26.0 min · real 48% · AI 41% · graphics 11% (real ≥ 33% required)"
+   },
+   "seconds": 4206
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-14T07:10:00.731Z"
   },
   "delivery": {
    "status": "todo"
@@ -118,7 +133,12 @@
    "at": "2026-12-14T05:22:07.374Z",
    "stage": "renders",
    "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)"
+  },
+  {
+   "at": "2026-12-14T05:59:53.078Z",
+   "stage": "plan",
+   "note": "Claude: 259 shots · 26.0 min · real 48% · AI 41% · graphics 11% (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-14T05:33:18.274Z"
+ "updated": "2026-12-14T07:10:00.731Z"
 }
