@@ -215,7 +215,8 @@ export async function pcStage(stage, only) {
     const ready = only && st.stages[S.after]?.status === "done" && !["done", "running"].includes(v.status);
     if (!missing && !ready) continue;
     const lock = path.join(AUTO, `cloud/pc-${stage}-${t.slug}.lock`); // one PC run at a time (sync may fire again while Kaggle works)
-    if (existsSync(lock) && Date.now() - statSync(lock).mtimeMs < 6 * 3600e3) { console.log(`… ${t.slug}: ${stage} already running on the PC`); continue; }
+    const alive = (pid) => { try { process.kill(+pid, 0); return true; } catch { return false; } }; // a stopped PC run leaves its lock behind
+    if (existsSync(lock) && Date.now() - statSync(lock).mtimeMs < 6 * 3600e3 && alive(readFileSync(lock, "utf8"))) { console.log(`… ${t.slug}: ${stage} already running on the PC`); continue; }
     writeFileSync(lock, String(process.pid));
     try {
       console.log(`▶ ${t.slug}: ${stage} on the PC (${S.why})`);

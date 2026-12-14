@@ -33,10 +33,16 @@ export default async function renders(slug) {
   else if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only.`); }
   else if (todo.length) {
     const pf = path.join(dir, "work/renders.txt"); mkdirSync(path.dirname(pf), { recursive: true });
-    writeFileSync(pf, todo.map((r) => `${r.name} | ${r.prompt.replace(/\s*\|\s*/g, ", ").replace(/,?\s*no text\.?$/i, "")}${SUFFIX}`).join("\n") + "\n");
+    const list = todo.map((r) => `${r.name} | ${r.prompt.replace(/\s*\|\s*/g, ", ").replace(/,?\s*no text\.?$/i, "")}${SUFFIX}`).join("\n") + "\n";
     const ks = `${CH}/${slug}`;
-    log(`→ ${todo.length} renders on Kaggle (free GPU, ~100 s each + queue)`);
-    log(run("node", ["scripts/kaggle.mjs", "images", ks, path.relative(ROOT, pf)]).slice(-800));
+    // same list already sent (the PC process stopped while Kaggle worked): pick that run up instead of sending it again
+    const same = existsSync(pf) && readFileSync(pf, "utf8") === list && !/error|cancel|fail/i.test(run("node", ["scripts/kaggle.mjs", "status", ks, "images"], { allowFail: true }));
+    if (same) log(`→ picking up the Kaggle run already sent for these ${todo.length} renders`);
+    else {
+      writeFileSync(pf, list);
+      log(`→ ${todo.length} renders on Kaggle (free GPU, ~100 s each + queue)`);
+      log(run("node", ["scripts/kaggle.mjs", "images", ks, path.relative(ROOT, pf)]).slice(-800));
+    }
     const t0 = Date.now();
     for (;;) {
       await sleep(120000);
