@@ -67,3 +67,6 @@ node projects/deep-time-auto/cloud.mjs pull <slug> | runs | engine
 - No then/now globe and no core-sample cut-away in the automatic kit yet (era strip, timeline, numbers, quotes, chapter cards, title, end card are in).
 - AI renders need Kaggle secrets; without them the plan gate has only real photos (still fine for most topics, real ≥ ⅓ is easy).
 - Free claude.ai: the gate-1 packet is large (~150k characters of sources); if it is too long for the free plan, Claude Code does it.
+
+## PC sync task
+Windows task **Deep Time Sync** runs `pc-sync.vbs` every 30 min (hidden): `node cloud.mjs sync` → voice / AI renders on the PC while the repo secrets are missing. Log: `cloud/sync.log`. Stop it: `Disable-ScheduledTask -TaskName "Deep Time Sync"`; remove: `Unregister-ScheduledTask -TaskName "Deep Time Sync"`.

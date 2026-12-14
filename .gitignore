@@ -13,3 +13,4 @@ engine/graphics/assets/*/
 !engine/graphics/assets/deep-time/
 *.tgz
 cloud/*.lock
+cloud/sync.log
