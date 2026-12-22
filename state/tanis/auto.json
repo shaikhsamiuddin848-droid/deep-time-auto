@@ -95,17 +95,42 @@
    "seconds": 4206
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-14T07:10:00.731Z"
+   "status": "done",
+   "at": "2026-12-22T18:26:19.539Z",
+   "note": "approved online",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T14:22:13.798Z",
+   "at": "2026-12-22T14:46:56.926Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/51081425970"
+   },
+   "seconds": 1481
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/tanis.mp4"
+   },
+   "at": "2026-12-22T14:46:56.926Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-22T14:46:56.927Z",
+   "at": "2026-12-22T14:47:17.938Z",
+   "result": {
+    "descriptionChars": 2976,
+    "chapters": 9,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 19
   }
  },
  "log": [
@@ -138,7 +163,22 @@
    "at": "2026-12-14T05:59:53.078Z",
    "stage": "plan",
    "note": "Claude: 259 shots · 26.0 min · real 48% · AI 41% · graphics 11% (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-22T14:22:13.756Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-22T14:46:56.926Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
+  },
+  {
+   "at": "2026-12-22T18:26:19.539Z",
+   "stage": "approve_draft",
+   "note": "approved online"
   }
  ],
- "updated": "2026-12-14T07:10:00.731Z"
+ "updated": "2026-12-22T18:26:19.539Z"
 }
