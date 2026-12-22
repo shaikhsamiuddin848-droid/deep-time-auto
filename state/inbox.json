@@ -102,5 +102,15 @@
   "url": "",
   "at": "2026-12-22T14:20:53.680Z",
   "from": "network-hq"
+ },
+ {
+  "id": "cecf8cdb-bd81-4228-90eb-0e13bf810cc6",
+  "type": "approve",
+  "slug": "messinian-salinity-crisis",
+  "gate": "approve_draft",
+  "note": "approved by the user in chat 2026-12-22 (re-send: the 2026-12-12 approval was lost in a cancelled run)",
+  "url": "",
+  "at": "2026-12-22T14:45:04.005Z",
+  "from": "network-hq"
  }
 ]
