@@ -301,6 +301,28 @@ function uploadOutputs(slug) {
   const files = readdirSync(OUT).filter((f) => f.startsWith(slug + ".") && !f.endsWith(".mp4"));
   if (files.length) { const rel = release(slug); for (const f of files) uploadAsset(rel, path.join(OUT, f)); }
 }
+// Save this video's state from the cloud. Another run, a progress note or a dashboard click can push at the same time and the
+// rebase then conflicts on state/ files: start again from the remote, put back this video's queue entry + applied action ids, re-export.
+// (mine/applied are read BEFORE the push: after a failed rebase the files hold conflict markers and are not valid JSON.)
+function pushState(slug) {
+  const mine = readJson(queueFile).topics.find((x) => x.slug === slug), applied = readJson(appliedFile, []);
+  for (let i = 1; ; i++) {
+    exportState();
+    git("add", "-A", "state", "queue.json", "cloud/applied.json");
+    if (!git("status", "--porcelain", "state", "queue.json", "cloud/applied.json").trim()) return;
+    git("commit", "-q", "-m", `cloud: ${slug} ${new Date().toISOString().slice(0, 16)}`);
+    try { pushRetry(); console.log("state pushed"); return; }
+    catch (e) {
+      if (i >= 6 || !process.env.GITHUB_ACTIONS) throw e; // only on the throwaway cloud checkout: never reset the PC's working copy
+      console.log("· push conflict, merging with the remote state and trying again");
+      try { git("rebase", "--abort"); } catch {}
+      git("fetch", "-q", "origin", "main"); git("reset", "-q", "--hard", "origin/main");
+      const q = readJson(queueFile), at = q.topics.findIndex((x) => x.slug === slug);
+      if (mine) { if (at >= 0) q.topics[at] = mine; else q.topics.push(mine); writeJson(queueFile, q); }
+      writeJson(appliedFile, [...new Set([...readJson(appliedFile, []), ...applied])]);
+    }
+  }
+}
 export async function job(slug) {
   await loadPacket();
   let failure = null;
@@ -315,9 +337,7 @@ export async function job(slug) {
     } else console.log(`${slug}: status ${t.status}, nothing to run`);
   } catch (e) { failure = e; }
   try { if (existsSync(dirOf(slug))) { packProject(slug); uploadOutputs(slug); } } catch (e) { console.log("✗ could not upload the project: " + e.message); failure ||= e; }
-  exportState();
-  git("add", "-A", "state", "queue.json", "cloud/applied.json");
-  if (git("status", "--porcelain").trim()) { git("commit", "-q", "-m", `cloud: ${slug} ${new Date().toISOString().slice(0, 16)}`); pushRetry(); console.log("state pushed"); }
+  pushState(slug);
   if (failure) throw failure;
 }
 
