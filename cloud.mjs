@@ -97,7 +97,7 @@ export function exportState() {
   }
 }
 let buildPacketSync = () => { throw new Error("packet module not loaded"); };
-const loadPacket = async () => { const m = await import("./packet.mjs"); buildPacketSync = (s, g) => m.buildPacket(s, g).text; return m; };
+export const loadPacket = async () => { const m = await import("./packet.mjs"); buildPacketSync = (s, g) => m.buildPacket(s, g).text; return m; };
 
 // ---------------------------------------------------------------- dashboard actions (state/inbox.json, written by the Worker)
 const appliedFile = path.join(AUTO, "cloud/applied.json");
@@ -176,7 +176,7 @@ export function pull(slug) {
 }
 
 // send a cloud video's project + state back up and let pipeline.yml carry on (after a step done on the PC)
-function pushBack(slug, msg) {
+export function pushBack(slug, msg) {
   packProject(slug);
   exportState();
   git("add", "-A", "state", "queue.json", "cloud/applied.json");
