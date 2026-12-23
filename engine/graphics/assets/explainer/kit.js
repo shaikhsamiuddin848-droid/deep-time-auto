@@ -471,7 +471,7 @@
         if (it.count) {
           const target = el.querySelector(it.count.sel || ".num");
           const c = { n: it.count.from || 0 };
-          const fmt = it.count.fmt || ((n) => Math.round(n));
+          const fmt = it.count.fmt || ((n) => { const r = Math.round(n); return it.count.sep ? String(r).replace(/\B(?=(\d{3})+$)/g, it.count.sep) : r; });
           target.textContent = fmt(c.n);
           tl.to(c, { n: it.count.to, duration: it.count.dur || 1.2, ease: "power2.out", onUpdate: () => { target.textContent = fmt(c.n); } }, at + 0.1);
         }

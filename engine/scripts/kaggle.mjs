@@ -28,7 +28,7 @@ const user = process.env.KAGGLE_USERNAME;
 if (!user) die("KAGGLE_USERNAME is missing from .env (your kaggle.com username).");
 // Auth: KAGGLE_API_TOKEN in .env, or a one-time browser login (`python -m kaggle auth login`) – the CLI handles both.
 
-const kernelId = (kind) => `${user}/${slugify(slug.replace(/[\\/]/g, "-")).slice(0, 40)}-${kind}`;
+const kernelId = (kind) => `${user}/${slugify(slug.replace(/[\\/]/g, "-")).slice(0, 40).replace(/-+$/, "")}-${kind}`;
 // retry on network hiccups (Kaggle's API times out now and then); real errors (404, bad request) fail at once
 const NET = /timed out|ConnectTimeout|Max retries exceeded|ConnectionError|RemoteDisconnected|503|502/i;
 async function retry(fn, tries = 6, any = false) {
@@ -64,7 +64,7 @@ async function readPrompts(file) {
 
 async function pushUpscale(kind = "upscale") {
   if (!third) die(`Usage: npm run kaggle -- ${kind} <slug> <image-dir>`);
-  const dsId = `${user}/${slugify(slug.replace(/[\\/]/g, "-")).slice(0, 36)}-${kind === "i2v" ? "i2vin" : "upin"}`;
+  const dsId = `${user}/${slugify(slug.replace(/[\\/]/g, "-")).slice(0, 36).replace(/-+$/, "")}-${kind === "i2v" ? "i2vin" : "upin"}`;
   const data = r("projects", slug, "work", `kaggle-${kind}-data`);
   await mkdir(data, { recursive: true });
   for (const f of await readdir(data)) if (/\.(png|jpe?g)$/i.test(f)) await (await import("node:fs/promises")).unlink(path.join(data, f));
