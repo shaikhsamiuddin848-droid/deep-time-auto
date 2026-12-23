@@ -332,6 +332,8 @@ export async function job(slug) {
     if (!t) console.log(`${slug} is not in the queue (yet): nothing to run`);
     else if (t.manual) console.log(`${slug} is made by hand: nothing to run`);
     else if (t.status === "active" && existsSync(path.join(dirOf(slug), "auto.json"))) {
+      // one cloud run per video at a time: a step still "running" here belongs to a run that was cut off
+      if (process.env.GITHUB_ACTIONS) for (const x of STAGES) if (loadState(slug).stages[x.id]?.status === "running") setStage(slug, x.id, { status: "todo", error: null, note: "the earlier run was cut off, started again" });
       const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "next", slug], { cwd: ROOT, stdio: "inherit", env: process.env });
       if (r.status) failure = new Error("a stage failed (see the log above and the dashboard)");
     } else console.log(`${slug}: status ${t.status}, nothing to run`);
