@@ -17,7 +17,8 @@ const slug = args[0];
 const sceneDir = path.resolve(root, args[1] && !args[1].startsWith("--") ? args[1] : `projects/${slug}/work/delivery`);
 const opt = (k, d) => { const i = args.indexOf(k); return i > -1 ? args[i + 1] : d; };
 const channel = slug.includes("/") ? slug.split("/")[0] : null;
-const profileFile = channel ? path.join(root, "channels", channel, "profile.json") : null;
+const autoFile = channel && slug.split("/")[1].startsWith(channel + "--") ? path.join(root, "channels", channel, "auto-profile.json") : null; // Start pipeline video of an old channel
+const profileFile = autoFile && existsSync(autoFile) ? autoFile : channel ? path.join(root, "channels", channel, "profile.json") : null;
 const profile = profileFile && existsSync(profileFile) ? JSON.parse(readFileSync(profileFile, "utf8")) : {};
 const music = args.includes("--no-music") ? null : opt("--music", profile.music?.file || null);
 const musicDb = Number(opt("--music-db", profile.music?.dbUnderVoice ?? -16)); // level below the voice, after normalising the track

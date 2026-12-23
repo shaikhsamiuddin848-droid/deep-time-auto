@@ -41,7 +41,8 @@ const TTS = path.join(root, ".venv-tts", process.platform === "win32" ? "Scripts
 function ctx(s) {
   if (!s || !s.includes("/")) die("Give the video as <channel>/<video>, e.g. sketchy-money/enron-scandal");
   const [channel, video] = s.split("/");
-  const profileFile = path.join(root, "channels", channel, "profile.json");
+  const autoFile = path.join(root, "channels", channel, "auto-profile.json"); // Start pipeline videos (<channel>--<topic>) of an old channel
+  const profileFile = video.startsWith(channel + "--") && existsSync(autoFile) ? autoFile : path.join(root, "channels", channel, "profile.json");
   if (!existsSync(profileFile)) die(`No channel profile at ${rel(profileFile)}. Channels: ${readdirSync(path.join(root, "channels")).join(", ")}`);
   const profile = JSON.parse(readFileSync(profileFile, "utf8"));
   const dir = path.join(root, "projects", channel, video);
