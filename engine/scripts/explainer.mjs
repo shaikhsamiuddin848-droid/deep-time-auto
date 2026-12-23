@@ -20,7 +20,7 @@
 //   video.json         optional: { "voOffsets": { "01": 3.4 } } when a scene's voice must start later than 0.3 s
 //   work/<quality>/    renders (safe to delete)
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, copyFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, copyFileSync, rmSync } from "node:fs";
 import { ensureIntro, describe, thumbnail, initThumbnail } from "./publish-kit.mjs";
 import path from "node:path";
 
@@ -74,6 +74,48 @@ function create(c) {
 }
 
 // ---------------------------------------------------------------- voice
+// playable AND complete: the free service can stop after a few seconds, then the subtitles miss the rest of the text
+function wholeVoice(text, base) {
+  if (!existsSync(`${base}.srt`) || run("ffprobe", ["-v", "error", `${base}.mp3`], { capture: true, allowFail: true }).status !== 0) return false;
+  const size = (s) => (s.match(/[\p{L}\p{N}]/gu) || []).length, rows = [...readFileSync(`${base}.srt`, "utf8").replace(/\r/g, "").matchAll(/[\d:,.]+ --> ([\d:,.]+)\n([\s\S]*?)(?=\n\n|\s*$)/g)];
+  if (!rows.length || size(rows.map((x) => x[2]).join(" ")) < size(text) * 0.9) return false;
+  const [h, m, s] = rows.at(-1)[1].replace(",", ".").split(":");
+  return probe(`${base}.mp3`) > h * 3600 + m * 60 + +s - 1; // the sound reaches the last subtitle
+}
+// The free service sometimes refuses a long paragraph but takes the same voice in short pieces: 2-3 sentences at a time,
+// the silence after each piece cut to a normal pause, then joined, with the subtitles moved to their new times.
+function voiceInParts(p, base, v) {
+  const parts = [];
+  for (const s of p.match(/[^.!?]+(?:[.!?]+(?![\s"”’)]|$)[^.!?]*)*[.!?]*["”’)]*\s*/g) || [p]) { if (parts.length && (parts.at(-1) + s).length <= 260) parts[parts.length - 1] += s; else parts.push(s); }
+  if (parts.join("") !== p) return false; // never lose a word
+  const sec = (x) => { const [h, m, s] = x.trim().replace(",", ".").split(":"); return h * 3600 + m * 60 + +s; };
+  const fmt = (x) => { const ms = Math.round(x * 1000), z = (k, w = 2) => String(k).padStart(w, "0"); return `${z(Math.floor(ms / 3600000))}:${z(Math.floor(ms / 60000) % 60)}:${z(Math.floor(ms / 1000) % 60)},${z(ms % 1000, 3)}`; };
+  const files = [], srt = []; let at = 0;
+  try {
+    for (const [k, part] of parts.entries()) {
+      const b = `${base}-part${k + 1}`; files.push(b); let ok = false;
+      writeFileSync(`${b}.txt`, part.trim());
+      for (let tries = 0; tries < 6 && !ok; tries++) {
+        if (tries) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 3000 * tries);
+        rmSync(`${b}.mp3`, { force: true });
+        run(TTS, ["--voice", v.id || "en-US-ChristopherNeural", `--rate=${v.rate || "+0%"}`, "-f", `${b}.txt`, "--write-media", `${b}.mp3`, "--write-subtitles", `${b}.srt`], { capture: true, allowFail: true });
+        ok = existsSync(`${b}.mp3`) && wholeVoice(part, b);
+      }
+      if (!ok) return false;
+      const rows = [...readFileSync(`${b}.srt`, "utf8").replace(/\r/g, "").matchAll(/([\d:,.]+) --> ([\d:,.]+)\n([\s\S]*?)(?=\n\n|\s*$)/g)];
+      if (!rows.length) return false;
+      const len = Math.min(probe(`${b}.mp3`), sec(rows.at(-1)[2]) + 0.3);
+      if (run("ffmpeg", ["-y", "-v", "error", "-i", `${b}.mp3`, "-t", len.toFixed(3), "-af", "apad", "-ar", "24000", "-ac", "1", `${b}.wav`], { capture: true, allowFail: true }).status !== 0) return false;
+      for (const [, a, z, line] of rows) srt.push(`${srt.length + 1}\n${fmt(at + sec(a))} --> ${fmt(at + sec(z))}\n${line.trim()}\n`);
+      at += len;
+    }
+    const args = files.flatMap((b) => ["-i", `${b}.wav`]);
+    if (run("ffmpeg", ["-y", "-v", "error", ...args, "-filter_complex", `${files.map((_, k) => `[${k}:a]`).join("")}concat=n=${files.length}:v=0:a=1`, "-b:a", "96k", `${base}.mp3`], { capture: true, allowFail: true }).status !== 0) return false;
+    writeFileSync(`${base}.srt`, srt.join("\n"));
+    return true;
+  } finally { for (const b of files) for (const e of ["txt", "mp3", "srt", "wav"]) rmSync(`${b}.${e}`, { force: true }); }
+}
+
 async function voice(c, only) {
   const paid = (c.profile.voice || {}).engine === "ai33";
   if (!paid && !existsSync(TTS)) die("edge-tts is not installed. Run: npm run explainer -- setup");
@@ -115,12 +157,19 @@ async function voice(c, only) {
     if (only.length && !only.includes(n)) return;
     const base = path.join(voDir, `s${n}`);
     writeFileSync(`${base}.txt`, p);
-    let ok = false;
+    // a scene already voiced from this very text and voice is kept, so a second run only makes what is missing
+    const mark = `${base}.done`, id = JSON.stringify([v.id || "", v.rate || "", p]);
+    let ok = !only.length && existsSync(mark) && readFileSync(mark, "utf8") === id && existsSync(`${base}.srt`) && existsSync(`${base}.mp3`) && wholeVoice(p, base);
+    if (!ok) rmSync(mark, { force: true });
     for (let tries = 0; tries < 3 && !ok; tries++) {
+      if (tries) { console.log(`  · scene ${n}: no audio, try ${tries + 1} of 3`); Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, Math.min(5000 * tries, 20000)); } // the free service refuses for a few seconds at a time
+      rmSync(`${base}.mp3`, { force: true }); // an old recording must not pass as the new one
       run(TTS, ["--voice", v.id || "en-US-ChristopherNeural", `--rate=${v.rate || "+0%"}`, "-f", `${base}.txt`, "--write-media", `${base}.mp3`, "--write-subtitles", `${base}.srt`], { capture: true, allowFail: true });
-      ok = existsSync(`${base}.mp3`) && run("ffprobe", ["-v", "error", `${base}.mp3`], { capture: true, allowFail: true }).status === 0;
+      ok = existsSync(`${base}.mp3`) && wholeVoice(p, base);
     }
+    if (!ok) { console.log(`  · scene ${n}: made in shorter parts instead`); ok = voiceInParts(p, base, v); }
     if (!ok) die(`edge-tts gave no audio for scene ${n} (the free service sometimes refuses; try again, or a different voice in profile.json).`);
+    writeFileSync(mark, id);
     const dur = probe(`${base}.mp3`);
     const off = offsets[n] ?? LEAD;
     plan[n] = { voSeconds: +dur.toFixed(2), voOffset: off, sceneSeconds: +(Math.ceil((off + dur + TAIL) * 10) / 10).toFixed(1), words: p.split(/\s+/).length, cues: cues(`${base}.srt`).map(([a, t]) => [+(a + off).toFixed(2), t]) };
