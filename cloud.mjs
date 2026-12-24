@@ -332,6 +332,11 @@ export async function job(slug) {
   try {
     await applyInbox(slug);
     const t = readJson(queueFile).topics.find((x) => x.slug === slug);
+    // "done" but a step is open again (redo): it is made again: active, else the cloud would skip it
+    if (t?.status === "done" && STAGES.some((x) => loadState(slug).stages[x.id]?.status !== "done")) {
+      const q = readJson(queueFile), k = q.topics.find((x) => x.slug === slug);
+      k.status = t.status = "active"; delete k.doneAt; writeJson(queueFile, q);
+    }
     if (!t) console.log(`${slug} is not in the queue (yet): nothing to run`);
     else if (t.manual) console.log(`${slug} is made by hand: nothing to run`);
     else if (t.status === "active" && existsSync(path.join(dirOf(slug), "auto.json"))) {
