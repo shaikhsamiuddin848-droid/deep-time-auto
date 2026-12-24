@@ -279,7 +279,7 @@ export async function waitRender(slug, { maxHours = 5 } = {}) {
       const assets = gh(`/releases/${release(slug).id}/assets?per_page=100`) || [];
       mkdirSync(OUT, { recursive: true });
       for (const a of assets.filter((a) => a.name.startsWith(slug + "."))) {
-        execFileSync("curl", ["-s", "-L", "-m", "3600", "--retry", "5", "-o", path.join(OUT, a.name), a.browser_download_url]);
+        execFileSync("curl", ["-s", "-L", "-f", "-m", "1200", "--speed-limit", "50000", "--speed-time", "60", "--retry", "5", "--retry-all-errors", "-o", path.join(OUT, a.name), a.browser_download_url]);
         console.log(`✓ downloaded ${a.name}`);
         if (a.name.endsWith(".mp4")) noteRelease(slug, { final: a.browser_download_url });
       }
