@@ -151,6 +151,7 @@ export async function sync() {
   git("pull", "--rebase", "--autostash", "origin", "main");
   engine(); git("add", "-A", "engine");
   if (git("status", "--porcelain", "engine").trim()) { git("commit", "-q", "-m", "engine update from the PC"); pushRetry(); console.log("pushed engine"); }
+  if (git("rev-list", "--count", "origin/main..HEAD").trim() !== "0") { pushRetry(); console.log("pushed code changes"); }
   if (cfg.runIn !== "pc") { await pcStage("voice"); await pcStage("renders"); console.log("cloud mode: videos run in GitHub Actions"); return; }
   await loadPacket();
   const go = await applyInbox();
