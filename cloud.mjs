@@ -78,6 +78,8 @@ export function exportState() {
   writeJson(path.join(STATE, "queue.json"), q);
   for (const t of q.topics) {
     if (t.manual || !existsSync(path.join(dirOf(t.slug), "auto.json"))) continue;
+    // state/ is newer than this copy (the PC may hold an old one of another video): keep it, never overwrite it
+    if (String(readJson(path.join(STATE, t.slug, "auto.json"), {}).updated || "") > String(readJson(path.join(dirOf(t.slug), "auto.json"), {}).updated || "")) continue;
     const d = dirOf(t.slug), S = path.join(STATE, t.slug); mkdirSync(S, { recursive: true });
     const cp = (src, dst = path.basename(src)) => { if (existsSync(src)) copyFileSync(src, path.join(S, dst)); };
     cp(path.join(d, "auto.json")); cp(path.join(d, "script.md")); cp(path.join(d, "factcheck.md")); cp(path.join(d, "publish.json")); cp(path.join(d, "research/sources.json"), "sources.json");
