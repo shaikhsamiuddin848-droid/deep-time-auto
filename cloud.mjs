@@ -264,8 +264,9 @@ export function render(slug, quality = "delivery", only = []) {
   const rel = release(slug);
   uploadAsset(rel, tgz, "bundle.tgz");
   const scenes = only.length ? only : readdirSync(path.join(ROOT, "graphics/compositions", slug)).filter((f) => /^scene-\d\d\.html$/.test(f)).map((f) => f.slice(6, 8));
+  const started = new Date(Date.now() - 20000).toISOString(); // before the start: GitHub created_at can be a second earlier than our clock and waitRender would then never find its run
   gh("/actions/workflows/render.yml/dispatches", { method: "POST", body: { ref: "main", inputs: { slug, quality, scenes: JSON.stringify(scenes) } } });
-  noteRelease(slug, { renderStarted: new Date().toISOString(), quality });
+  noteRelease(slug, { renderStarted: started, quality });
   console.log(`started cloud ${quality} render of ${slug} (${scenes.length} scenes)`);
 }
 export async function waitRender(slug, { maxHours = 5 } = {}) {
