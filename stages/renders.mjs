@@ -7,6 +7,7 @@
 import { writeFileSync, existsSync, mkdirSync, readdirSync, rmSync, readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { homedir } from "node:os";
 import { ROOT, CH, dirOf, readJson, writeJson, logTo, sleep, run, cloud, topicOf } from "../lib.mjs";
 
@@ -19,15 +20,28 @@ export function kaggleReady() {
   return !!(user && key);
 }
 
+// On the PC: Cloudflare first (seconds, free, ~60 a day for the whole network; shared code in network-auto), Kaggle only for the rest.
+async function viaCloudflare(dir, todo, want, log) {
+  const f = path.join(ROOT, "projects/network-auto/stages/cf-stills.mjs");
+  if (!todo.length || cloud() || !existsSync(f)) return todo;
+  try {
+    const { cfStills } = await import(pathToFileURL(f));
+    const m = new Set(await cfStills(dir, todo.map((r) => ({ name: r.name, prompt: `${r.prompt.replace(/\s*\|\s*/g, ", ").replace(/,?\s*no text\.?$/i, "")}${SUFFIX}` })), log)), left = todo.filter((r) => !m.has(r.name));
+    if (m.size && left.length && left.length <= want.length * 0.15) { log(`· going on without ${left.length}: ${left.map((r) => r.name).join(", ")}`); return []; }
+    return left;
+  } catch (e) { log("· Cloudflare not used: " + String(e.message).slice(0, 160)); return todo; }
+}
+
 export default async function renders(slug) {
   const dir = dirOf(slug), log = logTo(slug, "renders");
   const outline = readJson(path.join(dir, "research/outline.json"), {}), want = outline.renders || [];
   const aiDir = path.join(dir, "footage/ai"); mkdirSync(aiDir, { recursive: true });
   const index = readJson(path.join(dir, "footage/index.json"), []);
   const have = new Set(readdirSync(aiDir).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4)));
-  const todo = want.filter((r) => !have.has(r.name));
+  let todo = want.filter((r) => !have.has(r.name));
   let skipped = null;
   const off = (topicOf(slug) || {}).aiRenders === false;
+  if (!off) todo = await viaCloudflare(dir, todo, want, log);
   if (todo.length && !off && !kaggleReady() && cloud()) throw new Error("Kaggle login is missing in the cloud: the PC makes the AI renders (node projects/deep-time-auto/cloud.mjs pc-renders " + slug + "; keep the PC on). To skip AI renders set \"aiRenders\": false for this topic.");
   if (todo.length && off) { skipped = "aiRenders: false for this topic"; log("· AI renders skipped (aiRenders: false)"); }
   else if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only.`); }
