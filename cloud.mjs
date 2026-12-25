@@ -258,7 +258,7 @@ export function render(slug, quality = "delivery", only = []) {
   const tmp = path.join(dirOf(slug), "work/bundle"); rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true });
   const put = (r) => { const s = path.join(ROOT, r); if (existsSync(s)) cpSync(s, path.join(tmp, r), { recursive: true }); };
   put(`graphics/compositions/${slug}`); put(`graphics/assets/${slug}`);
-  for (const f of ["vo", "video.json", "work/music-bed.mp3", "script.md", "publish.json"]) put(`projects/${CH}/${slug}/${f}`);
+  for (const f of ["vo", "video.json", "work/music-bed.mp3", "work/fx-bed.mp3", "script.md", "publish.json"]) put(`projects/${CH}/${slug}/${f}`);
   const tgz = path.join(dirOf(slug), "work/bundle.tgz");
   execFileSync("tar", ["-czf", "../bundle.tgz", "."], { cwd: tmp, stdio: "inherit" });
   const rel = release(slug);
