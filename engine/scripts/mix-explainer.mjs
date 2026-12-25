@@ -94,11 +94,12 @@ if (music) {
   mixOut = "[premix]";
 }
 // optional sound-effects bed (same length as the video): mixed in after the music ducking, at --sfx-db
-const sfx = opt("--sfx", null);
+const fxBed = `projects/${slug}/work/fx-bed.mp3`; // made by the auto pipelines (stages/moods-core.mjs), already at its own level
+const sfx = args.includes("--no-sfx") ? null : opt("--sfx", existsSync(path.join(root, fxBed)) ? fxBed : null);
 if (sfx) {
   inputs.push("-i", path.resolve(root, sfx));
   const sIdx = k + (music ? 1 : 0);
-  graph += `;[${sIdx}:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:${total.toFixed(3)},volume=${Number(opt("--sfx-db", -6))}dB[sfxb];${mixOut}[sfxb]amix=inputs=2:normalize=0[withsfx]`;
+  graph += `;[${sIdx}:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:${total.toFixed(3)},volume=${Number(opt("--sfx-db", sfx === fxBed ? -4 : -6))}dB[sfxb];${mixOut}[sfxb]amix=inputs=2:normalize=0[withsfx]`;
   mixOut = "[withsfx]";
 }
 graph += `;${mixOut}loudnorm=I=-14:TP=-1.5:LRA=11[aout]`;
