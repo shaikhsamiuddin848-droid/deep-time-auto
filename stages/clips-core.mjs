@@ -17,7 +17,7 @@ const strip = (h) => String(h || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " "
 const STOP = new Set("the and for with from into over under about after before this that what when where which near view photo image video footage aerial night interior exterior inside outside historic modern city people".split(" "));
 export const keyWords = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !STOP.has(w));
 export const shares = (query, text, need = 1) => { const t = " " + keyWords(text).join(" ") + " ", k = [...new Set(keyWords(query))]; return k.length > 0 && k.filter((w) => t.includes(" " + w.replace(/s$/, ""))).length >= Math.min(need, k.length); };
-const NOT = /interview|need to know|\bv\. |ribbon cutting|hearing|exhibit|hyperwall|narrated|lecture|speech|talk\b|conference|press briefing|webinar|podcast|tutorial|animation|animated|render|simulation|timeline|slideshow|trailer|vertical|logo|explained|how to|evolution\.|minecraft|game/i;
+const NOT = /interview|testif|respond|remarks|secretary|senator|committee|statement|briefing|need to know|\bv\. |ribbon cutting|hearing|exhibit|hyperwall|narrated|lecture|speech|talk\b|conference|press briefing|webinar|podcast|tutorial|animation|animated|render|simulation|timeline|slideshow|trailer|vertical|logo|explained|how to|evolution\.|minecraft|game/i;
 
 // two stock clips with the same subject words look the same on screen
 export const look = (c) => keyWords(c.title).filter((w) => w !== "stock").sort().slice(0, 4).join(" ") || c.ref;
