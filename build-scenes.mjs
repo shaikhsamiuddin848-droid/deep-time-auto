@@ -36,13 +36,14 @@ export function buildScenes(slug, only = []) {
   const keys = Object.keys(plan).sort(), last = keys.at(-1);
 
   // media: id → file under /assets/<slug>/, aspect, credit line
-  const media = {}, aspect = {}, creditOf = {}, kind = {};
+  const media = {}, aspect = {}, creditOf = {}, kind = {}, clip = {};
   for (const x of index) {
     const src = x.kind === "ai" ? path.join(proj, "footage/ai", x.file) : path.join(proj, "footage", x.file);
     if (!existsSync(src)) continue;
     const sub = x.kind === "ai" ? "ai" : "photo", dst = path.join(assets, sub, x.file);
     if (!existsSync(dst)) copyFileSync(src, dst);
     media[x.id] = `${sub}/${x.file}`; kind[x.id] = x.kind || "real";
+    if (x.clip && existsSync(path.join(proj, "footage", x.clip))) clip[x.id] = { file: x.clip, dur: +x.dur || 0, stock: !!x.stock };
     aspect[x.id] = x.w && x.h ? x.w / x.h : dims(dst);
     const c = credits.find((c) => c.file === x.file);
     if (c && x.kind !== "ai") creditOf[x.id] = `${/^unknown$|^$/i.test(c.author.trim()) ? "WIKIMEDIA COMMONS" : c.author.replace(/^(Image|Photo) (by|created by) /i, "").replace(/\s*\(.*?\)\s*/g, " ").replace(/,? using .*/i, "").replace(/\s+/g, " ").trim().slice(0, 36)} · ${c.license}`.toUpperCase();
@@ -50,7 +51,7 @@ export function buildScenes(slug, only = []) {
   const BASE = `/assets/${slug}/`;
   const framed = (id) => { const r = aspect[id] || 1, W = 1600, H = 880; const w = Math.round(Math.min(W, H * r)), h = Math.round(w / r);
     return `<div style="position:absolute;left:${(1920 - w) / 2}px;top:${(1080 - h) / 2 - 6}px;width:${w}px;height:${h}px;outline:2px solid rgba(236,230,217,.75);outline-offset:10px;box-shadow:0 30px 80px rgba(0,0,0,.8);background:url(${BASE}${media[id]}) center/contain no-repeat #111"></div>`; };
-  const stats = { real: 0, ai: 0, g: 0, warn: [], used: new Set(), uses: {} };
+  const stats = { real: 0, ai: 0, g: 0, stock: 0, clips: 0, warn: [], used: new Set(), uses: {} };
   let camI = 0;
 
   const graphic = (b) => {
@@ -68,9 +69,14 @@ export function buildScenes(slug, only = []) {
     }
     return { fill: "#0b0c0e", overJs: "DT.page()", cam: [{ scale: 1.0 }, { scale: 1.035 }], tr: "fade", items };
   };
-  const picture = (id, b, i) => {
+  const picture = (id, b, i, d) => {
     const s = { tr: "cut", items: [] };
-    if (kind[id] !== "ai" && (aspect[id] || 1.6) < 1.45) { // portrait / square: framed over its own blurred copy
+    // a video clip moves by itself; a shot longer than the clip (or with a scan over it) shows the clip's still instead
+    const v = clip[id], moves = v && !b.scan && d + 0.45 <= v.dur;
+    if (moves) { mkdirSync(path.join(assets, "clips"), { recursive: true }); const to = path.join(assets, "clips", v.file); if (!existsSync(to)) copyFileSync(path.join(proj, "footage", v.file), to);
+      s.video = { src: v.file, start: 0, zoom: [1, 1.03] }; s.over = ""; s.cam = [{ scale: 1 }, { scale: 1 }]; stats.clips++; }
+    else if (v) stats.warn.push(`${id}: shot of ${d}s is longer than the clip (${v.dur}s), its still is shown`);
+    if (moves) {} else if (kind[id] !== "ai" && (aspect[id] || 1.6) < 1.45) { // portrait / square: framed over its own blurred copy
       s.img = media[id]; s.imgFilter = BLUR_BG; s.over = framed(id) + TONE; s.cam = i % 2 ? [{ scale: 1.0 }, { scale: 1.06 }] : [{ scale: 1.06 }, { scale: 1.0 }];
     } else { s.img = media[id]; s.imgFilter = kind[id] === "ai" ? GRADE_AI : GRADE_P; s.over = TONE; s.cam = CAMS[camI++ % CAMS.length]; if (b.pos) s.imgPos = b.pos; }
     if (kind[id] === "ai") s.items.push(I(`DT.recon()`, 1560, 40, null, 0.3, "fade"));
@@ -95,8 +101,8 @@ export function buildScenes(slug, only = []) {
       if (b.s.startsWith("g:")) { s = graphic(b); stats.g += d; }
       else if (!media[b.s]) { stats.warn.push(`${n}@${b.t}: missing picture ${b.s}`); s = graphic({ s: "g:page" }); stats.g += d; }
       else {
-        s = picture(b.s, b, i); stats.used.add(b.s); stats.uses[b.s] = (stats.uses[b.s] || 0) + 1;
-        if (kind[b.s] === "ai") stats.ai += d; else stats.real += d;
+        s = picture(b.s, b, i, d); stats.used.add(b.s); stats.uses[b.s] = (stats.uses[b.s] || 0) + 1;
+        if (kind[b.s] === "ai") stats.ai += d; else if (clip[b.s]?.stock) stats.stock += d; else stats.real += d;
         if (i > 0 && beats[i - 1].s === b.s) stats.warn.push(`${n}@${b.t}: same picture twice in a row`);
       }
       shots.push({ d, ...s });
@@ -158,10 +164,10 @@ ${shots.map(shotJs).join(",\n")}
     writeFileSync(path.join(out, `scene-${n}.html`), html(n, b));
   }
   for (const [id, k] of Object.entries(stats.uses)) if (k > 3) stats.warn.push(`${id} used ${k} times`);
-  const all = stats.real + stats.ai + stats.g || 1;
-  const realPct = Math.round((100 * stats.real) / all), aiPct = Math.round((100 * stats.ai) / all), gPct = 100 - realPct - aiPct;
+  const all = stats.real + stats.ai + stats.g + stats.stock || 1;
+  const realPct = Math.round((100 * stats.real) / all), aiPct = Math.round((100 * stats.ai) / all), stockPct = Math.round((100 * stats.stock) / all), gPct = 100 - realPct - aiPct - stockPct;
   const shotsN = keys.reduce((a, n) => a + (edit.scenes[n] || []).length, 0), mins = (keys.reduce((a, n) => a + plan[n].sceneSeconds, 0) / 60).toFixed(1);
-  const summary = `${shotsN} shots · ${mins} min · real ${realPct}% · AI ${aiPct}% · graphics ${gPct}% (real ≥ 33% required)`;
+  const summary = `${shotsN} shots · ${mins} min · real ${realPct}% · AI ${aiPct}% · graphics ${gPct}%${stockPct ? ` · stock ${stockPct}%` : ""}${stats.clips ? ` · ${stats.clips} video clips` : ""} (real ≥ 33% required)`;
   writeFileSync(path.join(proj, "work/build-scenes.txt"), [summary, ...lines, ...stats.warn.map((w) => "⚠ " + w)].join("\n") + "\n");
   return { summary, lines, warn: [...new Set(stats.warn)], realPct, aiPct, used: [...stats.used] };
 }

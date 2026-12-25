@@ -10,6 +10,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { homedir } from "node:os";
 import { ROOT, CH, dirOf, readJson, writeJson, logTo, sleep, run, cloud, topicOf } from "../lib.mjs";
+import { clips } from "./clips.mjs";
 
 const SUFFIX = ", cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, 35mm, highly detailed, no text, no watermark, no identifiable people";
 const font = process.platform === "win32" ? "fontfile='C\\:/Windows/Fonts/arialbd.ttf':" : "";
@@ -42,6 +43,12 @@ export default async function renders(slug) {
   let skipped = null;
   const off = (topicOf(slug) || {}).aiRenders === false;
   if (!off) todo = await viaCloudflare(dir, todo, want, log);
+  // the free GPUs can stand still for hours: with enough real photos the video waits 3 h in all (counted over restarts), then goes on without the missing stills
+  const waitFile = path.join(dir, "work/renders-wait.txt"), real = index.filter((x) => x.kind !== "ai" && x.kind !== "junk").length;
+  if (todo.length && !existsSync(waitFile)) { mkdirSync(path.dirname(waitFile), { recursive: true }); writeFileSync(waitFile, new Date().toISOString()); }
+  const late = () => real >= 60 && Date.now() - (Date.parse(readFileSync(waitFile, "utf8")) || Date.now()) > 3 * 3600e3;
+  const goOn = () => { skipped = `no free GPU for 3 h, ${todo.length} AI stills left out`; log(`· ${skipped}: the video goes on with ${real} real photos + graphics`); todo = []; };
+  if (todo.length && late() && !/status "\S*(RUNNING|COMPLETE)/i.test(kaggleReady() ? run("node", ["scripts/kaggle.mjs", "status", `${CH}/${slug}`, "images"], { allowFail: true }) || "" : "")) goOn();
   if (todo.length && !off && !kaggleReady() && cloud()) throw new Error("Kaggle login is missing in the cloud: the PC makes the AI renders (node projects/deep-time-auto/cloud.mjs pc-renders " + slug + "; keep the PC on). To skip AI renders set \"aiRenders\": false for this topic.");
   if (todo.length && off) { skipped = "aiRenders: false for this topic"; log("· AI renders skipped (aiRenders: false)"); }
   else if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only.`); }
@@ -62,12 +69,15 @@ export default async function renders(slug) {
       await sleep(120000);
       const st = run("node", ["scripts/kaggle.mjs", "status", ks, "images"], { allowFail: true });
       if (/complete/i.test(st)) break;
-      if (/error|cancel|fail/i.test(st)) throw new Error("Kaggle run failed: " + st.trim().slice(-400) + " (log: kaggle.com → Code → your notebooks)");
+      if (/status "\S*(ERROR|CANCEL)/i.test(st)) throw new Error("Kaggle run failed: " + st.trim().slice(-400) + " (log: kaggle.com → Code → your notebooks)");
       if (Date.now() - t0 > 4.5 * 3600e3) throw new Error("Kaggle run still not finished after 4.5 h: press Run again later (it picks the finished run up)");
+      if (late() && !/status "\S*RUNNING/i.test(st)) { goOn(); break; }
       log(`· Kaggle: ${st.trim().split("\n").pop().slice(0, 120)} (${Math.round((Date.now() - t0) / 60000)} min)`);
     }
-    log(run("node", ["scripts/kaggle.mjs", "get", ks, "images"]).slice(-400));
+    if (!skipped) log(run("node", ["scripts/kaggle.mjs", "get", ks, "images"]).slice(-400));
   }
+  // real video clips (Commons + stock); a fault here never stops a video
+  try { await clips(slug, index, log); } catch (e) { log(`· video clips skipped: ${String(e.message).slice(0, 160)}`); }
   // index the renders as aNN
   let k = index.filter((x) => x.kind === "ai").length;
   for (const r of want) {
@@ -87,9 +97,10 @@ export function contactSheets(slug, index) {
   rmSync(tdir, { recursive: true, force: true }); mkdirSync(tdir, { recursive: true });
   for (const f of readdirSync(cs).filter((f) => /^contact-\d+\.jpg$/.test(f))) rmSync(path.join(cs, f));
   const list = index.filter((x) => x.kind !== "junk");
+  writeJson(path.join(cs, "contact.json"), list.map((x) => x.id)); // the order on the sheets, for the free-AI plan gate
   list.forEach((x, i) => {
     const src = x.kind === "ai" ? path.join(dir, "footage/ai", x.file) : path.join(dir, "footage", x.file);
-    spawnSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-vf", `scale=384:216:force_original_aspect_ratio=decrease,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=0x0b0c0e,drawtext=${font}text='${x.id}':x=6:y=6:fontsize=26:fontcolor=${x.kind === "ai" ? "0xc5d36a" : "white"}:box=1:boxcolor=black@0.7`, "-frames:v", "1", path.join(tdir, `t-${String(i + 1).padStart(4, "0")}.jpg`)]);
+    spawnSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-vf", `scale=384:216:force_original_aspect_ratio=decrease,pad=384:216:(ow-iw)/2:(oh-ih)/2:color=0x0b0c0e,drawtext=${font}text='${x.id}${x.clip ? " VIDEO" : ""}':x=6:y=6:fontsize=26:fontcolor=${x.kind === "ai" ? "0xc5d36a" : "white"}:box=1:boxcolor=black@0.7`, "-frames:v", "1", path.join(tdir, `t-${String(i + 1).padStart(4, "0")}.jpg`)]);
   });
   const layout = Array.from({ length: 20 }, (_, i) => `${(i % 5) * 384}_${Math.floor(i / 5) * 216}`).join("|");
   let k = 0;
