@@ -6,10 +6,10 @@
 // and the picture for a shot that is longer than the clip) + footage/index.json {clip, dur, stock} + credits.json. clips.json = done mark; when the
 // cloud searched without the stock keys, the PC adds the stock clips later.
 import { existsSync, readFileSync, writeFileSync, rmSync, statSync } from "node:fs";
-import { spawnSync } from "node:child_process";
+import { spawnSync, spawn } from "node:child_process";
 import path from "node:path";
 
-const MAX = 14, MAX_STOCK = 8, LEN = 10, MIN = 5, BUDGET = 12 * 60e3; // clips, stock clips, seconds, seconds, time for the whole search
+const MAX = 40, MAX_STOCK = 34, MAX_REAL = 12, LEN = 10, MIN = 5, BUDGET = 14 * 60e3; // clips, stock clips, seconds, seconds, time for the whole search
 const UA = "NetworkDocTool/1.0 (educational documentaries)";
 const pause = (ms) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
 const readJson = (f, d) => (existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : d), writeJson = (f, o) => writeFileSync(f, JSON.stringify(o, null, 1));
@@ -60,9 +60,12 @@ async function stockClips(query, k, log) {
   const out = [], one = async (name, f) => { try { out.push(...(await f()).filter(Boolean)); } catch (e) { log(`· ${name}: ${String(e.message).slice(0, 60)}`); if (/^40[13]/.test(e.message)) k[name] = null; } };
   if (k.px) await one("px", async () => ((await get("https://api.pexels.com/videos/search?" + new URLSearchParams({ query, per_page: "6", orientation: "landscape" }), { Authorization: k.px })).videos || []).map(pexelsHit));
   if (k.pb) await one("pb", async () => ((await get("https://pixabay.com/api/videos/?" + new URLSearchParams({ key: k.pb, q: query.slice(0, 100), per_page: "10", safesearch: "true" }))).hits || []).map(pixabayHit));
-  return out.filter((c) => shares(query, `${c.title} ${c.desc}`, 2));
+  return out.filter((c) => shares(query, `${c.title} ${c.desc}`, 2) && !/\b(abstract|flags?|protest|rally|background|loop|green ?screen|overlay|bokeh|template|animated?|3d|christmas|halloween|bikini)\b/i.test(c.title));
 }
-const ff = (a, t = 150000) => spawnSync("ffmpeg", ["-hide_banner", "-nostdin", "-y", ...a], { encoding: "utf8", timeout: t, windowsHide: true, maxBuffer: 1 << 26 });
+const ff = (a, t = 150000) => new Promise((ok) => { // not blocking: three stock clips are made side by side
+  const c = spawn("ffmpeg", ["-hide_banner", "-nostdin", "-y", ...a], { windowsHide: true, stdio: ["ignore", "ignore", "pipe"] }); let e = ""; const k = setTimeout(() => c.kill("SIGKILL"), t);
+  c.stderr.on("data", (d) => { e += d; }); c.on("error", () => { clearTimeout(k); ok({ status: 1, stderr: e }); }); c.on("close", (s) => { clearTimeout(k); ok({ status: s ?? 1, stderr: e }); });
+});
 // longest piece without a hard cut: [from, to]
 export function calm(cuts, dur) { const e = [0, ...cuts, dur]; let best = [0, 0]; for (let i = 1; i < e.length; i++) if (e[i] - e[i - 1] > best[1] - best[0]) best = [e[i - 1], e[i]]; return best; }
 // Wikimedia answers 429 when ffmpeg opens a file several times: download it once, politely, then cut it here
@@ -75,50 +78,58 @@ function fetchWhole(url, to) {
   }
   throw new Error("Wikimedia is busy (429)");
 }
-function makeClip(c, base, LEN, MIN) {
+async function makeClip(c, base, LEN, MIN) {
   const raw = base + ".raw.mp4", whole = base + ".src", take = Math.min(LEN + 5, c.dur), from = Math.max(0, Math.min(c.dur * 0.3, c.dur - take));
   try {
     const cut = (at) => ff([...(c.stock ? ["-user_agent", UA] : []), ...at, "-an", "-vf", "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,setsar=1,fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", raw]), empty = () => !existsSync(raw) || statSync(raw).size < 50000;
     if (!c.stock) { fetchWhole(c.src, whole); c = { ...c, src: whole }; }
-    let a = cut(["-ss", from.toFixed(2), "-t", take.toFixed(2), "-i", c.src]);
-    if (a.status === 0 && empty()) a = cut(["-i", c.src, "-ss", Math.min(from, 20).toFixed(2), "-t", take.toFixed(2)]); // many Wikimedia files have no index to jump with: read from the start
+    let a = await cut(["-ss", from.toFixed(2), "-t", take.toFixed(2), "-i", c.src]);
+    if (a.status === 0 && empty()) a = await cut(["-i", c.src, "-ss", Math.min(from, 20).toFixed(2), "-t", take.toFixed(2)]); // many Wikimedia files have no index to jump with: read from the start
     if (a.status !== 0 || empty()) throw new Error("could not be read");
-    const s = ff(["-i", raw, "-vf", "blackdetect=d=0.4:pix_th=0.08,select='gt(scene,0.28)',showinfo", "-f", "null", "-"]);
+    const s = await ff(["-i", raw, "-vf", "blackdetect=d=0.4:pix_th=0.08,select='gt(scene,0.28)',showinfo", "-f", "null", "-"]);
     const len = +(s.stderr.match(/Duration: 00:00:([\d.]+)/)?.[1] || 0), cuts = [...s.stderr.matchAll(/pts_time:([\d.]+)/g)].map((m) => +m[1]);
     for (const m of s.stderr.matchAll(/black_start:([\d.]+) black_end:([\d.]+)/g)) cuts.push(+m[1], +m[2]);
     let [x, y] = calm(cuts.filter((v) => v > 0 && v < len).sort((p, q) => p - q), len); if (cuts.length) { x += 0.15; y -= 0.15; } const d = Math.min(LEN, y - x);
     if (d < MIN) throw new Error(`no quiet piece of ${MIN} s`);
-    const b = ff(["-ss", x.toFixed(2), "-t", d.toFixed(2), "-i", raw, "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-maxrate", "3200k", "-bufsize", "7000k", "-g", "30", "-pix_fmt", "yuv420p", "-movflags", "+faststart", base + ".mp4"]);
-    const j = ff(["-ss", (d / 2).toFixed(2), "-i", base + ".mp4", "-frames:v", "1", "-q:v", "3", base + ".jpg"]);
+    const b = await ff(["-ss", x.toFixed(2), "-t", d.toFixed(2), "-i", raw, "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-maxrate", "3200k", "-bufsize", "7000k", "-g", "30", "-pix_fmt", "yuv420p", "-movflags", "+faststart", base + ".mp4"]);
+    const j = await ff(["-ss", (d / 2).toFixed(2), "-i", base + ".mp4", "-frames:v", "1", "-q:v", "3", base + ".jpg"]);
     if (b.status !== 0 || j.status !== 0 || !existsSync(base + ".jpg")) throw new Error("could not be cut");
     return +d.toFixed(2);
   } catch (e) { rmSync(base + ".mp4", { force: true }); rmSync(base + ".jpg", { force: true }); throw e; } finally { rmSync(raw, { force: true }); rmSync(whole, { force: true }); }
 }
 
 // queries = [[search, scene], ...] best first; index = footage/index.json (gets the clips, the caller writes it); curl = the pipeline's own; kinds = its words
-export const needsClips = (root, dir) => { const m = readJson(path.join(dir, "footage/clips.json"), null), k = env(root); return !m || (!m.stockSearched && !!(k.px || k.pb)); };
+export const needsClips = (root, dir) => { const m = readJson(path.join(dir, "footage/clips.json"), null), k = env(root); return !m || (!!(k.px || k.pb) && (!m.stockSearched || (!m.words && existsSync(path.join(dir, "research/clip-words.json"))))); };
 export async function addClips({ root, dir, queries: Q, index, curl, log, kinds = { real: "real", stock: "real" }, commons = true, max = MAX, maxStock = MAX_STOCK, len = LEN, min = MIN }) {
   if (!needsClips(root, dir) || !Q.length) return 0;
+  // searches written for film clips (gate-ai.mjs, clipWords): [[search, scene, pass, second in the scene]]; the photo searches name people and places no stock library has
+  const words = readJson(path.join(dir, "research/clip-words.json"), null), own = Array.isArray(words) && words.length > 0;
   const foot = path.join(dir, "footage"), mark = path.join(foot, "clips.json"), before = readJson(mark, null), old = index.filter((x) => x.clip), has = new Set(old.map((x) => x.file));
   const cf = path.join(foot, "credits.json"), credits = readJson(cf, []).filter((c) => !c.clip || has.has(c.file)) /* no leftovers of a run that was cut off */, k = env(root), t0 = Date.now();
   const used = new Set(credits.filter((c) => c.clip).flatMap((c) => [c.source, look(c)])), per = {}; let n = old.length, stock = old.filter((x) => x.stock).length; for (const x of old) per[x.scene] = (per[x.scene] || 0) + 1;
-  const add = (c, scene, query) => {
-    const id = `v${String(n + 1).padStart(2, "0")}`, name = `${id}-${c.title.replace(/\.[^.]+$/, "").replace(/[^\w]+/g, "-").slice(0, 30).toLowerCase()}`; used.add(c.ref); used.add(look(c));
-    let dur; try { dur = makeClip(c, path.join(foot, name), len, min); } catch (x) { log(`· clip "${c.title.slice(0, 50)}": ${String(x.message).slice(0, 60)}`); return false; }
-    n++; if (c.stock) stock++; per[scene] = (per[scene] || 0) + 1;
-    index.push({ id, file: `${name}.jpg`, clip: `${name}.mp4`, dur, ...(c.stock ? { stock: true } : {}), title: `VIDEO CLIP: ${c.title}`.slice(0, 140), desc: c.desc.slice(0, 240), date: "", w: 1920, h: 1080, query, scene, kind: c.stock ? kinds.stock : kinds.real });
+  let num = old.reduce((a, x) => Math.max(a, +x.id.slice(1) || 0), 0);
+  const add = async (c, scene, query, at) => {
+    const id = `v${String(++num).padStart(2, "0")}`, name = `${id}-${c.title.replace(/\.[^.]+$/, "").replace(/[^\w]+/g, "-").slice(0, 30).toLowerCase()}`; used.add(c.ref); used.add(look(c)); per[scene] = (per[scene] || 0) + 1; // taken at once: other lanes work at the same time
+    let dur; try { dur = await makeClip(c, path.join(foot, name), len, min); } catch (x) { log(`· clip "${c.title.slice(0, 50)}": ${String(x.message).slice(0, 60)}`); per[scene]--; return false; }
+    n++; if (c.stock) stock++;
+    index.push({ id, file: `${name}.jpg`, clip: `${name}.mp4`, dur, ...(c.stock ? { stock: true } : {}), ...(at != null ? { at } : {}), title: `VIDEO CLIP: ${c.title}`.slice(0, 140), desc: c.desc.slice(0, 240), date: "", w: 1920, h: 1080, query, scene, kind: c.stock ? kinds.stock : kinds.real });
     credits.push({ file: `${name}.jpg`, source: c.ref, title: c.title, author: c.author, license: c.license, page: c.page, clip: true });
     writeJson(cf, credits); log(`✓ clip ${id} (${dur} s, ${c.stock ? "stock" : "Commons"}, scene ${scene}): ${c.title.slice(0, 70)}`); return true;
   };
   const timeLeft = () => Date.now() - t0 < BUDGET;
   if (!before && commons) { // the real thing first
     let real = []; try { real = commonsClips(Q.slice(0, 24), curl, log); } catch (x) { log("· Commons clips: " + String(x.message).slice(0, 80)); }
-    for (const c of real) { if (c.dur < min + 1) continue; if (n >= max || !timeLeft()) break; if ((per[c.scene] || 0) < 2) add(c, c.scene, c.query); }
+    for (const c of real) { if (c.dur < min + 1) continue; if (n >= Math.min(max, MAX_REAL) || !timeLeft()) break; if ((per[c.scene] || 0) < 2) await add(c, c.scene, c.query); }
   }
-  for (const [q, s] of Q) { if (n >= max || stock >= maxStock || !timeLeft() || !(k.px || k.pb)) break; if ((per[s] || 0) >= 1) continue;
-    const c = (await stockClips(q, k, log)).filter((x) => x.dur >= min && !used.has(x.ref) && !used.has(look(x)));
-    for (const x of c.slice(0, 2)) if (add(x, s, q)) break; }
-  const searched = !!(k.px || k.pb); writeJson(mark, { at: new Date().toISOString(), clips: n, stock, stockSearched: searched });
+  const list = own ? words : Q; let next = 0, going = 0;
+  await Promise.all([0, 1, 2].map(async () => { while (next < list.length && n + going < max && stock + going < maxStock && timeLeft() && (k.px || k.pb)) {
+    const [q, s, pass = 1, at] = list[next++]; if ((per[s] || 0) >= pass) continue;
+    going++; try {
+      const c = (await stockClips(q, k, log)).filter((x) => x.dur >= min);
+      for (let go = 0; go < 2; go++) { const x = c.find((x) => !used.has(x.ref) && !used.has(look(x))); if (!x || await add(x, s, q, at)) break; }
+    } finally { going--; }
+  } }));
+  const searched = !!(k.px || k.pb); writeJson(mark, { at: new Date().toISOString(), clips: n, stock, stockSearched: searched, words: own });
   log(`video clips: ${n} (${n - stock} from Wikimedia Commons, ${stock} stock${searched ? "" : ", the PC looks for stock later"}) in ${Math.round((Date.now() - t0) / 1000)} s`);
   return n - old.length;
 }
