@@ -20,8 +20,10 @@
     "Chicxulub crater",
     "Cretaceous–Paleogene extinction event"
    ],
-   "status": "done",
-   "doneAt": "2026-12-22"
+   "status": "uploaded",
+   "doneAt": "2026-12-22",
+   "uploadedAt": "2026-12-28",
+   "youtube": "https://youtu.be/g37YDmanEI8"
   },
   {
    "slug": "messinian-salinity-crisis",
