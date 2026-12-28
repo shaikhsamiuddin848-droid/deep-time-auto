@@ -1,0 +1,65 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Missoula floods",
+  "url": "https://en.wikipedia.org/wiki/Missoula_floods",
+  "file": "wiki-Missoula_floods.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "J Harlen Bretz",
+  "url": "https://en.wikipedia.org/wiki/J_Harlen_Bretz",
+  "file": "wiki-J_Harlen_Bretz.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Channeled Scablands",
+  "url": "https://en.wikipedia.org/wiki/Channeled_Scablands",
+  "file": "wiki-Channeled_Scablands.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The World's Largest Floods, Past and Present",
+  "url": "https://pubs.usgs.gov/circ/2004/circ1254/pdf/circ1254.pdf",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "2023_Sola_WelcomeBretz.pdf",
+  "url": "https://www.geology.cwu.edu/facstaff/nick/gFLOODS/2023_Sola_WelcomeBretz.pdf",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Pleistocene Megaflood Discharge in Grand Coulee, Channeled Scabland, USA",
+  "url": "https://doi.org/10.1029%2F2021JF006135",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The Channeled Scablands of the Columbia Plateau",
+  "url": "https://doi.org/10.1086%2F623053",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "The Spokane Flood beyond the Channeled Scablands",
+  "url": "https://doi.org/10.1086%2F623179",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "About Forty Last-Glacial Lake Missoula Jökulhlaups through Southern Washington",
+  "url": "https://doi.org/10.1086%2F628553",
+  "file": "web-9.md"
+ }
+]

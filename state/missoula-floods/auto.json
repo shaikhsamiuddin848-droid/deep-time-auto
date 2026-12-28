@@ -1,0 +1,62 @@
+{
+ "slug": "missoula-floods",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-28T12:36:17.576Z",
+   "at": "2026-12-28T12:36:59.330Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 40
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-28T12:36:59.331Z",
+   "at": "2026-12-28T12:37:00.550Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-28T12:37:00.551Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-28T12:37:00.551Z"
+}

@@ -1,0 +1,1560 @@
+You are the writer and fact checker for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs): voiceover-only films about Earth's lost past and the discoveries that revealed it.
+TOPIC: Missoula Floods and J Harlen Bretz
+ANGLE: Bretz claimed in the 1920s that one giant flood carved eastern Washington, was mocked for 40 years and proved right; Channeled Scablands and giant ripple marks
+WORKING TITLE: The Flood Scientists Said Was Impossible
+Below: the channel rules, and the RAW SOURCES (Wikipedia + the papers, agencies and museum pages they cite).
+
+YOUR JOB: write the full narration of a 25–30 minute documentary, using ONLY facts in the RAW SOURCES.
+- 16–24 scenes (aim 20). Each scene = ONE paragraph of spoken narration, ~180–230 words; the last scene ~90 words. TOTAL 3,600–4,600 words (George reads ~150 words a minute: 4,000 words ≈ 27 min). Never pad: if the story runs out, add a second discovery thread from the sources.
+- Structure: cold open (first 30 s: drop into the past world + ONE impossible true fact + the question; no greeting) → the world as it was (second person allowed: "If you stood here 90 million years ago…") → how we found out (first clue → the people/expedition → the core/fossil/scan → the paper, real scientists named) → what it changed ("we were wrong about…": old idea vs new evidence; where scientists still argue, give both sides) → today's stake → a quiet memorable last line (at most one short subscribe line).
+- A fresh question or reveal every 2–3 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
+- American spelling; miles/feet/°F first with metric after; "million years ago" spelled out; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
+- Title: ≤ 60 characters, honest curiosity ("When ___ Was ___", "We Were Wrong About ___", "What They Found Inside ___", "The ___ That Shouldn't Exist"); never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS / emoji.
+- CHAPTERS: 5–8 chapter cards ("LAYER I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (fossils, cores, ships, sites, museum specimens, maps, the real scientists' institutions; never a different site posing as this one).
+- RENDERS: 35–60 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: past landscapes, extinct animals, deep sea, cut-aways, ice-sheet interiors, the moment of an event. NEVER a real or named person (no scientists, explorers, crews' faces); anonymous prehistoric people only as silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
+- SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+2: …
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+1 | other-name | prompt
+(scene number | name | prompt; 35–60 lines)
+<<<SOURCES>>>
+- Author et al. YEAR, Journal (what it showed): https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: 5.96–5.33 million years ago"), what you changed from the draft and why, and what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Deep Time: channel rules
+
+New faceless Earth-discovery channel, set up 2026-12-09 from the niche study in `channels/_research/discovery-niche.md` (New Nature, Astrum Earth, Mr. Science: ~1M+ median views with honest curiosity titles and cinematic visuals). Read `profile.json` first.
+
+## Lane (vs. Strange Earth)
+- **Deep Time = Earth's lost past and the discoveries that revealed it**: past worlds, ancient climates, giant animals, impacts, ice ages, oldest rocks/ice/water, lost land, mass extinctions, early humans' world (never real named people).
+- **Strange Earth = strange real places as they are today.** If a topic sits on both topic lists, it is made on one channel only (check both `topics.md` before starting).
+
+## Format (fixed)
+- **Voiceover only.** No AI avatar, no presenter, no talking head, no split-screen host (user decision 2026-12-09).
+- **25–35 min**, script **3,000–5,000 words** (aim ~4,000). Never pad: if the story runs out at 22 min, add a second discovery thread, not filler.
+- 1920×1080, calm British narrator (ai33 **George**, see profile), slow premium pace, a cut every **5–7 s**.
+- One video a week at most; quality over quantity.
+
+## Script structure
+1. **Cold open (0:00–0:30)**: drop straight into the place/past world + one "impossible" true fact + the question. No "Welcome to Deep Time", no channel intro, no "in this video".
+2. **The world as it was** (immersive, second person allowed: "If you stood here 90 million years ago…").
+3. **How we found out**: the discovery story in order (first clue → the people/expedition → the drill core / fossil / scan → the paper). Real scientists are named and quoted from their papers/interviews; they are never AI-drawn.
+4. **What it changed** ("We were wrong about…"): the old idea vs the new evidence. Where scientists still argue, say so and give both sides.
+5. **Today's stake**: why it matters now (climate, sea level, a new expedition, a race, a risk). End on a quiet, memorable line, then a one-line subscribe ask at most.
+- 5–8 chapters, each with a chapter card. Every 2–3 min a fresh question or reveal to keep retention.
+- **Every claim true and sourced** (paper, agency, museum). Numbers checked twice. Use "scientists think / the evidence suggests" where it isn't settled. No made-up quotes, no invented "NASA said".
+- AI text via OmniRoute (`npm run llm`) is a draft only; Claude checks every fact and every line against these rules.
+
+## Titles
+- Honest curiosity, short (≤ ~60 chars). Winning formats:
+  - "When Antarctica Was a Jungle" / "When the Mediterranean Dried Up"
+  - "We Were Wrong About Megalodon"
+  - "What They Found Inside the Oldest Ice on Earth"
+  - "The Crater That Shouldn't Exist"
+- **Never**: NASA CONFIRMED, SHOCKING, BREAKING, UNREAL, WATCH NOW, "scientists are terrified", all caps, emoji, fake urgency, claims the video doesn't prove.
+- "(4K)" or "(No AI narration)" are not used: the visuals include AI renders and we say so.
+
+## Thumbnails
+- One big cinematic visual (a photoreal past-world render or a striking real photo), dark obsidian edges.
+- **2–4 words** in wide-spaced **Cinzel**, limestone white, one word in lichen green; optional tiny Plex Mono era tag ("66 MILLION YEARS AGO").
+- No arrows, red circles, news bars, logos (NASA/CNN/etc.), shocked faces, real people. Premium and quiet beats loud.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Visuals
+- **At least a third real material**: expedition/ship footage, fossils, cores, dig sites, NASA/NOAA/USGS/NSF imagery, museum photos, maps (`npm run archive`, agency media libraries; credits in `projects/deep-time/<video>/footage/credits.json`).
+- **AI renders** (`npm run kaggle`) for the past and the unseeable: ancient landscapes, extinct animals, cut-aways, deep sea, ice-sheet interiors. Photoreal, nature-documentary framing. Tag **AI RECONSTRUCTION** small in a corner when a render could pass for a photo.
+- **Never AI-generate real people** (scientists, explorers, any named person). Anonymous prehistoric humans only from behind/silhouette, never presented as a specific individual.
+- Stock (`npm run footage`) only when it honestly matches what is said (generic ocean/ice/rock is fine with general narration; never stock of a different site posing as the real one).
+- No fake news bars, LIVE tags, channel logos of real broadcasters or agencies over footage.
+- Vary shot types: render, real photo, map/globe, core-sample cut-away, era strip, big number, real footage — never two of the same in a row for long.
+
+## Look (must stay distinct, see `channels/STYLES.md`)
+- Colours: obsidian black, basalt grey, limestone white, **lichen green** accent, iron-oxide red only for danger/extinction moments.
+- Fonts: Cinzel (titles, wide-spaced), IBM Plex Sans (text), IBM Plex Mono (eras, numbers, data).
+- Signature graphics: **era strip** (geologic-time ribbon with sliding marker), **core sample** cut-away, **then/now globe**, **LAYER I** chapter cards with a strata wipe, Plex Mono count-ups.
+- Never reuse another channel's cards: no DOC cards, no Strange Earth pin tags/parchment, no Last Light CHAPTER cards, no Impact Desk paper.
+
+## Audio
+- Voice: ai33 George (`elevenlabs_JBFqnCBsd6RMkjVDRZzb`), speed 1.0. Check credits before voicing a 4,000-word script.
+- Music: own set in `music/deep-time/` (ambient wonder / slow cinematic / low tension), −20 dB under voice, switch per chapter with 4 s crossfades. Licensed only (Epidemic Sound or CC BY with credit).
+- Light SFX only (wind, water, distant rumble) under renders; no whooshes on every cut.
+- Final loudness −14 LUFS; captions `.srt` delivered with the video.
+
+## Publishing
+- Description: 2-line hook (no clickbait), chapters, **sources** (papers with year, agencies, museums), footage/photo credits, music credit, AI disclosure line + footer from profile.json.
+- Tick YouTube's "altered or synthetic content" box when AI renders are realistic.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Missoula floods
+https://en.wikipedia.org/wiki/Missoula_floods
+
+Missoula floods
+https://en.wikipedia.org/wiki/Missoula_floods
+
+The Missoula floods (also known as the Spokane floods, the Bretz floods, or Bretz's floods) were a series of cataclysmic glacial lake outburst floods that swept periodically across the area that would become eastern Washington, northern Idaho and northern Oregon, and down the Columbia River Gorge at the end of the last ice age. These floods were the result of periodic sudden ruptures of the ice dam on the Clark Fork River that created Glacial Lake Missoula. After each ice dam rupture, the waters of the lake would rush down the Clark Fork and the Columbia River, flooding much of eastern Washington and the Willamette Valley in western Oregon. After the lake drained, the ice would reform, creating glacial Lake Missoula again.
+
+
+== Early flood stories and postulates ==
+Native American flood stories have been passed on for millennia and may have been inspired by firsthand witnesses of the ancient megafloods. The Kalapuya people described an atswin (flood) in the story of "Panther, Coyote, Whale's Daughter, The Flood, Obtaining the Fire". Evidence also comes from local topographic naming. The Sahaptin name given to the Rattlesnake Ridge near Hanford, Washington is Laliik, which translates as "stands above the water". Yet, there is no water around Rattlesnake Ridge today.
+Some early explorers, military, local teachers and scientists had from the beginning ascribed the Scablands to extensive flows of water. Probably the two most germane to the flood story are the 1882 expedition of Lt. Thomas William Symons (U.S. Army Corps of Engineers) for naming glacial Lake Lewis and the 1885 explorations of T.C. Chamberlin for identifying the source of the floodwater as Glacial Lake Missoula. In March 1917, Thomas Bonser wrote an article for The Spokesman-Review about pre-historic Spokane, in which he accurately described what is now called Glacial Lake Columbia. In 1910,  J. Pardee published a paper that identified Glacial Lake Missoula.
+Thomas Large, Alonzo Pearl Troth, Thomas Bonser, Joseph McMacken, and others conducted fieldwork in and around Spokane that led to a deeper understanding of the local geology and paleobotany. Their work made the previous existence of a giant lake in that area widely known not only to scientists, but also to the general public. Thomas Large reported in 1922 his own observations regarding glaciations and possible floods in Science and gave the hypothetical lake the name Lake Spokane.
+
+
+== Flood estimates ==
+These floods have been researched since the 1920s. During the last deglaciation that followed the end of the Last Glacial Maximum, geologists estimate that a cycle of flooding and reformation of the lake lasted an average of 55 years and that the floods occurred dozens of times over the 2,000 years between 15,000 and 13,000 years ago. U.S. Geological Survey hydrologist Jim O'Connor and Spain's Museo Nacional de Ciencias Naturales scientist Gerardo Benito have found evidence of at least twenty-five massive floods, the largest discharging about 10 cubic kilometers per hour (2.7 million m³/s, 13 times that of the Amazon River). Alternate estimates for the peak flow rate of the largest flood range up to 17 cubic kilometers per hour. The maximum flow speed approached 36 meters/second (130 km/h or 80 mph).
+Within the Columbia River drainage basin, detailed investigation of the Missoula floods' glaciofluvial deposits, informally known as the Hanford formation, has documented the presence of Middle and Early Pleistocene Missoula flood deposits within the Othello Channels, Columbia River Gorge, Channeled Scabland, Quincy Basin, Pasco Basin, and the Walla Walla Valley. Based on the presence of multiple interglacial calcretes interbedded with flood deposits, magnetostratigraphy, optically stimulated luminescence dating, and unconformity truncated clastic dikes, it has been estimated that the oldest of the Pleistocene Missoula floods happened before 1.5 million years ago. Because of the fragmentary nature of older glaciofluvial deposits, which have been largely removed by subsequent Missoula floods, within the Hanford formation, the exact number of older Missoula floods, which are known as ancient cataclysmic floods, that occurred during the Pleistocene cannot be estimated with any confidence.
+
+
+== Flood hypothesis proposed ==
+
+Geologist J Harlen Bretz first recognized evidence of the catastrophic floods, which he called the Spokane floods, in the 1920s. He was researching the Channeled Scablands in Eastern Washington, the Columbia Gorge, and the Willamette Valley of Oregon. Beginning in the summer of 1922, Bretz conducted field research on the Columbia River Plateau for the next seven years. He had been interested in unusual erosion features in the area since 1910 after seeing a newly published topographic map of the Potholes Cataract. Bretz coined the term Channeled Scablands in 1923 to refer to the area near the Grand Coulee, where massive erosion had cut through basalt deposits.  Bretz published a paper in 1923 arguing that the Channeled Scablands in Eastern Washington were caused by massive flooding in the distant past.
+Bretz's view, which was seen as arguing for a catastrophic explanation of the geology, ran against the prevailing view of uniformitarianism, and Bretz's views were initially disregarded.  The Geological Society of Washington, D.C., invited the young Bretz to present his previously published research at a January 12, 1927, meeting where several other geologists presented competing theories.  Another geologist at the meeting, J.T. Pardee, had worked with Bretz and had evidence of an ancient glacial lake that lent credence to Bretz's theories.  Bretz defended his theories, which kicked off an acrimonious 40-year debate over the origin of the Scablands. Both Pardee and Bretz continued their research over the next 30 years, collecting and analyzing evidence that led them to identify Lake Missoula as the source of the Spokane flood and creator of the channeled scablands.
+After Pardee studied the canyon of the Flathead River, he estimated that flood waters above 45 miles per hour (72 km/h) would be required to roll the largest of the boulders moved by the flood.  He estimated the water flow was 9 cubic miles per hour (38 km3/h), more than the combined flow of every river in the world.  More recent estimates place the flow rate at ten times the flow of all current rivers combined.
+The Missoula floods have also been referred to as the Bretz floods in honor of Bretz.
+
+
+== Flood initiation ==
+
+The Cordilleran ice sheet formed a glacial dam across the Clark Fork valley, creating a large lake just southeast of modern-day Sandpoint. Repeated failures of this dam triggered jökulhlaups, a type of glacial outburst flood. The exact cause of these failures is disputed. Cataclysms on the Columbia: The Great Missoula Floods suggests that the ice dam may have been floated by the lake, allowing water to flow underneath and disintegrate the dam. A 2020 review article found that either overtopping or tunneling, possibly accompanied by thermal erosion, caused the dam to fail.
+
+
+== Flood events ==
+As the water emerged from the Columbia River gorge, it backed up again at the 1 mile (1.6 km) wide narrows near Kalama, Washington. Some temporary lakes rose to an elevation of more than 400 ft (120 m), flooding the Willamette Valley to Eugene, Oregon and beyond. Iceberg-rafted glacial erratics and erosion features are evidence of these events. Lake-bottom sediments deposited by the floods have contributed to the agricultural richness of the Willamette and Columbia Valleys. Glacial deposits overlaid with centuries of windblown sediments (loess) have scattered steep, southerly sloping dunes throughout the Columbia Valley, ideal conditions for orchard and vineyard development at higher latitudes.
+After analysis and controversy, geologists now believe that there were 40 or more separate floods, although the exact source of the water is still being debated. The peak flow of the floods is estimated to be 27 cubic kilometers per hour (6.5 cubic miles per hour). The maximum flow speed approached 36 meters/second (130 km/h or 80 mph). Up to 1.9×1019 joules of potential energy were released by each flood (the equivalent of 4,500 megatons of TNT). For comparison, this is 90 times more powerful than the most powerful nuclear weapon ever detonated, the 50-megaton "Tsar Bomba". The cumulative effect of the floods was to excavate 210 cubic kilometres (50 cu mi) of loess, sediment, and basalt from the Channeled Scablands of eastern Washington and to transport it downstream.
+
+
+=== Multiple flood hypothesis ===
+
+The multiple flood hypothesis was first proposed by R.B. Waitt Jr. in 1980.  Waitt argued for a sequence of 40 or more floods. Waitt's proposal was based mainly on analysis from glacial lake bottom deposits in Ninemile Creek and the flood deposits in Burlingame Canyon. His most compelling argument for separate floods was that the Touchet bed deposits from two successive floods were found to be separated by two layers of volcanic ash (tephra), with the ash separated by a fine layer of windblown dust deposits, located in a thin layer between sediment layers ten rhythmites below the top of the Touchet beds. The two layers of volcanic ash are separated by 1–10 centimetres (0.4–3.9 in) of airborne nonvolcanic silt. The tephra is Mount St. Helens ash that fell in Eastern Washington. By analogy, since there were 40 layers with comparable characteristics at Burlingame Canyon, Waitt argued they all could be considered to have similar separation in deposition time.
+
+
+=== Controversy over the number and source of floods ===
+The controversy about whether the Channeled Scabland landforms were formed mainly by multiple periodic floods or by a single grand-scale cataclysmic flood from late Pleistocene Glacial Lake Missoula or an unidentified Canadian source continued through 1999.  Shaw's team of geologists reviewed the sedimentary sequences of the Touchet beds and concluded that the sequences do not automatically imply multiple floods separated by decades or centuries. Rather, they proposed that sedimentation in the Glacial Lake Missoula basin resulted from jökulhlaups draining into Lake Missoula from British Columbia to the north.  Further, Shaw's team proposed the scabland flooding might have partially originated from an enormous subglacial reservoir that extended over much of central British Columbia, particularly including the Rocky Mountain Trench, which may have discharged by several paths, including one through Lake Missoula. This discharge, if occurring concurrently with the breach of the Lake Missoula ice dam, would have provided significantly larger volumes of water.  Further, Shaw and the team proposed that the rhythmic Touchet beds result from multiple pulses or surges within a larger flood.
+
+In 2000, a team led by Komatsu simulated the floods numerically with a 3-dimensional hydraulic model. They based the Glacial Lake Missoula discharge rate on the rate predicted for the Spokane Valley–Rathdrum Prairie immediately downstream of Glacial Lake Missoula, for which several previous estimates had placed the maximum discharge of 17 × 106m3/s and the total amount of water discharged equal to the maximum estimated volume of Lake Missoula (2184 km3). Neglecting erosion effects, their simulated water flow was based on modern-day topography. Their major findings were that the calculated water depth in each flooded location except for the Spokane Valley–Rathdrum Prairie was shallower than the field evidence showed. For example, their calculated water depth at the Pasco Basin–Wallula Gap transition zone is about 190 m, significantly less than the 280–300 m flood depth indicated by high-water marks. They concluded that a flood of ~106m3/s could not have made the observed high-water marks.
+In a comment on the Komatsu analysis, Brian Atwater and colleagues observed substantial evidence for multiple large floods, including mud cracks and animal burrows in lower layers, which were filled by sediment from later floods. Further, evidence for multiple flood flows up sidearms of Glacial Lake Columbia spread over many centuries has been found.  They also pointed out that the discharge point from Lake Columbia varied with time, originally flowing across the Waterville Plateau into Moses Coulee, but later, when the Okanagan lobe blocked that route, eroding the Grand Coulee to discharge there as a substantially lower outlet. The Komatsu analysis does not evaluate the impact of the considerable erosion observed in this basin during the flood or floods. However, the assumption that flood hydraulics can be modeled using modern-day topography is an area that warrants further consideration. Earlier narrower constrictions at places such as Wallula Gap and through the Columbia Gorge would be expected to produce higher flow resistance and correspondingly higher floods.
+
+
+=== The current understanding ===
+The dating for Waitt's proposed separation of layers into sequential floods has been supported by subsequent paleomagnetism studies, which support a 30–40 year interval between depositions of Mount St. Helens' ash, and hence flood events, but do not preclude an up to 60-year interval.  Offshore deposits on the bed of the Pacific at the mouth of the Columbia River include 120 meters of material deposited over a several thousand-year period corresponding to multiple scabland floods seen in the Touchet Beds.  Based on Waitt's identification of 40 floods, this would give an average separation between floods of 50 years.
+
+
+
+### SOURCE S2: J Harlen Bretz
+https://en.wikipedia.org/wiki/J_Harlen_Bretz
+
+J Harlen Bretz
+https://en.wikipedia.org/wiki/J_Harlen_Bretz
+
+J Harlen Bretz (September 2, 1882 – February 3, 1981) was an American geologist, best known for his research that led to the acceptance of the Missoula floods and for his work on caves.
+
+
+== Early life and education ==
+Bretz was born on September 2, 1882, in the small town of Saranac, Michigan. He was the first of Oliver Joseph Bretz and Rhoda Maria Howlett's five children. His father was a farmer, and a descendant of early German settlers in Ohio, John Bretz.
+The county's birth registry recorded his name as "Harlan J Bretz" at birth, but he was listed as "Harland J Bretz" on the 1900 United States Census. When he entered college in 1901, he applied as "J Harlen Bretz". At around the time he completed his graduate studies in 1913, he stopped using a point after the initial at "J". According to his two children, his given name was actually "Harley". Bretz's daughter Rhoda Bretz Riley went on to explain that "he invented the Harlen thing, just as he had invented the J in front of his name", though this contradicts official records. Most friends and associates just called him "Doc" in his later life.
+Bretz earned an AB degree in biology from Albion College in 1905, then started his career as a high school History and Physiography (study of the physical features of the Earth's surface) teacher in Seattle. During this time, he became interested in the geology of Eastern Washington, and began studying the glacial geology of the Puget Sound area. He continued his studies at the University of Chicago where he earned his PhD in geology in 1913. He became an assistant professor of geology, first at the University of Washington and then the University of Chicago.
+
+
+== Spokane floods ==
+In the summer of 1922, and for the next seven years, Bretz conducted field research of the Columbia River Plateau. From the summer of 1922 through 1931 he wrote 15 papers.
+Since 1910 he had been interested in unusual erosion features in the area after seeing a newly published topographic map of the Potholes Cataract. Bretz coined the term Channeled Scablands in 1923 to describe the area near the Grand Coulee, where massive erosion had cut through basalt deposits. The area was a desert, but Bretz's theories required cataclysmic water flows to form the landscape, for which Bretz coined the term Spokane Floods in a 1925 publication.
+Bretz published a paper in 1923, arguing that the Channelled Scablands in Eastern Washington were caused by massive flooding in the distant past. This was seen as arguing for a catastrophic explanation of the geology, against the prevailing view of uniformitarianism, and Bretz's views were initially met with skepticism (but repeatedly passed peer review). However, as the nature of the Ice Age was better understood, Bretz's original research was vindicated, and by the 1950s his conclusions were also vindicated.
+Bretz encountered resistance to his theories from the geology establishment of the day. The geology establishment was resistant to this theory for the origin of a broad landscape for a variety of reasons, including lack of familiarity with the remote areas of the interior Pacific Northwest where the research was based, and the lack of status and reputation of Bretz in the eyes of the geology establishment. Furthermore, his theory implied the potential possibilities of a Biblical flood, which the scientific community rejected. The Geological Society of Washington invited the young Bretz to present his previously published research at a meeting on January 12, 1927, where several other geologists presented competing theories. Bretz saw this as an ambush, and referred to the group as six "challenging elders". Their intention was to defeat him in a public debate, and thereby end the challenge his theories posed to their conservative interpretation of uniformitarianism.
+Another geologist at the meeting, Joseph Pardee, had worked with Bretz and had evidence of an ancient glacial lake that lent credence to Bretz's theories. Pardee, however, lacked the academic freedom of Bretz, as he worked for the United States Geological Survey, so did not enter the fray.
+Bretz defended his theories, kicking off an acrimonious 40-year debate over the origin of the Scablands. As he wrote in 1928, "Ideas without precedent are generally looked upon with disfavor and men are shocked if their conceptions of an orderly world are challenged". One of Bretz's most vocal academic opponents was Richard Foster Flint.
+Both Pardee and Bretz continued their research over the next 30 years, collecting, analyzing and successfully publishing evidence that eventually identified Lake Missoula as the source of the Spokane Floods and creator of the Channelled Scablands. Research on open channel hydraulics and NASA satellite images in the 1970s further vindicated Bretz's and Pardee's theories.
+National Geographic observes: "As philosopher Thomas Kuhn observed, new scientific truths often win the day not so much because opponents change their minds, but because they die off. By the time the Geological Society of America recognized Bretz's work with the Penrose Medal, the field's highest honor, it was 1979 and Bretz was 96 years old. He joked to his son, "All my enemies are dead, so I have no one to gloat over."
+
+
+== Caves and karst ==
+Bretz wrote an extremely influential paper on the morphology and origin of limestone caves in 1942, followed by detailed studies of the caves of Missouri in 1956, and Illinois with Stanley Harris, in 1961.
+
+
+== Later life ==
+Bretz and his wife Fanny Belle Challis (1881–1972), whom he had met at Albion College, married in 1906, and had two children, Rudolf Challis Bretz and Rhoda Bretz Riley. The Bretz family settled in Homewood, Illinois where they bought property and constructed a Sears Catalog Home on it in 1921. Bretz nicknamed the property "Boulderstrewn" because of all the rocks and minerals he collected and was given that were placed around the property. He donated a portion of this collection to Albion College in the 1970s. Boulderstrewn was renowned for being an active place, where Bretz hosted many parties with students and faculty from the University of Chicago. His post-retirement body of work includes Geology of the Chicago Region (1955), The Caves of Missouri (1956), Washington's Channeled Scabland (1959), Caves of Illinois (1961), and Geomorphic History of the Ozarks (1965), in addition to his 1949 Incomplete Genealogy of the Family of John Bretz Of Fairfield Co, Ohio, with a Partial History of One Line of Descent in this Family.
+
+
+== Awards and honors ==
+The National Speleological Society made Bretz an honorary member in 1954.
+Bretz received the Penrose Medal, the Geological Society of America's highest award, in 1979, at the age of 96. After this award, he told his son: "All my enemies are dead, so I have no one to gloat over."
+Each year at Albion College, the J Harlen Bretz Award is given to the most outstanding senior in the geology department.
+A plaque was dedicated to Bretz in 1994 outside the Dry Falls Visitor Center at Dry Falls State Park in Coulee City, Washington that reads "Dedicated to J Harlen Bretz who patiently taught us that catastrophic floods may sometimes play a role in nature's unfolding drama".
+
+
+
+### SOURCE S3: Channeled Scablands
+https://en.wikipedia.org/wiki/Channeled_Scablands
+
+Channeled Scablands
+https://en.wikipedia.org/wiki/Channeled_Scablands
+
+The Channeled Scablands are a relatively barren and soil-free region of interconnected relict and dry flood channels, coulees and cataracts and the typically flat-lying basalt flows that remain after cataclysmic floods.   They are located in the southeastern part of Washington state. The Channeled Scablands were scoured by more than 40 cataclysmic floods during the Last Glacial Maximum and innumerable older cataclysmic floods over the last two million years. These floods were periodically unleashed whenever a large glacial lake broke through its ice dam and swept across eastern Washington and down the Columbia River Plateau during the Pleistocene epoch. The last of the cataclysmic floods occurred between 18,200 and 14,000 years ago. The floods eroded the area into the Palouse loess.
+Geologist J Harlen Bretz defined "scablands" in a series of papers written in the 1920s as lowlands diversified by a multiplicity of irregular channels and rock basins eroded into basalt. Flood waters eroded the loess cover, creating large anastomizing channels that exposed bare basalt and creating butte-and-basin topography. The buttes range in height from 30 to 230 m (98 to 755 ft), while the rock basins range from 10 m (33 ft) in width up to the 11 km (7 mi) long and 30 m deep Rock Lake. Bretz further stated, "The channels run uphill and downhill, they unite and they divide, they head on the back-slopes and cut through the summit; they could not be more erratically and impossibly designed."
+The debate on the origin of the Scablands that ensued for four decades became one of the great controversies in the history of earth science. The Scablands are also important to planetary scientists as perhaps the best terrestrial analog of the Martian outflow channels.
+
+
+== History ==
+
+Bretz conducted research and published many papers during the 1920s describing the Channeled Scablands. His theories of how they were formed required short but immense floods – 500 cubic miles (2,100 km3) – for which Bretz had no explanation. His theories of apparent catastrophism met with vehement opposition from geologists of the day, who tried to explain the features with uniformitarian theories – that they were shaped by processes still acting today.
+J. T. Pardee first suggested in 1925 to Bretz that the draining of a glacial lake could account for flows of the magnitude needed. Pardee continued his research over the next 30 years, collecting and analyzing evidence that eventually identified Lake Missoula as the source of the floods (now the Missoula floods) and creator of the Channeled Scablands.
+Pardee's and Bretz's theories were accepted only after decades of painstaking work and fierce scientific debate. Research on open-channel hydraulics in the 1970s put Bretz's theories on solid scientific ground. In 1979 Bretz received the highest medal of the Geological Society of America, the Penrose Medal, to recognize that he had developed one of the great ideas in the earth sciences.
+
+
+== Geology ==
+
+Distinct geomorphological features include coulees, dry falls, streamlined hills and islands of remnant loess, gravel fans and bars, and giant current ripples.
+The term scabland refers to an area that has experienced fluvial erosion resulting in the loss of loess and other soils, leaving the land barren. River valleys formed by erosional downcutting of rivers create V-shaped valleys, while glaciers carve out U-shaped valleys. The Channeled Scablands have a rectangular cross section, with flat plateaus and steep canyon sides, and are spread over immense areas of eastern Washington. The morphology of the scablands is butte-and-basin. The area that encompasses the Scablands has been estimated between 1,500 and 2,000 square miles (3,900 and 5,200 km2), though those estimates still may be too conservative.
+They exhibit a unique drainage pattern that appears to have an entrance in the northeast and an exit in the southwest. The Cordilleran ice sheet dammed up Glacial Lake Missoula at the Purcell Trench Lobe. A series of floods occurring over the period of 18,000 to 13,000 years ago swept over the landscape when the ice dam broke. The eroded channels also show an anastomosing, or braided, appearance.
+The presence of Middle and Early Pleistocene Missoula flood deposits have been documented within the Channeled Scabland as other parts of the Columbia Basin, e.g. the Othello Channels, Columbia River Gorge, Quincy Basin, Pasco Basin, and the Walla Walla Valley. Based on the presence of multiple interglacial calcretes interbedded with glaciofluvial flood deposits, magnetostratigraphy, optically stimulated luminescence dating, and unconformity truncated clastic dikes, it has been estimated that the oldest of these megafloods flowed through the Channel Scablands sometime before 1.5 million years ago. Because of the fragmentary nature of older glaciofluvial deposits, which have been largely removed by subsequent Missoula floods, the exact number of older Missoula floods, which are known as Ancient Cataclysmic Floods, that occurred during the Pleistocene cannot be estimated with any confidence. As many as 100 separate, cataclysmic Ice Age floods may have occurred during the last glaciation. There have been at least 17 complete interglacial-glacial cycles since about 1.77 million years ago, and perhaps as many as 44 interglacial-glacial cycles since the beginning of the Pleistocene about 2.58 million years ago. Presuming a dozen (or more) floods were associated with each glaciation, the total number of cataclysmic Ice Age Missoula floods that flowed through the Channeled Scablands for the entire Pleistocene Epoch could possibly number in the hundreds, perhaps exceeding a thousand Ancient Cataclysmic Floods.
+There are also immense potholes and ripple marks, much larger than those found on ordinary rivers. When these features were first studied, no known theories could explain their origin. The giant current ripples are between 3 and 49 feet (1 and 15 m) high and are regularly spaced, relatively uniform hills. Vast volumes of flowing water would be required to produce ripple marks of this magnitude, as they are larger-scale versions of the ripple marks found on streambeds that are typically only centimeters high. Large potholes were formed by swirling vortexes of water called kolks scouring and plucking out the bedrock.
+The Scablands are littered with large boulders called glacial erratics that rafted on glaciers and were deposited by the glacial outburst flooding. The lithology of erratics usually does not match the rock type that surrounds it, as they are often carried very far from their origin.
+
+
+
+### SOURCE S4: The World's Largest Floods, Past and Present
+https://pubs.usgs.gov/circ/2004/circ1254/pdf/circ1254.pdf
+
+The World's Largest Floods, Past and Present
+https://pubs.usgs.gov/circ/2004/circ1254/pdf/circ1254.pdf
+
+Title: The World's Largest Floods, Past and Present
+
+URL Source: https://pubs.usgs.gov/circ/2004/circ1254/pdf/circ1254.pdf
+
+Published Time: Thu, 06 Jan 2005 22:41:17 GMT
+
+Number of Pages: 19
+
+Markdown Content:
+Cover:  A man rows past houses flooded by the Yangtze River in Yueyang, Hunan Province, China, July 1998. The flood, one of the worst on record, killed more than 4,000 people and drove millions from their homes. (AP/Wide World Photos) The World’s Largest Floods, Past and Present: Their Causes and Magnitudes 
+
+By Jim E. O’Connor and John E. Costa 
+
+U.S. Department of the Interior 
+
+U.S. Geological Survey 
+
+# Circular 1254 U.S. Department of the Interior 
+
+# Gale A. Norton, Secretary 
+
+# U.S. Geological Survey 
+
+# Charles G. Groat, Director U.S. Geological Survey, Reston, Virginia: 2004 
+
+Free on application to the 
+
+U.S. Geological Survey 
+
+Branch of Information Services 
+
+Box 25286, Denver Federal Center 
+
+Denver, CO 80225 For more information about the USGS and its products: 
+
+Telephone: 1-888-ASK-USGS 
+
+World Wide Web: http://www.usgs.gov/ Any use of trade, product, or firm names in this publication is for descriptive purposes only and does not imply 
+
+endorsement by the U.S. Government. Although this report is in the public domain, permission must be secured from the individual copyright owners to 
+
+reproduce any copyrighted materials contained within this report. 
+
+Suggested citation: O’Connor, J.E., and Costa, J.E., 2004, The world’s largest floods, past and present—Their causes and 
+
+magnitudes: U.S. Geological Survey Circular 1254, 13 p. iii 
+
+# CONTENTS 
+
+Introduction. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1 
+
+The Largest Floods of the Quaternary Period . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 
+
+Floods from Ice-Dammed Lakes. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 
+
+Basin-Breach Floods. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 
+
+Floods Related to Volcanism. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 
+
+Floods from Breached Landslide Dams. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6 
+
+Ice-Jam Floods. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 
+
+Large Meteorological Floods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 
+
+Floods, Landscapes, and Hazards . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 
+
+Selected References. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12 
+
+# Figures 
+
+1. Most of the largest known floods of the Quaternary Period resulted from breaching 
+
+of dams formed by glaciers or landslides. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .3 
+
+2. The late-Pleistocene Missoula floods in the Pacific Northwestern United States were 
+
+some of the largest ever to have occurred on Earth . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .4 
+
+3. The Lake Bonneville flood of about 14,500 years ago resulted from nearly 5,000 cubic kilometers 
+
+of water spilling out of the Great Basin and into the Snake River drainage . . . . . . . . . . . . . . . . . . . . . . . . . .4 
+
+4. The Bridge of the Gods landslide slid down from the north wall of the Columbia River Gorge 
+
+sometime between 1400 and 1465 A.D., blocking the Columbia River to a depth of 70–80 meters . . . .6 
+
+5. Rivers with drainage areas larger than 500,000 square kilometers. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .9 
+
+6. In general, larger river basins produce larger floods, but larger unit discharges in the 
+
+moist tropics can result in floods of disproportionately large size . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .9 
+
+7. Nearly all of the largest floods caused by rainfall have occurred in basins south of latitude 
+
+40 degrees N. North of that, snowmelt- and ice-jam-related floods have predominated. . . . . . . . . . . .11 
+
+# Tables 
+
+1. Quaternary floods with discharges greater than 100,000 cubic meters per second. . . . . . . . . . . . . . . . . .3 
+
+2. Largest meteorologic floods from river basins larger than about 500,000 square kilometers . . . . . . . .10 iv 
+
+# Conversion Factors 
+
+Multiply  By  To obtain 
+
+Length 
+
+meter (m)  3.281  foot (ft) 
+
+kilometer (km)  0.6214  mile (mi) 
+
+Area 
+
+square kilometer (km 2) 0.3861  square mile (mi 2)
+
+Volume 
+
+cubic meter per second (m 3/s)  35.31  cubic foot per second (ft 3/s) 
+
+cubic kilometer (km 3) 0.2399  cubic mile (mi 3)
+
+# Geologic Time Terms 
+
+Quaternary Period: About 1.8 million years ago to the present 
+
+Pleistocene Epoch: A division of the Quaternary Period extending from about 1.8 million years ago to about 10,000 years ago. Also known as "The Great Ice Age" 
+
+Holocene Epoch: A division of the Quaternary Period extending from about 10,000 years ago to the present The World's Largest Floods, Past and Present: 
+
+# Their Causes and Magnitudes 
+
+By Jim E. O’Connor and John E. Costa 
+
+# Introduction 
+
+Floods are among the most powerful forces on earth. Human societies worldwide have lived and died with floods from the very beginning, spawning a prominent role for floods within legends, religions, and history. Inspired by such accounts, geologists, hydrologists, and historians have studied the role of floods on humanity and its supporting ecosystems, resulting in new appreciation for the many-faceted role of floods in shaping our world. Part of this appreciation stems from ongoing analysis of long-term streamflow measurements, such as those recorded by the U.S. Geological Survey’s (USGS) streamflow gaging network. But the recognition of the impor -
+
+tant role of flooding in shaping our cultural and physical landscape also owes to increased understanding of the variety of mechanisms that cause floods and how the types and magnitudes of floods can vary with time and space. The USGS has contributed to this understanding through more than a century of diverse research activities on many aspects of floods, including their causes, effects, and hazards. This Circular summarizes a facet of this research by describing the causes and magnitudes of the world’s largest floods, including those measured and described by modern methods in historic times, as well as floods of prehistoric times, for which the only records are those left by the floods themselves. 
+
+Residents of Dhaka, Bangladesh, carry drinking water as they wade through floodwaters caused by three weeks of 
+
+rain in 1986. Three rivers—the Ganges, Brahmaputra, and Meghna—left their banks, killing more than 1,000 people 
+
+and stranding millions. (AP/Wide World photos) 2 The World’s Largest Floods—Past and Present 
+
+Two complimentary types of information are used in this summary of the world’s largest floods. The first is a compilation of the world's largest known Quaternary floods. (The Quaternary Period extends from about 1.8 million years ago to the present.) Some of these floods are known only from geologic evidence and resulted from special circumstances during the course of Earth’s history. Nevertheless, the records of such floods shed light on the great diversity and scales of flood-producing mechanisms and their particular settings on earth and over geologic time. The second source of information is historical measurements of the largest meteorologic floods on the largest river basins in the world. These floods, which are more within the realm of day-to-day human experience, provide a background for discussing the geologic, climatologic, and physiographic settings of large meteorologic floods on a global basis. 
+
+# The Largest Floods of the Quaternary Period 
+
+Table 1 and figure 1 summarize the characteristics of 27 freshwater floods that had flows greater than 100,000 m 3/s (cubic meters per second) during Quater -
+
+nary time. Undoubtedly, many more floods of these types and magnitudes have occurred but have not yet been studied or reported. Nevertheless, this admittedly partial list serves as a starting point for some basic inferences on the settings of the largest floods in Earth’s history. 
+
+The largest known floods of the Quaternary Period had peak discharges of nearly 20 million m 3/s and resulted from breaches of glacial-age ice dams that blocked large midcontinent drainage systems during ice ages. Most of the other largest documented floods resulted from breaches of other types of natural dams, including landslide dams, ice dams from smaller glaciers, releases from caldera lakes, and ice-jam floods. Only 4 of the 27 largest documented floods were primarily the result of meteorological conditions and atmospheric water sources. However, if only historic events are con -
+
+sidered, the proportion of large meteorological floods still rises to only 4 of 10. 
+
+# Floods from Ice-Dammed Lakes 
+
+All known terrestrial floods with discharges greater than 500,000 m 3/s resulted from rapid release of water stored behind natural dams or within glaciers (table 1, figs. 1 and 2). During the Quaternary Period, blockage of large river systems by continental ice sheets has been a primary source of landscape-shaping floods. These floods include the 17 million m 3/s Missoula floods along the Cordilleran Ice Sheet margin in western North Amer -
+
+ica (fig. 2), giant floods along the margins of the Lauren -
+
+tide Ice Sheet in eastern and central North America, and more recently discovered giant Pleistocene Epoch floods in central Asia. These large ice-age floods involved tre -
+
+mendous volumes of water, enough that their rapid dis -
+
+charge into the oceans may have affected oceanic circulation, and hence, global climate. These floods all resulted from rapid release of water impounded either in (1) preexisting river valleys dammed by ice or (2) progla -
+
+cial lakes formed along glacial margins. Similar but much smaller floods have occurred historically, including the 1986 flood of 105,000 m 3/s resulting from the failure of the dam formed by Hubbard Glacier across Russell Fiord, Alaska (table 1). 
+
+> In June 1986, Hubbard Glacier in southeastern Alaska closed off
+> the mouth of Russell Fiord, creating “Russell Lake.” When the lake breached the ice dam days later, the ensuing glacial outburst flood became the largest such flood in recorded history. (Photograph by Rod Marsh, U.S. Geological Survey)
+
+Large ice-age floods occurred during glacial ages when ice sheets had advanced across preexisting drain -
+
+age networks. Known cases are primarily from the north -
+
+ern midlatitudes, where the present geometry of land masses supported large continental ice sheets that advanced southward and disrupted large drainage sys -
+
+tems. The largest floods (in terms of peak discharge) have been in areas of significant relief at ice-sheet mar -
+
+gins, causing deep valleys to be filled by relatively tall ice dams that impounded very large lakes. When tall dams cataclysmically fail, such as the 600–1,000 m (meters) high ice dams for the Kuray and Missoula floods in Asia and North America (table 1), very large peak dis -
+
+charges result because of the exponential dependence of discharge on breach depth. Floods from Ice-Dammed Lakes 3
+
+> .
+
+Table 1.  Quaternary floods with discharges greater than 100,000 cubic meters per second      
+
+> [Pleistocene, about 1.8 million to 10,000 years ago; Holocene, about 10,000 years ago to present. Peak discharge: 10 6m3/s, million cubic meters per second]
+> Flood/River Location Date
+> Peak discharge (10 6m3/s) Mechanism Reference
+
+Kuray  Altai, Russia  Late Pleistocene  18  Ice-dam failure  Baker et al., 1993 
+
+Missoula  Northwestern USA  Late Pleistocene  17  Ice-dam failure  O'Connor and Baker, 1992 
+
+Darkhat Lakes  Mongolia  Late Pleistocene  4 Ice-dam failure  Rudoy, 1998 
+
+Jassater Lakes  Altai, Russia  Late Pleistocene  2 Ice-dam failure  Rudoy, 1998 
+
+Yaloman Lakes  Altai, Russia  Late Pleistocene  2 Ice-dam failure  Rudoy, 1998 
+
+Ulymon Lakes  Altai, Russia  Late Pleistocene  1.9  Ice-dam failure  Rudoy, 1998 
+
+Lake Agassiz  Alberta, Canada  Early Holocene  1.2  Proglacial-lake overflow  Smith and Fisher, 1993 
+
+Aniakchak  Alaska, USA  Late Holocene  1.0  Caldera-lake breach  Waythomas et al., 1996 
+
+Lake Bonneville  Northwestern USA  Late Pleistocene  1.0  Lake-basin overflow  O'Connor, 1993 
+
+Lake Regina  Canada/USA  Late Pleistocene  .8  Ice-dam failure  Lord and Kehew, 1987 
+
+Jökulsá á Fjöllum  Iceland  Early Holocene  .7  Subglacial volcanic eruption  Waitt, 2002 
+
+Indus River  Pakistan  1841  .54  Landslide-dam failure  Shroder et al., 1991 
+
+Amazon River  Obidos, Brazil  1953  .37  Rainfall  Rodier and Roche, 1984 
+
+Katla  Iceland  1918  .3  Subglacial volcanic eruption  Tomasson, 1996 
+
+Wabash River  Indiana, USA  Late Pleistocene  .27  Ice-dam failure  Vaughn and Ash, 1983 
+
+Toutle River  Nor
+
+### SOURCE S5: 2023_Sola_WelcomeBretz.pdf
+https://www.geology.cwu.edu/facstaff/nick/gFLOODS/2023_Sola_WelcomeBretz.pdf
+
+2023_Sola_WelcomeBretz.pdf
+https://www.geology.cwu.edu/facstaff/nick/gFLOODS/2023_Sola_WelcomeBretz.pdf
+
+Title: 2023_Sola_WelcomeBretz.pdf
+
+URL Source: https://www.geology.cwu.edu/facstaff/nick/gFLOODS/2023_Sola_WelcomeBretz.pdf
+
+Published Time: Wed, 10 Jan 2024 04:45:53 GMT
+
+Number of Pages: 85
+
+Markdown Content:
+## i
+
+# Welcome to Our World, Professor Bretz Spokane and the Inland Empire Ice Age Floods Controversy, 1920–1930 
+
+# By 
+
+# Richard Sola & Dean Kiefer ii All rights reserved, including the rights to translate or reproduce this work or parts thereof in any form or by media. Written permission required from the publisher. 
+
+## The Pacific Northwesterner version ISSN 0030-882X 
+
+## COVER PHOTO Dr. J Harlen Bretz exploring the Grand Coulee Region, ca 1925 Insets: Professor Thomas Large (left) and Professor J Harlen Bretz (right) 
+
+## A Westerners, Spokane Corral Publication Editorial Committee: 
+
+## Duane Broyles, Dean Kiefer, Jeff Sims, and Lynn Wells 
+
+## Layout: Rae Anna Victor 
+
+## Printed by Gray Dog Press , Spokane, Washington iii 
+
+# Table of Contents 
+
+## Acknowledgements ………………….………….……………… iv 
+
+## About the Authors …………………….………….……………. vii 
+
+## Preface ………………………………………………………….. 1
+
+## Introduction ………………….………….……………………... 4
+
+## Part One: Setting the Stage – The Physical World ………….. 
+
+## Part Two: Setting the Stage – The Human World …………... 
+
+## Part Three: Spokane’s Scientists/Teachers …………………... 28 
+
+## Part Four: Bretz in the Inland Empire – 1922 ………………. 35 
+
+## Part Five: The Northwest Scientific Association ……..….…... 42 
+
+## Part Six: The Ice Age Floods in the Public Eye – 1920s …...... 48 
+
+## Conclusion …...………………………………………………… 
+
+## Some Closing Thoughts …………………………………..….... 56 
+
+## Appendices …...………………………………………………… 58 
+
+## Biographies …..………………………………………………… 63 
+
+## Sources …….…………………………………………………… 71 
+
+## ~
+
+## All information and photographs are from the authors’ collections unless otherwise noted. 
+
+## 55 20 5iv 
+
+# Acknowledgements 
+
+## The origin of this article was in a Spokane History Reading Group class that examined the book Bretz’s Flood – The Remarkable Story of a Rebel Geologist and the World’s Greatest Flood by John Soennichsen. The class was filled with lively 
+
+## and thought-provoking discussions that raised so many questions calling out to be explored. Thanks to all those in the class for their curiosity, collegial attitude, and enthusiasm as we discussed what some would dismiss as “a bunch of black rocks in the desert.” One question that came up repeatedly was the role of Thomas Large and his fellow teachers. Large did much more than just invite J Harlen Bretz to Spokane and provide him with an automobile for a few summers. He and his colleagues deserved more recognition than a line or two mentioning the auto. Little did we realize how extensive their contributions were when we began this project. As always, Anna Harbine, Curator of Archives and Special Collections at the North-west Museum of Arts and Culture, was always willing to share her knowledge, insights, and expertise during the conceptualization and research phases of this project. Similarly, Dana Bronson of the Inland Northwest Special Collections Room, Spokane Public Library, was extremely helpful and went above and beyond in supporting our research. 
+
+## The library staff at Eastern Washington University, Washington State University, and the University of Oregon graciously provided access to a wide range of one of 
+
+## a kind primary source material. The Ice Age Floods Institute’s programs and website were particularly useful in providing the authors (who both readily admit they are not professionally trained 
+
+## geologists) with a layman’s understanding of the flood events. Of particular val -
+
+## ue have been that Institute’s lectures and outings, offered in conjunction with the 
+
+## annual Othello (Washington) Sandhill Crane Festival in March. 
+
+## It was two Eastern Washington University professors, Dr. Gene Kiver and the late Dr. Dale Stradling, who kindled Dean’s intense interest in the floods with their 
+
+## wonderful field trips for the Cheney-Spokane Chapter of the Ice Age Floods 
+
+## Institute. These two gentlemen, obviously close friends, worked hand in glove to make the science easily understandable. When this project was mentioned to him, Gene’s encouragement convinced us that it was well worth undertaking. v
+
+## Dr. Vic Baker, the renowned authority on the floods, offered several suggestions as 
+
+## well as encouragement. He also put us in contact with Thomas Large’s grandson, Brian McDonald. Brian very kindly provided ideas and insights into his grandfather 
+
+## as well as an invaluable copy of Bretz’s field notes from 1922 to 1928. Dr. Chad Pritchard of Eastern Washington University and Jack Nisbet, a popu -lar Spokane teacher, naturalist, and author, were also both very supportive. Chad 
+
+## provided both encouragement and articles that were somewhat difficult to find. Jack 
+
+## also gave us ideas and made suggestions in our several conversations. Both quizzed us on the paper’s progress whenever we saw them. 
+
+## Nick Zentner of Central Washington University (“Nick on the Rocks” YouTube 
+
+## videos) was very enthusiastic and supportive. Nick provided many of the photographs taken by the late Tom Foster, which greatly enhance our article. The Northwest Museum of Arts and Culture, Dr. Bruce Bjornstad, and the Ice Age Floods Institute also provided photos and maps. We appreciate everyone’s sugges-tions, enhancements, and encouragement. We would also like to thank the Spokane Corral of Westerners International, which publishes the Pacific Northwesterner, as well as Duane Broyles and Lynn Wells 
+
+## who work with Dean on the journal’s editorial board. It is very difficult to edit your 
+
+## own material because after all, if you wrote it, it must be good. Duane and Lynn were instrumental in producing the polished article you will read and, we hope, enjoy. A personal note from Richard Sola Special thanks to: 
+
+## • My co-author, Dean Kiefer, who was the driving force in getting this project off 
+
+## the ground and who made the process of co-writing a pleasure. 
+
+## • Diane Shuman for helping develop this article over the past three years including 
+
+## field trips throughout the Scablands as well as so many discussions that honed its 
+
+## scope, tone, and research. 
+
+## • Eugene Mielcarek, my high school science teacher, who was a scientist first and 
+
+## a teacher second, as were several of the main characters in this article. His love of science changed my life and the way I saw the world. He taught me to ask “Why?” 
+
+## A personal note from Dean Kiefer 
+
+## Special thanks to: 
+
+## • Richard Sola, who helped me develop a vague idea into reality. • My wife, Karen Gendron, for her support and encouragement as well as her 
+
+## patienc e listening to flood lectures every time we head west on I-90 through the 
+
+## Scablands. vi 
+
+## • My cats, Willow and Tiger. Without their expert typing assistance, my portion of 
+
+## the manuscript would have been completed in half the time. 
+
+## Thank you one and all. You gave a pair of non-geologists the confidence to under -take this project and we truly appreciate it. vii 
+
+# About the Authors 
+
+A Washington native, Richard Sola is a frequent lecturer at local universities, history organizations, and community groups. His main area of interest is Spokane social history 
+
+from 1890 to 1930. Richard graduated with a B.A. with Honors in History from the University of Califor -nia, San Diego, with secondary areas of concentration in political science and visual arts 
+
+(primarily film). He also graduated from the School of Law at the University of San Diego. Since 2016, he taught the Spokane History Reading Group, including for five years with the ACT 2 program of the Spokane Community Colleges. Richard has been a Study Leader 
+
+for Road Scholar, International programs focused on the Ice Age Floods, Lewis and Clark, and Northwest history. His classes, writings, and consulting are based on original research 
+
+about the history of the Inland Empire and its unique role in American history. He also 
+
+leads other frequent history tours in and around Spokane. 
+
+In addition to this article, Richard his written three others for The Pacific Northwesterner: “Eric Johnston-Transforming the American Film Industry, 1945–1963,” October 2015, 
+
+“The Two Mrs. Fassetts – Controversy, Scandal, and Social Change in Early Urban 
+
+Spokane,” October 2016, and the award-winning “All Roads Lead to Power City – Five 
+
+Visitors Write about Urbanizing Spokane, 1888–1920,” October 2020. He also has three 
+
+more Spokane history “works in progress.” viii 
+
+Dean Kiefer grew up in New Jersey. He lived in New Orleans and all over the Midwest 
+
+before moving to Spokane in 2001. He recently retired as a Professor of Finance, after 20 years of service to Eastern Washington University. His interests are eclectic, ranging from finance and economics, to northwest regional history, to geology, to antique radios, and 
+
+many other subjects in between. 
+
+Dean earned a Bachelor of Engineering in Chemical Engineering, followed by a Master of Arts in Economics, and an MBA in Finance. When he finally decided what he wanted to do for a living, he returned to school and earned a Ph.D. in Financial Economics and began a teaching career. He is truly grateful to his wife, Karen Gendron, who supported 
+
+his full-time return to the university when most individuals are beginning to look forward to retirement. 
+
+Dean’s interest in geology was piqued by a rock in Southern Illinois that was about five miles long and one mile wide. One end of this rock was about 40-50 million years old -
+
+er than the other end. When he and Karen arrived in Spokane, he immediately became 
+
+interested in the Ice Age Floods and Northwest geology. This interest has continued to broaden and now includes the history of the Ice Age Floods story as well as the many early explorations about which you will read. 1
+
+# Welcome to Our World, Professor Bretz Spokane, the Inland Empire, and the Ice Age Floods Controversy 1920–1930 Preface 
+
+This social history article explores how and why Spokane in the 1920s embraced the scientific research of legendary University of Chicago Geology Professor J Harlen Bretz 
+
+as he unraveled a very basic question that had perplexed scientists for decades – What caused the unique landscape of Eastern Washington? Or put in the most basic of terms – What’s with all the black basalt rock all over Eastern Washington? This question had confronted the early explorers and settlers who by the late 19th century 
+
+had labeled the landscape as “Scablands,” land that had been wounded, violently damaged, and was of no practical use. The Scablands had long captured the attention of explorers, scientists, and visitors, dating 
+
+back to the early 1800s when the Canadian cartographer David Thompson described it in his journals and reports. Between 1900 and 1920, highly trained scientists and teachers 
+
+moved to urban Spokane and to the regional colleges. Soon, they were investigating what may have created the Scablands, an environment like none other they had ever seen. What they saw just did not make sense, at least according to the most basic premises of 
+
+geologic science. Once he began his local field work in 1922, J Harlen Bretz quickly saw what no one else could even imagine – that the Scablands were created by cataclysmic floodwaters of a scale previously unknown anywhere in the world .
+
+Even though his Ice Age Floods Theory was supported by impeccable field work, brilliant 
+
+analysis, and overwhelming evidence, it was initially rejected as heretical lunacy by 
+
+prominent figures in the larger scientific community. One thing was clear to Inland Empire scientists/teachers as well as civic and business interests – Bretz was right! A 1937 scientific paper by Spokane scientist/teacher Joseph G. McMacken contained a 
+
+frequently quoted cryptic comment without further elaboration about the possible origin of Bretz’s Ice Age Floods Theory: 
+
+However, one of the first suggestions of the “Flood Theory” was made by A. P. Troth, of 
+
+Lewis & Clark High-School, and if Bretz is the father of the scablands, surely Troth is the grandfather. Source: McMacken, J. “Vicissitude of the Spokane River in Late Geological Times.” Pan-American Geologist, Vol. LXVIII. 1937. page 121. 
+
+This quote opens the door for an historical exploration not only of Professor Alonzo P. 2
+
+Troth, but the in terconnected network of Inland Empire scientists, professionals, teachers, 
+
+civic leaders, businessmen, and organizations that embraced Bretz and his “Outrageous Hypothesis” from its earliest days. A common misperception of Bretz is that he was a lone-wolf geologist who roamed 
+
+the Scablands, isolated and unknown. He is portrayed as a “Wanderer in the Scientific Wilderness” or as a “Geology David” fighting the Scientific Establishment Goliath. 
+
+As will become clear, his presence was not only well-known among regional scientists with whom he regularly interacted, but also among the general public who regularly read 
+
+about Bretz in the Spokane newspapers. During the 1920s, his name and work filtered 
+
+into the national press as well. His ideas were music to the ears of local civic and business leaders who quickly used his Ice Age Floods story to promote the region. There is a wide cast of characters in this story, including: 
+
+Thomas Large, a Lewis and Clark High School colleague of Alonzo Troth and a key figure in the local scientific community who, in 1922, invited Bretz and Joseph Pardee to Spokane to investigate what local scientists had not been able to figure out. 
+
+Joseph G. McMacken was also a Lewis and Clark High School colleague of Troth, and actively promoted Bretz’s theory. Thomas A. Bonser, a nationally recognized Spokane scientist/teacher who worked closely with Large, McMac
+
+### SOURCE S6: Pleistocene Megaflood Discharge in Grand Coulee, Channeled Scabland, USA
+https://doi.org/10.1029%2F2021JF006135
+
+Pleistocene Megaflood Discharge in Grand Coulee, Channeled Scabland, USA
+https://doi.org/10.1029%2F2021JF006135
+
+Title: Pleistocene Megaflood Discharge in Grand Coulee, Channeled Scabland, USA
+
+URL Source: https://doi.org/10.1029/2021JF006135
+
+Final URL: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135
+
+Markdown Content:
+## Abstract
+
+Bedrock erosion and canyon formation during extreme floods have dramatically altered landscapes on Earth and Mars. Grand Coulee was carved by outburst floods from Pleistocene glacial Lake Missoula and is the largest canyon in the Channeled Scabland, a megaflood-scoured landscape in the northwestern USA. Quantifying paleo-discharge is required to understand how landscapes evolve in response to extreme events, but there are few constraints on the magnitude of the floods that incised Grand Coulee; hence, we used hydraulic modeling and geologic evidence to quantify paleo-flood discharges during different phases of canyon incision. When upper Grand Coulee was incising by headward waterfall retreat, the paleo-discharge was 2.6×10 6 m 3 s−1, which produced shear stresses great enough to cause the waterfall to retreat via toppling of basalt columns. The largest possible flood through upper Grand Coulee, a Missoula flood which raised glacial Lake Columbia to a stage of 750 m, produced a modeled discharge of 7.6×10 6 m 3 s−1. The discharges associated with waterfall retreat and drainage of glacial Lake Columbia are >80% and ∼50% lower, respectively, than the 14–17×10 6 m 3 s−1 discharge predicted by assuming the present-day topography was inundated to the elevation of high-water marks. Due to bedrock incision, high-water marks may overestimate paleo-flow depth in canyons carved by floods, hence bedrock erosion should be considered when estimating paleo-discharge in flood-carved canyons. Our results indicate that outburst floods with discharges and flow depths much lower than those required to inundate high-water marks are capable of carving deep canyons.
+
+## Plain Language Summary
+
+The Channeled Scabland of eastern Washington, USA contains huge canyons carved by ice-age megafloods. However, uncertainty regarding the feedbacks between flooding and erosion makes it difficult to constrain the size of the floods that carved these canyons. High-water evidence is often used to constrain the depth and discharge of outburst floods by assuming canyons were filled with water. We used numerical models to simulate discharge through Grand Coulee, the largest canyon in the Channeled Scabland, where geological evidence indicates a waterfall—many times larger than Niagara Falls—migrated up the canyon. The flood discharge required to inundate high-water marks when the waterfall was retreating was approximately 15%–20% of the discharge that reaches the high-water marks in the present-day topography. The largest possible flood through the canyon, which was modeled from upstream lake stages, does not inundate high-water marks, indicating the present-day canyon was never filled with water. Instead, the high-water marks were emplaced by smaller floods prior to the deepening of the canyon by waterfall erosion. These findings suggest paleo-flood discharge can be over-estimated in canyons that formed by waterfall retreat if erosion is not taken into account.
+
+## 1 Introduction
+
+Many landscapes on Earth contain evidence of extreme floods triggered by the failure of glacial and other natural dams or by release of water from subglacial lakes (Baker, 1973, 2002, 2008; Baynes, Attal, Dugmore, et al.,[2015](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0023); Bretz,[1923](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0029); Carling,[1996](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0036); Gupta et al.,[2007](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0052); Lamb et al., 2008, 2014; Lapotre et al.,[2016](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0069); Lewis et al.,[2006](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0072); Malde,[1968](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0074); Montgomery et al.,[2004](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0077); O’Connor,[1993](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0078)). Ancient channels, much larger than those on Earth, provide evidence of extensive flooding on the surface of Mars (Baker,[1982](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0011); Baker & Milton,[1974](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0017); Sharp & Malin,[1975](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0089)). Quantifying the discharges and shear stresses produced by outburst floods is important for understanding the role that rare, extreme floods play in eroding landscapes and shaping planetary surfaces (Baker, 1973, 1979; Baynes, Attal, Dugmore, et al.,[2015](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0023); Cook et al.,[2018](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0041); Denlinger & O’Connell,[2010](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0044); Garcia-Castellanos & O’Connor,[2018](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0049); Goudge & Fassett,[2018](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0050); Lamb & Fonstad,[2010](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0065); Lamb et al.,[2008](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0063); Lang et al.,[2013](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0067); Larsen & Lamb,[2016](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0070); Larsen & Montgomery,[2012](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0071); O’Connor & Baker,[1992](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0079); Turzewski et al.,[2019](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0092)). Delivery of freshwater to oceans by large floods has been linked to deglacial climate change; for example, flooding from glacial lakes of the waning Laurentide Ice Sheet is thought to have triggered abrupt climate change via alteration of thermohaline circulation (e.g., Barber et al.,[1999](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0021); Clark et al.,[2001](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0038)), and delivery of glacial meltwater to the Pacific Ocean by the Missoula floods is thought to have contributed to global cooling (Praetorius et al.,[2020](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0082)). Determining the discharges and volumes of freshwater delivered to oceans by floods is important for assessing whether terrestrial meltwater sources alone are sufficient for triggering abrupt global cooling, or alternatively, whether melting large volumes of sea ice is required (Condron et al.,[2020](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0040)). Quantifying flood discharge through the Mars Outflow Channels also has paleoclimate implications, as the transfer of floodwaters to a northern ocean would have dramatically altered the Martian atmosphere (e.g., Baker et al.,[1991](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0019)).
+
+Total water volumes are difficult to constrain for floods from subglacial lakes (Baynes, Attal, Niedermann, et al.,[2015](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0024)) and Martian aquifers (Carr,[1979](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0037)). Lake shorelines can provide constraints on the maximum water volume available for a single flood, but where field evidence indicates there were multiple floods (e.g., Atwater,[1986](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0006); Waitt,[1985](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0096)), it is difficult to link downstream evidence of flooding with specific lake levels. In such cases, the lack of information on the integrated discharge from multiple floods makes it difficult to link flood magnitude with erosion and landscape evolution. Where lake volume information is lacking or where floods diverged into multiple channels, the sizes of channels and mobilized sediment provide some of the only evidence that can be used to reconstruct discharge in individual flow paths (Baker,[1973](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0008); Larsen & Lamb,[2016](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0070); Lapotre et al.,[2016](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0069); Lewis et al.,[2006](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0072)). Even where lake volumes can be constrained, discharge estimates are required to constrain dam failure mechanisms (O’Connor & Baker,[1992](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0079)), to estimate erosion and sediment transport thresholds (Baker,[1973](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0008); Lamb & Fonstad,[2010](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0065)), and to predict the extent of flood inundation (Denlinger & O’Connell,[2010](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0044); Turzewski et al.,[2019](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0092)). However, constraining paleo-discharge in canyons carved in their entirety by floods is challenging, because topography and flow hydraulics co-evolve (Lamb & Fonstad,[2010](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0065); Lapotre et al.,[2016](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0069); Larsen & Lamb,[2016](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0070)). For example, the ability to reconstruct the discharges of catastrophic floods from glacial lakes of the Laurentide Ice Sheet is limited because the spillways, which are carved into unconsolidated glacial till, show evidence of incision during floods that hinders reconstruction of the paleo-flow depth (Kehew,[1982](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0059)). Similarly, in bedrock canyons carved entirely by floods, the coupled decline in the elevation of the canyon floor and flood stage limits the ability to reconstruct discharge from high-water marks and the post-flood topography (Lamb & Fonstad,[2010](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0065); Larsen & Lamb,[2016](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0070)). Even where floods inundated pre-existing canyons or valleys, the unconstrained magnitude of flood-induced erosion adds an unquantified degree of uncertainty to paleo-discharge estimates (Bretz,[1969](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0032)). Where changes in topography can be constrained, flood simulations on pre- and post-flood topography can be used to assess the influence of erosion on flood hydraulics (Benito & Thorndycraft,[2020](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0027); Lamb & Fonstad,[2010](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0065); Larsen & Lamb,[2016](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0070)).
+
+Here, we reconstruct paleo-flood discharge for upper Grand Coulee, part of the largest canyon complex in the Channeled Scabland, eastern Washington, USA (Bretz,[1932](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0031)), which has geomorphic characteristics comparable to channels on Mars (Baker & Milton,[1974](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0017)). We use numerical modeling and field evidence to determine the discharges at key times during the history of Grand Coulee's formation, including when the canyon was being incised via headward waterfall retreat. Our work builds on the descriptive model for the evolution of Grand Coulee proposed by Bretz([1932](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0031)) by placing quantitative constraints on Pleistocene flood discharge, which enhances our ability to link flood discharge, bedrock erosion, and canyon morphology.
+
+## 2 Study Site
+
+The Channeled Scabland (Figure[1](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-fig-0001)) is a landscape of scoured bedrock, giant current ripples, huge boulder bars, dry waterfalls, streamlined loess hills, and large channels, some which are deeply incised bedrock canyons (Bretz,[1923](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0029),[1969](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf21487-bib-0032); Baker,[1973](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JF006135#jgrf2148
+
+### SOURCE S7: The Channeled Scablands of the Columbia Plateau
+https://doi.org/10.1086%2F623053
+
+The Channeled Scablands of the Columbia Plateau
+https://doi.org/10.1086%2F623053
+
+Title: The Channeled Scablands of the Columbia Plateau
+
+URL Source: https://doi.org/10.1086/623053
+
+Final URL: https://www.journals.uchicago.edu/doi/10.1086/623053
+
+Markdown Content:
+[Skip to main content](https://www.journals.uchicago.edu/doi/10.1086/623053#afterNav-m3v)
+
+[![Image 1: University of Chicago Press Journals logo](https://www.journals.uchicago.edu/pb-assets/images/ucp-banner-1578340427373.png)](https://www.journals.uchicago.edu/)
+
+[![Image 2: University of Chicago Press Journals](https://www.journals.uchicago.edu/pb-assets/images/header-logo-xs-1574835275577.png)](https://www.journals.uchicago.edu/)
+
+[Search](https://www.journals.uchicago.edu/doi/10.1086/623053#)
+
+# Search
+
+[This journal](https://www.journals.uchicago.edu/doi/10.1086/623053#)
+*   [This journal](https://www.journals.uchicago.edu/doi/10.1086/623053#pane-c872d18e-356d-4d5d-b5f8-6e7bb6e523610)
+*   [Anywhere](https://www.journals.uchicago.edu/doi/10.1086/623053#pane-c872d18e-356d-4d5d-b5f8-6e7bb6e523611)
+
+Quick Search in Journals
+
+Search Search
+
+Quick Search anywhere
+
+Search Search
+
+[Advanced Search](https://www.journals.uchicago.edu/search/advanced)
+
+[Log In | Register](https://subfill.uchicago.edu/JournalPubs/UCPSSO/SSOLogin.aspx?returnurl=https%3A%2F%2Fwww.journals.uchicago.edu%2Fdoi%2F10.1086%2F623053 "Sign in or Create Account")[Log in | Register](https://subfill.uchicago.edu/JournalPubs/UCPSSO/SSOLogin.aspx?returnurl=https%3A%2F%2Fwww.journals.uchicago.edu%2Fdoi%2F10.1086%2F623053)
+
+[Shopping cart with 0 item](https://www.journals.uchicago.edu/action/showCart?FlowID=1 "Cart")
+
+[Skip main navigation](https://www.journals.uchicago.edu/doi/10.1086/623053#afterNav-5qu)
+
+[_menuDrawerCloseText_ _menuDrawerOpenText_](https://www.journals.uchicago.edu/doi/10.1086/623053#main1)[Home](https://www.journals.uchicago.edu/doi/10.1086/623053#)
+*   [Access the journal](https://www.journals.uchicago.edu/doi/10.1086/623053#)
+    *   [Institutions](https://www.journals.uchicago.edu/inst/rates)
+    *   [Purchase back issues](https://www.journals.uchicago.edu/journals/jg/buy-back-issues)
+
+*   [Browse issues](https://www.journals.uchicago.edu/doi/10.1086/623053#)
+    *   [All issues](https://www.journals.uchicago.edu/loi/jg)
+
+*   [About](https://www.journals.uchicago.edu/doi/10.1086/623053#)
+    *   [About _JG_](https://www.journals.uchicago.edu/journals/jg/about)
+    *   [Editorial Board](https://www.journals.uchicago.edu/journals/jg/board)
+    *   [Abstracting and indexing](https://www.journals.uchicago.edu/journals/jg/abstract)
+
+[Home](https://www.journals.uchicago.edu/)[The Journal of Geology](https://www.journals.uchicago.edu/journal/jg)[Volume 31, Number 8](https://www.journals.uchicago.edu/toc/jg/1923/31/8)
+
+[Previous article](https://www.journals.uchicago.edu/doi/10.1086/623052 "Previous")[Next article](https://www.journals.uchicago.edu/doi/10.1086/623054 "Next")
+
+Free
+
+1 November 1923
+
+Share on
+*   [](https://www.journals.uchicago.edu/#facebook "Facebook")
+*   [](https://www.journals.uchicago.edu/#x "X")
+*   [](https://www.journals.uchicago.edu/#linkedin "LinkedIn")
+*   [](https://www.journals.uchicago.edu/#reddit "Reddit")
+*   [](https://www.journals.uchicago.edu/#bluesky "Bluesky")
+*   [](https://www.journals.uchicago.edu/#email "Email")
+
+# The Channeled Scablands of the Columbia Plateau
+
+[J. Harlen Bretz](https://www.journals.uchicago.edu/doi/10.1086/623053#con)[Author Info and Affiliations](https://www.journals.uchicago.edu/doi/10.1086/623053#tab-contributors)
+
+Publication: The Journal of Geology
+
+Volume 31, Number 8
+
+DOI: [https://doi.org/10.1086/623053](https://doi.org/10.1086/623053)
+
+[](https://www.journals.uchicago.edu/personalize/addFavoritePublication?doi=10.1086%2F623053 "Add to favorites")[](https://www.journals.uchicago.edu/action/addCitationAlert?doi=10.1086%2F623053 "Track Citations")
+
+[](https://www.journals.uchicago.edu/doi/10.1086/623053#tab-citations "View Citations")
+
+[PDF](https://www.journals.uchicago.edu/doi/reader/10.1086/623053 "Open full-text in eReader")
+
+Contents
+
+*   [Information & Authors](https://www.journals.uchicago.edu/doi/10.1086/623053#core-collateral-info "Information & Authors")
+*   [Metrics & Citations](https://www.journals.uchicago.edu/doi/10.1086/623053#core-collateral-metrics "Metrics & Citations")
+*   [View Options](https://www.journals.uchicago.edu/doi/10.1086/623053#core-collateral-fulltext-options "View Options")
+*   [References](https://www.journals.uchicago.edu/doi/10.1086/623053#core-collateral-references "References")
+*   [Figures](https://www.journals.uchicago.edu/doi/10.1086/623053#core-collateral-figures "Figures")
+*   [Tables](https://www.journals.uchicago.edu/doi/10.1086/623053#core-collateral-tables "Tables")
+*   [Media](https://www.journals.uchicago.edu/doi/10.1086/623053#core-collateral-media "Media")
+*   [Share](https://www.journals.uchicago.edu/doi/10.1086/623053#core-collateral-share "Share")
+
+![Image 3: First page of PDF](https://www.journals.uchicago.edu/cms/10.1086/623053/asset/bbc54830-e55a-4690-bcb0-6422b508c6be/assets/623053.fp.png)
+
+## Formats available
+
+You can view the full content in the following formats:
+
+[VIEW PDF](https://www.journals.uchicago.edu/doi/reader/10.1086/623053 "Open full-text in eReader")
+
+## Information & Authors
+
+Information Authors
+
+### Information
+
+#### Published In
+
+[![Image 4: Go to The Journal of Geology homepage](https://www.journals.uchicago.edu/cms/asset/7474a59a-a1ee-44a5-989c-3ed8e12d5f0e/jg.2024.132.issue-3-4.cover.gif)](https://www.journals.uchicago.edu/journal/jg "Go to The Journal of Geology homepage")
+
+The Journal of Geology
+
+Volume 31 • Number 8 • 1 November 1923
+
+Pages: 617 - 649
+
+#### Permissions
+
+Request permissions for this article.
+
+[Request Permissions](https://marketplace.copyright.com/rs-ui-web/mp/search/all/10.1086%2F623053)
+
+  
+[![Image 5: Sign up for new issue alerts](https://www.journals.uchicago.edu/pb-assets/journalpromos/files/etoc-1596132677487.png)](https://www.journals.uchicago.edu/action/doUpdateAlertSettings?action=addJournal&journalCode=jg&referrer=https://www.journals.uchicago.edu/doi/10.1086/623053)
+
+### Authors
+
+#### Affiliations Expand All
+
+##### J. Harlen Bretz
+
+[View all articles by J. Harlen Bretz](https://www.journals.uchicago.edu/authored-by/Bretz/J+Harlen)
+
+## Metrics & Citations
+
+Metrics Citations
+
+### Metrics
+
+* * *
+
+**Views:**1150  
+_Total views on this site_
+
+**Citations:**[245](https://www.journals.uchicago.edu/doi/10.1086/623053#tab-citations)  
+_Citations are reported from Crossref_
+
+### Citations
+
+Crossref reports the following articles citing this article:
+
+*   Francesc Xavier Castelltort Aiguabella, Josep Carles Balasch, Frank Preusser, Hydraulic and Sedimentological Reconstruction of a Middle/Late Pleistocene Boundary Superflood (Ebro River, NE Iberian Peninsula), Quaternary, **9**, 4, (52), (2026).[Crossref](https://doi.org/10.3390/quat9040052) 
+*   Julian B. Murton, David J.A. Evans, Sanjeev Gupta, Enigmatic lineations in the Strait of Dover may be glacial, Proceedings of the Geologists' Association, **137**, 3, (101186), (2026).[Crossref](https://doi.org/10.1016/j.pgeola.2026.101186) 
+*   Xiaolu Dong, Shuangwen Yi, Xiaolin Qin, Long Yang, Baotian Pan, Zhijun Zhao, Huayu Lu, Xianyan Wang, Hydraulic mechanisms of landform genesis during catastrophic outburst floods in the middle Yarlung Tsangpo River, Tibetan Plateau, Palaeogeography, Palaeoclimatology, Palaeoecology, **690**, (113720), (2026).[Crossref](https://doi.org/10.1016/j.palaeo.2026.113720) 
+*   冰倩 邵, Grain-Size Characteristics and Sedimentary Environment Analysis of Slope-Pluvial Deposits in Shihe Area, Dalian, Hans Journal of Soil Science, **14**, 01, (29-38), (2026).[Crossref](https://doi.org/10.12677/hjss.2026.141004) 
+*   Reed Spurling, Stefano Nerozzi, Christopher W. Hamilton, Crater-based Dating of Hebrus Valles and Hephaestus Fossae, Mars, The Planetary Science Journal, **6**, 12, (307), (2025).[Crossref](https://doi.org/10.3847/PSJ/ae0721) 
+*   Peini Mao, Yongqiang Guo, Yonggang Ge, Tao Liu, Extreme palaeofloods since the LGM in the Dadu River Grand Canyon, eastern Tibetan Plateau, Quaternary Science Reviews, **368**, (109547), (2025).[Crossref](https://doi.org/10.1016/j.quascirev.2025.109547) 
+*   S. G. Arzhannikov, A. V. Arzhannikova, Darhad Megaflood Landscape, Doklady Earth Sciences, **522**, 3, (2025).[Crossref](https://doi.org/10.1134/S1028334X25606601) 
+*   Monte Fleming, Cornelis Bootsman, Norman Moll, Leonard Brand, Pothole formation on Rock Window Mesa, Chinle valley, AZ, Geomorphology, **468**, (109498), (2025).[Crossref](https://doi.org/10.1016/j.geomorph.2024.109498) 
+*   D. J. A Evans, Scott A. Elias, Glacifluvial landforms of erosion, Encyclopedia of Quaternary Science, (357-369), (2025).[Crossref](https://doi.org/10.1016/B978-0-323-99931-1.00214-2) 
+*   Xiaoling Huang, Yuzhu Zhang, Yongqiang Guo, Yonggang Ge, Peini Mao, Tao Liu, Sikai Wang, Outburst flood events since the Last Glacial Maximum in the Hutiao Gorge of Jinsha River: Geomorphological evidence from eddy gravel bars, Geomorphology, **465**, (109415), (2024).[Crossref](https://doi.org/10.1016/j.geomorph.2024.109415) 
+*   [See more](javascript:void(0))
+
+Download article citation data for:
+
+[The Channeled Scablands of the Columbia Plateau](https://www.journals.uchicago.edu/doi/abs/10.1086/623053)
+
+ J. Harlen Bretz 
+
+* * *
+
+If you have the appropriate software installed, you can download article citation data to the citation manager of your choice. Simply select your manager software from the list below and click Download.
+
+ Format - [x]  Direct import  
+
+## View Options
+
+### View options
+
+#### PDF
+
+[VIEW PDF](https://www.journals.uchicago.edu/doi/reader/10.1086/623053 "Open full-text in eReader")
+
+## Figures
+
+## Tables
+
+## Media
+
+## Share
+
+### Share
+
+#### Copy the content Link
+
+https://www.journals.uchicago.edu/doi/10.1086/623053
+
+Copy Link
+
+Copied!
+
+Copying failed.
+
+#### Share with email
+
+[Email a colleague](https://www.journals.uchicago.edu/action/showMailPage?doi=10.1086/623053)
+#### Share on social media
+
+[Facebook](https://www.journals.uchicago.edu/#facebook "Share on Facebook")[X](https://www.journals.uchicago.edu/#x "Share on X")[LinkedIn](https://www.journals.uchicago.edu/#linkedin "Share on LinkedIn")[Reddit](https://www.journals.uchicago.edu/#reddit "Share on Reddit")[Bluesky](https://www.journals.uchicago.edu/#bluesky "Share on Bluesky")[email](https://www.journals.uchicago.edu/#email "Share on email")
+
+## References
+
+### References
+
+[Download PDF](https://www.journals.uchicago.edu/doi/pdf/10.1086/623053?download=true)
+
+Figures Tables
+
+Close figure viewer
+
+Back to article
+
+Figure title goes here
+
+Change zoom level
+
+[Go to this figure within the text](https://www.journals.uchicago.edu/doi/10.1086/623053#f1 "Go to this figure within the text")
+
+[Download figure](https://www.journals.uchicago.edu/doi/10.1086/623053# "Download figure")
+
+Toggle share panel
+
+Share on social media
+
+Toggle information panel
+
+Go to previous graphic Go to next graphic
+
+Go to previous table Go to next table
+
+Go to previous graphic Go to next graphic All figures
+
+Go to previous table Go to next table All tables
+
+[xrefBack.goTo](https://www.journals.uchicago.edu/doi/10.1086/623053)
+
+xrefBack.goTo
+
+*   [](https://www.journals.uchicago.edu/doi/10.1086/623053)
+Expand All
+
+Collapse
+
+Expand Table
+
+Show all references
+
+SHOW ALL BOOKS
+
+[Authors Info & Affiliations](https://www.journals.uchicago.edu/doi/10.1086/623053#tab-contributors)
+
+[Home](https://www.journals.uchicago.edu/)[The Journal of Geology](https://www.journals.uchicago.edu/journal/jg)[Volume 31, Number 8](https://www.journals.uchicago.edu/toc/jg/1923/31/8)
+
+[](https://www.journals.uchicago.edu/action/addCitationAlert?doi=10.1086%2F623053 "Track Citations")
+
+[](https://www.journals.uchicago.edu/personalize/addFavoritePublication?doi=10.1086%2F623053 "Add to favorites")
+
+[Share](https://www.journals.uchicago.edu/doi/10.1086/623053)
+
+*   [](https://www.journals.uchicago.edu/#facebook "Share on Facebook")
+*   [](https://www.journals.uchicago.edu/#x "Share on X")
+*   [](https://www.journals.uchicago.edu/#linkedin "Share on LinkedIn")
+*   [](https://www.journals.uchicago.edu/#reddit "Share on Reddit")
+*   [](https://www.journals.uchicago.edu/#bluesky "Share on Bluesky")
+*   [](https://www.journals.uchicago.edu/#email "Share on email")
+
+###### [PREVIOUS ARTICLE Volume Information Previous](https://www.journals.uchicago.edu/doi/10.1086/623052)###### [NEXT ARTICLE Almandite and Its Significance in the Contact Zones of the Grenville Limestone Next](https://www.journals.uchicago.edu/doi/10.1086/623054)
+
+![Image 6: The University of Chicago Press logo](https://www.journals.uchicago.edu/pb-assets/images/Logos/footer-logo-1672324467357.png)
+
+*   [The University of Chicago Press Books](https://press.uchicago.edu/)
+*   [Chicago Distribution Center](http://www.press.uchicago.edu/cdc.html)
+*   [The University of Chicago](https://www.uchicago.edu/)
+*   [Diversity and Inclusion at UChicago](https://diversityandinclusion.uchicago.edu/)
+
+*   [Journals Division accessibility](https://www.journals.uchicago.edu/accessibility)
+*   [UChicago accessibility](https://accessibility.uchicago.edu/)
+*   [Open access at Chicago](https://www.journals.uchicago.edu/open)
+*   [Permissions](https://www.journals.uchicago.edu/inst/perm-reprints)
+*   [Statement of Publication Ethics](https://www.journals.uchicago.edu/publication-ethics-statement)
+
+*   [Follow us on facebook](https://www.facebook.com/UChicagoJournals)
+*   [Follow us on Twitter](https://twitter.com/ChicagoJournals)
+*   [Follow us on BlueSky](https://bsky.app/profile/chicagojournals.bsky.social)
+
+*   [Contact us](https://www.journals.uchicago.edu/contact)
+*   [Terms and Conditions](https://www.journals.uchicago.edu/t-and-c)
+*   [Privacy Notice](http://www.press.uchicago.edu/press/privacy.html)
+*   [Media and advertising requests](https:/
+
+### SOURCE S8: The Spokane Flood beyond the Channeled Scablands
+https://doi.org/10.1086%2F623179
+
+The Spokane Flood beyond the Channeled Scablands
+https://doi.org/10.1086%2F623179
+
+Title: The Spokane Flood beyond the Channeled Scablands
+
+URL Source: https://doi.org/10.1086/623179
+
+Final URL: https://www.journals.uchicago.edu/doi/10.1086/623179
+
+Markdown Content:
+[Skip to main content](https://www.journals.uchicago.edu/doi/10.1086/623179#afterNav-m3v)
+
+[![Image 1: University of Chicago Press Journals logo](https://www.journals.uchicago.edu/pb-assets/images/ucp-banner-1578340427373.png)](https://www.journals.uchicago.edu/)
+
+[![Image 2: University of Chicago Press Journals](https://www.journals.uchicago.edu/pb-assets/images/header-logo-xs-1574835275577.png)](https://www.journals.uchicago.edu/)
+
+[Search](https://www.journals.uchicago.edu/doi/10.1086/623179#)
+
+# Search
+
+[This journal](https://www.journals.uchicago.edu/doi/10.1086/623179#)
+*   [This journal](https://www.journals.uchicago.edu/doi/10.1086/623179#pane-c872d18e-356d-4d5d-b5f8-6e7bb6e523610)
+*   [Anywhere](https://www.journals.uchicago.edu/doi/10.1086/623179#pane-c872d18e-356d-4d5d-b5f8-6e7bb6e523611)
+
+Quick Search in Journals
+
+Search Search
+
+Quick Search anywhere
+
+Search Search
+
+[Advanced Search](https://www.journals.uchicago.edu/search/advanced)
+
+[Log In | Register](https://subfill.uchicago.edu/JournalPubs/UCPSSO/SSOLogin.aspx?returnurl=https%3A%2F%2Fwww.journals.uchicago.edu%2Fdoi%2F10.1086%2F623179 "Sign in or Create Account")[Log in | Register](https://subfill.uchicago.edu/JournalPubs/UCPSSO/SSOLogin.aspx?returnurl=https%3A%2F%2Fwww.journals.uchicago.edu%2Fdoi%2F10.1086%2F623179)
+
+[Shopping cart with 0 item](https://www.journals.uchicago.edu/action/showCart?FlowID=1 "Cart")
+
+[Skip main navigation](https://www.journals.uchicago.edu/doi/10.1086/623179#afterNav-5qu)
+
+[_menuDrawerCloseText_ _menuDrawerOpenText_](https://www.journals.uchicago.edu/doi/10.1086/623179#main1)[Home](https://www.journals.uchicago.edu/doi/10.1086/623179#)
+*   [Access the journal](https://www.journals.uchicago.edu/doi/10.1086/623179#)
+    *   [Institutions](https://www.journals.uchicago.edu/inst/rates)
+    *   [Purchase back issues](https://www.journals.uchicago.edu/journals/jg/buy-back-issues)
+
+*   [Browse issues](https://www.journals.uchicago.edu/doi/10.1086/623179#)
+    *   [All issues](https://www.journals.uchicago.edu/loi/jg)
+
+*   [About](https://www.journals.uchicago.edu/doi/10.1086/623179#)
+    *   [About _JG_](https://www.journals.uchicago.edu/journals/jg/about)
+    *   [Editorial Board](https://www.journals.uchicago.edu/journals/jg/board)
+    *   [Abstracting and indexing](https://www.journals.uchicago.edu/journals/jg/abstract)
+
+[Home](https://www.journals.uchicago.edu/)[The Journal of Geology](https://www.journals.uchicago.edu/journal/jg)[Volume 33, Number 2](https://www.journals.uchicago.edu/toc/jg/1925/33/2)
+
+[Previous article](https://www.journals.uchicago.edu/doi/10.1086/623178 "Previous")[Next article](https://www.journals.uchicago.edu/doi/10.1086/623180 "Next")
+
+Free
+
+1 February 1925
+
+Share on
+*   [](https://www.journals.uchicago.edu/#facebook "Facebook")
+*   [](https://www.journals.uchicago.edu/#x "X")
+*   [](https://www.journals.uchicago.edu/#linkedin "LinkedIn")
+*   [](https://www.journals.uchicago.edu/#reddit "Reddit")
+*   [](https://www.journals.uchicago.edu/#bluesky "Bluesky")
+*   [](https://www.journals.uchicago.edu/#email "Email")
+
+# The Spokane Flood beyond the Channeled Scablands
+
+[J. Harlen Bretz](https://www.journals.uchicago.edu/doi/10.1086/623179#con)[Author Info and Affiliations](https://www.journals.uchicago.edu/doi/10.1086/623179#tab-contributors)
+
+Publication: The Journal of Geology
+
+Volume 33, Number 2
+
+DOI: [https://doi.org/10.1086/623179](https://doi.org/10.1086/623179)
+
+[](https://www.journals.uchicago.edu/personalize/addFavoritePublication?doi=10.1086%2F623179 "Add to favorites")[](https://www.journals.uchicago.edu/action/addCitationAlert?doi=10.1086%2F623179 "Track Citations")
+
+[](https://www.journals.uchicago.edu/doi/10.1086/623179#tab-citations "View Citations")
+
+[PDF](https://www.journals.uchicago.edu/doi/reader/10.1086/623179 "Open full-text in eReader")
+
+Contents
+*   [Abstract](https://www.journals.uchicago.edu/doi/10.1086/623179#abstract)
+
+*   [Information & Authors](https://www.journals.uchicago.edu/doi/10.1086/623179#core-collateral-info "Information & Authors")
+*   [Metrics & Citations](https://www.journals.uchicago.edu/doi/10.1086/623179#core-collateral-metrics "Metrics & Citations")
+*   [View Options](https://www.journals.uchicago.edu/doi/10.1086/623179#core-collateral-fulltext-options "View Options")
+*   [References](https://www.journals.uchicago.edu/doi/10.1086/623179#core-collateral-references "References")
+*   [Figures](https://www.journals.uchicago.edu/doi/10.1086/623179#core-collateral-figures "Figures")
+*   [Tables](https://www.journals.uchicago.edu/doi/10.1086/623179#core-collateral-tables "Tables")
+*   [Media](https://www.journals.uchicago.edu/doi/10.1086/623179#core-collateral-media "Media")
+*   [Share](https://www.journals.uchicago.edu/doi/10.1086/623179#core-collateral-share "Share")
+
+## Abstract
+
+The channeled scablands of the Columbia Plateau in Washington are extensive elongate denuded tracts of basalt, deeply scored by huge high-gradient glacier-born rivers. As physiographic features they are unique. All the rivers which produced them converged to Snake and Columbia valleys, and the record of the tremendous flood thus engendered has been found all the way from the pjateau scablands to Portland. Columbia River Valley below the confluence of Snake River carried a flood which at Wallula Gateway was 2 miles wide and reached 750 feet above present river level, at Arlington was 7 miles wide and 450 feet above present river level, at Lyle was 3 miles wide and 430 feet above present river level, and at Portland was nearly 20 miles wide and 350 feet above present river level. The field evidence for the flood consists of (1) noteworthy, even spectacular, denudation and erosion of slopes below the upper surface of the flood, (2) spreading of the river in favorable places back among preglacial hills, (3) deposition of great gravel bars, some of them nearly as thick as the flood was deep, (4) damming of Snake River above the entrance of the glacial rivers by a delta built upstream against the course of the Snake, and (5) deposition of the Portland Delta, 350 feet thick, 200 square miles in area, and with bars 100 feet high on its surface.
+
+## Formats available
+
+You can view the full content in the following formats:
+
+[VIEW PDF](https://www.journals.uchicago.edu/doi/reader/10.1086/623179 "Open full-text in eReader")
+
+## Information & Authors
+
+Information Authors
+
+### Information
+
+#### Published In
+
+[![Image 3: Go to The Journal of Geology homepage](https://www.journals.uchicago.edu/cms/asset/7474a59a-a1ee-44a5-989c-3ed8e12d5f0e/jg.2024.132.issue-3-4.cover.gif)](https://www.journals.uchicago.edu/journal/jg "Go to The Journal of Geology homepage")
+
+The Journal of Geology
+
+Volume 33 • Number 2 • 1 February 1925
+
+Pages: 97 - 115
+
+#### Permissions
+
+Request permissions for this article.
+
+[Request Permissions](https://marketplace.copyright.com/rs-ui-web/mp/search/all/10.1086%2F623179)
+
+  
+[![Image 4: Sign up for new issue alerts](https://www.journals.uchicago.edu/pb-assets/journalpromos/files/etoc-1596132677487.png)](https://www.journals.uchicago.edu/action/doUpdateAlertSettings?action=addJournal&journalCode=jg&referrer=https://www.journals.uchicago.edu/doi/10.1086/623179)
+
+### Authors
+
+#### Affiliations Expand All
+
+##### J. Harlen Bretz
+
+[View all articles by J. Harlen Bretz](https://www.journals.uchicago.edu/authored-by/Bretz/J+Harlen)
+
+## Metrics & Citations
+
+Metrics Citations
+
+### Metrics
+
+* * *
+
+**Views:**686  
+_Total views on this site_
+
+**Citations:**[76](https://www.journals.uchicago.edu/doi/10.1086/623179#tab-citations)  
+_Citations are reported from Crossref_
+
+### Citations
+
+Crossref reports the following articles citing this article:
+
+*   Marco Roveri, Stefano Lugli, Vinicio Manzi, James Hutton and the origin of salt rocks: implications for the catastrophic v. uniformitarian controversy in the Messinian salinity crisis debate, Geological Society, London, Special Publications, **567**, 1, (2026).[Crossref](https://doi.org/10.1144/gslspecpub2025-125) 
+*   Suraj Jena, Todd Jarvis, Salini Sasidharan, Application of forensic hydrology to develop a conceptual model for a stratigraphically and structurally compartmentalized alluvial aquifer in the Lower Umatilla Basin, USA, Hydrogeology Journal, **33**, 2, (367-389), (2025).[Crossref](https://doi.org/10.1007/s10040-025-02881-8) 
+*   D. A. Zastrozhnov, A. S. Zastrozhnov, V. S. Zykin, S. I. Larin, L. E. Pestova, V. S. Zykina, S. E. Golovanov, On the genesis of Quaternary deposits in the Yaloman-Katun zone of the Altai Mountains and the practicability of introducing the catafluvial genetic type, Stratigrafiâ. Geologičeskaâ korrelâciâ, **32**, 6, (101-130), (2024).[Crossref](https://doi.org/10.31857/S0869592X24060042) 
+*   S. M. Morey, C. M. Shobe, K. W. Huntington, K. A. Lang, A. G. Johnson, A. R. Duvall, The Lasting Legacy of Megaflood Boulder Deposition in Mountain Rivers, Geophysical Research Letters, **51**, 1, (2023).[Crossref](https://doi.org/10.1029/2023GL105066) 
+*   Dingzhu Liu, Paul A. Carling, Hao Wang, Weiming Liu, Yifei Cui, Chaohua Wu, Wen Jin, Nazir Ahmed Bazai, The morphology and stratification of giant eddy bars reflect the variation in shape of palaeoflood hydrographs: A flume study, Earth Surface Processes and Landforms, **48**, 2, (332-349), (2022).[Crossref](https://doi.org/10.1002/esp.5488) 
+*   Craig Morris, David Bolingbroke, From Bread to Cake, Agricultural History, **96**, 3, (417-443), (2022).[Crossref](https://doi.org/10.1215/00021482-9825320) 
+*   Susannah M. Morey, Katharine W. Huntington, Michael D. Turzewski, Mahathi Mangipudi, David R. Montgomery, The Erosional and Depositional Potential of Holocene Tibetan Megafloods Through the Yarlung Tsangpo Gorge, Eastern Himalaya: Insights From 2D Hydraulic Simulations, Journal of Geophysical Research: Earth Surface, **127**, 5, (2022).[Crossref](https://doi.org/10.1029/2021JF006498) 
+*   J. F. Dewey, J. Goff, P. D. Ryan, The origins of marine and non-marine boulder deposits: a brief review, Natural Hazards, **109**, 2, (1981-2002), (2021).[Crossref](https://doi.org/10.1007/s11069-021-04906-3) 
+*   Roger P. Denlinger, David L. George, Charles M. Cannon, Jim E. O’Connor, Richard B. Waitt, Diverse cataclysmic floods from Pleistocene glacial Lake Missoula, Untangling the Quaternary Period—A Legacy of Stephen C. Porter, (333-350), (2021).[Crossref](https://doi.org/10.1130/2021.2548(17)) 
+*   Bruce Norman Bjornstad, Bruce Norman Bjornstad, Glacial Lake Missoula Floods, Ice Age Floodscapes of the Pacific Northwest, (21-152), (2021).[Crossref](https://doi.org/10.1007/978-3-030-53043-3_3) 
+*   [See more](javascript:void(0))
+
+Download article citation data for:
+
+[The Spokane Flood beyond the Channeled Scablands](https://www.journals.uchicago.edu/doi/abs/10.1086/623179)
+
+ J. Harlen Bretz 
+
+* * *
+
+If you have the appropriate software installed, you can download article citation data to the citation manager of your choice. Simply select your manager software from the list below and click Download.
+
+ Format - [x]  Direct import  
+
+## View Options
+
+### View options
+
+#### PDF
+
+[VIEW PDF](https://www.journals.uchicago.edu/doi/reader/10.1086/623179 "Open full-text in eReader")
+
+## Figures
+
+## Tables
+
+## Media
+
+## Share
+
+### Share
+
+#### Copy the content Link
+
+https://www.journals.uchicago.edu/doi/10.1086/623179
+
+Copy Link
+
+Copied!
+
+Copying failed.
+
+#### Share with email
+
+[Email a colleague](https://www.journals.uchicago.edu/action/showMailPage?doi=10.1086/623179)
+#### Share on social media
+
+[Facebook](https://www.journals.uchicago.edu/#facebook "Share on Facebook")[X](https://www.journals.uchicago.edu/#x "Share on X")[LinkedIn](https://www.journals.uchicago.edu/#linkedin "Share on LinkedIn")[Reddit](https://www.journals.uchicago.edu/#reddit "Share on Reddit")[Bluesky](https://www.journals.uchicago.edu/#bluesky "Share on Bluesky")[email](https://www.journals.uchicago.edu/#email "Share on email")
+
+## References
+
+### References
+
+[Download PDF](https://www.journals.uchicago.edu/doi/pdf/10.1086/623179?download=true)
+
+Figures Tables
+
+Close figure viewer
+
+Back to article
+
+Figure title goes here
+
+Change zoom level
+
+[Go to this figure within the text](https://www.journals.uchicago.edu/doi/10.1086/623179#f1 "Go to this figure within the text")
+
+[Download figure](https://www.journals.uchicago.edu/doi/10.1086/623179# "Download figure")
+
+Toggle share panel
+
+Share on social media
+
+Toggle information panel
+
+Go to previous graphic Go to next graphic
+
+Go to previous table Go to next table
+
+Go to previous graphic Go to next graphic All figures
+
+Go to previous table Go to next table All tables
+
+[xrefBack.goTo](https://www.journals.uchicago.edu/doi/10.1086/623179)
+
+xrefBack.goTo
+
+*   [](https://www.journals.uchicago.edu/doi/10.1086/623179)
+Expand All
+
+Collapse
+
+Expand Table
+
+Show all references
+
+SHOW ALL BOOKS
+
+[Authors Info & Affiliations](https://www.journals.uchicago.edu/doi/10.1086/623179#tab-contributors)
+
+[Home](https://www.journals.uchicago.edu/)[The Journal of Geology](https://www.journals.uchicago.edu/journal/jg)[Volume 33, Number 2](https://www.journals.uchicago.edu/toc/jg/1925/33/2)
+
+[](https://www.journals.uchicago.edu/action/addCitationAlert?doi=10.1086%2F623179 "Track Citations")
+
+[](https://www.journals.uchicago.edu/personalize/addFavoritePublication?doi=10.1086%2F623179 "Add to favorites")
+
+[Share](https://www.journals.uchicago.edu/doi/10.1086/623179)
+
+*   [](https://www.journals.uchicago.edu/#facebook "Share on Facebook")
+*   [](https://www.journals.uchicago.edu/#x "Share on X")
+*   [](https://www.journals.uchicago.edu/#linkedin "Share on LinkedIn")
+*   [](https://www.journals.uchicago.edu/#reddit "Share on Reddit")
+*   [](https://www.journals.uchi
+
+### SOURCE S9: About Forty Last-Glacial Lake Missoula Jökulhlaups through Southern Washington
+https://doi.org/10.1086%2F628553
+
+About Forty Last-Glacial Lake Missoula Jökulhlaups through Southern Washington
+https://doi.org/10.1086%2F628553
+
+Title: About Forty Last-Glacial Lake Missoula Jökulhlaups through Southern Washington
+
+URL Source: https://doi.org/10.1086/628553
+
+Final URL: https://www.journals.uchicago.edu/doi/10.1086/628553
+
+Markdown Content:
+[Skip to main content](https://www.journals.uchicago.edu/doi/10.1086/628553#afterNav-m3v)
+
+[![Image 1: University of Chicago Press Journals logo](https://www.journals.uchicago.edu/pb-assets/images/ucp-banner-1578340427373.png)](https://www.journals.uchicago.edu/)
+
+[![Image 2: University of Chicago Press Journals](https://www.journals.uchicago.edu/pb-assets/images/header-logo-xs-1574835275577.png)](https://www.journals.uchicago.edu/)
+
+[Search](https://www.journals.uchicago.edu/doi/10.1086/628553#)
+
+# Search
+
+[This journal](https://www.journals.uchicago.edu/doi/10.1086/628553#)
+*   [This journal](https://www.journals.uchicago.edu/doi/10.1086/628553#pane-c872d18e-356d-4d5d-b5f8-6e7bb6e523610)
+*   [Anywhere](https://www.journals.uchicago.edu/doi/10.1086/628553#pane-c872d18e-356d-4d5d-b5f8-6e7bb6e523611)
+
+Quick Search in Journals
+
+Search Search
+
+Quick Search anywhere
+
+Search Search
+
+[Advanced Search](https://www.journals.uchicago.edu/search/advanced)
+
+[Log In | Register](https://subfill.uchicago.edu/JournalPubs/UCPSSO/SSOLogin.aspx?returnurl=https%3A%2F%2Fwww.journals.uchicago.edu%2Fdoi%2F10.1086%2F628553 "Sign in or Create Account")[Log in | Register](https://subfill.uchicago.edu/JournalPubs/UCPSSO/SSOLogin.aspx?returnurl=https%3A%2F%2Fwww.journals.uchicago.edu%2Fdoi%2F10.1086%2F628553)
+
+[Shopping cart with 0 item](https://www.journals.uchicago.edu/action/showCart?FlowID=1 "Cart")
+
+[Skip main navigation](https://www.journals.uchicago.edu/doi/10.1086/628553#afterNav-5qu)
+
+[_menuDrawerCloseText_ _menuDrawerOpenText_](https://www.journals.uchicago.edu/doi/10.1086/628553#main1)[Home](https://www.journals.uchicago.edu/doi/10.1086/628553#)
+*   [Access the journal](https://www.journals.uchicago.edu/doi/10.1086/628553#)
+    *   [Institutions](https://www.journals.uchicago.edu/inst/rates)
+    *   [Purchase back issues](https://www.journals.uchicago.edu/journals/jg/buy-back-issues)
+
+*   [Browse issues](https://www.journals.uchicago.edu/doi/10.1086/628553#)
+    *   [All issues](https://www.journals.uchicago.edu/loi/jg)
+
+*   [About](https://www.journals.uchicago.edu/doi/10.1086/628553#)
+    *   [About _JG_](https://www.journals.uchicago.edu/journals/jg/about)
+    *   [Editorial Board](https://www.journals.uchicago.edu/journals/jg/board)
+    *   [Abstracting and indexing](https://www.journals.uchicago.edu/journals/jg/abstract)
+
+[Home](https://www.journals.uchicago.edu/)[The Journal of Geology](https://www.journals.uchicago.edu/journal/jg)[Volume 88, Number 6](https://www.journals.uchicago.edu/toc/jg/1980/88/6)
+
+[Previous article](https://www.journals.uchicago.edu/doi/10.1086/628552 "Previous")[Next article](https://www.journals.uchicago.edu/doi/10.1086/628554 "Next")
+
+1 November 1980
+
+Share on
+*   [](https://www.journals.uchicago.edu/#facebook "Facebook")
+*   [](https://www.journals.uchicago.edu/#x "X")
+*   [](https://www.journals.uchicago.edu/#linkedin "LinkedIn")
+*   [](https://www.journals.uchicago.edu/#reddit "Reddit")
+*   [](https://www.journals.uchicago.edu/#bluesky "Bluesky")
+*   [](https://www.journals.uchicago.edu/#email "Email")
+
+# About Forty Last-Glacial Lake Missoula Jökulhlaups through Southern Washington
+
+[Richard B.Waitt, Jr.](https://www.journals.uchicago.edu/doi/10.1086/628553#con)[Author Info and Affiliations](https://www.journals.uchicago.edu/doi/10.1086/628553#tab-contributors)
+
+Publication: The Journal of Geology
+
+Volume 88, Number 6
+
+DOI: [https://doi.org/10.1086/628553](https://doi.org/10.1086/628553)
+
+[](https://www.journals.uchicago.edu/personalize/addFavoritePublication?doi=10.1086%2F628553 "Add to favorites")[](https://www.journals.uchicago.edu/action/addCitationAlert?doi=10.1086%2F628553 "Track Citations")
+
+[](https://www.journals.uchicago.edu/doi/10.1086/628553#tab-citations "View Citations")
+
+[Get Access](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-purchase-access "Go to purchase options")
+
+Contents
+*   [Abstract](https://www.journals.uchicago.edu/doi/10.1086/628553#abstract)
+
+*   [Information & Authors](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-info "Information & Authors")
+*   [Metrics & Citations](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-metrics "Metrics & Citations")
+*   [Get Access](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-purchase-access "Get Access")
+*   [References](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-references "References")
+*   [Figures](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-figures "Figures")
+*   [Tables](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-tables "Tables")
+*   [Media](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-media "Media")
+*   [Share](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-share "Share")
+
+## Abstract
+
+The rhythmic Touchet Beds in the Walla Walla and lower Yakima valleys resulted from many separate backfloodings by hydraulically ponded glacial Lake Missoula water. At least once this episodic lake briefly contained half the 2 1 3 0⁢𝑘⁢𝑚3$2130 ⁢ k ⁢ m^{3}$ of water that catastrophically drained the largest glacial Lakes Missoula. Evidence that the Touchet Beds rhythmites originated from brief backfloodings includes up-valley thinning and fining of locally derived bedload, upvalley paleocurrents, and upvalley transport of erratics derived from Cordilleran ice. Evidence that a lengthy nonflood environment followed the emplacement of each of about 40 Touchet Beds rhythmite includes inferred eolian and slopewash sediment overlying many rhythmites, uncontaminated Mount St. Helens "set S" tephra couplet atop one rhythmite as much as 220 m below the maximum level of backflooding, filled semiconsolidated rodent burrows throughout the 30 m of the thickest section, and dispersed skeletons of mammals. The lack of weathering or soil within the Touchet Beds suggests that all rhythmites are late Wisconsin. Bottom sediment of glacial Lake Missoula in Montana consists of rhythmites each interpreted as the record of a gradually deepening lake. Forty superposed rhythmites record about 40 late-Wisconsin fillings and emptyings of glacial Lake Missoula. The complementary records of about 40 separate glacial Lakes Missoula and about 40 great floods in southern Washington and in the Willamette Valley, Oregon indicate that the Missoula floods were great jokulhlaups. The last several floods were smaller than earlier ones because the controlling dam of Cordilleran ice thinned during deglaciation.
+
+## Get full access to this article
+
+View all available purchase options and get full access to this article.
+
+[Get Access](https://www.journals.uchicago.edu/doi/10.1086/628553#core-collateral-purchase-access)
+
+Already a Subscriber? Sign in as an [individual](https://subfill.uchicago.edu/JournalPubs/UCPSSO/SSOLogin.aspx?returnurl=%2Fdoi%2F10.1086%2F628553) or via your [institution](https://www.journals.uchicago.edu/action/ssostart?redirectUri=%2Fdoi%2F10.1086%2F628553)
+
+## Information & Authors
+
+Information Authors
+
+### Information
+
+#### Published In
+
+[![Image 3: Go to The Journal of Geology homepage](https://www.journals.uchicago.edu/cms/asset/7474a59a-a1ee-44a5-989c-3ed8e12d5f0e/jg.2024.132.issue-3-4.cover.gif)](https://www.journals.uchicago.edu/journal/jg "Go to The Journal of Geology homepage")
+
+The Journal of Geology
+
+Volume 88 • Number 6 • 1 November 1980
+
+Pages: 653 - 679
+
+#### Copyright
+
+Copyright 1980 The University of Chicago.
+
+#### Permissions
+
+Request permissions for this article.
+
+[Request Permissions](https://marketplace.copyright.com/rs-ui-web/mp/search/all/10.1086%2F628553)
+
+  
+[![Image 4: Sign up for new issue alerts](https://www.journals.uchicago.edu/pb-assets/journalpromos/files/etoc-1596132677487.png)](https://www.journals.uchicago.edu/action/doUpdateAlertSettings?action=addJournal&journalCode=jg&referrer=https://www.journals.uchicago.edu/doi/10.1086/628553)
+
+### Authors
+
+#### Affiliations Expand All
+
+##### Richard B.Waitt, Jr.
+
+[View all articles by Richard B. Waitt Jr.](https://www.journals.uchicago.edu/authored-by/Waitt/Richard+B/Jr)
+
+## Metrics & Citations
+
+Metrics Citations
+
+### Metrics
+
+* * *
+
+**Views:**75  
+_Total views on this site_
+
+**Citations:**[118](https://www.journals.uchicago.edu/doi/10.1086/628553#tab-citations)  
+_Citations are reported from Crossref_
+
+### Citations
+
+Crossref reports the following articles citing this article:
+
+*   Chaohua Wu, Xuemei Li, Kaiheng Hu, Weiming Liu, Qiyuan Zhang, Anna Yang, Hao Li, Outburst floods records in the Yigong River since holocene, southeastern Tibet, Geoenvironmental Disasters, **13**, 1, (2026).[Crossref](https://doi.org/10.1186/s40677-026-00415-2) 
+*   Susannah M. Morey, Karl A. Lang, Katharine W. Huntington, Charles M. Shobe, Srinanda Nath, Chloe Loreen, Evidence for megaflood slack-water deposits in the Siyom River Valley, eastern Himalaya, Quaternary Research, **132**, (136-151), (2026).[Crossref](https://doi.org/10.1017/qua.2026.10089) 
+*   Jiantao Xie, Na Yang, Jingran Zhang, Mengying He, Chaogang Zheng, Zhigang Zhang, Xinggong Kong, Zhijun Zhao, Xilin Cao, Recurrent catastrophic outburst floods in the Yarlung Tsangpo Gorge system: Chronology, magnitude, and climatic drivers, Palaeogeography, Palaeoclimatology, Palaeoecology, **686**, (113553), (2026).[Crossref](https://doi.org/10.1016/j.palaeo.2026.113553) 
+*   Laura S. Brosius, Katey M. Walter Anthony, Thomas V. Lowell, Peter Anthony, Jeffery P. Chanton, Miriam C. Jones, Guido Grosse, Andy J. Breckenridge, Methane emissions from proglacial lakes: A synthesis study directed toward Lake Agassiz, Quaternary Science Reviews, **344**, (108975), (2024).[Crossref](https://doi.org/10.1016/j.quascirev.2024.108975) 
+*   Bruce N. Bjornstad, Eugene P. Kiver, Chad J. Pritchard, Ice Age megafloods through the Cheney-Palouse Scabland Tract, eastern Washington, USA, Proterozoic Nuna to Pleistocene Megafloods: Sharing Geology of the Inland Northwest, (177-215), (2024).[Crossref](https://doi.org/10.1130/2024.0069(08)) 
+*   Karin E. Lehnigk, Isaac J. Larsen, Michael P. Lamb, Scott R. David, Rates of bedrock canyon incision by megafloods, Channeled Scabland, eastern Washington, USA, Geological Society of America Bulletin, **136**, 9-10, (4398-4410), (2024).[Crossref](https://doi.org/10.1130/B36975.1) 
+*   Henry M. Johnson, Kate Ely, Anna‐Turi Maher, Timing and Source of Recharge to the Columbia River Basalt Groundwater System in Northeastern Oregon, Groundwater, **62**, 5, (761-777), (2024).[Crossref](https://doi.org/10.1111/gwat.13404) 
+*   F. Paquet, I. Thinon, O. Dugué, B. Tessier, M. Benabdellouahed, E. Lasseur, J. Briais, R. Couëffé, P. Guennoc, V. Gaullier, The Central English Channel troughs: major source-to-sink remnants or giant tidal scours?, Marine and Petroleum Geology, **153**, (106303), (2023).[Crossref](https://doi.org/10.1016/j.marpetgeo.2023.106303) 
+*   Alpa Sridhar, Falguni Bhattacharya, Naimisha Vanik, D. M. Maurya, L. S. Chamyal, Late Pleistocene history of aggradation and incision within a bedrock gorge, Narmada River, central India: implications for resurgent tectonic activity and changing climate, Journal of Quaternary Science, **37**, 8, (1371-1387), (2022).[Crossref](https://doi.org/10.1002/jqs.3453) 
+*   K. E. Lehnigk, I. J. Larsen, Pleistocene Megaflood Discharge in Grand Coulee, Channeled Scabland, USA, Journal of Geophysical Research: Earth Surface, **127**, 1, (2022).[Crossref](https://doi.org/10.1029/2021JF006135) 
+*   [See more](javascript:void(0))
+
+Download article citation data for:
+
+[About Forty Last-Glacial Lake Missoula Jökulhlaups through Southern Washington](https://www.journals.uchicago.edu/doi/abs/10.1086/628553)
+
+ Richard B. Waitt Jr. 
+
+* * *
+
+If you have the appropriate software installed, you can download article citation data to the citation manager of your choice. Simply select your manager software from the list below and click Download.
+
+ Format - [x]  Direct import  
+
+## Figures
+
+## Tables
+
+## Media
+
+## Share
+
+### Share
+
+#### Copy the content Link
+
+https://www.journals.uchicago.edu/doi/10.1086/628553
+
+Copy Link
+
+Copied!
+
+Copying failed.
+
+#### Share with email
+
+[Email a colleague](https://www.journals.uchicago.edu/action/showMailPage?doi=10.1086/628553)
+#### Share on social media
+
+[Facebook](https://www.journals.uchicago.edu/#facebook "Share on Facebook")[X](https://www.journals.uchicago.edu/#x "Share on X")[LinkedIn](https://www.journals.uchicago.edu/#linkedin "Share on LinkedIn")[Reddit](https://www.journals.uchicago.edu/#reddit "Share on Reddit")[Bluesky](https://www.journals.uchicago.edu/#bluesky "Share on Bluesky")[email](https://www.journals.uchicago.edu/#email "Share on email")
+
+## Get Access
+
+### Get Access
+
+#### Log in to access your subscription
+
+[Log in](https://subfill.uchicago.edu/JournalPubs/UCPSSO/SSOLogin.aspx?returnurl=%2Fdoi%2F10.1086%2F628553)
+Log in now if you have an individual subscription this journal, or if you've already purchased this article or review.
+
+**Subscribe to this journal now** using the 'Subscribe' drop-down menu, or by [visiting our individual subscriptions page.](https://subfill.uchicago.edu/JournalPUBS/JournalsList.aspx)
+
+#### Log in to access your member subscription
+
+For access to this journal through your membership in a sponsoring organization, click the 'Browse issues' drop-down menu and choose 'Member access.'
+
+#### Log in through your institution
+
+**Visit your institutional library website to log in** or contact your librarian for access to this journal. Some institutions may provide [_Single Sign-On access here._](https://www.journals.uchicago.edu/acti
