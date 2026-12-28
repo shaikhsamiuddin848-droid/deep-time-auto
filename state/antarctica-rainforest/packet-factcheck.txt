@@ -1,0 +1,331 @@
+You are the writer and fact checker for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs): voiceover-only films about Earth's lost past and the discoveries that revealed it.
+TOPIC: Cretaceous Antarctica rainforest (Pine Island core)
+ANGLE: the 2017 drill core with 90-million-year-old rainforest soil and roots (Klages et al. 2020), polar dinosaurs, and where today's warming leads. ⚠ also on Strange Earth's list (#29): make it on one channel only
+WORKING TITLE: When Antarctica Was a Jungle
+Below: the channel rules, and the RAW SOURCES (Wikipedia + the papers, agencies and museum pages they cite).
+
+YOUR JOB: write the full narration of a 25–30 minute documentary, using ONLY facts in the RAW SOURCES.
+- 16–24 scenes (aim 20). Each scene = ONE paragraph of spoken narration, ~180–230 words; the last scene ~90 words. TOTAL 3,600–4,600 words (George reads ~150 words a minute: 4,000 words ≈ 27 min). Never pad: if the story runs out, add a second discovery thread from the sources.
+- Structure: cold open (first 30 s: drop into the past world + ONE impossible true fact + the question; no greeting) → the world as it was (second person allowed: "If you stood here 90 million years ago…") → how we found out (first clue → the people/expedition → the core/fossil/scan → the paper, real scientists named) → what it changed ("we were wrong about…": old idea vs new evidence; where scientists still argue, give both sides) → today's stake → a quiet memorable last line (at most one short subscribe line).
+- A fresh question or reveal every 2–3 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
+- American spelling; miles/feet/°F first with metric after; "million years ago" spelled out; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
+- Title: ≤ 60 characters, honest curiosity ("When ___ Was ___", "We Were Wrong About ___", "What They Found Inside ___", "The ___ That Shouldn't Exist"); never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS / emoji.
+- CHAPTERS: 5–8 chapter cards ("LAYER I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (fossils, cores, ships, sites, museum specimens, maps, the real scientists' institutions; never a different site posing as this one).
+- RENDERS: 35–60 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: past landscapes, extinct animals, deep sea, cut-aways, ice-sheet interiors, the moment of an event. NEVER a real or named person (no scientists, explorers, crews' faces); anonymous prehistoric people only as silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
+- SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+2: …
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+1 | other-name | prompt
+(scene number | name | prompt; 35–60 lines)
+<<<SOURCES>>>
+- Author et al. YEAR, Journal (what it showed): https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: 5.96–5.33 million years ago"), what you changed from the draft and why, and what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Deep Time: channel rules
+
+New faceless Earth-discovery channel, set up 2026-12-09 from the niche study in `channels/_research/discovery-niche.md` (New Nature, Astrum Earth, Mr. Science: ~1M+ median views with honest curiosity titles and cinematic visuals). Read `profile.json` first.
+
+## Lane (vs. Strange Earth)
+- **Deep Time = Earth's lost past and the discoveries that revealed it**: past worlds, ancient climates, giant animals, impacts, ice ages, oldest rocks/ice/water, lost land, mass extinctions, early humans' world (never real named people).
+- **Strange Earth = strange real places as they are today.** If a topic sits on both topic lists, it is made on one channel only (check both `topics.md` before starting).
+
+## Format (fixed)
+- **Voiceover only.** No AI avatar, no presenter, no talking head, no split-screen host (user decision 2026-12-09).
+- **25–35 min**, script **3,000–5,000 words** (aim ~4,000). Never pad: if the story runs out at 22 min, add a second discovery thread, not filler.
+- 1920×1080, calm British narrator (ai33 **George**, see profile), slow premium pace, a cut every **5–7 s**.
+- One video a week at most; quality over quantity.
+
+## Script structure
+1. **Cold open (0:00–0:30)**: drop straight into the place/past world + one "impossible" true fact + the question. No "Welcome to Deep Time", no channel intro, no "in this video".
+2. **The world as it was** (immersive, second person allowed: "If you stood here 90 million years ago…").
+3. **How we found out**: the discovery story in order (first clue → the people/expedition → the drill core / fossil / scan → the paper). Real scientists are named and quoted from their papers/interviews; they are never AI-drawn.
+4. **What it changed** ("We were wrong about…"): the old idea vs the new evidence. Where scientists still argue, say so and give both sides.
+5. **Today's stake**: why it matters now (climate, sea level, a new expedition, a race, a risk). End on a quiet, memorable line, then a one-line subscribe ask at most.
+- 5–8 chapters, each with a chapter card. Every 2–3 min a fresh question or reveal to keep retention.
+- **Every claim true and sourced** (paper, agency, museum). Numbers checked twice. Use "scientists think / the evidence suggests" where it isn't settled. No made-up quotes, no invented "NASA said".
+- AI text via OmniRoute (`npm run llm`) is a draft only; Claude checks every fact and every line against these rules.
+
+## Titles
+- Honest curiosity, short (≤ ~60 chars). Winning formats:
+  - "When Antarctica Was a Jungle" / "When the Mediterranean Dried Up"
+  - "We Were Wrong About Megalodon"
+  - "What They Found Inside the Oldest Ice on Earth"
+  - "The Crater That Shouldn't Exist"
+- **Never**: NASA CONFIRMED, SHOCKING, BREAKING, UNREAL, WATCH NOW, "scientists are terrified", all caps, emoji, fake urgency, claims the video doesn't prove.
+- "(4K)" or "(No AI narration)" are not used: the visuals include AI renders and we say so.
+
+## Thumbnails
+- One big cinematic visual (a photoreal past-world render or a striking real photo), dark obsidian edges.
+- **2–4 words** in wide-spaced **Cinzel**, limestone white, one word in lichen green; optional tiny Plex Mono era tag ("66 MILLION YEARS AGO").
+- No arrows, red circles, news bars, logos (NASA/CNN/etc.), shocked faces, real people. Premium and quiet beats loud.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Visuals
+- **At least a third real material**: expedition/ship footage, fossils, cores, dig sites, NASA/NOAA/USGS/NSF imagery, museum photos, maps (`npm run archive`, agency media libraries; credits in `projects/deep-time/<video>/footage/credits.json`).
+- **AI renders** (`npm run kaggle`) for the past and the unseeable: ancient landscapes, extinct animals, cut-aways, deep sea, ice-sheet interiors. Photoreal, nature-documentary framing. Tag **AI RECONSTRUCTION** small in a corner when a render could pass for a photo.
+- **Never AI-generate real people** (scientists, explorers, any named person). Anonymous prehistoric humans only from behind/silhouette, never presented as a specific individual.
+- Stock (`npm run footage`) only when it honestly matches what is said (generic ocean/ice/rock is fine with general narration; never stock of a different site posing as the real one).
+- No fake news bars, LIVE tags, channel logos of real broadcasters or agencies over footage.
+- Vary shot types: render, real photo, map/globe, core-sample cut-away, era strip, big number, real footage — never two of the same in a row for long.
+
+## Look (must stay distinct, see `channels/STYLES.md`)
+- Colours: obsidian black, basalt grey, limestone white, **lichen green** accent, iron-oxide red only for danger/extinction moments.
+- Fonts: Cinzel (titles, wide-spaced), IBM Plex Sans (text), IBM Plex Mono (eras, numbers, data).
+- Signature graphics: **era strip** (geologic-time ribbon with sliding marker), **core sample** cut-away, **then/now globe**, **LAYER I** chapter cards with a strata wipe, Plex Mono count-ups.
+- Never reuse another channel's cards: no DOC cards, no Strange Earth pin tags/parchment, no Last Light CHAPTER cards, no Impact Desk paper.
+
+## Audio
+- Voice: ai33 George (`elevenlabs_JBFqnCBsd6RMkjVDRZzb`), speed 1.0. Check credits before voicing a 4,000-word script.
+- Music: own set in `music/deep-time/` (ambient wonder / slow cinematic / low tension), −20 dB under voice, switch per chapter with 4 s crossfades. Licensed only (Epidemic Sound or CC BY with credit).
+- Light SFX only (wind, water, distant rumble) under renders; no whooshes on every cut.
+- Final loudness −14 LUFS; captions `.srt` delivered with the video.
+
+## Publishing
+- Description: 2-line hook (no clickbait), chapters, **sources** (papers with year, agencies, museums), footage/photo credits, music credit, AI disclosure line + footer from profile.json.
+- Tick YouTube's "altered or synthetic content" box when AI renders are realistic.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Antarctica
+https://en.wikipedia.org/wiki/Antarctica
+
+Antarctica
+https://en.wikipedia.org/wiki/Antarctica
+
+Antarctica ( ) is Earth's southernmost and least-populated continent. Situated almost entirely south of the Antarctic Circle and surrounded by the Southern Ocean (also known as the Antarctic Ocean), it contains the geographic South Pole. Antarctica is the fifth-largest continent, being about 40% larger than Europe, and has an area of 14,200,000 km2 (5,500,000 sq mi). Most of Antarctica is covered by the Antarctic ice sheet, with an average thickness of 1.9 km (1.2 mi).
+Antarctica is the coldest, driest, and windiest continent on average, and has the highest average elevation. It is mainly a polar desert, with annual precipitation of over 200 mm (8 in) along the coast and far less inland. About 70% of the world's freshwater reserves are frozen in Antarctica, which, if melted, would raise global sea levels by almost 60 metres (200 ft). Antarctica holds the record for the lowest temperature recorded on Earth, −89.2 °C (−128.6 °F). The coastal regions can reach temperatures over 10 °C (50 °F) in the summer. Native species of animals include mites, nematodes, penguins, seals and tardigrades. Where vegetation occurs, it is mostly in the form of lichen or moss.
+The ice shelves of Antarctica were probably first seen in 1820, during a Russian expedition led by Fabian Gottlieb von Bellingshausen and Mikhail Lazarev. The decades that followed saw further exploration by French, American, and British expeditions. The first confirmed landing was by a Norwegian team in 1895. In the early 20th century, there were a few expeditions into the interior of the continent. British explorers Douglas Mawson, Edgeworth David, and Alistair Mackay were the first to reach the magnetic South Pole in 1909, and the geographic South Pole was first reached in 1911 by Norwegian explorer Roald Amundsen.
+Antarctica is governed by 29 countries, all of which are parties of the 1959 Antarctic Treaty System. According to the terms of the treaty, military activity, mining, nuclear explosions, and nuclear waste disposal are all prohibited in Antarctica. Tourism, fishing and research are the main human activities in and around Antarctica. During the summer months, about 5,000 people reside at research stations, a figure that drops to around 1,000 in the winter. Despite the continent's remoteness, human activity has a significant effect on it via pollution, ozone depletion, and climate change. The melting of the potentially unstable West Antarctic ice sheet causes the most uncertainty in century-scale projections of sea level rise, and the same melting also affects the Southern Ocean overturning circulation, which can eventually lead to significant impacts on the Southern Hemisphere climate and Southern Ocean productivity.
+
+
+== Etymology ==
+
+The name given to the continent originates from the word antarctic, which comes from Middle French antartique or antarctique ('opposite to the Arctic') and the Latin antarcticus ('opposite to the north'). Antarcticus is derived from the Greek ἀντι- ('anti-') and ἀρκτικός (arktikos, 'of the Bear [Ursa Major], northern'). The Greek philosopher Aristotle wrote in Meteorology about an "Antarctic region" in c. 350 BC. 
+The Greek geographer Marinus of Tyre reportedly used the name in his world map in the second century AD. The Roman authors Gaius Julius Hyginus and Apuleius used for the South Pole the romanised Greek name polus antarcticus, from which derived the Old French pole antartike (modern pôle antarctique) attested in 1270, and from there the Middle English pol antartik, found first in a treatise written by the English author Geoffrey Chaucer.
+European ideas regarding the existence of a Terra Australis—a vast continent in the far south of the globe to balance the northern lands of Europe, Asia, and North Africa—had existed as an intellectual concept since classical antiquity. Terra Australis was therefore the name used to refer to all hypothetical landmasses proposed to be where Antarctica is now known to exist. Assertion of the presence of such a land lasted until the European discovery of Australia.
+In the early 19th century, explorer Matthew Flinders doubted the existence of a detached continent south of Australia, then called New Holland, and advocated for the "Terra Australis" name to be used for Australia instead. In 1824, the colonial authorities in Sydney renamed the continent of New Holland to Australia, leaving the term "Terra Australis" unavailable as a reference to Antarctica. Over the following decades, geographers used phrases such as "the Antarctic Continent". They searched for a more poetic replacement, suggesting names such as Ultima and Antipodea. Antarctica was adopted in the 1890s, with the first use of the name being attributed to the Scottish cartographer John George Bartholomew.
+
+
+== Geography ==
+
+Positioned asymmetrically around the South Pole and largely south of the Antarctic Circle (one of the five major circles of latitude that mark maps of the world), Antarctica is surrounded by the Southern Ocean. Rivers exist in Antarctica; the longest is the Onyx. Antarctica covers more than 14.2 million km2 (5,500,000 sq mi), almost double the area of Australia, making it the fifth-largest continent, and comparable to the surface area of Pluto. Its coastline is almost 18,000 km (11,200 mi) long. As of 1983, of the four coastal types, 44% of the coast is floating ice in the form of an ice shelf, 38% consists of ice walls that rest on rock, 13% is ice streams or the edge of glaciers, and the remaining 5% is exposed rock.
+The lakes that lie at the base of the continental ice sheet occur mainly in the McMurdo Dry Valleys or various oases. Lake Vostok, discovered beneath Russia's Vostok Station, is the largest subglacial lake globally and one of the largest lakes in the world. It was once believed that the lake had been sealed off for millions of years. Scientists now estimate its water is replaced by the slow melting and freezing of ice caps every 13,000 years. During the summer, the ice at the edges of the lakes can melt, and liquid moats temporarily form. Antarctica has both saline and freshwater lakes.
+Antarctica is divided into West Antarctica and East Antarctica by the Transantarctic Mountains, which stretch from Victoria Land to the Ross Sea. The vast majority of Antarctica is covered by the Antarctic ice sheet, which averages 1.9 km (1.2 mi) in thickness. The ice sheet extends to all but a few oases, which, with the exception of the McMurdo Dry Valleys, are located in coastal areas. Several Antarctic ice streams flow to one of the many Antarctic ice shelves, a process described by ice-sheet dynamics.
+
+East Antarctica comprises Coats Land, Queen Maud Land, Enderby Land, Mac. Robertson Land, Wilkes Land, and Victoria Land. All but a small portion of the region lies within the Eastern Hemisphere. East Antarctica is largely covered by the East Antarctic Ice Sheet. There are numerous islands surrounding Antarctica, most of which are volcanic and very young by geological standards. The most prominent exceptions to this are the islands of the Kerguelen Plateau, the earliest of which formed around 40 Ma.
+Vinson Massif, in the Ellsworth Mountains, is the highest peak in Antarctica at 4,892 m (16,050 ft). Mount Erebus on Ross Island is the world's southernmost active volcano and erupts around 10 times each day. Ash from eruptions has been found 300 kilometres (190 mi) from the volcanic crater. There is evidence of a large number of volcanoes under the ice, which could pose a risk to the ice sheet if activity levels were to rise. The ice dome known as Dome Argus in East Antarctica is the highest Antarctic ice feature, at 4,091 metres (13,422 ft). It is one of the world's coldest and driest places—temperatures there reach as low as −90 °C (−130 °F), and the annual precipitation is 1–3 cm (0.39–1.18 in).
+
+
+== Geologic history ==
+
+From the end of the Neoproterozoic era to the Cretaceous, Antarctica was part of the supercontinent Gondwana. The Neoproterozoic fusion of Antarctica into Gondwana likely resulted in extensive mountain formation. Modern Antarctica was formed as Gondwana gradually broke apart beginning in the Early Jurassic, around 183 Ma. For a large proportion of the Phanerozoic, Antarctica had a relatively temperate climate, and it was covered in forests, despite being at high latitude for most of the last 400 million years.
+
+
+=== Paleozoic era (539–252 Ma) ===
+
+During the Cambrian period, Gondwana had a mild climate. Mountainous areas of Antarctica may have undergone extensive erosion during the early Palaeozoic. During the Early-Mid Cambrian, Antarctica may have been connected to Laurentia (the core of modern North America) as part of Pannotia, though if it was they had separated by the late Cambrian. From the Cambrian to the Devonian, Antarctica drifted to from being situated in the tropics to being situated at high temperate latitudes, and partly within the Antarctic Circle by the end of the Devonian. The Mid-Late Devonian Aztec Siltstone in Victoria Land has yielded an important fauna of early jawed fish, and also (along with the underlying Beacon Heights Orthoquartzite) indicates that Antarctica had by this time been colonised by vegetation, including lycopods. Pollen records indicate that during the Late Devonian, Antarctica was colonised by the progymnosperm Archaeopteris, one of the first large woody trees.
+
+Antarctica became glaciated during the Late Paleozoic icehouse beginning at the end of the Devonian period (360 Ma), though glaciation would substantially increase during the late Carboniferous. It drifted closer to the South Pole, and the climate cooled, though flora remained.  After deglaciation during the latter half of the Early Permian, the land became dominated by glossopterids (an extinct group of seed plants with no close living relatives), most prominently Glossopteris, a tree interpreted as growing in waterlogged soils, which formed extensive coal deposits.
+Other plants found in Antarctica during the Permian include Cordaitales, sphenopsids, ferns, and lycophytes. At the end of the Permian, the climate became drier and hotter over much of Gondwana, and the glossopterid forest ecosystems collapsed as part of the Permian–Triassic extinction event. There is no evidence of any tetrapods (terrestrial vertebrates) having lived in Antarctica during the Paleozoic, though this may represent preservational bias rather than genuine absence.
+
+
+=== Mesozoic era (252–66 Ma) ===
+
+The continued warming dried out much of Gondwana. During the Triassic period, Antarctica was dominated by seed ferns (pteridosperms) belonging to the genus Dicroidium, which grew as trees. Other associated Triassic flora included ginkgophytes, cycadophytes, conifers, and sphenopsids. Tetrapods first appeared in Antarctica during the Early Triassic epoch, with the earliest known fossils found in the Fremouw Formation of the Transantarctic Mountains. Animals known from this formation include therapsids, including cynodonts, therocephalians, and dicynodonts (notably Lystrosaurus), temnospondyl amphibians, as well as procolophonid and archosauromorph reptiles, who likely lived in a subarctic to temperate climate.
+
+The Antarctic Peninsula began to form during the Jurassic period (206 to 146 million years ago). Africa separated from Antarctica in the Jurassic around 160 Ma, followed by the Indian subcontinent in the early Cretaceous (about 125 Ma). Ginkgo trees, conifers, Bennettitales, horsetails, ferns and cycads were plentiful during the time. About 80 million years ago, flowering plants became the most diverse groups of plants on the continent. Across Antarctica, coniferous forests, predominantly composed of podocarps and araucarian conifers, dominated throughout the Cretaceous period (143–66 Ma), though southern beech trees (Nothofagus) became prominent towards the end of the Cretaceous. Ammonites were common in the seas around Antarctica, and dinosaurs were also present, though only a few Antarctic dinosaur genera (Cryolophosaurus and Glacialisaurus, from the Early Jurassic Hanson Formation of the Transantarctic Mountains, and Antarctopelta, Trinisaura, Morrosaurus and Imperobator from Late Cretaceous of the Antarctic Peninsula) have been described.
+
+
+=== Cenozoic era before present (66–10 Ma) ===
+
+During the early Paleogene, the Antarctic land bridge continued to connect Antarctica with South America as well as to southeastern Australia. Fauna from the La Meseta Formation in the Antarctic Peninsula, dating to the Eocene, is very similar to equivalent South American faunas; with marsupials, xenarthrans, litoptern, and astrapotherian ungulates, as well as gondwanatheres and possibly meridiolestidans, as well as the living frog genus Calyptocephalella.  Marsupials are thought to have dispersed into Australia from South America via Antarctica by the early Eocene.
+Around 53 Ma, Australia-New Guinea separated from Antarctica, opening the Tasmanian Passage. The Drake Passage opened between Antarctica and South America around 30 Ma, resulting in the creation of the Antarctic Circumpolar Current that completely isolated the continent. Models of Antarctic geography suggest that this current, as well as a feedback loop caused by lowering CO2 levels, caused the creation of small yet permanent polar ice caps. As CO2 levels declined further the ice began to spread rapidly, replacing the forests that until then had covered Antarctica. Tundra ecosystems continued to exist on Antarctica until around 14–10 million years ago, when further cooling lead to their extermination.
+
+
+=== Present day ===
+
+The geology of Antarctica, largely obscured by the continental ice sheet, can be studied via techniques such as remote sensing, ground-penetrating radar, and satellite imagery. Geologically, West Antarctica closely resembles the South American Andes. The Antarctic Peninsula was formed by geologic uplift and the transformation of sea bed sediments into metamorphic rocks.
+West Antarctica was formed by the merging of several continental plates, which created a number of mountain ranges in the region, the most prominent being the Ellsworth Mountains. The presence of the West Antarctic Rift System has resulted in volcanism along the border between West and East Antarctica, as well as the creation of the Transantarctic Mountains.
+East Antarctica is geologically varied. Its formation began during the Archean Eon (4,000 Ma–2,500 Ma), and stopped during the Cambrian Period. It is built on a craton of rock, which is the basis of the Precambrian Shield. On top of the base are coal and sandstones, limestones, and shales that were laid down during the Devonian and Jurassic periods to form the Transantarctic Mountains. In coastal areas such as the Shackleton Range and Victoria Land, some faulting has occurred.
+Coal was first recorded in Antarctica near the Beardmore Glacier by Frank Wild on the Nimrod Expedition in 1907, and low-grade coal is known to exist across many parts of the Transantarctic Mountains. The Prince Charles Mountains contain deposits of iron ore. There are oil and natural gas fields in the Ross Sea.
+
+
+== Climate ==
+
+Antarctica is the coldest, windiest, and driest of Earth's continents.
+Near the coast, the temperature can exceed 10 °C in summer and fall to below −40 °C in winter. Over the elevated inland, it can rise to about −30 °C in summer but fall below −80 °C in winter.
+The lowest natural air temperature ever recorded on Earth was −89.2 °C (−128.6 °F) at the Russian Vostok Station in Antarctica on 21 July 1983. A lower air temperature of −94.7 °C (−138.5 °F) was recorded in 2010 by satellite—however, it may have been influenced by ground temperatures and was not recorded at a height of 2 m (7 ft) above the surface as required for official air temperature records. Antarctica is colder than the Arctic region, as much of Antarctica is over 3,000 m (9,800 ft) above sea level, where air temperatures are colder. The relative warmth of the Arctic Ocean is transferred through the Arctic sea ice and moderates temperatures in the Arctic region.
+Antarctica is a polar desert with little precipitation. The continent receives an average equivalent to about 150 mm (6 in) of water per year, mostly in the form of snow. The interior is drier and receives less than 50 mm (2 in) per year. The coastal regions typically receive more than 200 mm (8 in). In a few blue-ice areas, the wind and sublimation remove more snow than is accumulated by precipitation. In the dry valleys, the same effect occurs over a rock base, leading to a barren and desiccated landscape.
+
+
+=== Regional differences ===
+East Antarctica is colder than its western counterpart because of its higher elevation. Weather fronts rarely penetrate far into the continent, leaving the centre cold and dry, with moderate wind speeds. Heavy snowfalls are common on the coastal portion of Antarctica, where snowfalls of up to 1.22 m (48 in) in 48 hours have been recorded. At the continent's edge, strong katabatic winds off the polar plateau often blow at storm force. During the summer, more solar radiation reaches the surface at the South Pole than at the equator, because of the 24 hours of sunlight received there each day.
+
+
+=== Climate change ===
+
+
+=== Ozone depletion ===
+
+Scientists have studied the ozone layer in the atmosphere above Antarctica since the 1970s. In 1985, British scientists, working on data they had gathered at Halley Research Station on the Brunt Ice Shelf, discovered a large area of low ozone concentration over Antarctica. The 'ozone hole' covers almost the whole continent and was at its largest in September 2006; the longest-lasting event occurred in 2020. The depletion is caused by the emission of chlorofluorocarbons and halons into the atmosphere, which causes ozone to break down into other gases. 
+The extreme cold conditions of Antarctica allow polar stratospheric clouds to form. The clouds act as catalysts for chemical reactions, which eventually lead to the destruction of ozone. The 1987 Montreal Protocol has restricted the emissions of ozone-depleting substances. The ozone hole above Antarctica is predicted to slowly disappear; by the 2060s, levels of ozone are expected to have returned to values last recorded in the 1980s.
+The ozone depletion can cause a cooling of around 6 °C (11 °F) in the stratosphere. The cooling strengthens the polar vortex and so prevents the outflow of the cold air near the South Pole, which in turn cools the continental mass of the East Antarctic ice sheet. The peripheral areas of Antarctica, especially the Antarctic Peninsula, are then subjected to higher temperatures, which accelerate the melting of the ice. Models suggest that ozone depletion and the enhanced polar vortex effect may also account for the period of increasing sea ice extent, lasting from when observation started in the late 1970s until 2014. Since then, the coverage of Antarctic sea ice has decreased rapidly.
+
+
+== Biodiversity ==
+
+Most species in Antarctica seem to be the descendants of species that lived there millions of years ago. As such, they must have survived multiple glacial cycles. The species survived the periods of extremely cold climate in isolated warmer areas, such as those with geothermal heat or areas that remained ice-free throughout the colder climate.
+
+
+=== Animals ===
+
+Invertebrate life of Antarctica includes species of microscopic mites such as Alaskozetes antarcticus, lice, fleas (Glaciopsyllus antarcticus), nematodes, tardigrades, rotifers, krill and springtails. The flightless midge Belgica antarctica, the largest purely terrestrial animal in Antarctica, reaches 6 mm (1⁄4 in) in size.
+Antarctic krill, which congregates in large schools, is the keystone species of the ecosystem of the Southern Ocean, being an important food organism for whales, leopard seals, fur seals, squid, icefish, and many bird species, such as penguins and albatrosses. The species has been commercially fished since the early 1970s in the order of 100,000 tonnes per year. The ecological impact of fishing and potentially overfishing krill is an issue of increasing concern.
+Some species of marine animals exist and rely, directly or indirectly, on phytoplankton. Antarctic sea life includes penguins, blue whales, orcas, colossal squids and fur seals. The Antarctic fur seal was very heavily hunted in the 18th and 19th centuries for its pelt by seal hunters from the United States and the United Kingdom. Leopard seals are apex predators in the Antarctic ecosystem and migrate across the Southern Ocean in search of food.
+There are approximately 40 bird species that breed on or close to Antarctica, including species of petrels, penguins, cormorants, and gulls. Various other bird species visit the ocean around Antarctica, including some that normally reside in the Arctic. The emperor penguin is the only penguin that breeds during the winter in Antarctica; it and the Adélie penguin breed farther south than any other penguin.
+A Census of Marine Life by some 500 researchers during the International Polar Year was released in 2010. The research found that more than 235 marine organisms live in both polar regions, having bridged the gap of 12,000 km (7,456 mi). Large animals such as some cetaceans and birds make the round trip annually. Smaller forms of life, such as sea cucumbers and free-swimming snails, are also found in both polar oceans. Factors that may aid in their distribution include temperature differences between the deep ocean at the poles and the equator of no more than 5 °C (9 °F) and the major current systems or marine conveyor belts which are able to transport eggs and larva.
+In January 2025, the detachment of the massive iceberg A-84 (comparable in size to the city of Chicago) from the George VI Ice Shelf provided a rare opportunity to explore the seafloor beneath floating ice shelves using robotic submersibles. Researchers uncovered ecosystems unexpectedly rich in large corals, ancient sponges, icefish, giant sea spiders, and even octopuses at depths of up to 1,300 metres (4,300 ft). These ecosystems may harbour novel species that have remained concealed for centuries, sustained by nutrient-bearing ocean currents.
+
+
+=== Fungi ===
+
+About 1,150 species of fungi have been recorded in the Antarctic region, of which about 750 are non-lichen-forming. Some of the species, having evolved under extreme conditions, have colonised structural cavities within porous rocks and have contributed to shaping the rock formations of the McMurdo Dry Valleys and surrounding mountain ridges.
+The simplified morphology of such fungi, along with their similar biological structures, metabolism systems capable of remaining active at very low temperatures, and reduced life cycles, make them well suited to such environments. Their thick-walled and strongly melanised cells make them resistant to UV radiation. An Antarctic endemic species, the crust-like lichen Buellia frigida, has been used as a model organism in astrobiology research.
+The same features can be observed in algae and cyanobacteria, suggesting that they are adaptations to the conditions prevailing in Antarctica. This has led to speculation that life on Mars might have been similar to Antarctic fungi, such as Cryomyces antarcticus and Cryomyces minteri. Some of the species of fungi, which are apparently endemic to Antarctica, live in bird dung, and have evolved so they can grow inside extremely cold dung, but can also pass through the intestines of warm-blooded animals.
+
+
+=== Plants ===
+
+Throughout its history, Antarctica has seen a wide variety of plant life. In the Cretaceous, it was dominated by a fern-conifer ecosystem, which changed into a temperate rainforest by the end of that period. During the colder Neogene (17–2.5 Ma), a tundra ecosystem replaced the rainforests. The climate of present-day Antarctica does not allow extensive vegetation to form. A combination of freezing temperatures, poor soil quality, and a lack of moisture and sunlight inhibit plant growth, causing low species diversity and limited distribution. The flora largely consists of bryophytes (25 species of liverworts and 100 species of mosses). There are three species of flowering plants, all of which are found in the Antarctic Peninsula: Deschampsia antarctica (Antarctic hair grass), Colobanthus quitensis (Antarctic pearlwort) and the non-native Poa annua (annual bluegrass).
+
+
+=== Other organisms ===
+Of the 700 species of algae in Antarctica, around half are marine phytoplankton. Multicoloured snow algae are especially abundant in the coastal regions during the summer. Even sea ice can harbour unique ecological communities, as it expels all salt from the water when it freezes, which accumulates into pockets of brine that also harbour dormant microorganisms. When the ice begins to melt, brine pockets expand and can combine to form brine channels, and the algae inside the pockets can reawaken and thrive until the next freeze. 
+Bacteria have been found as deep as 800 m (0.50 mi) under the ice. It is thought to be likely that there exists a native bacterial community within the subterranean water body of Lake Vostok. The existence of life there is thought to strengthen the argument for the possibility of life on Jupiter's moon Europa, which may have water beneath its water-ice crust. There exists a community of extremophile bacteria in the highly alkaline waters of Lake Untersee. The prevalence of highly resilient creatures in such inhospitable areas could further bolster the argument for extraterrestrial life in cold, methane-rich environments.
+
+
+=== Conservation and environmental protection ===
+
+The first international agreement to protect Antarctica's biodiversity was adopted in 1964. The overfishing of krill (an animal that plays a large role in the Antarctic ecosystem) led officials to enact regulations on fishing. The Convention for the Conservation of Antarctic Marine Living Resources, an international treaty that came into force in 1980, regulates fisheries, aiming to preserve ecological relationships. Despite these regulations, illegal fishing—particularly of the highly prised Patagonian toothfish which is marketed as Chilean sea bass in the U.S.—remains a problem.
+In analogy to the 1980 treaty on sustainable fishing, countries led by New Zealand and the United States negotiated a treaty on mining. This Convention on the Regulation of Antarctic Mineral Resource Activities was adopted in 1988. After a strong campaign from environmental organisations, first Australia and then France decided not to ratify the treaty. Instead, countries adopted the Protocol on Environmental Protection to the Antarctic Treaty (the Madrid Protocol), which entered into force in 1998. The Madrid Protocol bans all mining, designating the continent as a "natural reserve devoted to peace and science".
+
+The pressure group Greenpeace established a base on Ross Island from 1987 to 1992 as part of its attempt to establish the continent as a World Park. The Southern Ocean Whale Sanctuary was established in 1994 by the International Whaling Commission. It covers 50 million km2 (19 million sq mi) and completely surrounds the Antarctic continent. All commercial whaling is banned in the zone, though Japan has continued to hunt whales in the area, ostensibly for research purposes.
+Despite these protections, the biodiversity in Antarctica is still at risk from human activities. Specially protected areas cover less than 2% of the area and provide better protection for animals with popular appeal than for less visible animals. There are more terrestrial protected areas than marine protected areas. Ecosystems are impacted by local and global threats, notably pollution, the invasion of non-native species, and the various effects of climate change.
+
+
+== History of exploration ==
+
+Early world maps, like the 1513 Piri Reis map, feature the hypothetical continent Terra Australis. Much larger than and unrelated to Antarctica, Terra Australis was a landmass that classical scholars presumed necessary to balance the known lands in the northern hemisphere.
+Captain James Cook's ships, HMS Resolution and Adventure, crossed the Antarctic Circle on 17 January 1773, in December 1773, and again in January 1774. Cook came within about 120 km (75 mi) of the Antarctic coast before retreating in the face of field ice in January 1773. In 1775, he called the existence of a polar continent "probable", and in another copy of his journal he wrote: "[I] firmly believe it and it's more than probable that we have seen a part of it".
+
+
+=== 19th century ===
+
+Sealers were among the earliest to go closer to the Antarctic landmass, perhaps in the earlier part of the 19th century. The oldest known human remains in the Antarctic region was a skull, dated from 1819 to 1825, that belonged to a young woman on Yamana Beach at the South Shetland Islands. The woman, who was likely to have been part of a sealing expedition, was found in 1985.
+The first person to see Antarctica or its ice shelf was long thought to have been the British sailor Edward Bransfield, a captain in the Royal Navy, who discovered the tip of the Antarctic peninsula on 30 January 1820. However, a captain in the Imperial Russian Navy, Fabian Gottlieb von Bellingshausen, recorded seeing an ice shelf on 27 January. The American sealer Nathaniel Palmer, whose sealing ship was in the region at this time, may also have been the first to sight the Antarctic Peninsula.
+The First Russian Antarctic Expedition, led by Bellingshausen and Mikhail Lazarev on the 985-ton sloop-of-war Vostok and the 530-ton support vessel Mirny, reached a point within 32 km (20 mi) of Queen Maud Land and recorded sighting an ice shelf at 69°21′28″S 2°14′50″W, on 27 January 1820. The sighting happened three days before Bransfield sighted the land of the Trinity Peninsula of Antarctica, as opposed to the ice of an ice shelf, and 10 months before Palmer did so in November 1820. The first documented landing on Antarctica was by the English-born American sealer John Davis, apparently at Hughes Bay on 7 February 1821, although some historians dispute this claim, as there is no evidence Davis landed on the Antarctic continent rather than an offshore island. 
+In 1819, Bernardo O'Higgins authorised the Scottish former Chilean Navy lieutenant Andrew MacFarlane to command the Dragón de Valparaíso on a sealing expedition to the South Shetland Islands, and according to several Chilean authors his landing south of Deception Island, known from the account of Robert Fildes, was the first recorded on the Antarctic continent in October 1820, preceding that of John Davis in February 1821.
+On 22 January 1840, two days after the discovery of the coast west of the Balleny Islands, some members of the crew of the 1837–1840 expedition of the French explorer Jules Dumont d'Urville disembarked on the Dumoulin Islands, off the coast of Adélie Land, where they took some mineral, algae, and animal samples, erected the French flag, and claimed French sovereignty over the territory. The American captain Charles Wilkes led an expedition in 1838–1839 and was the first to claim he had discovered the continent. The British naval officer James Clark Ross failed to realise that what he referred to as "the various patches of land recently discovered by the American, French and English navigators on the verge of the Antarctic Circle" were connected to form a single continent. The American explorer Mercator Cooper landed on East Antarctica on 26 January 1853.
+The first confirmed landing on the continental mass of Antarctica occurred in 1895 when the Norwegian-Swedish whaling ship Antarctic reached Cape Adare.
+
+
+=== 20th century ===
+
+During the Nimrod Expedition led by the British explorer Ernest Shackleton in 1907, parties led by Edgeworth David became the first to cli
+
+### SOURCE S2: Cretaceous Thermal Maximum
+https://en.wikipedia.org/wiki/Cretaceous_Thermal_Maximum
+
+Cretaceous Thermal Maximum
+https://en.wikipedia.org/wiki/Cretaceous_Thermal_Maximum
+
+The Cretaceous Thermal Maximum (CTM), also known as Cretaceous Thermal Optimum, was a period of climatic warming that reached its peak approximately 90 million years ago (90 Ma) during the Turonian age of the Late Cretaceous epoch. The CTM is notable for its dramatic increase in global temperatures characterized by high carbon dioxide levels.
+
+
+== Characteristics ==
+During the Cretaceous Thermal Maximum (CTM), atmospheric carbon dioxide levels rose to over 1,000 parts per million (ppm) compared to the pre-industrial average of 280 ppm. Rising carbon dioxide resulted in a significant increase in the greenhouse effect, leading to elevated global temperatures. In the seas, crystalline or "glassy" foraminifera predominated, a key indicator of higher temperatures. The CTM began during the Cenomanian/Turonian transition and was associated with a major disruption in global climate as well as global anoxia during Oceanic Anoxic Event 2 (OAE-2). The CTM was one of the most extreme disruptions of the carbon cycle in the past 100 million years. It represented one of the most prominent peaks in the global temperature record of the Phanerozoic eon.
+
+
+== Geological causes ==
+From 330 to 170 Ma, Pangaea covered the Earth's surface, forming one super continent and one gargantuan ocean. During the breakup of Pangaea from 170 to 150 Ma, the nascent Atlantic Ocean began to form the "Atlantic Gateway". Geological records from both the Deep Sea Drilling Project (DSDP) and the Ocean Drilling Program (ODP) support the enhancement of the CTM by the rifting of the Atlantic Ocean. Rising atmospheric carbon dioxide is thought to have been enhanced by the changing geography of the oceans. While rising carbon dioxide levels caused increased global warming, the climate models of the Cretaceous period do not show such elevated global temperatures due to the Earth's carbon dioxide variations. Geologic records show evidence of dissociation of methane clathrates, which causes a rise in carbon dioxide, as the oxygen gas in the atmosphere will oxidize the released methane.
+
+
+== Progression with time ==
+Measurements of the ratio of stable oxygen isotopes in samples of calcite from foraminifera from sediment cores show gradual warming starting in the Albian period and leading to the interval of peak warmth in the Turonian followed by a gradual cooling of surface temperatures to the end of the Maastrichtian age. During the Turonian, several pronounced but relatively short-lived cooler intervals punctuate the otherwise remarkably stable interval of extreme warmth.
+
+
+== Impact ==
+
+Late Cenomanian sea surface temperatures (SSTs) in the equatorial Atlantic Ocean were substantially warmer than today (~27-29 °C). Turonian equatorial SSTs are conservatively estimated based on δ18O and high pCO2 estimates to have been ~32 °C, but may have been as high as 36 °C. TEX86L values suggest minimum and maximum low-latitude SSTs of 33-34 ± 2.5 °C and 37-38 ± 2.5 °C, respectively. Rapid tropical sea surface temperature changes occurred during the CTM. High global temperatures contributed to diversification of terrestrial species during the Cretaceous Terrestrial Revolution and also led to warm stratified oceans during the Oceanic Anoxic Event 2 (OAE-2).
+
+
+
+### SOURCE S3: Polar forests of the Cretaceous
+https://en.wikipedia.org/wiki/Polar_forests_of_the_Cretaceous
+
+Polar forests of the Cretaceous
+https://en.wikipedia.org/wiki/Polar_forests_of_the_Cretaceous
+
+Cretaceous polar forests were temperate forests that grew at polar latitudes towards the end of the Mesozoic Era, known as the Cretaceous Period (145–66 Ma). At this time, global average temperature was about 10 °C (18 °F) higher and carbon dioxide (CO2) levels were around 1000 parts per million (ppm), 2.5 times the current concentration in Earth's atmosphere. High atmospheric carbon dioxide is one of the main causes of a pronounced greenhouse Earth in the Cretaceous, with a low global temperature gradient. This means that high latitudes in both hemispheres were much warmer than they are now, and the Earth lacked ice caps.
+High temperatures strengthened Earth's water cycle by moisture evaporation from the ocean surface. Absolute sea levels were much higher than they are today. Continental encroachment of seawater formed widespread shallow seas with some epeiric seas.
+
+
+== Cretaceous polar forests ==
+During the Cretaceous, temperate forests thrived at polar latitudes, as there was a notable difference from current conditions at high latitudes. Summer sunlight and winter darkness lasted for about 5 months each. This variation in light affected the composition and evolution of polar forests. Fossilized flora evidence suggests there were ancient forests up to latitudes of 85° in both Northern and Southern hemispheres. The dominant forms of vegetation at these high latitudes during the previous 100 million years were changing during a time known as the Cretaceous Terrestrial Revolution. During the Cretaceous Terrestrial Revolution, conifers, cycads and ferns were selectively replaced by angiosperms and gymnosperms, becoming the main species at high latitudes. In this Cretaceous greenhouse world, Arctic forests were mostly deciduous, while those that grew on Antarctica had a higher proportion of evergreens.
+The first angiosperm blooms made it to Australia 126 million years ago.
+
+
+=== Forest diversification ===
+In the early Cretaceous, about 130 million years ago, there was a major diversification of angiosperms that caused evolutionary change in high latitude forests. This diversification of angiosperms was connected to a coevolutionary diversification of pollen and nectar collecting insects that increased the rate of speciation. By the end of the Cretaceous, species of polar forest regions diversified by about 50-80%. This transition from conifers, cycads and ferns to angiosperms reflects an evolutionary adaptation to the regional polar climate and possibly other factors like sea-floor spreading rates, eustatic sea level and high global temperatures.
+
+
+=== Ecological productivity ===
+Poleward displacement of the temperate zone in the Cretaceous elevated forest primary productivity. At high to mid latitudes, forest productivity was twice as high as at lower latitudes. This is strongly linked to high atmospheric carbon dioxide concentrations. Results from the experiments on deciduous and evergreen tree growth under various carbon dioxide concentrations show differing impacts.
+There are four main factors that contribute to net forest productivity: carbon dioxide concentration, root respiration rates, temperature and photosynthesis. Carbon dioxide alone tends to decrease leaf and root respiration by lowering the light compensation point of photosynthesis, which allows a net gain in carbon intake during the day. The reduction of root respiration causes root growth and improves nutrient and water uptake. When photosynthesis is added to the effects of carbon dioxide, depending on regional temperature, forest productivity is drastically increased. The combination of all four factors leads to a net increase in forest productivity. Tree species with long lived evergreen foliage benefit the most in a carbon dioxide rich environment because of their longer growing season and adaptations like canopy development that would allow them to thrive in the temperate polar latitudes of the Cretaceous.
+
+
+== Fossilized forest ==
+Polar Cretaceous forests were mainly made up of deciduous conifers, ferns, angiosperms and gymnosperms. The most abundant and widespread plants were araucarioid and podocarpoid conifers, extending about 80° into each hemisphere and comprising more than 90% of the canopy generating evergreen vegetation. Other conifers, though abundant, were confined by regional climates to mid and low latitudes in each hemisphere. As global climate evolved, the rise of angiosperms put pressure on conifers at higher latitudes by growing taller and ultimately winning the battle for sunlight. Angiosperm species became the dominant tree type by the mid-Cretaceous. By the Late Cretaceous, a temperate climate in both the Northern and Southern hemisphere was ideal for the rapid diversification and distribution of various angiosperms and to a lesser extent, conifers. Forests near the North Pole were mainly mixed evergreen and deciduous trees, but forests near the South Pole were mainly evergreens.
+Museum Ledge is a prominent locality for fossilized wood found on the southwest shoulder of Mount Glossopteris.
+
+
+=== Paleoclimate proxies ===
+A paleoclimate indicator, also known as a proxy, can tell us what the global climate may have been like in the past. Studies of tree growth rings, deep sea cores, ice cores and paleosols are common proxies used to evaluate paleoclimates.
+
+
+=== Paleothermometry ===
+A key tool for paleothermometry reconstruction is analysis of isotope-ratio mass spectrometry data on stable isotopes such as those of hydrogen and oxygen. Studies on marine (planktonic/benthic) foraminifera and bulk carbonate isotope ratios in the mid-Cretaceous suggest a continual warming period from ~100 Ma to 66 Ma. At this time, the southern high latitudes were as cool as 16 °C (61 °F) and as warm as 32 °C (90 °F). Temperatures of Cretaceous northern high latitudes were deduced from oxygen isotope analysis of well-preserved brachiopod and molluscan shells. Temperature fluctuations correspond to seasonal variation ranging from 10 to 22 °C (50 to 72 °F).
+
+
+=== Dendrochronology on Cretaceous wood ===
+
+Growth ring measurements from the Cretaceous can show what the climate might have been like in various parts of the Earth. Pattern analysis of tree rings or growth rings from Cretaceous fossil woods are mainly used to make inferences into paleoclimate and forest productivity. A useful method for tree growth ring dating is dendrochronology. 
+Most studies of fossilized wood assume that processes related to past tree growth rates are identical to those in the present, uniformitarianism. On this basis, forest productivity can be inferred from growth rings in Cretaceous trees. Annual tree growth rates at low latitudes were significantly higher than at present. In polar latitudes, productivity was even more significantly improved relative to today. Dendrochronology of fossilized wood growth rings from high latitudes suggests the presence of greenhouse-like climatic conditions on a global scale during this time period.
+
+
