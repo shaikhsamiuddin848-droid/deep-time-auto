@@ -35,8 +35,10 @@
     "Zanclean flood",
     "Glomar Challenger"
    ],
-   "status": "done",
-   "doneAt": "2026-12-12"
+   "status": "uploaded",
+   "doneAt": "2026-12-12",
+   "uploadedAt": "2026-12-28",
+   "youtube": "https://youtu.be/nxq6_-hf-vI"
   },
   {
    "slug": "antarctica-rainforest",
