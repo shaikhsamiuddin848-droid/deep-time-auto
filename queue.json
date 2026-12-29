@@ -50,8 +50,9 @@
     "Cretaceous Thermal Maximum",
     "Polar forests of the Cretaceous"
    ],
-   "status": "active",
-   "hold": "overlaps Strange Earth #29: agree with the user first"
+   "status": "done",
+   "hold": "overlaps Strange Earth #29: agree with the user first",
+   "doneAt": "2026-12-29"
   },
   {
    "slug": "missoula-floods",

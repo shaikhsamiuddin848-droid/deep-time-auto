@@ -96,32 +96,46 @@
    "seconds": 4454
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "result": null,
    "error": null,
-   "note": null,
-   "at": "2026-12-29T19:19:30.768Z"
+   "note": "approved online",
+   "at": "2026-12-29T19:24:21.645Z"
   },
   "delivery": {
-   "status": "todo",
-   "result": null,
+   "status": "done",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/52596124734"
+   },
    "error": null,
    "note": null,
-   "at": "2026-12-29T17:26:30.441Z"
+   "at": "2026-12-29T19:42:35.914Z",
+   "started": "2026-12-29T19:24:21.686Z",
+   "seconds": 1093
   },
   "mix": {
-   "status": "todo",
-   "result": null,
+   "status": "done",
+   "result": {
+    "file": "output/deep-time/antarctica-rainforest.mp4"
+   },
    "error": null,
-   "note": null,
-   "at": "2026-12-29T17:26:30.443Z"
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "at": "2026-12-29T19:42:35.914Z"
   },
   "finish": {
-   "status": "todo",
-   "result": null,
+   "status": "done",
+   "result": {
+    "descriptionChars": 2156,
+    "chapters": 7,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
    "error": null,
    "note": null,
-   "at": "2026-12-29T17:26:30.445Z"
+   "at": "2026-12-29T19:42:57.865Z",
+   "started": "2026-12-29T19:42:35.914Z",
+   "seconds": 21
   }
  },
  "log": [
@@ -204,7 +218,17 @@
    "at": "2026-12-29T17:26:30.436Z",
    "stage": "plan",
    "note": "Claude corrected two claims and three pictures"
+  },
+  {
+   "at": "2026-12-29T19:24:21.645Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-29T19:42:35.914Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-29T19:19:30.768Z"
+ "updated": "2026-12-29T19:42:57.865Z"
 }
