@@ -2,19 +2,12 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Antarctica",
-  "url": "https://en.wikipedia.org/wiki/Antarctica",
-  "file": "wiki-Antarctica.txt"
- },
- {
-  "id": "S2",
-  "kind": "wikipedia",
   "title": "Cretaceous Thermal Maximum",
   "url": "https://en.wikipedia.org/wiki/Cretaceous_Thermal_Maximum",
   "file": "wiki-Cretaceous_Thermal_Maximum.txt"
  },
  {
-  "id": "S3",
+  "id": "S2",
   "kind": "wikipedia",
   "title": "Polar forests of the Cretaceous",
   "url": "https://en.wikipedia.org/wiki/Polar_forests_of_the_Cretaceous",
