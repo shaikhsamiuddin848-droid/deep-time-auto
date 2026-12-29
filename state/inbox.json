@@ -177,5 +177,15 @@
   "url": "",
   "at": "2026-12-29T14:45:44.221Z",
   "from": "network-hq"
+ },
+ {
+  "id": "810b454d-fcd9-42b0-8534-979fb9e5dbb4",
+  "type": "reject",
+  "slug": "antarctica-rainforest",
+  "gate": "approve_draft",
+  "note": "Scenes 9 and 10 have two claims the sources do not support; a construction site and Sigiriya rock are shown. Being corrected.",
+  "url": "",
+  "at": "2026-12-29T17:24:39.404Z",
+  "from": "network-hq"
  }
 ]
