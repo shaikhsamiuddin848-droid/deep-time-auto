@@ -74,10 +74,10 @@
    "seconds": 9987
   },
   "plan": {
-   "status": "done",
-   "at": "2026-12-29T15:08:58.361Z",
+   "status": "waiting",
+   "at": "2026-12-29T17:25:20.452Z",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 158 shots · 24.3 min · real 79% · AI 0% · graphics 0% · stock 21% · 21 video clips (real ≥ 33% required)",
-   "request": null,
+   "request": "Scenes 9 and 10 have two claims the sources do not support; a construction site and Sigiriya rock are shown. Being corrected.",
    "error": null
   },
   "draft": {
@@ -95,8 +95,9 @@
    "seconds": 4479
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T17:00:51.932Z"
+   "status": "rejected",
+   "at": "2026-12-29T17:25:20.395Z",
+   "note": "Scenes 9 and 10 have two claims the sources do not support; a construction site and Sigiriya rock are shown. Being corrected."
   },
   "delivery": {
    "status": "todo"
@@ -183,7 +184,12 @@
    "at": "2026-12-29T15:08:58.361Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 158 shots · 24.3 min · real 79% · AI 0% · graphics 0% · stock 21% · 21 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-29T17:25:20.395Z",
+   "stage": "approve_draft",
+   "note": "Scenes 9 and 10 have two claims the sources do not support; a construction site and Sigiriya rock are shown. Being corrected."
   }
  ],
- "updated": "2026-12-29T17:00:51.932Z"
+ "updated": "2026-12-29T17:25:20.452Z"
 }
