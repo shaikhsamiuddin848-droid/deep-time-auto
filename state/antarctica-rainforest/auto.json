@@ -75,7 +75,7 @@
   },
   "plan": {
    "status": "waiting",
-   "at": "2026-12-29T14:41:00.495Z"
+   "at": "2026-12-29T15:08:33.866Z"
   },
   "draft": {
    "status": "todo"
@@ -155,5 +155,5 @@
    "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)"
   }
  ],
- "updated": "2026-12-29T14:41:00.495Z"
+ "updated": "2026-12-29T15:08:33.866Z"
 }
