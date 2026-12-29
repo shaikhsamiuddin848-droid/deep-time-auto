@@ -1,0 +1,16 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Snowball Earth",
+  "url": "https://en.wikipedia.org/wiki/Snowball_Earth",
+  "file": "wiki-Snowball_Earth.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Cryogenian",
+  "url": "https://en.wikipedia.org/wiki/Cryogenian",
+  "file": "wiki-Cryogenian.txt"
+ }
+]

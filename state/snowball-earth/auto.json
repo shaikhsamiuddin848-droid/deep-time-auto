@@ -1,0 +1,62 @@
+{
+ "slug": "snowball-earth",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T19:51:49.664Z",
+   "at": "2026-12-29T19:53:46.380Z",
+   "result": {
+    "sources": 2,
+    "facts": false
+   },
+   "seconds": 115
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T19:53:46.380Z",
+   "at": "2026-12-29T19:53:47.518Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-29T19:53:47.518Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-29T19:53:47.518Z"
+}
