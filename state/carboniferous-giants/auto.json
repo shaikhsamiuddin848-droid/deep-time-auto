@@ -1,0 +1,62 @@
+{
+ "slug": "carboniferous-giants",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T21:45:35.140Z",
+   "at": "2026-12-29T21:49:02.963Z",
+   "result": {
+    "sources": 9,
+    "facts": false
+   },
+   "seconds": 206
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-29T21:49:02.964Z",
+   "at": "2026-12-29T21:49:04.287Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-29T21:49:04.287Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-29T21:49:04.287Z"
+}
