@@ -215,5 +215,15 @@
   "url": "https://youtu.be/K4vlzEukZs8",
   "at": "2026-12-29T19:58:54.346Z",
   "from": "network-hq"
+ },
+ {
+  "id": "547c1e73-340f-4014-a8bc-0fde37873a78",
+  "type": "approve",
+  "slug": "snowball-earth",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T21:15:44.417Z",
+  "from": "network-hq"
  }
 ]
