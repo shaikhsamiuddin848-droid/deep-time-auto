@@ -74,39 +74,46 @@
    "seconds": 9987
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-29T17:25:20.452Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 158 shots · 24.3 min · real 79% · AI 0% · graphics 0% · stock 21% · 21 video clips (real ≥ 33% required)",
-   "request": "Scenes 9 and 10 have two claims the sources do not support; a construction site and Sigiriya rock are shown. Being corrected.",
+   "status": "done",
+   "at": "2026-12-29T17:26:30.436Z",
+   "note": "Claude corrected two claims and three pictures",
+   "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
+   "result": null,
    "error": null,
-   "started": "2026-12-29T15:46:11.175Z",
-   "at": "2026-12-29T17:00:51.926Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-antarctica-rainforest/draft-preview.mp4",
-    "realPct": 79,
-    "aiPct": 0,
-    "warnings": 79,
-    "summary": "158 shots · 24.3 min · real 79% · AI 0% · graphics 0% · stock 21% · 21 video clips · 24 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 4479
+   "note": null,
+   "at": "2026-12-29T17:26:30.439Z"
   },
   "approve_draft": {
-   "status": "rejected",
-   "at": "2026-12-29T17:25:20.395Z",
-   "note": "Scenes 9 and 10 have two claims the sources do not support; a construction site and Sigiriya rock are shown. Being corrected."
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "note": null,
+   "at": "2026-12-29T17:26:30.440Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "note": null,
+   "at": "2026-12-29T17:26:30.441Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "note": null,
+   "at": "2026-12-29T17:26:30.443Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "result": null,
+   "error": null,
+   "note": null,
+   "at": "2026-12-29T17:26:30.445Z"
   }
  },
  "log": [
@@ -186,10 +193,10 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 158 shots · 24.3 min · real 79% · AI 0% · graphics 0% · stock 21% · 21 video clips (real ≥ 33% required)"
   },
   {
-   "at": "2026-12-29T17:25:20.395Z",
-   "stage": "approve_draft",
-   "note": "Scenes 9 and 10 have two claims the sources do not support; a construction site and Sigiriya rock are shown. Being corrected."
+   "at": "2026-12-29T17:26:30.436Z",
+   "stage": "plan",
+   "note": "Claude corrected two claims and three pictures"
   }
  ],
- "updated": "2026-12-29T17:25:20.452Z"
+ "updated": "2026-12-29T17:26:30.445Z"
 }

@@ -1,8 +1,6 @@
 🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude
 
-## ⚠ 2 points are NOT confirmed by the sources: check them before you approve
-- Scene 9: In the Antarctic, the forest was a mix of evergreen conifers and deciduous broadleaf trees. — Source S2 explicitly states that while Arctic forests were mixed evergreen and deciduous, forests near the South Pole were mainly evergreens.
-- Scene 10: This was a humid, temperate world located just five hundred miles from the South Pole — Source S2 states that ancient forests existed up to latitudes of 85°, which is approximately 345 miles from the South Pole, not 500 miles.
+Corrected by Claude 2026-12-29: scene 9 (mainly evergreen forest, no percentage) and scene 10 (82° S = about 550 miles from the pole).
 
 # Script + fact check: antarctica-rainforest (free AI, 2026-12-29)
 
