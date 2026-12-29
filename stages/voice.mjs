@@ -6,10 +6,12 @@ import path from "node:path";
 export default async function voice(slug) {
   const log = logTo(slug, "voice");
   const envFile = path.join(ROOT, ".env");
-  if (!process.env.AI33_API_KEY && !(existsSync(envFile) && /^AI33_API_KEY=\S+/m.test(readFileSync(envFile, "utf8"))))
+  const free = JSON.parse(readFileSync(path.join(ROOT, "channels/deep-time/profile.json"), "utf8")).voice?.engine === "edge-tts";
+  if (free && process.env.GITHUB_ACTIONS === "true") throw new Error("this channel's free voice is made on the PC (AI33_API_KEY is missing for the same reason): keep the PC on, the PC worker does it");
+  if (!free && !process.env.AI33_API_KEY && !(existsSync(envFile) && /^AI33_API_KEY=\S+/m.test(readFileSync(envFile, "utf8"))))
     throw new Error("AI33_API_KEY is missing: add it on GitHub → deep-time-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY, value from the .env file on the PC), then press Run next automatic step");
   const chars = readFileSync(path.join(dirOf(slug), "voiceover-ai.txt"), "utf8").length;
-  log(`voicing ${chars} characters (~${Math.round(chars * 1.25 / 1000)}k ai33 credits)`);
+  log(`voicing ${chars} characters (${free ? "free voice" : `~${Math.round(chars * 1.25 / 1000)}k ai33 credits`})`);
   run("node", ["scripts/explainer.mjs", "new", `deep-time/${slug}`]);
   const out = run("node", ["scripts/explainer.mjs", "voice", `deep-time/${slug}`]);
   log(out.slice(-4000));
