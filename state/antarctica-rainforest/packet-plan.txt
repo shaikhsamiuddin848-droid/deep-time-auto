@@ -1,5 +1,5 @@
 You are the picture editor for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs). Video: "When Antarctica Was a Jungle".
-I am attaching 8 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
 
 YOUR JOB: choose the picture for every sentence and return the edit plan.
 Rules:
@@ -182,6 +182,31 @@ v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy Icelandic waterfall Video | A wa
 v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Fern frond with spores Video | Close-up of a fern frond with spores slowly rotating against a black background. fern, fern frond, male fern, spore, sor | scene 8
 v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Fishermen on a breakwater at sunset Video | Fishermen silhouetted on a rocky breakwater at sunset over the ocean. fisherman, fishing, sunset, twilight, sea, ocean,  | scene 20
 v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Volcanic eruption and lava flow Video | Lava flows from an Icelandic volcano as smoke rises above the dark landscape. volcano, Iceland, eruption, smoke, fire, l | scene 10
+v14 | VIDEO CLIP 5s, STOCK | VIDEO CLIP: Snow-covered conifer forest aerial video | Aerial view of a snow-covered conifer forest with a white trail through the winter landscape. snow, winter, conifer, spr | scene 1
+v16 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Microscope adjustment Video | A hand adjusts the focus knob of a microscope in a laboratory. microscope, laboratory, hand, focusing, adjustment-knob,  | scene 6
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Waterfall flowing over a stone wall Video | Flowing water cascades over a layered stone wall in a tranquil close-up. waterfall, water, stream, cascade, stone, rock, | scene 3
+v18 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Icelandic glacier beneath storm clouds Video | Aerial view of a cracked Icelandic glacier beneath storm clouds. glacier, landscape, ice, iceland, climate, earth, arcti | scene 1
+v17 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Turquoise ocean waves Video | Aerial view of turquoise ocean waves breaking into white foam. ocean, wave, sea, seawater, turquoise, foam, surf, aerial | scene 11
+v19 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Golden waves washing ashore Video | Golden sunlight reflects on gentle waves washing over a sandy beach. sea, wave, golden, sand, sunrise, ocean, water, sur | scene 2
+v21 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Earthworms in compost soil Video | Earthworms crawl through moist, dark compost soil. earthworm, worm, compost, soil, humus, vermicompost, invertebrate, an | scene 5
+v20 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Crashing ocean wave video | A powerful ocean wave swells, breaks, and churns into white foam in slow motion. wave, breaking, sea, ocean, water, coas | scene 3
+v22 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Tropical taro field Video | Aerial view of rows of taro growing in a tropical field. plant, beautiful wallpaper, background, food, taro, white, vege | scene 6
+v23 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Green fern frond close-up Video | Close-up of a fresh green fern frond against a softly blurred natural background. fern, leaves, plants, spring, nature | scene 8
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Green mountain forest aerial Video | Aerial drone view of a lush green conifer forest and mountain range. drone, nature, landscape, forest, aerial, mountain, | scene 9
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Urban construction site from above Video | Aerial view of an urban construction site with excavation, concrete foundation, and cranes. construction, construction s | scene 1
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of a remote cemetery Video | Aerial view of a remote cemetery on a dry hillside among barren mountains. cemetery, grave, tombstone, burial-ground, Mu | scene 2
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Scientist examining liquid in a laboratory Video | Scientist examines red liquid in a flask inside a laboratory. woman, chemistry, laboratory, experiment, science, researc | scene 4
+v28 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sigiriya rock fortress from above Video | Aerial view of Sigiriya rock fortress above a misty tropical forest in Sri Lanka. Sigiriya, Sri Lanka, rock fortress, ae | scene 5
+v30 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Raindrops on green leaves Video | Raindrops glisten on lush green leaves in a close-up nature scene. leaf, foliage, plant, rain, raindrop, water, wet, gre | scene 9
+v29 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Yellow cup plant blooms beside a forest Video | Blooming cup plant with bright yellow flowers in a field beside a forest. cup plant, yellow flower, silphie, flowering p | scene 8
+v31 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rain and lights behind a window Video | Raindrops trickle down a window in front of blurred lights at night. rain, window, drops, dripping, night, light, wet, r | scene 10
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Moonlight and moving clouds at night Video | Bright moonlight glows behind moving clouds in a dramatic night sky. cloud, night sky, moon, moonlight, dark, cloudscape | scene 11
+v33 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial view of a coastal bay in Hong Kong Video | Drone footage reveals a forested bay, sandy shore and sediment plume in Hoi Ha, Hong Kong. aerial, drone, bay, coastline | scene 1
+v34 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rain falling on evergreen branches in a forest Video | Rain falls on lush evergreen branches with a forest in the background. tree, rain, heavy-rain, nature, forest, woods, ra | scene 2
+v35 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Colorful maple leaves on an autumn branch Video | Close-up of colorful maple leaves on an autumn branch. leaf, autumn, fall, tree, foliage, nature, outdoor, brown, orange | scene 3
+v36 | VIDEO CLIP 9.9s, STOCK | VIDEO CLIP: Lemurs playing on a branch Video | Two lemurs play and climb on a branch in a lush green forest. lemur, ring-tailed lemur, primate, mammal, wildlife, Madag | scene 4
+v38 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Woman typing on laptop Video | Woman typing on a laptop at a desk in black and white. woman, laptop, typing, keyboard, hand, computer, screen, desk, of | scene 6
+v37 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunbeams through a misty forest Video | Sunbeams filter through a misty conifer forest in the morning. netherlands, sun rays, misty forest, sunlight, fog, woodl | scene 5
 
 ========== NARRATION (start time in seconds | sentence) ==========
 SCENE 01 (length 82.9s)
