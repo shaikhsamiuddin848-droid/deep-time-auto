@@ -157,5 +157,15 @@
   "url": "",
   "at": "2026-12-28T12:35:44.252Z",
   "from": "network-hq"
+ },
+ {
+  "id": "e7cfac26-4472-423d-b922-4afeba054f34",
+  "type": "approve",
+  "slug": "antarctica-rainforest",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T10:30:43.702Z",
+  "from": "network-hq"
  }
 ]
