@@ -25,15 +25,24 @@
     "topics": "topics.md"
   },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_JBFqnCBsd6RMkjVDRZzb",
-    "name": "George - Warm, Captivating Storyteller (British, ElevenLabs via ai33.pro)",
-    "speed": 0.95,
-    "note": "Chosen by the user 2026-12-09. Speed 0.95 since video #1 (George reads ~165 wpm at 1.0; slower = calmer and reaches 25 min with ~4,000 words). Used only by Deep Time (Adam = Strange Earth, Christian = Last Light, David = Bell to Bell, Pierre = Dernier Souffle). Key AI33_API_KEY in .env; ~1.25 credits per character, so a 4,000-word script is roughly 30K characters: check credits (node scripts/ai33-tts.mjs --credits) before voicing.",
-    "fallback": {
-      "engine": "edge-tts",
-      "id": "en-GB-ThomasNeural",
-      "rate": "-6%"
+    "engine": "edge-tts",
+    "id": "en-GB-ThomasNeural",
+    "rate": "-6%",
+    "pitch": "+0Hz",
+    "name": "Thomas (free Microsoft en-GB, -6%, +0Hz)",
+    "speed": 1,
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_JBFqnCBsd6RMkjVDRZzb",
+      "name": "George - Warm, Captivating Storyteller (British, ElevenLabs via ai33.pro)",
+      "speed": 0.95,
+      "note": "Chosen by the user 2026-12-09. Speed 0.95 since video #1 (George reads ~165 wpm at 1.0; slower = calmer and reaches 25 min with ~4,000 words). Used only by Deep Time (Adam = Strange Earth, Christian = Last Light, David = Bell to Bell, Pierre = Dernier Souffle). Key AI33_API_KEY in .env; ~1.25 credits per character, so a 4,000-word script is roughly 30K characters: check credits (node scripts/ai33-tts.mjs --credits) before voicing.",
+      "fallback": {
+        "engine": "edge-tts",
+        "id": "en-GB-ThomasNeural",
+        "rate": "-6%"
+      }
     }
   },
   "music": {

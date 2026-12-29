@@ -98,7 +98,7 @@ function voiceInParts(p, base, v) {
       for (let tries = 0; tries < 6 && !ok; tries++) {
         if (tries) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 3000 * tries);
         rmSync(`${b}.mp3`, { force: true });
-        run(TTS, ["--voice", v.id || "en-US-ChristopherNeural", `--rate=${v.rate || "+0%"}`, "-f", `${b}.txt`, "--write-media", `${b}.mp3`, "--write-subtitles", `${b}.srt`], { capture: true, allowFail: true });
+        run(TTS, ["--voice", v.id || "en-US-ChristopherNeural", `--rate=${v.rate || "+0%"}`, `--pitch=${v.pitch || "+0Hz"}`, "-f", `${b}.txt`, "--write-media", `${b}.mp3`, "--write-subtitles", `${b}.srt`], { capture: true, allowFail: true });
         ok = existsSync(`${b}.mp3`) && wholeVoice(part, b);
       }
       if (!ok) return false;
@@ -158,13 +158,13 @@ async function voice(c, only) {
     const base = path.join(voDir, `s${n}`);
     writeFileSync(`${base}.txt`, p);
     // a scene already voiced from this very text and voice is kept, so a second run only makes what is missing
-    const mark = `${base}.done`, id = JSON.stringify([v.id || "", v.rate || "", p]);
+    const mark = `${base}.done`, id = JSON.stringify([v.id || "", v.rate || "", ...(v.pitch && v.pitch !== "+0Hz" ? [v.pitch] : []), p]);
     let ok = !only.length && existsSync(mark) && readFileSync(mark, "utf8") === id && existsSync(`${base}.srt`) && existsSync(`${base}.mp3`) && wholeVoice(p, base);
     if (!ok) rmSync(mark, { force: true });
     for (let tries = 0; tries < 3 && !ok; tries++) {
       if (tries) { console.log(`  · scene ${n}: no audio, try ${tries + 1} of 3`); Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, Math.min(5000 * tries, 20000)); } // the free service refuses for a few seconds at a time
       rmSync(`${base}.mp3`, { force: true }); // an old recording must not pass as the new one
-      run(TTS, ["--voice", v.id || "en-US-ChristopherNeural", `--rate=${v.rate || "+0%"}`, "-f", `${base}.txt`, "--write-media", `${base}.mp3`, "--write-subtitles", `${base}.srt`], { capture: true, allowFail: true });
+      run(TTS, ["--voice", v.id || "en-US-ChristopherNeural", `--rate=${v.rate || "+0%"}`, `--pitch=${v.pitch || "+0Hz"}`, "-f", `${base}.txt`, "--write-media", `${base}.mp3`, "--write-subtitles", `${base}.srt`], { capture: true, allowFail: true });
       ok = existsSync(`${base}.mp3`) && wholeVoice(p, base);
     }
     if (!ok) { console.log(`  · scene ${n}: made in shorter parts instead`); ok = voiceInParts(p, base, v); }
