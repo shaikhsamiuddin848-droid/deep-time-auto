@@ -12,5 +12,68 @@
   "title": "Cryogenian",
   "url": "https://en.wikipedia.org/wiki/Cryogenian",
   "file": "wiki-Cryogenian.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Cap carbonate",
+  "url": "https://en.wikipedia.org/wiki/Cap_carbonate",
+  "file": "more-3.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Till",
+  "url": "https://en.wikipedia.org/wiki/Till",
+  "file": "more-5.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "Sturtian glaciation",
+  "url": "https://en.wikipedia.org/wiki/Sturtian_glaciation",
+  "file": "more-7.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Marinoan glaciation",
+  "url": "https://en.wikipedia.org/wiki/Marinoan_glaciation",
+  "file": "more-8.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "20.2: Evidence of glaciation - Geosciences LibreTexts",
+  "url": "https://geo.libretexts.org/Bookshelves/Geology/Historical_Geology_(Bentley_et_al.)/20:_%28Case_Study%29_Snowball_Earth_glaciations/20.02:_Evidence_of_glaciation",
+  "file": "more-21.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "20.3: Evidence of low-latitude of glacial deposits",
+  "url": "https://geo.libretexts.org/Bookshelves/Geology/Historical_Geology_(Bentley_et_al.)/20%3A_(Case_Study)_Snowball_Earth_glaciations/20.03%3A_Evidence_of_low-latitude_of_glacial_deposits",
+  "file": "more-22.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "How Life Could Have Survived the Frozen 'Snowball Earth'",
+  "url": "https://www.smithsonianmag.com/smart-news/how-life-could-have-survived-the-frozen-snowball-earth-180981939/",
+  "file": "more-23.md"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "Snowball Earth climate dynamics and Cryogenian geology-geobiology",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5677351/",
+  "file": "more-24.md"
+ },
+ {
+  "id": "S11",
+  "kind": "web",
+  "title": "11.2: Proterozoic Glaciations - Geosciences LibreTexts",
+  "url": "https://geo.libretexts.org/Bookshelves/Geology/Introduction_to_Historical_Geology_(Ruppert_Lacy_and_Haddad)/11%3A_Proterozoic_Eon/11.02%3A_Proterozoic_Glaciations",
+  "file": "more-25.md"
  }
 ]
