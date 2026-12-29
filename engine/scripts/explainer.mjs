@@ -20,7 +20,7 @@
 //   video.json         optional: { "voOffsets": { "01": 3.4 } } when a scene's voice must start later than 0.3 s
 //   work/<quality>/    renders (safe to delete)
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, copyFileSync, rmSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, copyFileSync, rmSync, statSync } from "node:fs";
 import { ensureIntro, describe, thumbnail, initThumbnail } from "./publish-kit.mjs";
 import path from "node:path";
 
@@ -37,6 +37,14 @@ const probe = (f) => Number(run("ffprobe", ["-v", "error", "-show_entries", "for
 
 const LEAD = 0.3, TAIL = 0.7; // voice starts 0.3 s into a scene; 0.7 s of air after it
 const TTS = path.join(root, ".venv-tts", process.platform === "win32" ? "Scripts/edge-tts.exe" : "bin/edge-tts");
+// One free voice request with a time limit: the service sometimes keeps the line open without sending anything.
+// Windows: started with the real python.exe, because edge-tts.exe starts two more programs that a time limit would leave behind.
+const pyHome = (() => { try { return /^executable = (.+)$/m.exec(readFileSync(path.join(root, ".venv-tts/pyvenv.cfg"), "utf8"))[1].trim(); } catch { return ""; } })();
+function speak(v, base) {
+  const a = ["--voice", v.id || "en-US-ChristopherNeural", `--rate=${v.rate || "+0%"}`, `--pitch=${v.pitch || "+0Hz"}`, "-f", `${base}.txt`, "--write-media", `${base}.mp3`, "--write-subtitles", `${base}.srt`];
+  const direct = process.platform === "win32" && existsSync(pyHome), limit = 25000 + readFileSync(`${base}.txt`, "utf8").length * 90;
+  return spawnSync(direct ? pyHome : TTS, direct ? ["-m", "edge_tts", ...a] : a, { stdio: "ignore", cwd: root, windowsHide: true, timeout: limit, killSignal: "SIGKILL", env: { ...process.env, ...(direct ? { PYTHONPATH: path.join(root, ".venv-tts/Lib/site-packages") } : {}) } });
+}
 
 function ctx(s) {
   if (!s || !s.includes("/")) die("Give the video as <channel>/<video>, e.g. sketchy-money/enron-scandal");
@@ -102,7 +110,7 @@ function voiceInParts(p, base, v) {
       for (let tries = 0; tries < 10 && !ok; tries++) {
         if (tries) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, Math.min(3000 * tries, 12000));
         rmSync(`${b}.mp3`, { force: true });
-        run(TTS, ["--voice", v.id || "en-US-ChristopherNeural", `--rate=${v.rate || "+0%"}`, `--pitch=${v.pitch || "+0Hz"}`, "-f", `${b}.txt`, "--write-media", `${b}.mp3`, "--write-subtitles", `${b}.srt`], { capture: true, allowFail: true });
+        speak(v, b);
         ok = existsSync(`${b}.mp3`) && wholeVoice(part, b);
       }
       if (!ok) return false;
@@ -130,6 +138,11 @@ async function voice(c, only) {
   const v = c.profile.voice || {};
   const voDir = path.join(c.dir, "vo");
   mkdirSync(voDir, { recursive: true });
+  // two runs at the same time (PC worker + sync) must not write the same files
+  const lock = path.join(voDir, "voice.lock"), other = existsSync(lock) ? +readFileSync(lock, "utf8") : 0;
+  if (other && other !== process.pid && Date.now() - statSync(lock).mtimeMs < 90 * 60e3) { let on = true; try { process.kill(other, 0); } catch { on = false; } if (on) die("this voice is already being made by another run"); }
+  writeFileSync(lock, String(process.pid));
+  process.on("exit", () => rmSync(lock, { force: true }));
   const planFile = path.join(voDir, "plan.json");
   const plan = existsSync(planFile) ? JSON.parse(readFileSync(planFile, "utf8")) : {};
   const offsets = readVideoJson(c).voOffsets || {};
@@ -170,7 +183,7 @@ async function voice(c, only) {
     for (let tries = 0; tries < (short ? 0 : 3) && !ok; tries++) {
       if (tries) { console.log(`  · scene ${n}: no audio, try ${tries + 1} of 3`); Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, Math.min(5000 * tries, 20000)); } // the free service refuses for a few seconds at a time
       rmSync(`${base}.mp3`, { force: true }); // an old recording must not pass as the new one
-      run(TTS, ["--voice", v.id || "en-US-ChristopherNeural", `--rate=${v.rate || "+0%"}`, `--pitch=${v.pitch || "+0Hz"}`, "-f", `${base}.txt`, "--write-media", `${base}.mp3`, "--write-subtitles", `${base}.srt`], { capture: true, allowFail: true });
+      speak(v, base);
       ok = existsSync(`${base}.mp3`) && wholeVoice(p, base);
     }
     if (!ok) { console.log(`  · scene ${n}: made in shorter parts instead`); short = true; ok = voiceInParts(p, base, v); }
