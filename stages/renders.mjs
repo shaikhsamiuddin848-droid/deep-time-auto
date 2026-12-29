@@ -69,6 +69,8 @@ export default async function renders(slug) {
       await sleep(120000);
       const st = run("node", ["scripts/kaggle.mjs", "status", ks, "images"], { allowFail: true });
       if (/complete/i.test(st)) break;
+      // Kaggle takes two jobs at a time and refuses the rest: a refused job does not exist there, so it is sent again until a place is free
+      if (/not found/i.test(st) && !late()) { log("· Kaggle had no free place, sending again"); run("node", ["scripts/kaggle.mjs", "images", ks, path.relative(ROOT, pf)], { allowFail: true }); continue; }
       if (/status "\S*(ERROR|CANCEL)/i.test(st)) throw new Error("Kaggle run failed: " + st.trim().slice(-400) + " (log: kaggle.com → Code → your notebooks)");
       if (Date.now() - t0 > 4.5 * 3600e3) throw new Error("Kaggle run still not finished after 4.5 h: press Run again later (it picks the finished run up)");
       if (late() && !/status "\S*RUNNING/i.test(st)) { goOn(); break; }
