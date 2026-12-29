@@ -81,18 +81,26 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
-   "result": null,
+   "status": "done",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-antarctica-rainforest/draft-preview.mp4",
+    "realPct": 80,
+    "aiPct": 0,
+    "warnings": 78,
+    "summary": "158 shots · 24.2 min · real 80% · AI 0% · graphics 0% · stock 20% · 20 video clips · 24 mood shots (real ≥ 33% required)"
+   },
    "error": null,
    "note": null,
-   "at": "2026-12-29T17:26:30.439Z"
+   "at": "2026-12-29T19:19:30.767Z",
+   "started": "2026-12-29T18:05:15.436Z",
+   "seconds": 4454
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "result": null,
    "error": null,
    "note": null,
-   "at": "2026-12-29T17:26:30.440Z"
+   "at": "2026-12-29T19:19:30.768Z"
   },
   "delivery": {
    "status": "todo",
@@ -198,5 +206,5 @@
    "note": "Claude corrected two claims and three pictures"
   }
  ],
- "updated": "2026-12-29T17:26:30.445Z"
+ "updated": "2026-12-29T19:19:30.768Z"
 }
