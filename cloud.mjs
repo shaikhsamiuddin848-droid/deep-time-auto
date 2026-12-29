@@ -54,7 +54,14 @@ function git(...a) {
 function pushRetry() {
   for (let i = 1; ; i++) {
     try { git("push", "-q", "origin", "main"); return; }
-    catch (e) { if (i >= 4) throw e; git("pull", "--rebase", "--autostash", "origin", "main"); }
+    catch (e) {
+      if (i >= 4) throw e;
+      if (process.env.GITHUB_ACTIONS) { git("pull", "--rebase", "--autostash", "origin", "main"); continue; }
+      // PC: on a clash our own commit wins, then the newest auto.json of every video is exported again; a stopped rebase never stays behind
+      try { git("pull", "--rebase", "--autostash", "-X", "theirs", "origin", "main"); } catch (x) { try { git("rebase", "--abort"); } catch {} throw x; }
+      exportState(); git("add", "-A", "state", "queue.json", "cloud/applied.json");
+      if (git("diff", "--cached", "--name-only").trim()) git("commit", "-q", "-m", "state reindex " + new Date().toISOString().slice(0, 16));
+    }
   }
 }
 
