@@ -167,5 +167,15 @@
   "url": "",
   "at": "2026-12-29T10:30:43.702Z",
   "from": "network-hq"
+ },
+ {
+  "id": "ab868bd5-7fa1-475a-8789-0e0b395656c9",
+  "type": "approve",
+  "slug": "missoula-floods",
+  "gate": "approve_script",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-29T14:45:44.221Z",
+  "from": "network-hq"
  }
 ]
