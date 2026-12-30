@@ -1,0 +1,44 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Ice core",
+  "url": "https://en.wikipedia.org/wiki/Ice_core",
+  "file": "wiki-Ice_core.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Allan Hills",
+  "url": "https://en.wikipedia.org/wiki/Allan_Hills",
+  "file": "wiki-Allan_Hills.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "How are past temperatures determined from an ice core?",
+  "url": "https://www.scientificamerican.com/article/how-are-past-temperatures/",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "The Oldest Ice on Earth May Be Hiding 1.5 Miles Beneath Antarctica",
+  "url": "https://www.livescience.com/65188-antarctica-drilling-oldest-ice.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Oldest ice core ever drilled outside the polar regions",
+  "url": "https://www.sciencedaily.com/releases/2017/12/171213104607.htm",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Triassic and Jurassic strata at Coombs Hills, south Victoria Land: stratigraphy, petrology and cross-cutting breccia pipes | Antarctic Scien",
+  "url": "https://doi.org/10.1017%2FS0954102010000994",
+  "file": "web-6.md"
+ }
+]

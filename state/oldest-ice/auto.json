@@ -1,0 +1,62 @@
+{
+ "slug": "oldest-ice",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T02:46:31.414Z",
+   "at": "2026-12-30T02:48:45.000Z",
+   "result": {
+    "sources": 6,
+    "facts": false
+   },
+   "seconds": 132
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T02:48:45.001Z",
+   "at": "2026-12-30T02:48:46.101Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2026-12-30T02:48:46.102Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2026-12-30T02:48:46.102Z"
+}

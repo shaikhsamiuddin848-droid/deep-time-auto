@@ -1,0 +1,917 @@
+You are the writer and fact checker for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs): voiceover-only films about Earth's lost past and the discoveries that revealed it.
+TOPIC: The oldest ice cores (Beyond EPICA, Allan Hills)
+ANGLE: Beyond EPICA's 1.2-million-year core (2025), Allan Hills blue ice, and what ancient air bubbles say about CO2
+WORKING TITLE: What They Found Inside the Oldest Ice on Earth
+Below: the channel rules, and the RAW SOURCES (Wikipedia + the papers, agencies and museum pages they cite).
+
+YOUR JOB: write the full narration of a 25–30 minute documentary, using ONLY facts in the RAW SOURCES.
+- 16–24 scenes (aim 20). Each scene = ONE paragraph of spoken narration, ~180–230 words; the last scene ~90 words. TOTAL 3,600–4,600 words (George reads ~150 words a minute: 4,000 words ≈ 27 min). Never pad: if the story runs out, add a second discovery thread from the sources.
+- Structure: cold open (first 30 s: drop into the past world + ONE impossible true fact + the question; no greeting) → the world as it was (second person allowed: "If you stood here 90 million years ago…") → how we found out (first clue → the people/expedition → the core/fossil/scan → the paper, real scientists named) → what it changed ("we were wrong about…": old idea vs new evidence; where scientists still argue, give both sides) → today's stake → a quiet memorable last line (at most one short subscribe line).
+- A fresh question or reveal every 2–3 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
+- American spelling; miles/feet/°F first with metric after; "million years ago" spelled out; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
+- Title: ≤ 60 characters, honest curiosity ("When ___ Was ___", "We Were Wrong About ___", "What They Found Inside ___", "The ___ That Shouldn't Exist"); never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS / emoji.
+- CHAPTERS: 5–8 chapter cards ("LAYER I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (fossils, cores, ships, sites, museum specimens, maps, the real scientists' institutions; never a different site posing as this one).
+- RENDERS: 35–60 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: past landscapes, extinct animals, deep sea, cut-aways, ice-sheet interiors, the moment of an event. NEVER a real or named person (no scientists, explorers, crews' faces); anonymous prehistoric people only as silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
+- SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+2: …
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+1 | other-name | prompt
+(scene number | name | prompt; 35–60 lines)
+<<<SOURCES>>>
+- Author et al. YEAR, Journal (what it showed): https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: 5.96–5.33 million years ago"), what you changed from the draft and why, and what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Deep Time: channel rules
+
+New faceless Earth-discovery channel, set up 2026-12-09 from the niche study in `channels/_research/discovery-niche.md` (New Nature, Astrum Earth, Mr. Science: ~1M+ median views with honest curiosity titles and cinematic visuals). Read `profile.json` first.
+
+## Lane (vs. Strange Earth)
+- **Deep Time = Earth's lost past and the discoveries that revealed it**: past worlds, ancient climates, giant animals, impacts, ice ages, oldest rocks/ice/water, lost land, mass extinctions, early humans' world (never real named people).
+- **Strange Earth = strange real places as they are today.** If a topic sits on both topic lists, it is made on one channel only (check both `topics.md` before starting).
+
+## Format (fixed)
+- **Voiceover only.** No AI avatar, no presenter, no talking head, no split-screen host (user decision 2026-12-09).
+- **25–35 min**, script **3,000–5,000 words** (aim ~4,000). Never pad: if the story runs out at 22 min, add a second discovery thread, not filler.
+- 1920×1080, calm British narrator (ai33 **George**, see profile), slow premium pace, a cut every **5–7 s**.
+- One video a week at most; quality over quantity.
+
+## Script structure
+1. **Cold open (0:00–0:30)**: drop straight into the place/past world + one "impossible" true fact + the question. No "Welcome to Deep Time", no channel intro, no "in this video".
+2. **The world as it was** (immersive, second person allowed: "If you stood here 90 million years ago…").
+3. **How we found out**: the discovery story in order (first clue → the people/expedition → the drill core / fossil / scan → the paper). Real scientists are named and quoted from their papers/interviews; they are never AI-drawn.
+4. **What it changed** ("We were wrong about…"): the old idea vs the new evidence. Where scientists still argue, say so and give both sides.
+5. **Today's stake**: why it matters now (climate, sea level, a new expedition, a race, a risk). End on a quiet, memorable line, then a one-line subscribe ask at most.
+- 5–8 chapters, each with a chapter card. Every 2–3 min a fresh question or reveal to keep retention.
+- **Every claim true and sourced** (paper, agency, museum). Numbers checked twice. Use "scientists think / the evidence suggests" where it isn't settled. No made-up quotes, no invented "NASA said".
+- AI text via OmniRoute (`npm run llm`) is a draft only; Claude checks every fact and every line against these rules.
+
+## Titles
+- Honest curiosity, short (≤ ~60 chars). Winning formats:
+  - "When Antarctica Was a Jungle" / "When the Mediterranean Dried Up"
+  - "We Were Wrong About Megalodon"
+  - "What They Found Inside the Oldest Ice on Earth"
+  - "The Crater That Shouldn't Exist"
+- **Never**: NASA CONFIRMED, SHOCKING, BREAKING, UNREAL, WATCH NOW, "scientists are terrified", all caps, emoji, fake urgency, claims the video doesn't prove.
+- "(4K)" or "(No AI narration)" are not used: the visuals include AI renders and we say so.
+
+## Thumbnails
+- One big cinematic visual (a photoreal past-world render or a striking real photo), dark obsidian edges.
+- **2–4 words** in wide-spaced **Cinzel**, limestone white, one word in lichen green; optional tiny Plex Mono era tag ("66 MILLION YEARS AGO").
+- No arrows, red circles, news bars, logos (NASA/CNN/etc.), shocked faces, real people. Premium and quiet beats loud.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Visuals
+- **At least a third real material**: expedition/ship footage, fossils, cores, dig sites, NASA/NOAA/USGS/NSF imagery, museum photos, maps (`npm run archive`, agency media libraries; credits in `projects/deep-time/<video>/footage/credits.json`).
+- **AI renders** (`npm run kaggle`) for the past and the unseeable: ancient landscapes, extinct animals, cut-aways, deep sea, ice-sheet interiors. Photoreal, nature-documentary framing. Tag **AI RECONSTRUCTION** small in a corner when a render could pass for a photo.
+- **Never AI-generate real people** (scientists, explorers, any named person). Anonymous prehistoric humans only from behind/silhouette, never presented as a specific individual.
+- Stock (`npm run footage`) only when it honestly matches what is said (generic ocean/ice/rock is fine with general narration; never stock of a different site posing as the real one).
+- No fake news bars, LIVE tags, channel logos of real broadcasters or agencies over footage.
+- Vary shot types: render, real photo, map/globe, core-sample cut-away, era strip, big number, real footage — never two of the same in a row for long.
+
+## Look (must stay distinct, see `channels/STYLES.md`)
+- Colours: obsidian black, basalt grey, limestone white, **lichen green** accent, iron-oxide red only for danger/extinction moments.
+- Fonts: Cinzel (titles, wide-spaced), IBM Plex Sans (text), IBM Plex Mono (eras, numbers, data).
+- Signature graphics: **era strip** (geologic-time ribbon with sliding marker), **core sample** cut-away, **then/now globe**, **LAYER I** chapter cards with a strata wipe, Plex Mono count-ups.
+- Never reuse another channel's cards: no DOC cards, no Strange Earth pin tags/parchment, no Last Light CHAPTER cards, no Impact Desk paper.
+
+## Audio
+- Voice: ai33 George (`elevenlabs_JBFqnCBsd6RMkjVDRZzb`), speed 1.0. Check credits before voicing a 4,000-word script.
+- Music: own set in `music/deep-time/` (ambient wonder / slow cinematic / low tension), −20 dB under voice, switch per chapter with 4 s crossfades. Licensed only (Epidemic Sound or CC BY with credit).
+- Light SFX only (wind, water, distant rumble) under renders; no whooshes on every cut.
+- Final loudness −14 LUFS; captions `.srt` delivered with the video.
+
+## Publishing
+- Description: 2-line hook (no clickbait), chapters, **sources** (papers with year, agencies, museums), footage/photo credits, music credit, AI disclosure line + footer from profile.json.
+- Tick YouTube's "altered or synthetic content" box when AI renders are realistic.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Ice core
+https://en.wikipedia.org/wiki/Ice_core
+
+Ice core
+https://en.wikipedia.org/wiki/Ice_core
+
+An ice core is a core sample that is typically removed from an ice sheet or a high mountain glacier.  Since the ice forms from the incremental buildup of annual layers of snow, lower layers are older than upper ones, and an ice core contains ice formed over a range of years.  Cores are drilled with hand augers (for shallow holes) or powered drills; they can reach depths of over 3,400 m (11,200 ft), and contain ice up to 800,000 years old.
+The physical properties of the ice and of material trapped in it can be used to reconstruct the climate and other conditions over the age range of the core. The proportions of different oxygen and hydrogen isotopes provide information about ancient temperatures, and the air trapped in tiny bubbles can be analysed to determine the level of atmospheric gases such as carbon dioxide.  Since heat flow in a large ice sheet is very slow, the borehole temperature is another indicator of temperature in the past.  This data can be combined to find the climate model that best fits all the available data.
+Impurities in ice cores may depend on location.  Coastal areas are more likely to include material of marine origin, such as sea salt ions.  Greenland ice cores contain layers of wind-blown dust that correlate with cold, dry periods in the past, when cold deserts were scoured by wind.  Radioactive elements, either of natural origin or created by nuclear weapons testing, can be used to date the layers of ice.  Some volcanic events that were sufficiently powerful to send material around the globe have left a signature in many different cores that can be used to synchronise their time scales.
+Ice cores have been studied since the early 20th century, and several cores were drilled as a result of the International Geophysical Year (1957–1958).  Depths of over 400 m (1,300 ft) were reached, a record which was extended in the 1960s to 2,164 m (7,100 ft) at Byrd Station in Antarctica.  Soviet ice drilling projects in Antarctica include decades of work at Vostok Station, with the deepest core reaching 3,769 m (12,365 ft).  Numerous other deep cores in the Antarctic have been completed over the years, including the West Antarctic Ice Sheet project, and cores managed by the British Antarctic Survey and the International Trans-Antarctic Scientific Expedition.  In Greenland, a sequence of collaborative projects began in the 1970s with the Greenland Ice Sheet Project; there have been multiple follow-up projects.  The most recent, the East Greenland Ice-Core Project, completed a deep core in east Greenland in 2023.
+
+
+== Structure of ice sheets and cores ==
+
+An ice core is a vertical column through a glacier, sampling the layers that formed through an annual cycle of snowfall and melt. As snow accumulates, each layer presses on lower layers, making them denser until they turn into firn. Firn is not dense enough to prevent air from escaping; but at a density of about 830 kg/m3 it turns to ice, and the air within is sealed into bubbles that capture the composition of the atmosphere at the time the ice formed. The depth at which this occurs varies with location, but in Greenland and the Antarctic it ranges from 64 m to 115 m. Because the rate of snowfall varies from site to site, the age of the firn when it turns to ice varies a great deal. At Summit Camp in Greenland, the depth is 77 m and the ice is 230 years old; at Dome C in Antarctica the depth is 95 m and the age 2,500 years. As further layers build up, the pressure increases, and at about 1500 m the crystal structure of the ice changes from hexagonal to cubic, allowing air molecules to move into the cubic crystals and form a clathrate. The bubbles disappear and the ice becomes more transparent.
+Two or three metres of snow may turn into less than a metre of ice. The weight above makes deeper layers of ice thin and flow outwards. Ice is lost at the edges of the glacier to icebergs, or to summer melting, and the overall shape of the glacier does not change much with time. The outward flow can distort the layers, so it is desirable to drill deep ice cores at places where there is very little flow. These can be located using maps of the flow lines.
+Impurities in the ice provide information on the environment during which they were deposited. These include soot, ash, and other types of particle from forest fires and volcanoes; isotopes such as beryllium-10 created by cosmic rays;
+micrometeorites; and pollen. The lowest layer of a glacier, called basal ice, is frequently formed of subglacial meltwater that has refrozen. It can be up to about 20 m thick, and though it has scientific value (for example, it may contain subglacial microbial populations), it often does not retain stratigraphic information.
+Cores are often drilled in areas such as Antarctica and central Greenland where the temperature is almost never warm enough to cause melting, but the summer sunlight can still alter the snow. In polar areas, the Sun is visible day and night during the local summer and invisible all winter. It can make some snow sublimate, leaving the top few centimeters less dense. When the Sun approaches its lowest point in the sky, the temperature drops and hoar frost forms on the top layer. Buried under the snow of following years, the coarse-grained hoar frost compresses into lighter layers than the winter snow. As a result, alternating bands of lighter and darker ice can be seen in an ice core.
+
+
+== Coring ==
+
+Ice cores are collected by cutting around a cylinder of ice in a way that enables it to be brought to the surface.  Early cores were often collected with hand augers, which are still used for short holes. A design for ice core augers was patented in 1932, and they have changed little since.  An auger is essentially a cylinder with helical metal ribs (known as flights) wrapped around the outside, at the lower end of which are cutting blades.  Hand augers can be rotated by a T handle or a brace handle, and some can be attached to handheld electric drills to power the rotation.  With the aid of a tripod for lowering and raising the auger, cores up to 50 m deep can be retrieved, but the practical limit is about 30 m for engine-powered augers, and less for hand augers.  Below this depth, electromechanical or thermal drills are used.
+The cutting apparatus of a drill is on the bottom end of a drill barrel, the tube that surrounds the core as the drill cuts downward.  The cuttings (chips of ice cut away by the drill) must be drawn up the hole and disposed of or they will reduce the cutting efficiency of the drill. They can be removed by compacting them into the walls of the hole or into the core, by air circulation (dry drilling), or by the use of a drilling fluid (wet drilling). Dry drilling is limited to about 400 m depth, since below that point a hole would close up as the ice deforms from the weight of the ice above.
+Drilling fluids are chosen to balance the pressure so that the hole remains stable. The fluid must have a low kinematic viscosity to reduce tripping time (the time taken to pull the drilling equipment out of the hole and return it to the bottom of the hole).  Since retrieval of each segment of core requires tripping, a slower speed of travel through the drilling fluid could add significant time to a project, a year or more for a deep hole.  The fluid must contaminate the ice as little as possible; it must have low toxicity, for safety and to minimize the effect on the environment; it must be available at a reasonable cost; and it must be relatively easy to transport. Historically, there have been three main types of ice drilling fluids: two-component fluids based on kerosene-like products mixed with fluorocarbons to increase density; alcohol compounds, including aqueous ethylene glycol and ethanol solutions; and esters, including n-butyl acetate.  Newer fluids have been proposed, including new ester-based fluids, low-molecular weight dimethyl siloxane oils, fatty-acid esters, and kerosene-based fluids mixed with foam-expansion agents.
+
+Rotary drilling is the main method of drilling for minerals and it has also been used for ice drilling. It uses a string of drill pipe rotated from the top, and drilling fluid is pumped down through the pipe and back up around it.  The cuttings are removed from the fluid at the top of the hole and the fluid is then pumped back down. This approach requires long trip times, since the entire drill string must be hoisted out of the hole, and each length of pipe must be separately disconnected, and then reconnected when the drill string is reinserted. Along with the logistical difficulties associated with bringing heavy equipment to ice sheets, this makes traditional rotary drills unattractive. In contrast, wireline drills allow the removal of the core barrel from the drill assembly while it is still at the bottom of the borehole.  The core barrel is hoisted to the surface, and the core removed; the barrel is lowered again and reconnected to the drill assembly. Another alternative is flexible drill-stem rigs, in which the drill string is flexible enough to be coiled when at the surface.  This eliminates the need to disconnect and reconnect the pipes during a trip. The need for a string of drillpipe that extends from the surface to the bottom of the borehole can be eliminated by suspending the entire downhole assembly on an armoured cable that conveys power to the downhole motor.  These cable-suspended drills can be used for both shallow and deep holes; they require an anti-torque device, such as leaf-springs that press against the borehole, to prevent the drill assembly rotating around the drillhead as it cuts the core. The drilling fluid is usually circulated down around the outside of the drill and back up between the core and core barrel; the cuttings are stored in the downhole assembly, in a chamber above the core.  When the core is retrieved, the cuttings chamber is emptied for the next run.  Some drills have been designed to retrieve a second annular core outside the central core, and in these drills the space between the two cores can be used for circulation.  Cable-suspended drills have proved to be the most reliable design for deep ice drilling.
+Thermal drills, which cut ice by electrically heating the drill head, can also be used, but they have some disadvantages.  Some have been designed for working in cold ice; they have high power consumption and the heat they produce can degrade the quality of the retrieved ice core.  Early thermal drills, designed for use without drilling fluid, were limited in depth as a result; later versions were modified to work in fluid-filled holes but this slowed down trip times, and these drills retained the problems of the earlier models.  In addition, thermal drills are typically bulky and can be impractical to use in areas where there are logistical difficulties.  More recent modifications include the use of antifreeze, which eliminates the need for heating the drill assembly and hence reduces the power needs of the drill. Hot-water drills use jets of hot water at the drill head to melt the water around the core. The drawbacks are that it is difficult to accurately control the dimensions of the borehole, the core cannot easily be kept sterile, and the heat may cause thermal shock to the core.
+When drilling in temperate ice, thermal drills have an advantage over electromechanical (EM) drills: ice melted by pressure can refreeze on EM drill bits, reducing cutting efficiency, and can clog other parts of the mechanism.  EM drills are also more likely to fracture ice cores where the ice is under high stress.
+When drilling deep holes, which require drilling fluid, the hole must be cased (fitted with a cylindrical lining), since otherwise the drilling fluid will be absorbed by the snow and firn.  The casing has to reach down to the impermeable ice layers.  To install casing a shallow auger can be used to create a pilot hole, which is then reamed (expanded) until it is wide enough to accept the casing; a large diameter auger can also be used, avoiding the need for reaming.  An alternative to casing is to use water in the borehole to saturate the porous snow and firn; the water eventually turns to ice.
+Ice cores from different depths are not all equally in demand by scientific investigators, which can lead to a shortage of ice cores from certain depths.  To address this, work has been undertaken on technology to drill replicate cores: additional cores, retrieved by drilling into the sidewall of the borehole, at depths of particular interest.  Replicate cores were successfully retrieved at the WAIS Divide site in the 2012–2013 drilling season, at four different depths.
+
+
+=== Large coring projects ===
+The logistics of any coring project are complex because the locations are usually difficult to reach, and may be at high altitude.  The largest projects require years of planning and years to execute, and are usually run as international consortiums.  The EastGRIP project, for example, which drilled in eastern Greenland, is run by the Centre for Ice and Climate (Niels Bohr Institute, University of Copenhagen) in Denmark, and includes representatives from 12 countries on its steering committee. Over the course of a drilling season, scores of people worked at the camp, and logistics support includes airlift capabilities provided by the US Air National Guard, using Hercules transport planes owned by the National Science Foundation. In 2015 the EastGRIP team moved the camp facilities from NEEM, a previous Greenland ice core drilling site, to the EastGRIP site.
+
+
+== Core processing ==
+
+With some variation between projects, the following steps must occur between drilling and final storage of the ice core.
+The drill removes an annulus of ice around the core but does not cut under it. A spring-loaded lever arm called a core dog can break off the core and hold it in place while it is brought to the surface.  The core is then extracted from the drill barrel, usually by laying it out flat so that the core can slide out onto a prepared surface. The core must be cleaned of drilling fluid as it slides out; for the WAIS Divide coring project, a vacuuming system was set up to facilitate this.  The surface that receives the core should be aligned as accurately as possible with the drill barrel to minimise mechanical stress on the core, which can easily break.  The ambient temperature is kept well below freezing to avoid thermal shock.
+A log is kept with information about the core, including its length and the depth it was retrieved from, and the core may be marked to show its orientation. It is usually cut into shorter sections, the standard length in the US being one metre. The cores are then stored on site, usually in a space below snow level to simplify temperature maintenance, though additional refrigeration can be used.  If more drilling fluid must be removed, air may be blown over the cores.  Any samples needed for preliminary analysis are taken.  The core is then bagged, often in polythene, and stored for shipment. Additional packing, including padding material, is added.  When the cores are flown from the drilling site, the aircraft's flight deck is unheated to help maintain a low temperature; when they are transported by ship they must be kept in a refrigeration unit.
+There are several locations around the world that store ice cores, such as the National Ice Core Laboratory in the US. These locations make samples available for testing.  A substantial fraction of each core is archived for future analyses.
+
+
+=== Brittle ice ===
+
+Over a depth range known as the brittle ice zone, bubbles of air are trapped in the ice under great pressure.  When the core is brought to the surface, the bubbles can exert a stress that exceeds the tensile strength of the ice, resulting in cracks and spall. At greater depths, the air disappears into clathrates and the ice becomes stable again. At the WAIS Divide site, the brittle ice zone was from 520 m to 1340 m depth.
+The brittle ice zone typically returns poorer quality samples than for the rest of the core.  Some steps can be taken to alleviate the problem.  Liners can be placed inside the drill barrel to enclose the core before it is brought to the surface, but this makes it difficult to clean off the drilling fluid.  In mineral drilling, special machinery can bring core samples to the surface at bottom-hole pressure, but this is too expensive for the remote locations of most drilling sites.  Keeping the processing facilities at very low temperatures limits thermal shocks.  Cores are most brittle at the surface, so another approach is to break them into 1 m lengths in the hole.  Extruding the core from the drill barrel into a net helps keep it together if it shatters. Brittle cores are also often allowed to rest in storage at the drill site for some time, up to a full year between drilling seasons, to let the ice gradually relax.
+
+
+== Ice core data ==
+
+
+=== Dating ===
+Many different kinds of analysis are performed on ice cores, including visual layer counting, tests for electrical conductivity and physical properties, and assays for inclusion of gases, particles, radionuclides, and various molecular species.  For the results of these tests to be useful in the reconstruction of palaeoenvironments, there has to be a way to determine the relationship between depth and age of the ice.  The simplest approach is to count layers of ice that correspond to the original annual layers of snow, but this is not always possible.  An alternative is to model the ice accumulation and flow to predict how long it takes a given snowfall to reach a particular depth.  Another method is to correlate radionuclides or trace atmospheric gases with other timescales such as periodicities in the earth's orbital parameters.
+A difficulty in ice core dating is that gases can diffuse through firn, so the ice at a given depth may be substantially older than the gases trapped in it.  As a result, there are two chronologies for a given ice core: one for the ice, and one for the trapped gases.  To determine the relationship between the two, models have been developed for the depth at which gases are trapped for a given location, but their predictions have not always proved reliable. At locations with very low snowfall, such as Vostok, the uncertainty in the difference between ages of ice and gas can be over 1,000 years.
+The density and size of the bubbles trapped in ice provide an indication of crystal size at the time they formed.  The size of a crystal is related to its growth rate, which in turn depends on the temperature, so the properties of the bubbles can be combined with information on accumulation rates and firn density to calculate the temperature when the firn formed.
+Radiocarbon dating can be used on the carbon in trapped CO2.  In the polar ice sheets there is about 15–20 μg of carbon in the form of CO2 in each kilogram of ice, and there may also be carbonate particles from wind-blown dust (loess).  The CO2 can be isolated by subliming the ice in a vacuum, keeping the temperature low enough to avoid the loess giving up any carbon.  The results have to be corrected for the presence of 14C produced directly in the ice by cosmic rays, and the amount of correction depends strongly on the location of the ice core.  Corrections for 14C produced by nuclear testing have much less impact on the results. Carbon in particulates can also be dated by separating and testing the water-insoluble organic components of dust. The very small quantities typically found require at least 300 g of ice to be used, limiting the ability of the technique to precisely assign an age to core depths.
+Timescales for ice cores from the same hemisphere can usually be synchronised using layers that include material from volcanic events.  It is more difficult to connect the timescales in different hemispheres.  The Laschamp event, a geomagnetic reversal about 40,000 years ago, can be identified in cores; away from that point, measurements of gases such as CH4 (methane) can be used to connect the chronology of a Greenland core (for example) with an Antarctic core. In cases where volcanic tephra is interspersed with ice, it can be dated using argon/argon dating and hence provide fixed points for dating the ice. Uranium decay has also been used to date ice cores. Another approach is to use Bayesian probability techniques to find the optimal combination of multiple independent records.  This approach was developed in 2010 and has since been turned into a software tool, DatIce.
+The boundary between the Pleistocene and the Holocene, about 11,700 years ago, is now formally defined with reference to data on Greenland ice cores.  Formal definitions of stratigraphic boundaries allow scientists in different locations to correlate their findings. These often involve fossil records, which are not present in ice cores, but cores have extremely precise palaeoclimatic information that can be correlated with other climate proxies.
+The dating of ice sheets has proved to be a key element in providing dates for palaeoclimatic records.  According to Richard Alley, "In many ways, ice cores are the 'rosetta stones' that allow development of a global network of accurately dated paleoclimatic records using the best ages determined anywhere on the planet".
+
+
+=== Visual analysis ===
+
+Cores show visible layers, which correspond to annual snowfall at the core site.  If a pair of pits is dug in fresh snow with a thin wall between them and one of the pits is roofed over, an observer in the roofed pit will see the layers revealed by sunlight shining through.  A two-metre pit may show anything from less than a year of snow to several years of snow, depending on the location.  Poles left in the snow from year to year show the amount of accumulated snow each year, and this can be used to verify that the visible layer in a snow pit corresponds to a single year's snowfall.
+In central Greenland a typical year might produce 60 to 100 centimeters of winter snow, plus a few centimeters of summer snow.  When this turns to ice, the two layers will make up no more than 30 centimeters of ice.  The layers corresponding to the summer snow will contain bigger bubbles than the winter layers, so the alternating layers remain visible, which makes it possible to count down a core and determine the age of each layer. As the depth increases to the point where the ice structure changes to a clathrate, the bubbles are no longer visible, and the layers can no longer be seen.  Dust layers may now become visible.  Ice from Greenland cores contains dust carried by wind; the dust appears most strongly in late winter, and appears as cloudy grey layers.  These layers are stronger and easier to see at times in the past when the Earth's climate was cold, dry, and windy.
+Any method of counting layers eventually runs into difficulties as the flow of the ice causes the layers to become thinner and harder to see with increasing depth. The problem is more acute at locations where accumulation is high; low accumulation sites, such as central Antarctica, must be dated by other methods. For example, at Vostok, layer counting is only possible down to an age of 55,000 years.
+When there is summer melting, the melted snow refreezes lower in the snow and firn, and the resulting layer of ice has very few bubbles so is easy to recognise in a visual examination of a core.  Identification of these layers, both visually and by measuring density of the core against depth, allows the calculation of a melt-feature percentage (MF): an MF of 100% would mean that every year's deposit of snow showed evidence of melting.  MF calculations are averaged over multiple sites or long time periods in order to smooth the data.  Plots of MF data over time reveal variations in the climate, and have shown that since the late 20th century melting rates have been increasing.
+In addition to manual inspection and logging of features identified in a visual inspection, cores can be optically scanned so that a digital visual record is available.  This requires the core to be cut lengthwise, so that a flat surface is created.
+
+
+=== Isotopic analysis ===
+The isotopic composition of the oxygen in a core can be used to model the temperature history of the ice sheet.  Oxygen has three stable isotopes, 16O, 17O and 18O. The ratio between 18O and 16O indicates the temperature when the snow fell. Because 16O is lighter than 18O, water containing 16O is slightly more likely to turn into vapour, and water containing 18O is slightly more likely to condense from vapour into rain or snow crystals.  At lower temperatures, the difference is more pronounced.  The standard method of recording the 18O/16O ratio is to subtract the ratio in a standard known as standard mean ocean water (SMOW):
+δ18O=((18O16O)sample(18O16O)SMOW−1)×1000 o/oo,
+where the ‰ sign indicates parts per thousand. A sample with the same 18O/16O ratio as SMOW has a δ18O of 0‰; a sample that is depleted in 18O has a negative δ18O. Combining the δ18O measurements of an ice core sample with the borehole temperature at the depth it came from provides additional information, in some cases leading to significant corrections to the temperatures deduced from the δ18O data. Not all boreholes can be used in these analyses. If the site has experienced significant melting in the past, the borehole will no longer preserve an accurate temperature record.
+Hydrogen ratios can also be used to calculate a temperature history. Deuterium (2H, or D) is heavier than hydrogen (1H) and makes water more likely to condense and less likely to evaporate.  A δD ratio can be defined in the same way as δ18O. There is a linear relationship between δ18O and δD:
+δD=8×δ18O+d,
+where d is the deuterium excess. It was once thought that this meant it was unnecessary to measure both ratios in a given core, but in 1979 Merlivat and Jouzel showed that the deuterium excess reflects the temperature, relative humidity, and wind speed of the ocean where the moisture originated. Since then it has been customary to measure both.
+Water isotope records, analysed in cores from Camp Century and Dye 3 in Greenland, were instrumental in the discovery of Dansgaard–Oeschger events—rapid warming at the onset of an interglacial, followed by slower cooling. Other isotopic ratios have been studied, for example, the ratio between 13C and 12C can provide information about past changes in the carbon cycle.  Combining this information with records of carbon dioxide levels, also obtained from ice cores, provides information about the mechanisms behind changes in CO2 over time.
+
+
+=== Palaeoatmospheric sampling ===
+
+It was understood in the 1960s that analysing the air trapped in ice cores would provide useful information on the paleoatmosphere, but it was not until the late 1970s that a reliable extraction method was developed.  Early results included a demonstration that the CO2 concentration was 30% less at the last glacial maximum than just before the start of the industrial age.  Further research has demonstrated a reliable correlation between CO2 levels and the temperature calculated from ice isotope data.
+Because CH4 (methane) is produced in lakes and wetlands, the amount in the atmosphere is correlated with the strength of monsoons, which are in turn correlated with the strength of low-latitude summer insolation.  Since insolation depends on orbital cycles, for which a timescale is available from other sources, CH4 can be used to determine the relationship between core depth and age.  N2O (nitrous oxide) levels are also correlated with glacial cycles, though at low temperatures the graph differs somewhat from the CO2 and CH4 graphs. Similarly, the ratio between N2 (nitrogen) and O2 (oxygen) can be used to date ice cores: as air is gradually trapped by the snow turning to firn and then ice, O2 is lost more easily than N2, and the relative amount of O2 correlates with the strength of local summer insolation.  This means that the trapped air retains, in the ratio of O2 to N2, a record of the summer insolation, and hence combining this data with orbital cycle data establishes an ice core dating scheme.
+Diffusion within the firn layer causes other changes that can be measured.  Gravity causes heavier molecules to be enriched at the bottom of a gas column, with the amount of enrichment depending on the difference in mass between the molecules.  Colder temperatures cause heavier molecules to be more enriched at the bottom of a column.  These fractionation processes in trapped air, determined by the measurement of the 15N/14N ratio and of neon, krypton and xenon, have been used to infer the thickness of the firn layer, and determine other palaeoclimatic information such as past mean ocean temperatures. Some gases such as helium can rapidly diffuse through ice, so it may be necessary to test for these "fugitive gases" within minutes of the core being retrieved to obtain accurate data. Chlorofluorocarbons (CFCs), which contribute to the greenhouse effect and also cause ozone loss in the stratosphere, can be detected in ice cores after about 1950; almost all CFCs in the atmosphere were created by human activity.
+Greenland cores, during times of climatic transition, may show excess CO2 in air bubbles when analysed, due to CO2 production by acidic and alkaline impurities.
+
+
+=== Glaciochemistry ===
+Summer snow in Greenland contains some sea salt, blown from the surrounding waters; there is less of it in winter, when much of the sea surface is covered by pack ice.  Similarly, hydrogen peroxide appears only in summer snow because its production in the atmosphere requires sunlight.  These seasonal changes can be detected because they lead to changes in the electrical conductivity of the ice.  Placing two electrodes with a high voltage between them on the surface of the ice core gives a measurement of the conductivity at that point. Dragging them down the length of the core, and recording the conductivity at each point, gives a graph that shows an annual periodicity.  Such graphs also identify chemical changes caused by non-seasonal events such as forest fires and major volcanic eruptions.  When a known volcanic event, such as the eruption of Laki in Iceland in 1783, can be identified in the ice core record, it provides a cross-check on the age determined by layer counting. Material from Laki can be identified in Greenland ice cores, but did not spread as far as Antarctica; the 1815 eruption of Tambora in Indonesia injected material into the stratosphere, and can be identified in both Greenland and Antarctic ice cores.  If the date of the eruption is not known, but it can be identified in multiple cores, then dating the ice can in turn give a date for the eruption, which can then be used as a reference layer. This was done, for example, in an analysis of the climate for the period from 535 to 550 CE, which was thought to be influenced by an otherwise unknown tropical eruption in about 533 CE; but which turned out to be caused by two eruptions, one in 535 or early 536 CE, and a second one in 539 or 540 CE. There are also more ancient reference points, such as the eruption of Toba about 72,000 years ago.
+Many other elements and molecules have been detected in ice cores. In 1969, it was discovered that lead levels in Greenland ice had increased by a factor of over 200 since pre-industrial times, and increases in other elements produced by industrial processes, such as copper, cadmium, and zinc, have also been recorded. Analysis of the elemental composition of ice cores has even been used to determine the activities of ancient societies: the presence of lead in Greenland ice cores, for instance, corresponds to periods of war and resource extraction during the Roman empire. The presence of nitri
+
+### SOURCE S2: Allan Hills
+https://en.wikipedia.org/wiki/Allan_Hills
+
+Allan Hills
+https://en.wikipedia.org/wiki/Allan_Hills
+
+The Allan Hills (76°42′S 159°42′E) are a group of hills, mainly ice free and about 12 nautical miles (22 km; 14 mi) long, lying just north-west of the Coombs Hills near the heads of Mawson Glacier and Mackay Glacier in the Oates Land and Victoria Land regions of Antarctica.
+
+
+== Exploration and naming ==
+The Allan Hills were mapped by the New Zealand party (1957–58) of the Commonwealth Trans-Antarctic Expedition and named for Professor R. S. Allan of the University of Canterbury, New Zealand.
+Allan Hills is referred to as the Allan Nunatak, and mapped north of Carapace Nunatak, in the memoirs of the Scott Base Leader Adrian Hayter.
+Both names are in the USGS listing.
+
+
+== Location ==
+Allan Hills lie to the north of Odell Glacier, facing Coombs Hills to the south of the glacier.
+They are west of the Convoy Range, south of Battlements Nunatak and east of the Antarctic Plateau.
+Allan Hills are in the shape of the letter "Y", with the open end pointing roughly northwards, and encompassing the Shimmering Icefield. 
+The southern end of the Y starts at Ballance Peak and proceeds northward, encompassing the Feistmantel Valley and Mount Watters, before it splits into the northwest Tilman Ridge and the northeast Shipton Ridge.
+
+
+== Meteorites ==
+According to William A. Cassidy, describing the 1976–1977 ANSMET meteorite collecting season, "Looking across the Mackay Glacier at the great sky-blue patches of ice beyond Mount Brooke, we were looking for the first time at ice that had a tremendous upstream collecting area. We were looking at Meteorite Heaven... The closest mapped feature to the ice patch north of the Mackay Glacier was a low-lying, roughly Y-shaped ridge called Allan Hills." During his second collecting season, Cassidy camped at what he called the Allan Hills Main Icefield, "a major concentration of meteorites," and made reconnaissance visits to nearby ice patches, Allan Hills Near Western, Allan Hills Middle Western and Allan Hills Far Western Icefields. They collected their first lunar meteorite, ALHA 81005, during the 1981–82 field season in the Middle Western Icefield. The Martian meteorite ALHA 77005 was collected in 1977 at Allan Hills, while ALH 84001 was collected on the Allan Hills Far Western Icefield during the 1984–85 season.
+ALH 84001, arguably the most famous meteorite from Allan Hills, was found in 1996 to have features in the likeness of microscopic fossils of bacteria which suggested the highly controversial claim that there was once life on Mars, leading to Bill Clinton making a speech about the meteorite and its implications if the hypothesis were confirmed. Later, the microscopic features had been able to be explained via means not requiring life to be present, leading to a majority of the scientific community rejecting this hypothesis.
+
+
+== Geology ==
+The Jurassic Mawson Formation outcrops from Ballance Point until where these two ridges come together, and the Permian Weller Formation outcrops. Along the Shipton Ridge, the Triassic Feather Formation lies next to the Weller, followed by the Triassic Lashley Formation, which continues from Halle Flat and Roscolyn Tor, through Toltec Butte, until the northerly end of the ridge at Lavallee Point. Ferrar Dolerite is exposed at Coxcomb Peak. Along the Tilman Ridge, the Feather and Lashley formations outcrop along the ridge at Ship Cone and Townrow Peak respectively, but the Jurassic Ferrar Dolerite outcrops at Stopes Point, the end of the ridge.
+
+
+== Tilman Ridge features ==
+  
+
+Features of the Tilman Ridge include:
+
+
+=== Tilman Ridge ===
+76°40′S 159°35′E. 
+A ridge forming the northwestern arm of the Allan Hills. 
+Reconnoitered by the NZARP Allan Hills Expedition (1964) who gave the name after W.H. Tilman, a mountaineering associate of Shipton and Odell, after whom the nearby
+Shipton Ridge and Odell Glacier are named.
+
+
+=== Stopes Point ===
+76°36′S 159°35′E. 
+The northernmost point on Tilman Ridge, the northwestern arm of the Allan Hills. 
+Reconnoitered by the NZARP Allan Hills Expedition, 1964, and named after Marie Slopes, authority on Carboniferous palaeobotany, and hence associated with the geology of the area.
+
+
+=== Townrow Peak ===
+76°38′S 159°35′E. 
+A prominent outlier of the Tilman Ridge. 
+Reconnoitered by the NZARP Allan Hills Expedition (1964) and named after J.A. Townrow of the University of Tasmania, palaeobotanist with the expedition.
+
+
+=== Shimmering Icefield ===
+76°39′S 159°44′E. 
+An icefield between the Shipton and Tilman Ridges. 
+Reconnoitered by the NZARP Allan Hills Expedition (1964) who gave the name because of its frequently nacreous luster when viewed against the sun.
+
+
+=== Ship Cone ===
+76°40′S 159°35′E. 
+A conical peak 1 nautical mile (1.9 km; 1.2 mi) south of Townrow Peak on the Tilman Ridge. 
+Reconnoitered by the NZARP Allan Hills Expedition, 1964, who gave the name after a similarly shaped peak in the Hokonui Hills, New Zealand.
+
+
+=== Gadarene Ridge ===
+76°42′S 159°33′E. 
+A ridge extending southward from Ship Cone. 
+Reconnoitered by the NZARP Allan Hills Expedition (1964) who gave the name because of the swine-backed appearance of the feature in profile.
+
+
+== Northern features ==
+Features along the north of Shipton Ridge, from north to south, were reconnoitered and given names by the New Zealand Antarctic Research Programme (NZARP) Allan Hills Expedition, 1964. They include:
+
+
+=== Shipton Ridge ===
+76°40′S 159°51′E. 
+The main ridge forming the northeastern arm of the Allan Hills. 
+The Allan Hills Expedition named it after Eric Shipton, Himalayan mountaineer, because of his association with Professor N.E. Odell, for whom the adjacent Odell Glacier is named.
+
+
+=== Lavallee Point ===
+76°37′S 159°50′E. 
+The northernmost point of Shipton Ridge in the Allan Hills. 
+The Allan Hills Expedition named the point after Lieutenant Lavallee, United States Navy, who assisted in establishing the expedition in the Allan Hills.
+
+
+=== Plumstead Valley ===
+76°37′S 159°49′E. 
+A valley at the northern end of Shipton Ridge, east of Kirkcaldy Spur. 
+The Allan Hills Expedition named it after Doctor Edna P. Plumstead for her work on Glossopteris fossils, especially those from Antarctica.
+
+
+=== Kirkaldy Spur ===
+76°38′S 159°48′E. 
+A rock spur to the north of Coxcomb Peak in northern Shipton Ridge, Allan Hills, Victoria Land. 
+The spur was named by the Allan Hills Expedition after John Francis Kirkaldy (1908–90) Professor of Geology, Queen Mary College, London.
+
+
+=== Coxcomb Peak ===
+76°38′S 159°49′E. 
+A dolerite elevation which overlooks the south end of Plumstead Valley in the Allan Hills. 
+The Allan Hills Expedition gave the name because of the jaunty appearance of the feature in profile.
+
+
+=== Harris Valley ===
+76°38′S 159°52′E. 
+A valley just east of Coxcomb Peak. 
+The Allan Hills Expedition gave the name after Professor Thomas Maxwell Harris who has made outstanding contributions to Mesozoic paleobotany.
+
+
+=== Toltec Butte ===
+76°38′S 159°53′E. 
+A truncated peak east of Harris Valley in the Shipton Ridge. 
+The Allan Hills Expedition named the feature for its resemblance to buildings of the civilization of the same name.
+
+
+=== Maiden Castle ===
+76°39′S 159°50′E. 
+A prominent rock feature east of Halle Flat. 
+The Allan Hills Expedition named it because of the resemblance to a pre-Roman earthwork named Maiden Castle in Dorsetshire, England.
+
+
+=== Halle Flat ===
+76°40′S 159°50′E. 
+A relatively flat area just southward of Coxcomb Peak. 
+The Allan Hills Expedition gave the name after Thore Gustaf Halle, whose pioneering work (1913) on Antarctic fossil plants forms part of the scientific reports on Otto Nordenskjöld's Swedish Antarctic Expedition of 1901-04.
+
+
+=== Warren Peak ===
+76°41′S 159°52′E. 
+A high rock peak southeast of Halle Flat. 
+The Allan Hills Expedition named it after Guyon Warren, from whose initiative the expedition was conceived and organized, but who only participated in the expedition for part of the time because of an accident.
+
+
+=== Dennes Point ===
+76°41′S 159°45′E. 
+A dolerite point projecting into Shimmering Icefield from the western side of Shipton Ridge.
+The Allan Hills Expedition named it after a similar dolerite feature, Dennes Point on Bruny Island, Tasmania.
+
+
+== Southern features ==
+Named features along the south of Shipton Ridge, from north to south, include:
+
+
+=== Punchbowl Cirque ===
+76°42′S 159°47′E. 
+A cirque in the southern part of Shipton Ridge, about 0.5 nautical miles (0.93 km; 0.58 mi) southwest of Roscolyn Tor. 
+The Allan Hills Expedition gave the descriptive name.
+
+
+=== Roscolyn Tor ===
+76°42′S 159°50′E. 
+A high sandstone feature about 1 nautical mile (1.9 km; 1.2 mi) southwest of Warren Peak. 
+The Allan Hills Expedition gave the name after a similar feature in Anglesey, Wales.
+
+
+=== Windwhistle Peak ===
+76°42′S 159°46′E. 
+A square sandstone peak south of Punchbowl Cirque. 
+The Allan Hills Expedition so named the peak because of the peculiar behavior of the wind in its vicinity.
+
+
+=== Brock Gully ===
+77°43′S 159°44′E. 
+A valley 1 nautical mile (1.9 km; 1.2 mi) south of Windwhistle Peak in the Allan Hills. 
+The Allan Hills Expedition named it after the dialect name for a badger because of the resemblance to badger country in parts of England.
+
+
+=== Todd Gully ===
+76°43′S 159°42′E. 
+A valley about 0.7 nautical miles (1.3 km; 0.81 mi) west of Brock Gully. 
+The Allan Hills Expedition named it after the dialect name for a fox because of the resemblance to fox country in parts of England.
+
+
+=== Feistmantel Valley ===
+
+76°43′S 159°35′E. 
+A fossiliferous valley lying south of Shimmering Icefield and west of Mount Walters. 
+The Allan Hills Expedition named it after Professor Otokar Feistmantel, who made pioneering studies of Gondwana flora.
+
+
+=== Mixon Rocks ===
+76°43′S 159°23′E. 
+Rock outcrops about 2.5 nautical miles (4.6 km; 2.9 mi) west of Gadarene Ridge. 
+The Allan Hills Expedition named this feature for Lieutenant William A. Mixon, a United States Navy medical officer at McMurdo Station who treated an injured member of the expedition.
+
+
+=== Trudge Valley ===
+76°43′S 159°45′E. 
+A valley on the southern side of Windwhistle Peak in the Allan Hills. 
+The Allan Hills Expedition named it after the many journeys along its length.
+
+
+=== Scythian Nunatak ===
+76°44′S 159°47′E. 
+An isolated ridge about 1 nautical mile (1.9 km; 1.2 mi) southeast of Trudge Valley. 
+The Allan Hills Expedition found the feature to be continually shrouded in drifting snow and named it after the land of the Scythians which, according to the Romans, had this peculiarity in common.
+
+
+=== Mount Watters ===
+76°44′S 159°38′E. 
+A massive peak westward of Scythian Nunatak. 
+The Allan Hills Expedition named it after W.A. Watters, a geologist with the expedition.
+
+
+=== Ballance Peak ===
+76°46′S 159°29′E. 
+The highest peak at the southern end of the Allan Hills. 
+The Allan Hills Expedition named it for P.P. Ballance, a geologist with the expedition.
+
+
+=== MacDonald Spur ===
+76°47′S 159°33′E. 
+A long, low ridge extending eastward from Ballance Peak. 
+The Allan Hills Expedition named it for Ivan MacDonald, field assistant with the expedition.
+
+
+
+### SOURCE S3: How are past temperatures determined from an ice core?
+https://www.scientificamerican.com/article/how-are-past-temperatures/
+
+How are past temperatures determined from an ice core?
+https://www.scientificamerican.com/article/how-are-past-temperatures/
+
+Title: How are past temperatures determined from an ice core?
+
+URL Source: https://www.scientificamerican.com/article/how-are-past-temperatures/
+
+Published Time: 2004-09-20T00:00:00-04:00
+
+Markdown Content:
+Join Our Community of Science Lovers!
+
+**Robert Mulvaney, a glaciologist with the British Antarctic Survey, explains.**
+
+The cornerstone of the success achieved by ice core scientists reconstructing climate change over many thousands of years is the ability to measure past changes in both atmospheric greenhouse gas concentrations and temperature. The measurement of the gas composition is direct: trapped in deep ice cores are tiny bubbles of ancient air, which we can extract and analyze using mass spectrometers. Temperature, in contrast, is not measured directly, but is instead inferred from the isotopic composition of the water molecules released by melting the ice cores.
+
+Water is made up of molecules comprising two atoms of hydrogen and one atom of oxygen (H 2 O). But it's not that simple, because there are several isotopes (chemically identical atoms with the same number of protons, but differing numbers of neutrons, and therefore mass) of oxygen, and several isotopes of hydrogen. The isotopes of particular interest for climate studies are 16 O (with 8 protons and 8 neutrons that makes up 99.76 percent of the oxygen in water) and 18 O (8 protons and 10 neutrons), together with 1 H (with one proton and no neutrons, which is 99.985 percent of the hydrogen in water) and 2 H (also known as deuterium (D), which has one proton and one neutron). All of these isotopes are termed 'stable' because they do not undergo radioactive decay.
+
+Using sensitive mass spectrometers, researchers are able to measure the ratio of the isotopes of both oxygen and hydrogen in samples taken from ice cores, and compare the result with the isotopic ratio of an average ocean water standard known as SMOW (Standard Mean Ocean Water). The water molecules in ice cores are always depleted in the heavier isotopes (that is, the isotopes with the larger number of neutrons) and the difference compared to the standard is expressed as either 18 O or D. Both of these values tell essentially the same story--namely, that there is less 18 O and D during cold periods than there is in warm. Why is this? Simply put, it takes more energy to evaporate the water molecules containing a heavy isotope from the surface of the ocean, and, as the moist air is transported polewards and cools, the water molecules containing heavier isotopes are preferentially lost in precipitation. Both of these processes, known as fractionation, are temperature dependent.
+
+At a range of sites in the polar regions scientists have measured a near linear relationship between 18 O and D in samples of modern snowfall taken over several years and the mean annual temperature. This relationship can be used to calibrate the isotope ratio thermometer, although the calibration changes a little during ice age climates. Plotting either 18 O or D with depth along the length of an ice core reveals the seasonal oscillations in temperature and researchers can also count annual layers in order to date them. From the very deepest ice cores reaching depths of more than three kilometers in the Antarctic ice sheet, we can clearly see the steady pulsing of the ice ages on a period of about 100,000 years. From a site called Dome C in Antarctica, we have recently reconstructed the climate spanning the last three quarters of a million years, and have shown seven ice ages, each interspersed with a warm interglacial climate such as the one we are living in today.
+
+## Subscribe to Support Independent Journalism
+
+Great science journalism requires human expertise, time, effort and creativity. And it costs money. That’s why I and the journalists here at _Scientific American_ hope you’ll join our community.
+
+When you subscribe, you are supporting staff and freelance journalists who are passionate about telling science stories that are true, important and compelling. Our editors and reporters are often experts in their fields, which means they understand the nuances of big discoveries and can untangle the breakthroughs from the hype. With a subscription, you are also supporting rigorous fact-checking to ensure the words we publish are precise and accurate. And you’re supporting original illustrations, graphics and photos that bring you closer to an advanced laboratory, an ice sheet in Antarctica or a space mission in orbit. You’re helping us craft other types of high-quality journalism as well: Our newsletters are carefully written, edited and curated by staffers you have or will come to know and love. Our _Science Quickly_ podcast is based on original reporting, collaboration with editors and scientists and exacting production.
+
+Subscriptions keep this engine running so we can continue to deliver thoughtful, rigorous and independent science journalism to you. In an era of viral misinformation, this work is crucial. If you value what we do, I hope you’ll consider joining us as a subscriber
+
+[![Image 1: A schematic illustration of a neural network.](https://static.scientificamerican.com/dam/asset/ab90620c-c71b-4ee9-b6a5-da57a1e99398/shutterstock_2427934567.jpg?m=1798561702.958&w=450) Mathematics December 29, 2026 ## Math’s ‘grand unified theory’ may be partly solved thanks to AI](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/)
+An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making a major step toward solving the Langlands program
+
+[![Image 2: A zoomed-in microscope view of a single tiny crustacean, little claws curled at the front and with a long, spiny tail.](https://static.scientificamerican.com/dam/asset/f0a2b02c-a3d1-4374-b6bf-56a02db67ec7/saw0227-Advances-GettyImages-117333409.jpg?m=1797973358.967&w=450) Cognition December 28, 2026 ## Plankton have feelings, evidence suggests](https://www.scientificamerican.com/article/plankton-have-feelings-evidence-suggests/)
+Marine copepods seem to have an internal, subjective experience
+
+Daniel Shailer
+
+[![Image 3: A small chip being held up between tweezers.](https://static.scientificamerican.com/dam/asset/ce8d5d28-7c75-4cb5-a643-64ebd1dc2e61/PRIMA-implant.png?m=1797875114.45&w=450) Vision December 25, 2026 ## A tiny solar panel in the eye can restore sight after vision loss](https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/)
+The PRIMA implant is approved for use in Europe and could soon be available in the U.S.
+
+Claire Maldarelli
+
+[![Image 4: A giant, cylindrical white vessel viewed at an angle from below and surrounded by a cylinder of cameras to collect light.](https://static.scientificamerican.com/dam/asset/34686e0d-0a51-4042-a090-73c26945040f/LZ.jpg?m=1797344658.172&w=450) Dark Matter December 28, 2026 ## Was 2026 the year we finally found dark matter?](https://www.scientificamerican.com/article/was-2026-the-year-we-finally-found-dark-matter/)
+A mysterious lone signal could be the first-ever direct detection of dark matter, but physicists are still searching for the truth
+
+Monisha Ravisetti
+
+[![Image 5: Kids playing with smiling squishies on a bright yellow background](https://static.scientificamerican.com/dam/asset/0d3191c0-bb55-409d-9b3f-2a0658a38613/squishies.jpg?m=1786469713.917&w=450) Health August 13, 2026 ## Squishies are everywhere. But are they safe?](https://www.scientificamerican.com/article/squishies-are-everywhere-but-what-are-they-made-of-are-they-safe/)
+We asked a simple question: What’s in kids’ squishy toys? Finding an answer was surprisingly complicated
+
+Jackie Flynn Mogensen
+
+[![Image 6: A brown cow sits in a meadow holding a stick in her mouth](https://static.scientificamerican.com/dam/m/fbd0324c277b3b53/original/Veronika-resting-while-using-a-stick-Photo-credit-Antonio-J-Osuna-Mascaro.jpg?m=1772742992.189&w=450) Animals December 24, 2026 ## The 9 wildest animal discoveries of 2026](https://www.scientificamerican.com/article/the-9-wildest-animal-discoveries-of-2026/)
+Cartwheeling snakes, eavesdropping dogs, a new cat species, and more
+
+Jackie Flynn Mogensen
+
+
+### SOURCE S4: The Oldest Ice on Earth May Be Hiding 1.5 Miles Beneath Antarctica
+https://www.livescience.com/65188-antarctica-drilling-oldest-ice.html
+
+The Oldest Ice on Earth May Be Hiding 1.5 Miles Beneath Antarctica
+https://www.livescience.com/65188-antarctica-drilling-oldest-ice.html
+
+Title: The Oldest Ice on Earth May Be Hiding 1.5 Miles Beneath Antarctica
+
+URL Source: https://www.livescience.com/65188-antarctica-drilling-oldest-ice.html
+
+Published Time: 2019-04-09T17:01:15+00:00
+
+Markdown Content:
+*   ![Image 2](https://cdn.mos.cms.futurecdn.net/flexiimages/udbdr0i8mn1782373796.png)  
+
+Welcome to Live Science club! 
+
+Hi, 
+
+Your membership journey starts here.
+
+Keep exploring and earning more as a member.
+
+[MY ACCOUNT](https://www.livescience.com/my-account)
+
+* * *
+
+![Image 3: Badge picture](https://cdn.mos.cms.futurecdn.net/flexiimages/we0zj6nmet1782302746.svg)
+
+ Earn your first badge 
+
+ Complete any activity to unlock your first badge. 
+
+ Keep earning badges 
+
+ Explore ways to get more involved as a member. 
+
+![Image 4: Live Science Quizzes](https://cdn.mos.cms.futurecdn.net/flexiimages/byf7s2fnsz1782302761.svg)
+
+Live Science Quizzes
+
+Play quick, fun science games
+
+[Explore](https://www.livescience.com/play)
+
+![Image 5: Animal facts](https://cdn.mos.cms.futurecdn.net/flexiimages/8gbdn3mov31782302759.svg)
+
+Animal facts
+
+Learn about the natural world
+
+[Explore](https://www.livescience.com/animals)
+
+![Image 6: Latest space news](https://cdn.mos.cms.futurecdn.net/flexiimages/ajyabqw3lb1782302763.svg)
+
+Latest space news
+
+Read about discoveries from beyond Earth
+
+[Explore](https://www.livescience.com/space)
+
+* * *
+
+ See what you’ve unlocked. 
+
+Explore your membership benefits.
+
+[Explore](https://www.livescience.com/membership)
+
+![Image 7: Go beyond the headlines](https://cdn.mos.cms.futurecdn.net/flexiimages/frnebddrwp1782302907.png)
+
+Go beyond the headlines
+
+Cancel anytime
+
+[Start Browsing](https://www.livescience.com/premium)
+
+* * *
+
+[Sign Out](https://www.livescience.com/65188-antarctica-drilling-oldest-ice.html)
+
+*   ![Image 8](https://cdn.mos.cms.futurecdn.net/flexiimages/s2qytrzyss1782302992.png)  
+
+Hi, 
+
+Keep exploring with your premium access.
+
+[START BROWSING](https://www.livescience.com/premium)
+
+* * *
+
+ Content 
+
+*   [![Image 9: Science Spotlight](https://cdn.mos.cms.futurecdn.net/flexiimages/f8hyonkiwd1782368195.svg) Science Spotlight](https://www.livescience.com/tag/science-spotlight)
+*   [![Image 10: Interviews](https://cdn.mos.cms.futurecdn.net/flexiimages/cqsxwb5zrf1782368198.svg) Book Excerpts](https://www.livescience.com/tag/book-excerpts)
+*   [![Image 11: Interviews](https://cdn.mos.cms.futurecdn.net/flexiimages/cqsxwb5zrf1782368198.svg) Interviews](https://www.livescience.com/interviews)
+*   [![Image 12: Analysis](https://cdn.mos.cms.futurecdn.net/flexiimages/hmrmsc8jin1782368202.svg) Analysis](https://www.livescience.com/tag/news-analyses)
+*   [![Image 13: Opinion](https://cdn.mos.cms.futurecdn.net/flexiimages/ggdckddshi1782368226.svg) Opinion](https://www.livescience.com/opinion)
+
+* * *
+
+*   [![Image 14: My Account](https://cdn.mos.cms.futurecdn.net/flexiimages/gnsvsxkgc61782368241.svg) My Account](https://www.livescience.com/my-account)
+
+* * *
+
+[Sign Out](https://www.livescience.com/65188-antarctica-drilling-oldest-ice.html)
+
+![Image 15:  ](https://cdn.mos.cms.futurecdn.net/flexiimages/eicsa1yjst1782286397.png)Read Science without the ads+ exclusive reporting, interviews & more![Image 16:  ](https://cdn.mos.cms.futurecdn.net/flexiimages/eicsa1yjst1782286397.png)
+
+ Discover Pro  Discover Pro 
+
+## Choose your Live Science experience
+
+### Live Science plus
+
+Read more news stories for free, receive our daily newsletter, post comments, play games and earn badges.
+
+[JOIN FREE](https://www.livescience.com/membership)
+### Live Science pro
+
+Unlimited access to our exclusive features, expert analysis and in-depth interviews, all ad-free.
+
+![Image 17](https://cdn.mos.cms.futurecdn.net/flexiimages/xtcqiyatql1786353156.svg)Unlimited, ad-free reading
+
+![Image 18](https://cdn.mos.cms.futurecdn.net/flexiimages/s4im6jpniv1786353165.svg)Exclusive, original reporting
+
+![Image 19](https://cdn.mos.cms.futurecdn.net/flexiimages/2ad9yt2yns1786353173.svg)Scientist interviews and videos
+
+![Image 20](https://cdn.mos.cms.futurecdn.net/flexiimages/2gw4h7m7lb1786353180.svg)Members-only features
+
+[See what’s in pro](https://www.livescience.com/membership)
+
+## Go beyond the headlines with Live Science Pro Go beyond the headlines with Live Science Pro
+
+Rigorously fact-checked science, expert commentary and an ad-free experience built for those who want to go beyond the headlines
+
+[See what’s in Pro](https://www.livescience.com/membership)
+Not ready for Pro? [Join Live Science Plus](https://www.livescience.com/login)
+
+![Image 21: Unlimited, ad-free reading](https://cdn.mos.cms.futurecdn.net/flexiimages/xklpt5dpzi1781856734.svg)
+### Unlimited, ad-free reading
+
+No ads on any Live Science articles. No pop-ups. Full access to everything.
+
+![Image 22: Exclusive content](https://cdn.mos.cms.futurecdn.net/flexiimages/6yz0brmufm1781856982.svg)
+### Exclusive content
+
+Trusted, in-depth, pro-science features that are available only to Pro members.
+
+![Image 23: Scientist interviews and video](https://cdn.mos.cms.futurecdn.net/flexiimages/tr9ymtbal61781856996.svg)
+### Scientist interviews and video
+
+The latest science direct from the most respected people in their fields.
+
+![Image 24: Members-only features](https://cdn.mos.cms.futurecdn.net/flexiimages/etc8kude421781857008.svg)
+### Members-only features
+
+Exclusive newsletter. Members-only area. Early access to content.
+
+1 of 4
+
+![Image 25: Unlimited, ad-free reading](https://cdn.mos.cms.futurecdn.net/flexiimages/xklpt5dpzi1781856734.svg)
+
+### Unlimited, ad-free reading
+
+![Image 26: Exclusive content](https://cdn.mos.cms.futurecdn.net/flexiimages/6yz0brmufm1781856982.svg)
+
+### Exclusive content
+
+![Image 27: Scientist interviews and video](https://cdn.mos.cms.futurecdn.net/flexiimages/tr9ymtbal61781856996.svg)
+
+### Scientist interviews and video
+
+![Image 28: Members-only features](https://cdn.mos.cms.futurecdn.net/flexiimages/etc8kude421781857008.svg)
+
+### Members-only features
+
+[See what’s in Pro](https://www.livescience.com/membership)
+Not ready for Pro? [Join Live Science Plus](https://www.livescience.com/login)
+
+[Livescience](https://www.livescience.com/)
+
+×Search
+
+Sign in
+
+*   View Profile
+*   Sign out
+
+*   [Sign up for our newsletters Newsletter](https://www.livescience.com/newsletter)
+[](https://www.facebook.com/livescience?cmpid=556687)[](https://twitter.com/LiveScience?cmpid=556688)[](https://www.instagram.com/live_science/?hl=en)[](https://www.youtube.com/user/LiveScienceVideos)[](https://flipboard.com/@LiveScience)[](https://www.tiktok.com/@livescience)[RSS](https://www.livescience.com/feeds.xml)
+
+*   [](https://www.livescience.com/)
+*   [Animals](https://www.livescience.com/animals)
+    *   [Aquatic animals](https://www.livescience.com/animals/aquatic-animals)
+        *   [Fish](https://www.livescience.com/animals/fish)
+        *   [Sharks](https://www.livescience.com/animals/fish/sharks)
+        *   [Mollusks](https://www.livescience.com/animals/mollusks)
+        *   [Octopuses](https://www.livescience.com/animals/mollusks/octopuses)
+        *   [Squids](https://www.livescience.com/animals/mollusks/squids)
+
+    *    Reptiles, amphibians, insects and arachnids 
+        *   [Reptiles](https://www.livescience.com/animals/reptiles)
+        *   [Snakes](https://www.livescience.com/animals/reptiles/snakes)
+        *   [Turtles and tortoises](https://www.livescience.com/animals/reptiles/turtles-tortoises)
+        *   [Lizards](https://www.livescience.com/animals/reptiles/lizards)
+        *   [Amphibians](https://www.livescience.com/animals/amphibians)
+        *   [Alligators and crocodiles](https://www.livescience.com/animals/reptiles/alligators-crocodiles)
+        *   [Spiders and other arachnids](https://www.livescience.com/animals/spiders-arachnids)
+        *   [Insects](https://www.livescience.com/animals/insects)
+
+    *    Mammals 
+        *   [Bears](https://www.livescience.com/animals/land-mammals/bears)
+        *   [Cats](https://www.livescience.com/animals/land-mammals/cats)
+        *   [Dogs](https://www.livescience.com/animals/land-mammals/dogs)
+        *   [Elephants](https://www.livescience.com/animals/land-mammals/elephants)
+        *   [Primates](https://www.livescience.com/animals/land-mammals/primates)
+        *   [Dolphins](https://www.livescience.com/animals/marine-mammals/dolphins)
+        *   [Orcas](https://www.livescience.com/animals/marine-mammals/dolphins/orcas)
+        *   [Whales](https://www.livescience.com/animals/marine-mammals/whales)
+
+    *   [Birds](https://www.livescience.com/animals/birds)
+    *   [Extinct species](https://www.livescience.com/animals/extinct-species)
+        *   [Dinosaurs](https://www.livescience.com/animals/extinct-species/dinosaurs)
+        *   [Mammoths](https://www.livescience.com/animals/extinct-species/mammoths)
+
+*   [Archaeology](https://www.livescience.com/archaeology)
+    *   [Human evolution](https://www.livescience.com/archaeology/human-evolution)
+        *   [Neanderthals](https://www.livescience.com/archaeology/human-evolution/neanderthals)
+
+    *    Regions 
+        *   [The Americas](https://www.livescience.com/archaeology/americas)
+        *   [Ancient China](https://www.livescience.com/archaeology/ancient-china)
+        *   [Middle East](https://www.livescience.com/archaeology/middle-east)
+
+    *    Cultures 
+        *   [Romans](https://www.livescience.com/archaeology/romans)
+        *   [Vikings](https://www.livescience.com/archaeology/vikings)
+        *   [Ancient Egyptians](https://www.livescience.com/archaeology/ancient-egyptians)
+
+*   [Health](https://www.livescience.com/health)
+    *    The human body 
+        *   [Aging](https://www.livescience.com/health/aging)
+        *   [Allergies](https://www.livescience.com/health/allergies)
+        *   [Anatomy](https://www.livescience.com/health/anatomy)
+        *   [Exercise](https://www.livescience.com/health/exercise)
+        *   [Food and drink](https://www.livescience.com/health/food-drink)
+        *   [Genetics](https://www.livescience.com/health/genetics)
+        *   [Heart and circulation](https://www.livescience.com/health/heart-circulation)
+        *   [Immune system](https://www.livescience.com/health/immune-system)
+        *   [Medicine and drugs](https://www.livescience.com/health/medicine-drugs)
+        *   [Neuroscience](https://www.livescience.com/health/neuroscience)
+        *   [Reproductive health](https://www.livescience.com/health/reproductive-health)
+        *   [Sex](https://www.livescience.com/health/sex)
+        *   [Sleep](https://www.livescience.com/health/sleep)
+        *   [Surgery](https://www.livescience.com/health/surgery)
+
+    *    Viruses, infections and disease 
+        *   [Alzheimer's and dementia](https://www.livescience.com/health/viruses-infections-disease/alzheimers-dementia)
+        *   [Bacterial and fungal infections](https://www.livescience.com/health/viruses-infections-disease/bacterial-fungal)
+        *   [Cancer](https://www.livescience.com/health/viruses-infections-disease/cancer)
+        *   [Coronavirus](https://www.livescience.com/health/viruses-infections-disease/coronavirus)
+        *   [Flu](https://www.livescience.com/health/viruses-infections-disease/flu)
+        *   [HIV](https://www.livescience.com/health/viruses-infections-disease/hiv)
+
+    *   [Human behavior](https://www.livescience.com/human-behavior)
+        *   [Arts and entertainment](https://www.livescience.com/human-behavior/arts-entertainment)
+        *   [Conspiracies and paranormal](https://www.livescience.com/human-behavior/conspiracies-paranormal)
+        *   [Education](https://www.livescience.com/human-behavior/education)
+        *   [Psychology](https://www.livescience.com/human-behavior/psychology)
+
+*    Science 
+    *   [Mathematics](https://www.livescience.com/physics-mathematics/mathematics)
+    *   [Particle physics](https://www.livescience.com/physics-mathematics/particle-physics)
+    *   [Quantum physics](https://www.livescience.com/physics-mathematics/quantum-physics)
+    *   [Chemistry](https://www.livescience.com/chemistry)
+
+*   [Planet Earth](https://www.livescience.com/planet-earth)
+    *    Earth science 
+        *   [Earthquakes](https://www.livescience.com/planet-earth/earthquakes)
+        *   [Volcanoes](https://www.livescience.com/planet-earth/volcanoes)
+        *   [Weather](https://www.livescience.com/planet-earth/weather)
+        *   [Geology](https://www.livescience.com/planet-earth/geology)
+
+    *   [Climate change](https://www.livescience.com/planet-earth/climate-change)
+        *   [Fossil fuels](https://www.livescience.com/planet-earth/energy/fossil-fuels)
+        *   [Nuclear energy](https://www.livescience.com/planet-earth/energy/nuclear-energy)
+        *   [Renewable energy](https://www.livescience.com/planet-earth/energy/renewable-energy)
+        *   [Antarctica](https://www.livescience.com/planet-earth/antarctica)
+        *   [Arctic](https://www.livescience.com/planet-earth/arctic)
+
+    *    Nature 
+        *   [Plants](https://www.livescience.com/planet-earth/plants)
+        *   [Rivers and oceans](https://www.livescience.com/planet-earth/rivers-oceans)
+        *   [Evolution](https://www.livescience.com/planet-earth/evolution)
+
+*   [Space](https://www.livescience.com/space)
+    *   [Astronomy](https://www.livescience.com/space/astronomy)
+        *   [Asteroids](https://www.livescience.com/space/astronomy/asteroids)
+        *   [Black holes](https://www.livescience.com/space/astronomy/black-holes)
+        *   [Comets](https://www.livescience.com/space/astronomy/comets)
+        *   [Cosmology](https://www.livescience.com/space/astronomy/cosmology)
+        *   [Meteoroids](https://www.livescience.com/space/astronomy/meteoroids)
+        *   [Exoplanets](https://www.livescience.com/space/astronomy/planets/exoplanets)
+
+    *   [The solar system](https://www.livescience.com/tag/s
+
+### SOURCE S5: Oldest ice core ever drilled outside the polar regions
+https://www.sciencedaily.com/releases/2017/12/171213104607.htm
+
+Oldest ice core ever drilled outside the polar regions
+https://www.sciencedaily.com/releases/2017/12/171213104607.htm
+
+Title: Oldest ice core ever drilled outside the polar regions
+
+URL Source: https://www.sciencedaily.com/releases/2017/12/171213104607.htm
+
+Published Time: Tue, 29 Dec 2026 06:06:23 GMT
+
+Markdown Content:
+The oldest ice core ever drilled outside the polar regions may contain ice that formed during the Stone Age -- more than 600,000 years ago, long before modern humans appeared.
+
+Researchers from the United States and China are now studying the core -- nearly as long as the Empire State Building is tall -- to assemble one of the longest-ever records of Earth's climate history.
+
+What they've found so far provides dramatic evidence of a recent and rapid temperature rise at some of the highest, coldest mountain peaks in the world.
+
+At the American Geophysical Union meeting on Thursday, Dec. 14, they report that there has been a persistent increase in both temperature and precipitation in Tibet's Kunlun Mountains over the last few centuries. The change is most noticeable on the Guliya Ice Cap, where they drilled the latest ice core. In this region, the average temperature has risen 1.5 degrees Celsius (2.7 degrees Fahrenheit) in the last 50 years and the average precipitation has risen by 2.1 inches per year over the past 25 years.
+
+Lonnie Thompson, Distinguished University Professor in the School of Earth Sciences at The Ohio State University and co-leader of the international research team, said that the new data lend support to computer models of projected climate changes.
+
+"The ice cores actually demonstrate that warming is happening, and is already having detrimental effects on Earth's freshwater ice stores," Thompson said.
+
+Earth's largest supply of freshwater ice outside of the Arctic and Antarctica resides in Tibet -- a place that was off limits to American glaciologists until 20 years ago, when Ohio State's Byrd Polar and Climate Research Center (BPCRC) began a collaboration with China's Institute of Tibetan Plateau Research. There, glaciologist Yao Tandong secured funding for a series of joint expeditions from the Chinese Academy of Sciences.
+
+"The water issues created by melting ice on the Third Pole, along with that from the Arctic and Antarctica, have been recognized as important contributors to the rise in global sea level. Continued warming in these regions will result in even more ice melt with the likelihood of catastrophic environmental consequences," Yao noted.
+
+The name "Third Pole" refers to high mountain glaciers located on the Tibetan Plateau and in the Himalaya, in the Andes in South America, on Kilimanjaro in Africa, and in Papua, Indonesia -- all of which have been studied by the Ohio State research team.
+
+Of particular interest to the researchers is a projection from the Intergovernmental Panel on Climate Change that future temperatures on the planet will rise faster at high altitudes than they will at sea level. The warming at sea level is expected to reach 3 degrees Celsius by the year 2100, and possibly double that, or 6 degrees Celsius, at the highest mountain peaks in the low latitudes.
+
+"The stable isotopic records that we've obtained from five ice cores drilled across the Third Pole document climate changes over the last 1,000 years, and contribute to a growing body of evidence that environmental conditions on the Third Pole, along with the rest of the world, have changed significantly in the last century," Thompson said. "Generally, the higher the elevation, the greater the rate of warming that's taking place."
+
+Around the world, hundreds of millions of people depend on high-altitude glaciers for their water supply. The Guliya Ice Cap is one of many Tibetan Plateau ice caches that provide fresh water to Central, South, and Southeast Asia.
+
+"There are over 46,000 mountain glaciers in that part of the world, and they are the water source for major rivers," Thompson said.
+
+In September and October of 2015, the team ventured to Guliya and drilled through the ice cap until they hit bedrock. They recovered five ice cores, one of which is more than 1,000 feet long.
+
+The cores are composed of compressed layers of snow and ice that settled on the western Kunlun Mountains year after year. In each layer, the ice captured chemicals from the air and precipitation during wet and dry seasons. Today, researchers analyze the chemistry of the different layers to measure historical changes in climate.
+
+Based on dating of radioactive elements measured by scientists at the Swiss research center ETH Zurich, the ice at the base of the core may be at least 600,000 years old.
+
+The oldest ice core drilled in the Northern Hemisphere was found in Greenland in 2004 by the North Greenland Ice Core Project and was dated to roughly 120,000 years, while the oldest continuous ice core record recovered on Earth to date is from Antarctica, and extends back 800,000.
+
+Over the next few months, the American and Chinese research teams will analyze the chemistry of the core in detail. They will look for evidence of temperature changes caused by ocean circulation patterns in both the North Atlantic and tropical Pacific Oceans, which drive precipitation in Tibet as well as the Indian monsoons. For instance, one important driver of global temperatures, El Niño, leaves its chemical mark in the snow that falls on tropical glaciers.
+
+Ultimately, researchers hope the work will reveal the linkages that exist between ice loss in tropical mountain glaciers and climate processes elsewhere on the planet. Thompson, Yao, and German ecologist Volker Mosbrugger are co-chairing a Third Pole Environment Program to focus on basic science and policy-relevant issues.
+
+"The more we study the different components of the environment of the Third Pole, the better we understand climate change and its linkages among Earth's three polar regions," Yao said.
+
+
+### SOURCE S6: Triassic and Jurassic strata at Coombs Hills, south Victoria Land: stratigraphy, petrology and cross-cutting breccia pipes | Antarctic Scien
+https://doi.org/10.1017%2FS0954102010000994
+
+Triassic and Jurassic strata at Coombs Hills, south Victoria Land: stratigraphy, petrology and cross-cutting breccia pipes | Antarctic Scien
+https://doi.org/10.1017%2FS0954102010000994
+
+Title: Triassic and Jurassic strata at Coombs Hills, south Victoria Land: stratigraphy, petrology and cross-cutting breccia pipes | Antarctic Science | Cambridge Core
+
+URL Source: https://doi.org/10.1017/S0954102010000994
+
+Final URL: https://www.cambridge.org/core/journals/antarctic-science/article/abs/triassic-and-jurassic-strata-at-coombs-hills-south-victoria-land-stratigraphy-petrology-and-crosscutting-breccia-pipes/45BAE0F4D378539DA1F0DA2CA0074D8A
+
+Markdown Content:
+## Abstract
+
+The Triassic Lashly Formation occurs to the east of Mount Brooke at Coombs Hills. Previously established informal members B, C, and D of the Lashly Formation are now identified at Coombs Hills. Lashly Formation member D passes up into a poorly exposed interval of silicic shard-bearing fine-grained sandstone and tuff, which is correlated with the Jurassic Shafer Peak Formation of north Victoria Land and Hanson Formation of the Beardmore Glacier region. Lashly Formation members C and D are intruded by three phreatic explosion pipes, resulting from emplacement of Ferrar Dolerite intrusions at depth and associated explosive steam generation. These pipes, ranging up to 180 m in horizontal dimension, comprise sedimentary clasts in a sand matrix, most of which was locally derived. Pipe margins are mainly ill defined and adjacent country rock is commonly disaggregated or shattered, although retaining stratigraphic order. Locally, thin basalt intrusions have interacted with coal beds.
+
+## References
+
+Ballance, P.F.1977. The Beacon Supergroup in the Allan Hills, central Victoria Land, Antarctica. New Zealand Journal of Geology and Geophysics, 20, 1003–1016.[CrossRef](https://dx.doi.org/10.1080/00288306.1977.10420693)[Google Scholar](https://scholar.google.com/scholar_lookup?title=The+Beacon+Supergroup+in+the+Allan+Hills%2C+central+Victoria+Land%2C+Antarctica&author=Ballance+P.F.&publication+year=1977&journal=New+Zealand+Journal+of+Geology+and+Geophysics&volume=20&doi=10.1080%2F00288306.1977.10420693&pages=1003-1016)
+
+Ballance, P.F.Watters, W.A.1971. The Mawson Diamictite and the Carapace Sandstone formations of the Ferrar Group at Allan Hills and Carapace Nunatak, Victoria Land, Antarctica. New Zealand Journal of Geology and Geophysics, 14, 512–527.[CrossRef](https://dx.doi.org/10.1080/00288306.1971.10421945)[Google Scholar](https://scholar.google.com/scholar_lookup?title=The+Mawson+Diamictite+and+the+Carapace+Sandstone+formations+of+the+Ferrar+Group+at+Allan+Hills+and+Carapace+Nunatak%2C+Victoria+Land%2C+Antarctica&author=Ballance+P.F.&author=Watters+W.A.&publication+year=1971&journal=New+Zealand+Journal+of+Geology+and+Geophysics&volume=14&doi=10.1080%2F00288306.1971.10421945&pages=512-527)
+
+Ballance, P.F.Watters, W.A.2002. Hydrothermal alteration, contact metamorphism, and authigenesis in Ferrar Supergroup and Beacon Supergroup rocks, Carapace Nunatak, Allan Hills, and Coombs Hills, Victoria Land, Antarctica. New Zealand Journal of Geology and Geophysics, 45, 71–84.[CrossRef](https://dx.doi.org/10.1080/00288306.2002.9514960)[Google Scholar](https://scholar.google.com/scholar_lookup?title=Hydrothermal+alteration%2C+contact+metamorphism%2C+and+authigenesis+in+Ferrar+Supergroup+and+Beacon+Supergroup+rocks%2C+Carapace+Nunatak%2C+Allan+Hills%2C+and+Coombs+Hills%2C+Victoria+Land%2C+Antarctica&author=Ballance+P.F.&author=Watters+W.A.&publication+year=2002&journal=New+Zealand+Journal+of+Geology+and+Geophysics&volume=45&doi=10.1080%2F00288306.2002.9514960&pages=71-84)
+
+Barrett, P.J.1991. The Devonian to Triassic Beacon Supergroup of the Transantarctic Mountains and correlatives in other parts of Antarctica. _In_ Tingey, R.J.,_ed_. The geology of Antarctica. Oxford: Clarendon Press, 120–152.[Google Scholar](https://scholar.google.com/scholar_lookup?title=The+geology+of+Antarctica&author=Barrett+P.J.&publication+year=1991&pages=120-152)
+
+Barrett, P.J.Kohn, B.P.1975. Changing sediment transport directions from Devonian to Triassic in the Beacon Super-Group of South Victoria Land, Antarctica. _In_ Campbell, K.S.W.,_ed_. Gondwana geology. Canberra: Australian National University Press, 15–35.[Google Scholar](https://scholar.google.com/scholar_lookup?title=Gondwana+geology&author=Barrett+P.J.&author=Kohn+B.P.&publication+year=1975&pages=15-35)
+
+Barrett, P.J.Webb, P.N., _eds._ 1973. Stratigraphic sections of the Beacon Supergroup (Devonian and older (?) To Jurassic) in South Victoria Land. _Publication of the Geology Department, Victoria University of Wellington, Antarctic Data Series_, **3**, 1–165.[Google Scholar](https://scholar.google.com/scholar?q=Barrett,+P.J.+Webb,+P.N.,+eds.+1973.+Stratigraphic+sections+of+the+Beacon+Supergroup+%28Devonian+and+older+%28?%29+To+Jurassic%29+in+South+Victoria+Land.+Publication+of+the+Geology+Department,+Victoria+University+of+Wellington,+Antarctic+Data+Series,+3,+1%E2%80%93165.)
+
+Bradshaw, M.A.1987. Additional field interpretation of the Jurassic sequence at Carapace Nunatak and Coombs Hills, south Victoria Land, Antarctica. New Zealand Journal of Geology and Geophysics, 30, 37–49.[CrossRef](https://dx.doi.org/10.1080/00288306.1987.10422192)[Google Scholar](https://scholar.google.com/scholar_lookup?title=Additional+field+interpretation+of+the+Jurassic+sequence+at+Carapace+Nunatak+and+Coombs+Hills%2C+south+Victoria+Land%2C+Antarctica&author=Bradshaw+M.A.&publication+year=1987&journal=New+Zealand+Journal+of+Geology+and+Geophysics&volume=30&doi=10.1080%2F00288306.1987.10422192&pages=37-49)
+
+Collinson, J.W., Pennington, D.C.Kemp, N.R.1983. Sedimentary petrology of Permian-Triassic fluvial rocks in the Allan Hills, central Victoria Land. Antarctic Journal of the United States, 18(5), 20–22.[Google Scholar](https://scholar.google.com/scholar_lookup?title=Sedimentary+petrology+of+Permian-Triassic+fluvial+rocks+in+the+Allan+Hills%2C+central+Victoria+Land&author=Collinson+J.W.&author=Pennington+D.C.&author=Kemp+N.R.&publication+year=1983&journal=Antarctic+Journal+of+the+United+States&volume=18&pages=20-22)
+
+Collinson, J.W., Pennington, D.C.Kemp, N.R.1986. Stratigraphy and petrology of Permian and Triassic fluvial deposits in north Victoria Land, Antarctica. Antarctic Research Series, 46, 211–242.[CrossRef](https://dx.doi.org/10.1029/AR046p0211)[Google Scholar](https://scholar.google.com/scholar_lookup?title=Stratigraphy+and+petrology+of+Permian+and+Triassic+fluvial+deposits+in+north+Victoria+Land%2C+Antarctica&author=Collinson+J.W.&author=Pennington+D.C.&author=Kemp+N.R.&publication+year=1986&journal=Antarctic+Research+Series&volume=46&doi=10.1029%2FAR046p0211&pages=211-242)
+
+Collinson, J.W., Elliot, D.H., Isbell, J.L.Miller, J.M.G.1994. Permian-Triassic Transantarctic Basin. _In_ Veevers, J.J.&Powell, C.McA.,_eds_. Permian–Triassic Pangaean basins and foldbelts along the Panthalassan margin of Gondwanaland. Geological Society of America Memoir, No. 184, 173–222.[CrossRef](https://dx.doi.org/10.1130/MEM184-p173)[Google Scholar](https://scholar.google.com/scholar_lookup?title=Permian%E2%80%93Triassic+Pangaean+basins+and+foldbelts+along+the+Panthalassan+margin+of+Gondwanaland&author=Collinson+J.W.&author=Elliot+D.H.&author=Isbell+J.L.&author=Miller+J.M.G.&publication+year=1994&pages=173-222)
+
+Elliot, D.H.1996. The Hanson Formation: a new stratigraphical unit in the Transantarctic Mountains, Antarctica. Antarctic Science, 8, 389–394.[CrossRef](https://dx.doi.org/10.1017/S0954102096000569)[Google Scholar](https://scholar.google.com/scholar_lookup?title=The+Hanson+Formation%3A+a+new+stratigraphical+unit+in+the+Transantarctic+Mountains%2C+Antarctica&author=Elliot+D.H.&publication+year=1996&journal=Antarctic+Science&volume=8&doi=10.1017%2FS0954102096000569&pages=389-394)
+
+Elliot, D.H.Fleming, T.H.2008. Physical volcanology and geological relationships of the Ferrar Large Igneous Province. Journal of Volcanology and Geothermal Research, 17, 20–37.[CrossRef](https://dx.doi.org/10.1016/j.jvolgeores.2006.02.016)[Google Scholar](https://scholar.google.com/scholar_lookup?title=Physical+volcanology+and+geological+relationships+of+the+Ferrar+Large+Igneous+Province&author=Elliot+D.H.&author=Fleming+T.H.&publication+year=2008&journal=Journal+of+Volcanology+and+Geothermal+Research&volume=17&doi=10.1016%2Fj.jvolgeores.2006.02.016&pages=20-37)
+
+Elliot, D.H.Larsen, D.1993. Mesozoic volcanism in the Transantarctic Mountains: depositional environment and tectonic setting. _In_ Findlay, R.H., Unrug, R., Banks, M.R.&Veevers, J.J.,_eds_. Gondwana 8: assembly, evolution and dispersal. Rotterdam: Balkema, 397–414.[Google Scholar](https://scholar.google.com/scholar_lookup?title=Gondwana+8%3A+assembly%2C+evolution+and+dispersal&author=Elliot+D.H.&author=Larsen+D.&publication+year=1993&pages=397-414)
+
+Elliot, D.H., Fortner, E.H.Grimes, C.B.2006. Mawson breccias intrude Beacon strata at Allan Hills, south Victoria Land: regional implications. _In_ Futterer, D.K., Damaske, D., Kleinschmidt, G., Miller, H.&Tessensohn, F.,_eds._ Antarctica: contributions to global earth sciences. Berlin: Springer, 289–296.[Google Scholar](https://scholar.google.com/scholar_lookup?title=Antarctica%3A+contributions+to+global+earth+sciences&author=Elliot+D.H.&author=Fortner+E.H.&author=Grimes+C.B.&publication+year=2006&pages=289-296)
+
+Elliot, D.H., Haban, M.A.Siders, M.A.1986. The Exposure Hill Formation, Mesa Range. Antarctic Research Series, 46, 267–278.[CrossRef](https://dx.doi.org/10.1029/AR046p0267)[Google Scholar](https://scholar.google.com/scholar_lookup?title=The+Exposure+Hill+Formation%2C+Mesa+Range&author=Elliot+D.H.&author=Haban+M.A.&author=Siders+M.A.&publication+year=1986&journal=Antarctic+Research+Series&volume=46&doi=10.1029%2FAR046p0267&pages=267-278)
+
+Elliot, D.H., Fleming, T.F., Foland, K.A.Fanning, C.M.2007. Jurassic silicic volcanism in the Transantarctic Mountains: is it related to plate margin processes or to Ferrar magmatism? _In_ Cooper, A.K., Raymond, C.R. and the 10th ISAES Editorial Team,_eds_. _Antarctica: A keystone in a changing world_ - _Online Proceedings of the 10th ISAES_, U.S.G.S Open-File Report 2007-1047, Short Research Paper No. 051, 5pp.[CrossRef](https://dx.doi.org/10.3133/ofr20071047SRP051)[Google Scholar](https://scholar.google.com/scholar?q=Elliot,+D.H.,+Fleming,+T.F.,+Foland,+K.A.+Fanning,+C.M.+2007.+Jurassic+silicic+volcanism+in+the+Transantarctic+Mountains:+is+it+related+to+plate+margin+processes+or+to+Ferrar+magmatism?+In+Cooper,+A.K.,+Raymond,+C.R.+and+the+10th+ISAES+Editorial+Team,+eds.+Antarctica:+A+keystone+in+a+changing+world+-+Online+Proceedings+of+the+10th+ISAES,+U.S.G.S+Open-File+Report+2007-1047,+Short+Research+Paper+No.+051,+5pp.)
+
+Goodge, J.W.Fanning, C.M.2010. Composition and age of the East Antarctic shield in eastern Wilkes Land determined by proxy from Oligocene-Pleistocene glaciomarine sediment and Beacon Supergroup sandstones, Antarctica. Geological Society of America Bulletin, 122, 1135–1159.[CrossRef](https://dx.doi.org/10.1130/B30079.1)[Google Scholar](https://scholar.google.com/scholar_lookup?title=Composition+and+age+of+the+East+Antarctic+shield+in+eastern+Wilkes+Land+determined+by+proxy+from+Oligocene-Pleistocene+glaciomarine+sediment+and+Beacon+Supergroup+sandstones%2C+Antarctica&author=Goodge+J.W.&author=Fanning+C.M.&publication+year=2010&journal=Geological+Society+of+America+Bulletin&volume=122&doi=10.1130%2FB30079.1&pages=1135-1159)
+
+Grapes, R.H., Reid, D.L.McPherson, J.G.1974. Shallow dolerite intrusion and phreatic eruption in the Allan Hills region, Antarctica. New Zealand Journal of Geology and Geophysics, 17, 563–577.[CrossRef](https://dx.doi.org/10.1080/00288306.1973.10421581)[Google Scholar](https://scholar.google.com/scholar_lookup?title=Shallow+dolerite+intrusion+and+phreatic+eruption+in+the+Allan+Hills+region%2C+Antarctica&author=Grapes+R.H.&author=Reid+D.L.&author=McPherson+J.G.&publication+year=1974&journal=New+Zealand+Journal+of+Geology+and+Geophysics&volume=17&doi=10.1080%2F00288306.1973.10421581&pages=563-577)
+
+Grimes, C.G.2003. _An Investigation on the stratigraphy and contact relationships between the Mawson Formation and the Beacon Supergroup at Coombs Hills, south Victoria Land_. BSc thesis, Ohio State University, 116 pp. \[Unpublished.\][Google Scholar](https://scholar.google.com/scholar?q=Grimes,+C.G.+2003.+An+Investigation+on+the+stratigraphy+and+contact+relationships+between+the+Mawson+Formation+and+the+Beacon+Supergroup+at+Coombs+Hills,+south+Victoria+Land.+BSc+thesis,+Ohio+State+University,+116+pp.+[Unpublished.])
+
+Jamtveit, B., Svensen, H., Podladchikov, Y.Y.Planke, S.2004. Hydrothermal vent complexes associated with sill intrusions in sedimentary basins. _In_ Breitkreuz, C.&Petford, N.,_eds. Physical geology of high-level magmatic systems_. _Geological Society of London, Special Publication_, No. 234, 233–241.[Google Scholar](https://scholar.google.com/scholar?q=Jamtveit,+B.,+Svensen,+H.,+Podladchikov,+Y.Y.+Planke,+S.+2004.+Hydrothermal+vent+complexes+associated+with+sill+intrusions+in+sedimentary+basins.+In+Breitkreuz,+C.+&+Petford,+N.,+eds.+Physical+geology+of+high-level+magmatic+systems.+Geological+Society+of+London,+Special+Publication,+No.+234,+233%E2%80%93241.)
+
+Korsch, R.J.1984. The structure of Shapeless Mountain, Antarctica, and its relation to Jurassic igneous activity. New Zealand Journal of Geology and Geophysics, 27, 487–504.[CrossRef](https://dx.doi.org/10.1080/00288306.1984.10422268)[Google Scholar](https://scholar.google.com/scholar_lookup?title=The+structure+of+Shapeless+Mountain%2C+Antarctica%2C+and+its+relation+to+Jurassic+igneous+activity&author=Korsch+R.J.&publication+year=1984&journal=New+Zealand+Journal+of+Geology+and+Geophysics&volume=27&doi=10.1080%2F00288306.1984.10422268&pages=487-504)
+
+Kyle, R.A.1977. Palynostratigraphy of the Victoria Group of south Victoria Land, Antarctica. New Zealand Jo
