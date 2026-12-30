@@ -21,3 +21,5 @@
 - I ensured the "Mars analog" claim was attributed to S3. I corrected the earlier draft's filler by adding specific details about the Spokane teachers (S5), the energy calculations (S1), and the agricultural impact (S1). All numbers and dates are strictly from the provided sources.
 
 Result: 3386 words (~23 min), 20 scenes, 6 chapters, 35 AI renders. Title: "The Flood Scientists Said Was Impossible"
+
+Corrected by Claude 2026-12-30: scene 9 rewritten from the Wikipedia articles on the Missoula floods and Bretz (Pardee 1910 paper, 1925 suggestion, 45 mph, 9 cubic miles per hour); scene 16 no longer says icebergs crossed mountain passes; invented quote card, wrong labels and unrelated clips removed.

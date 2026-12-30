@@ -81,22 +81,14 @@
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-29T21:48:12.179Z",
-   "at": "2026-12-29T22:56:50.988Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-missoula-floods/draft-preview.mp4",
-    "realPct": 47,
-    "aiPct": 31,
-    "warnings": 54,
-    "summary": "157 shots · 22.6 min · real 47% · AI 31% · graphics 3% · stock 19% · 27 video clips · 17 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 4117
+   "note": "pictures, labels and two script lines corrected by Claude",
+   "at": "2026-12-29T23:18:41.908Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-29T22:56:50.989Z"
+   "status": "todo",
+   "at": "2026-12-29T23:18:41.910Z"
   },
   "delivery": {
    "status": "todo"
@@ -183,7 +175,12 @@
    "at": "2026-12-29T20:50:19.077Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 157 shots · 22.6 min · real 47% · AI 31% · graphics 3% · stock 19% · 27 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-29T23:18:41.908Z",
+   "stage": "draft",
+   "note": "pictures, labels and two script lines corrected by Claude"
   }
  ],
- "updated": "2026-12-29T22:56:50.989Z"
+ "updated": "2026-12-29T23:18:41.910Z"
 }
