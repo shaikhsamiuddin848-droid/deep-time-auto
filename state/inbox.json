@@ -253,5 +253,15 @@
   "url": "",
   "at": "2026-12-30T02:45:46.295Z",
   "from": "network-hq"
+ },
+ {
+  "id": "a7b13333-c040-4690-b54f-d2fcb7fea394",
+  "type": "approve",
+  "slug": "snowball-earth",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2026-12-30T09:36:06.890Z",
+  "from": "network-hq"
  }
 ]
