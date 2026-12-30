@@ -9,36 +9,57 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Allan Hills",
-  "url": "https://en.wikipedia.org/wiki/Allan_Hills",
-  "file": "wiki-Allan_Hills.txt"
+  "title": "European Project for Ice Coring in Antarctica",
+  "url": "https://en.wikipedia.org/wiki/European_Project_for_Ice_Coring_in_Antarctica",
+  "file": "more-11.txt"
  },
  {
   "id": "S3",
+  "kind": "wikipedia",
+  "title": "2025 in Antarctica",
+  "url": "https://en.wikipedia.org/wiki/2025_in_Antarctica",
+  "file": "more-13.txt"
+ },
+ {
+  "id": "S4",
   "kind": "web",
   "title": "How are past temperatures determined from an ice core?",
   "url": "https://www.scientificamerican.com/article/how-are-past-temperatures/",
   "file": "web-3.md"
  },
  {
-  "id": "S4",
+  "id": "S5",
   "kind": "web",
   "title": "The Oldest Ice on Earth May Be Hiding 1.5 Miles Beneath Antarctica",
   "url": "https://www.livescience.com/65188-antarctica-drilling-oldest-ice.html",
   "file": "web-4.md"
  },
  {
-  "id": "S5",
-  "kind": "web",
-  "title": "Oldest ice core ever drilled outside the polar regions",
-  "url": "https://www.sciencedaily.com/releases/2017/12/171213104607.htm",
-  "file": "web-5.md"
- },
- {
   "id": "S6",
   "kind": "web",
-  "title": "Triassic and Jurassic strata at Coombs Hills, south Victoria Land: stratigraphy, petrology and cross-cutting breccia pipes | Antarctic Scien",
-  "url": "https://doi.org/10.1017%2FS0954102010000994",
-  "file": "web-6.md"
+  "title": "bas.ac.uk/media-post/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice",
+  "url": "https://www.bas.ac.uk/media-post/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice-core/",
+  "file": "more-18.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project",
+  "url": "https://cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project",
+  "file": "more-20.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/",
+  "url": "https://www.bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/",
+  "file": "more-21.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/",
+  "url": "https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/",
+  "file": "more-23.md"
  }
 ]

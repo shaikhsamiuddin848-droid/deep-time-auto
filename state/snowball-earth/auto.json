@@ -81,23 +81,14 @@
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-30T01:18:07.784Z",
-   "at": "2026-12-30T02:57:52.836Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-snowball-earth/draft-preview.mp4",
-    "realPct": 69,
-    "aiPct": 3,
-    "warnings": 102,
-    "summary": "171 shots · 27.1 min · real 69% · AI 3% · graphics 3% · stock 25% · 25 video clips · 36 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 5983
+   "note": "130 real photos added, unrelated clips and invented scientists removed, 3 script lines corrected (Claude)",
+   "at": "2026-12-30T05:22:22.908Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T05:07:12.360Z",
-   "note": "held: this draft has wrong pictures, a corrected version is being uploaded (Claude)"
+   "status": "todo",
+   "at": "2026-12-30T05:22:22.910Z"
   },
   "delivery": {
    "status": "todo"
@@ -159,7 +150,17 @@
    "at": "2026-12-30T00:26:39.891Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 171 shots · 27.1 min · real 69% · AI 3% · graphics 3% · stock 25% · 25 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-30T03:17:46.555Z",
+   "stage": "draft",
+   "note": "130 real photos added, unrelated clips and invented scientists removed, 3 script lines corrected (Claude)"
+  },
+  {
+   "at": "2026-12-30T05:22:22.908Z",
+   "stage": "draft",
+   "note": "130 real photos added, unrelated clips and invented scientists removed, 3 script lines corrected (Claude)"
   }
  ],
- "updated": "2026-12-30T02:57:52.837Z"
+ "updated": "2026-12-30T05:22:22.910Z"
 }

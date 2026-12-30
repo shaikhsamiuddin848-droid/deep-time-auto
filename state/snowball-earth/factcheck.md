@@ -15,3 +15,7 @@
 - Left out: Detailed paleomagnetic pole controversy (4/8 poles, dipole tilt) - too technical for narration; Budyko's exact model equations; Faegre's three states mathematical detail; Ir anomaly at cap carbonate base (could be meteorite); Boron isotope pH data (needs more context); Van Houten cycles; Specific δ13C excursion counts (4-5 events); Economic resources in till; Cryoconite hole details from S1 end cutoff
 
 Result: 3760 words (~25 min), 20 scenes, 7 chapters, 43 AI renders. Title: "When the Whole Earth Froze"
+
+
+## Corrections by Claude, 2026-12-30
+- S1: the Elatina Formation belongs to the later Marinoan freeze (ended ~635 Ma) and its laminae are tidal rhythmites, not lake varves. S19: '717 Ma' spelled out for the voice; unclear sentence replaced.
