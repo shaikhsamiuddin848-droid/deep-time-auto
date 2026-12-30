@@ -66,8 +66,10 @@
     "J Harlen Bretz",
     "Channeled Scablands"
    ],
-   "status": "done",
-   "doneAt": "2026-12-30"
+   "status": "uploaded",
+   "doneAt": "2026-12-30",
+   "uploadedAt": "2026-12-30",
+   "youtube": "https://youtu.be/FcJyW72M7Dg"
   },
   {
    "slug": "snowball-earth",
