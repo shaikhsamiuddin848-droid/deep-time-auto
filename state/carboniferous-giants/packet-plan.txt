@@ -1,0 +1,439 @@
+You are the picture editor for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs). Video: "When Insects Were the Size of Hawks".
+I am attaching 10 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least ONE THIRD of the running time must be REAL material (cNNN photos: fossils, cores, sites, ships, museum specimens, maps). AI renders (aNN) show what no camera could: the past, extinct animals, the deep, cut-aways. Never show a real photo of a DIFFERENT site/fossil while the narration names this one; mark wrong-place, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds (never under 3.5 s, never over 9 s); every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; vary render / real photo / graphic; reuse a picture at most 3 times in the whole video.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open.
+- Big numbers on 4–8 key facts the narration says: on a picture beat add "num": {"big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "short line", "to": 6.5 (optional count-up, plain number)}.
+- Era strip when the story jumps in time: {"t": …, "s": "g:era", "era": {"label": "66 MILLION YEARS AGO", "pos": 0.0-1.0 (where on the strip; 1 = today), "left": "OLDEST POINT", "right": "TODAY", "title": "SHORT TITLE"}}.
+- Timeline for a sequence of dated discoveries: {"s": "g:timeline", "timeline": [["1909", "the giant jaw"], ["2022", "3D model"]], "hi": index of the item to light}.
+- A short quote the narration reads from a paper/interview: {"s": "g:quote", "quote": {"text": "…", "by": "WHO · PAPER YEAR"}}.
+- "note": "SHORT TRUE CAPTION" on real photos where it adds information (what, where, year); not on every shot. "pos": "50% 20%" to keep the top of a portrait photo.
+- music: 4–7 sections [track, first scene] from: dark-fog, deep-haze, dreams-become-real, ossuary-1, the-descent (slow ambient / wonder / low tension; switch at chapters).
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "era": "66 MILLION YEARS AGO" (optional), "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words total that do NOT repeat the title, one big focal subject, no real people.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{
+ "kinds": { "c001": "real", "c002": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "MEGALODON TOOTH · FLORIDA", "num": { "big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "three times a great white's" } }, { "t": 11.9, "s": "g:era", "era": { "label": "23 MILLION YEARS AGO", "pos": 0.6, "left": "66 MYA", "right": "TODAY", "title": "THE MIOCENE" } } ],
+  "02": [ { "t": 0, "s": "c019" } ]
+ },
+ "music": [["deep-haze", "01"], ["the-descent", "05"]],
+ "thumbs": [ { "img": "a03", "l1": "NOT A", "hl": "GREAT WHITE", "side": "left", "era": "23–3.6 MILLION YEARS AGO", "pos": "90% 10%", "zoom": "118%", "size": "96" } ]
+}
+```
+"kinds": give "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Diorama of a Pennsylanian forest floor - Stenodictya insect (45556166392).jpg | Seen here is a model-based reconstruction of life on an ancient forest floor during the Pennsylvanian Period - the "Age  | 2007-03-21 | scene 1
+c002 | real | Meganeura fossil.JPG | Falsified fossil of a meganeurid dragonfly. The falsification is evident from the incorrect structure of the thoracic an | 2009-06 | scene 1
+c003 | real | Oxford, Nova Scotia.jpg | Aerial view of downtown Oxford, Nova Scotia, a town of 1,170 residents. It's the world's largest producer of frozen wild | 2025-07-16 | scene 3
+c004 | real | Arthropleura fossil Poland.jpg | A fossil tergite (axial region) of Arthropleura sp. from the Carboniferous of Poland, surrounded by various fossil plant | 2024-11-28 | scene 3
+c005 | real | Skeletons of different types of whales, National Museum of Natural History - Par | Skeletons of different types of whales exhibited in the Gallery of Paleontology and Comparative Anatomy of the National  | 2025-01-25 | scene 4
+c006 | real | Meganeura monyi au Museum de Toulouse.jpg | Reassembled Arctotypus intermedius paratype imprint specimen LdLAP 392, reposited at the Musée Fleury at Lodève. The win | 6 February | scene 6
+c007 | real | 20211224 Arthropleura armata anterior.png | Anterior morphology of Arthropleura armata, a Carboniferous arthropleurid millipede (Arthropoda: Myriapoda: Diplopoda: A | 2021-12-27 | scene 7
+c008 | real | Allosaurus fragilis moulage MNHN paleontologie 1.JPG | Allosaurus fragilis skeleton cast in the galerie de Paléontologie (Paleontology Hall) in the Muséum national d'histoire  | 17 October | scene 9
+c009 | real | Fusain Fossil Charcoal.jpg | An example of fusain, charcoal that has been fossilized. Charcoal partially burned during a Carboniferous fire about 309 | 2013-11-19 | scene 10
+c010 | real | Sulfur (Element - 16).jpg | Sulfur (S) is # 16 on the Periodic Table of Elements. Elemental sulfur is a yellowish nonmetal. It does occur in its ele | 2024-09-28 | scene 10
+c011 | real | Projecteur Sautter-Harlé de 120 R - bbpt6k9614878h 37.jpg | Projecteur Sautter-Harlé de 120 R | between 19 | scene 11
+c012 | real | 9 Squadron in Formation 1939-45.jpg | 9 Squadron RAF Vickers Wellingtons flying in formation in WW2. | 1945-05-07 | scene 12
+c013 | real | 013323996 Petalura ingentissima dorsal.jpg | A dorsal view of Petalura ingentissima, male, Tillyard, 1908, a lectotype. | 7 March 20 | scene 12
+c014 | real | Meganeuropsis W.Kraus.jpg | Meganeuropsis-Lebendrekonstruktion, von W. Kraus, Maßstab 1:1, Flügelspannweite: 74 cm | 2017-11-07 | scene 13
+c015 | real | Breyeria harlemensis 734.jpg | Fossil wing of Breyeria harlemensis - Took the picture at Teylers Museum, Haarlem | 2015-08-14 | scene 14
+c016 | real | Dinocras cephalotes Lisinska3.jpg | Dinocras cephalotes larva from Lisinska river, SE Serbia. | 2015-01-15 | scene 15
+c017 | real | NOAA-20 Views Heavy Smog over Beijing (NESDIS 2019-09-30).png | The NOAA-20 satellite spied heavy smog over China's capital city of Beijing on Sunday, Sept. 29, 2019, despite the gover | 30 Septemb | scene 16
+c018 | real | Coal-Fired Power Plant Emissions Obscuring Solar Radiation.jpg | Solar Obscuration by Industrial Emissions | 2026-01-26 | scene 16
+c019 | real | Slow Life in A Tea House 01 edited.jpg | The Jiaotong teahouse in Chongqing is emblematic of the slow pace of life in the city. For only 10 yuan, you can spend a | 17 October | scene 17
+c020 | real | Carboniferous rocks Greig 1971 Page079.jpg | Geological map of Southern Scotland showing outcrops of Carboniferous rocks. Figure 13 from British Regional Geology: Th | 1971-12-31 | scene 17
+c021 | real | Joggins mcr1.jpg | View of the lower 600 m of the Joggins Formation (Pennsylvanian), part of the Joggins Fossil Cliffs UNESCO World Heritag | 2008-06-17 | scene 19
+c022 | real | Diorama of a Pennsylanian forest floor - Gnathorhiza lungfish (43789196490).jpg | Seen here is a model-based reconstruction of life on an ancient forest floor during the Pennsylvanian Period - the "Age  | 2007-03-21 | scene 1
+c023 | real | Meganeura fossil 1.JPG | Arctotypus intermedius fossil | 2011-03 | scene 1
+c024 | real | Manhattan Bridge Construction 1909.jpg | Manhattan Bridge, made March 23rd, 1909. Marine terminal at Main and Plymouth Streets in foreground; bridge under constr | 1909-03-23 | scene 17
+c025 | real | Anebos.png | The insect nymph Anebos phrixos gen. et sp. nov. MNHN.F.SOT005630 from the Montceau-les-Mines Lagerstätte, France. A. Do | 2012 | scene 3
+c026 | real | Eurhinosaurus fossil located under the monumental staircase of the Gallery of Pa | This specimen of Eurhinosaurus (an ichthyosaur) is on exhibition in Paris, France, affixed to the wall that is located j | 2020-02-27 | scene 4
+c027 | real | Portrait of two young women, said to be the baroness Pichon and Mme de Fourcroy  | Henri-François Riesener, Portrait of two young women, said to be the baroness Pichon and Mme de Fourcroy. In the 1904 Co | 1800 | scene 6
+c028 | real | 20211224 Arthropleura armata diagrammatic reconstruction.png | Diagrammatic reconstruction of Arthropleura armata, a Carboniferous arthropleurid millipede (Arthropoda: Myriapoda: Dipl | 2021-12-27 | scene 7
+c029 | real | Adam Sedgwick statue, Sedgwick Museum, Cambridge.jpg | Adam Sedgwick statue by Edward Onslow Ford, Sedgwick Museum of Earth Sciences, Cambridge | 2023-09-14 | scene 8
+c030 | real | Arthropleura Rekonstruktion W.Kraus.jpg | Arthropleura, Oberkarbon, Lebendrekonstruktion, von W. Kraus, Maßstab 1:1, Gesamtlänge 2,00 m, maximale Breite der Tergi | 2011-06-04 | scene 9
+c031 | real | Copodus spatulatus MNHN.png | Specimen of Copodus spatulatus from Armagh, Ireland, housed in the collection of the Muséum national d'Histoire naturell | 2023 | scene 9
+c032 | real | Fossil charcoal in limestone (Upper Mercer Limestone, Middle Pennsylvanian; Rock | Fossil charcoal in limestone in the Pennsylvanian of Ohio, USA. This rock is from the Upper Mercer Limestone in the Pott | 2017-04-15 | scene 10
+c033 | real | Banded fine-grained pyrite in shale (Urquhart Shale, Mesoproterozoic; Mt. Isa Mi | Banded fine-grained pyrite in shale from the Precambrian of Australia. (public display, Leadville Mining Museum, Leadvil | 2007-07-29 | scene 10
+c034 | real | Projecteur Sautter-Harlé de 120 R - pt6k9614878h 38.jpg | Projecteur Sautter-Harlé de 120 R | between 19 | scene 11
+c035 | real | Dülmen, Naturschutzgebiet -Am Enteborn- -- 2014 -- 0202.jpg | Nature reserve “Am Enteborn,“ Dülmen, North Rhine-Westphalia, GermanyThe Am Enteborn nature reserve is located in the mu | Taken on 1 | scene 11
+c036 | real | Halitite (Wellington Formation, Lower Permian; Hutchinson Salt Mine, Hutchinson, | Rock salt (sedimentary halitite) from the Permian of Kansas, USA. Rock salt is a chemical sedimentary rock that forms by | 2020-10-25 | scene 12
+c037 | real | Petalura ingentissima 171152626.jpg | Giant Petaltail (Petalura ingentissima) | 2021-12-02 | scene 12
+c038 | real | Breyeria harlemensis Teylers.JPG | Fossil wing of Breyeria harlemensis, an extinct insect - Took the picture at Teylers Museum, Haarlem | 2013-08-27 | scene 14
+c039 | real | Dinocras Cephalotes Larve.JPG | Dinocras Cephalotes Larve - Stonefly larva on a petri dish. | 2012-08-14 | scene 15
+c040 | real | Witten Bodendenkmal 27.jpg | Quarry at Herbederstraße with sand- and mudstones as well as coal seam of the Witten Formation (Westfalian A, Pennsylvan | 2014-03-09 | scene 17
+c041 | real | Terran vs martian biology.png | Chart depicting the differences between Terran biology and hypotetical biology on a terraformed Mars. Martian plants tow | 2025-07-09 | scene 18
+c042 | real | Joggins Fossil Cliffs on the Bay of Fundy at Joggins, NS - 08734.JPG | Small part of the Joggins Fossil Cliffs World Heritage Site on the Chignecto Bay of the Bay of Fundy, just north of Coal | 2007-07-26 | scene 19
+c043 | real | Cordaites foliatus Commentry.jpg | Cordaites foliatus Commentry | 2019-06-20 | scene 19
+c044 | real | Treptow Bergbaukunde Bremsberg P417.jpg | Schematic diagram of a self-acting incline in mining. a - head plate, b - the actual mountain, c - base plate, d - Inste | 2011-08-01 | scene 20
+c045 | real | The World Before There was Life by Knight.jpg | Nearly two billion years ago, volcanic activity was widespread, but the surface of the earth had cooled enough so that o | Ca 1928 | scene 1
+c046 | real | Meganeura monyi type.jpg | Meganeura monyi - Galerie de Paleontologie Paris | 2019-06-20 | scene 1
+c047 | real | Lycopsid mcr2.jpg | Base of a lycopsid showing connection with bifurcating stigmarian roots. Specimen on display at the West Virginia Geolog | 2007-01-09 | scene 2
+c048 | real | 2024-06-10 01 MS VOLENDAM - IMO 9156515 - Halifax NS CAN.jpg | Holland America Line cruise ship, MS VOLENDAM - IMO 9156515, arriving at the cruise dock in Halifax, Nova Scotia, Canada | 2024-06-10 | scene 3
+c049 | real | Arthropleura 1914.jpg | Arthropleura moseyi, fossil illustration, approximately 60 mm in total body length. | 1914 | scene 3
+c050 | real | Eurhinosaurus fossil located under the monumental staircase of the Gallery of Pa | This specimen of Eurhinosaurus longirostris (an ichthyosaur) is on exhibition in Paris, France, affixed to the wall that | 2020-02-27 | scene 4
+c051 | real | Meganeura.png | Reconstrucción del insecto meganisóptero Meganeura monyi. | 2024-06-02 | scene 6
+c052 | real | Arthropleura reconstruction.png | Reconstrucción del miriápodo diplópodo (milpiés) extinto Arthropleura armata. | 2023-06-07 | scene 7
+c053 | real | Lepidodendron leaf.jpg | Specimen housed in Sedgwick museum, Cambridge. | 26 January | scene 8
+c054 | real | Tubercle patterns of the different Arthropleura species.png | Figure S7. Tubercle patterns of the different Arthropleura species. F, furrow; K, keel. | 2024-10-09 | scene 9
+c055 | real | Aragonite ammonite fossil Fox Hills MNHN Minéralogie.jpg | Galerie de Minéralogie et de Géologie du Muséum national d'histoire naturelle à Paris. | 2020-03-02 | scene 9
+c056 | real | Fossil charcoal in limestone (Upper Mercer Limestone, Middle Pennsylvanian; Rock | Fossil charcoal in limestone in the Pennsylvanian of Ohio, USA. This rock is from the Upper Mercer Limestone in the Pott | 2017-04-15 | scene 10
+c057 | real | Bituminous coal (Fire Clay Coal, Middle Pennsylvanian, ~312 Ma; Rt. 15 roadcut n | Bituminous coal from the Pennsylvanian of Kentucky, USA. (cross-section view; ~5.4 centimeters across at its widest) Coa | 2019-03-03 | scene 10
+c058 | real | Équipage photo-électrique de (projecteur) 150 T Sautter-Harlé - bpt6k9614878h 15 | Équipage photo-électrique de (projecteur) 150 T Sautter-Harlé : camion-usine de Dion-Bouton HT et projecteur | between 19 | scene 11
+c059 | real | Ginkgo-Blatt -- 2024 -- 6855.jpg | Photo art – Series “Miracles of nature” – based on a yellow ginkgo leafThe photo was taken using the ICM technique (inte | Taken on 3 | scene 11
+c060 | real | Halitite (Wellington Formation, Lower Permian; Hutchinson Salt Mine, Hutchinson, | Rock salt (sedimentary halitite) from the Permian of Kansas, USA. Rock salt is a chemical sedimentary rock that forms by | 2020-10-25 | scene 12
+c061 | real | Petalura ingentissima 171152571.jpg | Giant Petaltail (Petalura ingentissima) | 2021-12-02 | scene 12
+c062 | real | Dinocras cephalotes Lisinska1.jpg | Dinocras cephalotes larva from Lisinska river, SE Serbia. | 2015-01-15 | scene 15
+c063 | real | WHW JFC Southwest.jpg | Joggins Fossil Centre of Joggins fossil Cliffs UNESCO World Heritage Site, Joggins Nova Scotia | 2010-01-20 | scene 19
+c064 | real | Rhabdocarpus tunicatus 310 maf Commentry.jpg | Rhabdocarpus tunicatus 310 maf Commentry | 2019-06-20 | scene 19
+c065 | real | Dump0307 b.jpg | View of the outcrop area of the Buck Mountain coal seam in Centralia, Pennsylvania, where the underground coal mine fire | Taken on 2 | scene 20
+c066 | real | Diorama of a Pennsylanian seafloor - productid brachiopod (44728178215).jpg | Seen here is a model-based reconstruction of life on an ancient seafloor during the Pennsylvanian Period - the "Age of C | 2006-07-21 | scene 1
+c067 | real | Lycopsid joggins mcr1.JPG | Ancient in situ lycopsid, probably Sigillaria, with attached stigmarian roots. Specimen is from the Joggins Formation (P | scene 2
+c068 | real | 2024-06-30 01 SILVA OF HALIFAX - IMO 5327996 - Halifax NS CAN.jpg | The 130' three-masted schooner, SILVA OF HALIFAX - IMO 5327996, MMSI 316034045; in Halifax, Nova Scotia, Canada, on June | 2024-06-30 | scene 3
+c069 | real | Arthropleura armata.jpg | Fossil of Arthropleura, an extinct arthropod- Took the photo at Senckenberg Museum of Frankfurt | 2011-08-19 | scene 3
+c070 | real | MNHN SOT003121a & b.jpg | The Carboniferous onychophoran Antennipatus montceauensis gen. nov., sp. nov. from the Stephanian Montceau-les-Mines Lag | 2016-08-02 | scene 3
+c071 | real | Large ichthyosaur located under the monumental staircase of the Gallery of Paleo | This specimen of Eurhinosaurus (an ichthyosaur) is on exhibition in Paris, France, affixed to the wall that is located j | 2017-12-11 | scene 4
+c072 | real | Meganeura monyi - MUSE.jpg | Ricostruzione in scala 1:1. | Carbonifer | scene 6
+c073 | real | Hermann von Meyer (1815-1892).jpg | Portrait of Georg Hermann von Meyer (1815–1892) | scene 7
+c074 | real | Reconstruction of Arthropleura sp. MNHNF.F.SOT002123.jpg | Fig. 8. Reconstruction of specimen MNHNF.F.SOT002123. (A) Dorsal view. (B) Ventral view. (C) Back view. (D) Frontal view | 2024-10-09 | scene 9
+c075 | real | Fossil charcoal in sandstone (Pottsville Group, Middle Pennsylvanian; Symmes Cre | Fossil charcoal in sandstone from the Pennsylvanian of Ohio, USA. (~3.8 cm across at its widest) This fossiliferous rock | 2015-03-28 | scene 10
+c076 | real | Bituminous coal (Fire Clay Coal, Middle Pennsylvanian, ~312 Ma; Rt. 15 roadcut n | Bituminous coal from the Pennsylvanian of Kentucky, USA. (bedding plane view; ~6.5 centimeters across at its widest) Coa | 2019-03-03 | scene 10
+c077 | real | Équipage photo-électrique de (projecteur) 150 T Sautter-Harlé - bpt6k9614878h 15 | Équipage photo-électrique de 150 T Sautter-Harlé : camion-usine de Dion-Bouton HT et projecteur | between 19 | scene 11
+c078 | real | Halitite (Wellington Formation, Lower Permian; Hutchinson Salt Mine, Hutchinson, | Rock salt (sedimentary halitite) from the Permian of Kansas, USA. Rock salt is a chemical sedimentary rock that forms by | 2020-10-25 | scene 12
+c079 | real | Petalura ingentissima 171152597.jpg | Giant Petaltail (Petalura ingentissima) | 2021-12-02 | scene 12
+c080 | real | Fernand Léger Still Life with Candlestick 1922.jpg | Still Life with Candlestick, 1922 | 1922date Q | scene 17
+c081 | real | Dinocras cephalotes Lisinska2.jpg | Dinocras cephalotes larva from Lisinska river, SE Serbia. | 2015-01-15 | scene 15
+c082 | real | Bayan Shireh Formation Fauna.png | Diagram featuring all the current named Dinosauria from the Bayan Shireh Formation. Dinosaur taxa: Achillobator gigantic | 2019-07-24 | scene 18
+c083 | real | Joggins regional map DE.png | Physical geography of the Joggins area, western Cumberland County, Nova Scotia, and adjoining areas in New Brunswick wit | 2017-10-24 | scene 19
+c084 | real | Cordaicarpus sclerotesta Commentry.jpg | Cordaicarpus sclerotesta Commentry | 2019-06-20 | scene 19
+c085 | real | Ruhrmuseum-Ebene-6-Geschichte3717.jpg | Ruhr Museum at Zollverein Coal Mine Industrial Complex, visitors in front of diorama Carboniferous Period forest | circa 2010 | scene 1
+c086 | real | Meganeura monyi wings.jpg | Meganeura monyi - Galerie de Paleontologie Paris | 2019-06-20 | scene 1
+c087 | real | Upper Canard (Nova Scotia) by Henry M. Rosenberg, 1931, watercolour, Art Gallery | Upper Canard (Nova Scotia) by Henry M. Rosenberg, 1931, watercolor on wove paper, Art Gallery of Nova Scotia | 1931 | scene 3
+c088 | real | Arthropleura armata carapace.jpg | Fossil - Took the picture at Museum of Natural History, Karlsruhe | 2017-07-04 | scene 3
+c089 | real | Holotype du Dauphin de Risso.jpg | Squelette de l'holotype du Dauphin de Risso, conservé dans la galerie d'anatomie comparée du Muséum national d'histoire  | 26 octobre | scene 4
+c090 | real | Meganeura monyi, reconstitution.jpg | Meganeura monyi, reconstitution. Insecte ayant vécu durant la période du Stéphanien (d'il y a 304 millions d'années jusq | 2017-08-16 | scene 6
+c091 | real | Kirschholzbrett -- 2021 -- 7656.jpg | Rough-sawn cut surface of a cherry wood board | Taken on 2 | scene 7
+c092 | real | Fossil charcoal in sandstone (Pottsville Group, Middle Pennsylvanian; Symmes Cre | Fossil charcoal in sandstone from the Pennsylvanian of Ohio, USA. (~3.8 cm across at its widest) This fossiliferous rock | 2015-03-28 | scene 10
+c093 | real | Bituminous coal (Fire Clay Coal, Middle Pennsylvanian, ~312 Ma; Rt. 15 roadcut n | Bituminous coal from the Pennsylvanian of Kentucky, USA. (bedding plane view; ~7.0 centimeters across at its widest) Coa | 2019-03-03 | scene 10
+c094 | real | Harles 1990-08-21 10.jpg | 1990 in Harles | 1990-08-21 | scene 11
+c095 | real | Nature of Nava, Mazandaran.jpg | Nature of Nava, Mazandaran | 2023-08-03 | scene 11
+c096 | real | Halitite (Wellington Formation, Lower Permian; Hutchinson Salt Mine, Hutchinson, | Rock salt (sedimentary halitite) from the Permian of Kansas, USA. Rock salt is a chemical sedimentary rock that forms by | 2020-10-25 | scene 12
+c097 | real | Petalura ingentissima 171152587.jpg | Giant Petaltail (Petalura ingentissima) | 2021-12-02 | scene 12
+c098 | real | Dinocras cephalotes Lisinska4.JPG | Dinocras cephalotes larva from Lisinska river, SE Serbia. | 2014-10-09 | scene 15
+c099 | real | Iceage time-slice hg.png | The prelude, initiation and progression of the current ice age is shown in six different time slices of temperature chan | 1993-04-07 | scene 18
+c100 | real | Artisia costata Commentry.jpg | Artisia costata Commentry | 2019-06-20 | scene 19
+c101 | real | Meganeura monyi MNHN R51142 2.jpg | Lectotype of Meganeura monyi, MNHN R51142 | 2020-05-12 | scene 1
+c102 | real | Oxroadia gracilis rooting system 3D reconstruction (Wyman et al. 2026).png | Three-dimensional reconstruction of the rooting system of the extinct Early Carboniferous lycopsid Oxroadia gracilis. Gr | 2025 | scene 2
+c103 | real | 2022-07-27 PLAT-I in-stream tidal energy platform - Westport, NS CAN.jpg | PLAT-I 6.4 in-stream tidal energy platform for renewable tidal energy production, shown in operation at Westport Harbor, | 2022-07-27 | scene 3
+c104 | real | Arthropleura sp 43.JPG | Fossil - Took the picture at Musee d'Histoire Naturelle, Lille | 2015-08-09 | scene 3
+c105 | real | National museum of natural History Paris 3D (37172396810).jpg | anaglyph stereo red/cyan L’anaglyphe est une technique stéréoscopique. | 2017-10-01 | scene 4
+c106 | real | Meganeura monyi wings Brongniart 1893.png | Wing venation of Meganeura monyi after Brongniart (1893, Pl. XLI) Note that these reconstructions were heavily criticise | 2014-06-25 | scene 6
+c107 | real | Römischer Gutshof Seeb Rekonstruktion Meyer.jpg | Römischer Gutshof Seeb, Rekonstruktion (Aquarell) von Hermann Meyer, Architekt | 1970 | scene 7
+c108 | real | Bituminous coal (Fire Clay Coal, Middle Pennsylvanian, ~312 Ma; Rt. 15 roadcut n | Bituminous coal from the Pennsylvanian of Kentucky, USA. (bedding plane view; ~10.8 centimeters across at its widest) Co | 2019-03-03 | scene 10
+c109 | real | Harles 1990-08-21 03.jpg | 1990 in Harles | 1990-08-21 | scene 11
+c110 | real | Le Maçon ou Nature morte - Fernand Léger.jpg | FERNAND LÉGER (1881-1955) Le Maçon ou Nature morte signed with the initials and dated 'FL 18' (lower right) gouache, wat | 1918date Q | scene 11
+c111 | real | Indian Rock, Salina, Kansas, Smoky Hill diversion channel, waterfall, upper Well | Indian Rock Park, Salina, Kansas Smoky Hill River diversion channel; waterfall over a resistant dolomite bed in the uppe | 2021-12-08 | scene 12
+c112 | real | Petalura ingentissima female wings (34665011080).jpg | Wings of a female Giant Petaltail, Petalura ingentissima, a dragonfly in the family Petaluridae. Australian Museum speci | 2015-05-19 | scene 12
+c113 | real | Still life fleamarket amk.jpg | Still life with an angel on a flea market in Stuttgart, Germany | 2007-05-20 | scene 17
+c114 | real | Meganeura monyi MNHN R51142 3.jpg | Lectotype of Meganeura monyi, MNHN R51142 | 2020-05-12 | scene 1
+c115 | real | Fanlight with Nova Scotia Flag.jpg | Fanlight above the front door of the Bailey House in Nova Scotia with Nova Scotia Flag | 2025-07-26 | scene 3
+c116 | real | Arthropleura sp. MNHN.F.SOT002123.jpg | Fig. 1. Arthropleura sp., specimen MNHN.F.SOT002123. (A and B) Three-dimensional reconstruction. (A) Dorsal view. (B) Ve | 2024-10-09 | scene 3
+c117 | real | Archaeobelodon filholi (skull) - Paris, 2025.jpg | Skull of Archaeobelodon filholi, an extinct species of Proboscidea, exhibited at the National Museum of Natural History  | 2025-01-25 | scene 4
+c118 | real | Meganeura monyi-Museum Toulouse.png | Arctotypus intermedius, Fossile al Museum d'Histoire Naturelle di Tolosa. | 2015-01-24 | scene 6
+c119 | real | Hermann Hesse (1877–1962) Schriftsteller, Dichter, Maler. Grab, Friedhof Sant’Ab | Hermann Hesse (1877–1962), Schriftsteller, Dichter, Maler. Grab, Friedhof Sant’Abbondio in Gentilino. Grabstein von Hans | 2025-09-04 | scene 7
+c120 | real | Bituminous coal (Fire Clay Coal, Middle Pennsylvanian, ~312 Ma; Rt. 15 roadcut n | Bituminous coal from the Pennsylvanian of Kentucky, USA. (bedding plane view; ~6.5 centimeters across at its widest) Coa | 2019-03-03 | scene 10
+c121 | real | Harles 1990-08-21 01.jpg | 1990 in Harles | 1990-08-21 | scene 11
+c122 | real | 'Nature in layers, nr. 6.368' - an abstract gouache painting on paper, painted i | 'Nature in layers, nr. 6.368' - an abstract gouache painting on paper, painted in 2001 by Dutch artist Fons Heijnsbroek  | 2001 | scene 11
+c123 | real | Indian Rock, Salina, Kansas, Smoky Hill diversion channel, North face, upper Wel | Indian Rock Park, Salina, Kansas Upper Wellington Formation exposed in the Smoky Hill River diversion channel. | 2021-12-08 | scene 12
+c124 | real | Petalura ingentissima male wings (34888496542).jpg | Wings of a male Giant Petaltail, Petalura ingentissima, a dragonfly in the family Petaluridae. ANIC specimen 7-005063. D | 2015-08-14 | scene 12
+c125 | real | Smog and Sand over Beijing (16207).jpg | Thick smog hung over the Beijing region on April 10, 2006. The Moderate Resolution Imaging Spectroradiometer (MODIS) fly | Taken on 1 | scene 16
+c126 | real | Two French bulldogs swimming in life jackets.jpg | Two French bulldogs swimming in life jackets in the water at Sandvik beach by Brofjorden, Lysekil Municipality, Sweden.  | 2017-08-11 | scene 17
+c127 | real | Calamites brongniarti Commentry.jpg | Calamites brongniarti Commentry | 2019-06-20 | scene 19
+c128 | real | Meganeura brongniarti MNHN R51125 4.jpg | Meganeura brongniarti MNHN R51125 | 2017-05-02 | scene 1
+c129 | real | Stigmaria mcr2.JPG | Cast of a fallen lycopsid and branched Stigmaria in the Joggins Formation (Pennsylvanian), Cumberland Basin, Nova Scotia | scene 2
+c130 | real | Upper Canard (Nova Scotia) by Henry M. Rosenberg, 1931, watercolor, the Art Gall | Upper Canard (Nova Scotia) by Henry M. Rosenberg, 1931, watercolor on wove paper, the Art Gallery of Nova Scotia | 1931 | scene 3
+c131 | real | Arthropleura sp. MNHN.F.SOT002122.jpg | Fig. 6. Arthropleura sp., specimen MNHN.F.SOT002122. (A) Counterpart inside the nodule. (B) Latex cast of the counterpar | 2024-10-09 | scene 3
+c132 | real | Mammouth de Durfort - Mammuthus meridionalis - MNHN Paris 2025-08-21.jpg | The Mammouth de Durfort, a specimen of southern mammoth (Mammuthus meridionalis) on exhibit since the 19th century at th | 2025-08-21 | scene 4
+c133 | real | Largest insects size comparison.png | Largest modern and fossil known insects. All at the same scale. Left column (from top to bottom): • Megasoma actaeon (Li | 2020-01-04 | scene 6
+c134 | real | Hermann Hesse (1877–1962) Schriftsteller, Dichter, Maler. Grab, Friedhof Sant’Ab | Hermann Hesse (1877–1962), Schriftsteller, Dichter, Maler. Grab, Friedhof Sant’Abbondio in Gentilino. Grabstein von Hans | 2025-09-04 | scene 7
+c135 | real | Harles 1990-08-21 06.jpg | 1990 in Harles | 1990-08-21 | scene 11
+c136 | real | 20250530 Nature of Eskoolak.jpg | Nature of Eskoolak, Rudbar county | 2025-05-30 | scene 11
+c137 | real | Indian Rock, Salina, Kansas, Smoky Hill diversion channel, North face, upper Wel | Indian Rock Park, Salina, Kansas Upper Wellington Formation exposed in the Smoky Hill River diversion channel. | 2021-12-08 | scene 12
+c138 | real | Giant Petaltail 3A8593.jpg | Giant petaltail dragonfly (Petalura ingentissima) female taken at Tully Gorge, Queensland | 2021-12-02 | scene 12
+c139 | real | Smog over Beijing (6344).jpg | Pollution blanketed Beijing on March 5, 2006. The Moderate Resolution Imaging Spectroradiometer (MODIS) flying onboard t | Taken on 5 | scene 16
+c140 | real | Wright The Journey of Life 1775 Cornell CUL PJM 1025 01.jpg | The Journey of Life, or an Accurate Map of the Roads, Counties, Towns &amp;c. in the Ways to Happiness &amp; Misery. 177 | 1775 | scene 17
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial waves and beach video | Aerial view of waves washing over a sandy, pebbled beach. beach, ocean, coastline, shoreline, wave, surf, sand, pebble,  | scene 3
+v02 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Open-pit coal mine aerial video | Aerial view of an open-pit coal mine and heavy machinery at sunset. open-pit mine, coal mine, lignite, mining, excavator | scene 16
+v03 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial cliff and forest in Shiretoko Video | Drone footage glides past a rugged rock cliff bordered by lush forest in Shiretoko, Japan. cliff, rock, forest, drone, a | scene 19
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Amazon river and misty rainforest aerial view Video | Aerial view of a river and mist-covered rainforest in Amapá, Brazil. drone, nature, forest, river, landscape, drone foot | scene 20
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Slicing fresh zucchini in the kitchen Video | A hand slices fresh green zucchini on a wooden cutting board in a kitchen. zucchini, knife, cutting, slicing, vegetable, | scene 2
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Train passing through the German countryside Video | Aerial drone footage of a train passing a German town and fields. train, railway, railway station, railway track, platfo | scene 7
+v09 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Open book and lilac in a spring garden Video | An open book rests on a wooden table beside blooming lilacs in a spring garden. book, lilac, garden, literature, educati | scene 11
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Charred forest after a wildfire Video | Ash-covered woodland and charred trees after a destructive forest fire. wildfire, burned forest, scorched tree, ash, cha | scene 10
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Coot chicks slipping into the water video | Two coot chicks perch on a log before one slips into the water. coot, chick, waterbird, juvenile, swimming, slipping, lo | scene 9
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Historic Liverpool Waterfront Video | Liverpool's historic waterfront with a dock basin, brick chimney and passing pedestrians. museum, liverpool, mersey, eng | scene 4
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Swallowtail butterfly feeding on buddleja Video | A swallowtail butterfly feeds on nectar from a purple buddleja flower. butterfly, swallowtail, insect, nature, wildlife, | scene 13
+a01 | AI RENDER | carboniferous-canopy-dawn | Carboniferous swamp forest canopy at dawn, 160-foot scale trees with fernlike crowns, pencil-thin trunks, shallow root m | scene 1
+a02 | AI RENDER | meganeura-hawker-flight | Meganeura monyi dragonfly-like griffenfly in flight, 75-centimeter wingspan, networked wing veins, large compound eyes m | scene 2
+a03 | AI RENDER | arthropleura-riverbank | Arthropleura giant millipede 2.5 meters long crossing sandy riverbank, 32 body segments with tuberculate tergites, stalk | scene 3
+a04 | AI RENDER | coal-forest-burial | fallen giant lycopsid trunks piling in anoxic swamp water, no decomposers visible, layers of wood compressing into dark  | scene 4
+a05 | AI RENDER | meganeurites-head-close | Meganeurites gracilipes head dorsal view, hypertrophied compound eyes meeting medially, robust mandibles with acute teet | scene 5
+a06 | AI RENDER | northumberland-beach-2018 | Howick Bay Northumberland beach 2018, large sandstone block fallen from cliff, cracked open revealing 75-centimeter Arth | scene 7
+a07 | AI RENDER | montceau-microct-scan | Montceau-les-Mines lagerstätte fossil, Micro-CT scan visualization revealing juvenile Arthropleura head with stalked eye | scene 8
+a08 | AI RENDER | insect-tracheoles-muscle | extreme close-up insect flight muscle tissue, tracheoles penetrating fibers, 1 percent volume fraction, oxygen diffusion | scene 9
+a09 | AI RENDER | stonefly-nymph-thermal | Dinocras cephalotes stonefly nymph in cold stream, gills fluttering, thermal gradient visualization, oxygen molecules di | scene 10
+a10 | AI RENDER | carboniferous-oxygen-pulse | Phanerozoic atmospheric oxygen curve rising to 30 percent in Carboniferous, GEOCARBSULF model, coal swamp extent map, ic | scene 11
+a11 | AI RENDER | coal-power-plant-modern | modern coal-fired power plant at twilight, steam plumes, conveyor belts feeding ancient Carboniferous carbon, Beijing sm | scene 12
+a12 | AI RENDER | jurassic-predator-shift | early pterosaur chasing giant griffenfly, Mesozoic sky, size comparison, evolutionary arms race moment, cinematic nature | scene 13
+a13 | AI RENDER | polar-gigantism-amphipod | Antarctic giant amphipod Glyptonotus antarcticus on seafloor, high dissolved oxygen, size comparison with tropical relat | scene 14
+a14 | AI RENDER | deep-time-coal-seam | underground coal seam face, bright headlamp illuminating banded black rock, 300-million-year-old wood structure visible, | scene 15
+a15 | AI RENDER | meganeura-perching-thermoreg | Meganeura monyi perched on cordaites branch, wings folded, haemolymph circulating, oxygen diffusing through tracheoles,  | scene 16
+a16 | AI RENDER | arthropleura-moulting-water | Arthropleura moulting in shallow water, soft new exoskeleton, weight supported, old carapace drifting, cinematic nature  | scene 17
+a17 | AI RENDER | carboniferous-wildfire-charcoal | lightning strike igniting Carboniferous swamp, charcoal particles forming, high oxygen feeding flames, fossil charcoal m | scene 18
+a18 | AI RENDER | commentry-shale-slab | Commentry shale slab split open, multiple Meganeura wings, Meganeurites body, plant fossils, 304-million-year-old lagers | scene 19
+a19 | AI RENDER | geologist-field-notebook | weathered field notebook open on rock, hand sketch of Arthropleura trackway, pencil notes, muddy boot toe in frame, cine | scene 20
+a20 | AI RENDER | oxygen-diffusion-path | animated-style cutaway insect leg, trachea branching to tracheoles, oxygen molecules diffusing to mitochondria, distance | scene 21
+a21 | AI RENDER | pennsylvanian-cyclothem | cyclothem sequence exposed in cliff, coal seam between limestone and shale, glacial-interglacial sea level story, cinema | scene 22
+a22 | AI RENDER | meganeuropsis-wing-comparison | Meganeuropsis permiana wing fossil beside Petalura ingentissima modern wing, 70-centimeter vs 17-centimeter scale, cinem | scene 23
+a23 | AI RENDER | carboniferous-glacial-max | Permo-Carboniferous glacial maximum, Gondwana ice sheets at sea level, equatorial coal swamps steaming, temperature grad | scene 25
+a24 | AI RENDER | brongniart-monograph-1894 | Charles Brongniart 1894 monograph pages open, hand-drawn Meganeura wing plates, artistic license noted, cinematic nature | scene 26
+a25 | AI RENDER | carpenter-revision-1943 | Frank Carpenter 1943 revision desk, counterpart slabs matched, three unique individuals identified, cinematic nature doc | scene 27
+a26 | AI RENDER | snelling-lab-2026 | Edward Snelling 2026 laboratory, micrographs of 44 insect species flight muscle, tracheolar scaling graph on screen, cin | scene 28
+a27 | AI RENDER | verberk-experiment-setup | Wilco Verberk 2011 experimental aquaria, stonefly nymphs at normoxia hypoxia hyperoxia, thermal ramping apparatus, cinem | scene 29
+a28 | AI RENDER | coal-formation-rate | visualization 600-times-normal coal accumulation rate, peat meters per thousand years, Carboniferous vs modern, cinemati | scene 30
+a29 | AI RENDER | arthropleura-trackway-joggins | Joggins Fossil Cliffs Nova Scotia, 50-centimeter-wide Arthropleura trackway in sandstone, tetrapod tracks crossing, cine | scene 31
+a30 | AI RENDER | meganeura-eyes-sky | Meganeura compound eye dorsal view, ommatidia array specialized for sky detection, blue sky background, prey silhouette  | scene 32
+a31 | AI RENDER | lignin-microbe-absence | microscopic view lignin-rich wood cell walls, no fungal hyphae, no bacterial degradation, 300-million-year preservation, | scene 33
+a32 | AI RENDER | central-pangean-mountains | Central Pangean Mountains rising, weathering drawing down CO2, monsoon rains feeding coal swamps, cinematic nature docum | scene 34
+a33 | AI RENDER | oxygen-toxicity-larvae | Carboniferous griffenfly nymph in water, high oxygen partial pressure, oxidative stress visualization, gigantism selecti | scene 35
+a34 | AI RENDER | fossil-hunter-silhouette | anonymous fossil hunter silhouette at cliff base, hammer tapping shale, Carboniferous coastline, cinematic nature docume | scene 36
+a35 | AI RENDER | coal-seam-underground-modern | modern longwall mining machine chewing coal face, dust, ancient wood grain visible in fresh break, cinematic nature docu | scene 37
+a36 | AI RENDER | atmospheric-density-flight | Meganeura flight in 1.5-bar air density, wingbeat 3 Hz, lift forces visualized, easier takeoff, cinematic nature documen | scene 38
+a37 | AI RENDER | permian-desertification | early Permian equatorial desert replacing coal swamps, Arthropleura absent, tetrapod tracks only, cinematic nature docum | scene 39
+a38 | AI RENDER | deep-time-title-card | obsidian black screen, limestone white text "When Insects Were the Size of Hawks", lichen green accent line, cinematic n | scene 40
+a39 | AI RENDER | meganeura-wing-venation | Meganeura monyi fossil forewing and hindwing detail, unbranched hindwing radius, bifurcated forewing radius, bare precos | scene 41
+a40 | AI RENDER | arthropleura-ventral-plates | Arthropleura ventral view showing three pairs of plates per segment framing leg bases, K-plates with sac-like interior a | scene 42
+a41 | AI RENDER | equatorial-coal-swamp-belt | Carboniferous equatorial coal swamp stretching to horizon, lycopsid canopy, multiple Arthropleura trackways crossing mud | scene 43
+a42 | AI RENDER | meganeura-tracheal-system | internal view Meganeura thorax, tracheal trunks branching to blind-ending tracheoles penetrating flight muscle, oxygen d | scene 44
+a43 | AI RENDER | palaeodictyoptera-meganisoptera-chase | giant Palaeodictyoptera with piercing beak feeding on seed fern, Meganisoptera griffenfly diving in pursuit, both 60-cen | scene 45
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 82.6s)
+  0.40  Three hundred million years ago, a dragonfly the size of a red-tailed hawk launched from a fern frond into air that carried fifty percent more oxygen than you breathe right now.
+  10.63  Its wings — each thirteen inches long, veined like stained glass — beat just three times per second, slow enough to count, because the atmosphere itself was thicker, denser, a fluid you could almost swim through.
+  23.98  This was Meganeura monyi, the largest flying insect ever known, and it hunted above forests that would one day become the coal seams powering the modern world.
+  33.69  But the textbook mechanism you learned — that diffusion limitation at the tracheoles capped insect size until high oxygen relaxed the constraint — has just been refuted by a 2026 study measuring breathing tubes across a ten-thousand-fold body mass range.
+  49.41  Tracheolar space does not scale with size; it stays tiny, one percent or less, whether the insect weighs a milligram or a hundred grams.
+  58.28  So diffusion did not set the ceiling.
+  61.38  What did?
+  62.89  A predator vacuum in vertebrate-free skies?
+  66.39  Larval oxygen toxicity in hyperoxic streams?
+  70.55  Flight physics in air one-point-five bars dense?
+  74.26  The debate remains open — each factor may have ruled at different times, in different groups, in different habitats.
+SCENE 02 (length 65.7s)
+  0.40  In those forests you would have felt mouse-small beneath Lepidodendron and Sigillaria, scale trees towering one hundred and sixty feet on trunks no thicker than telephone poles, their shallow roots ready to surrender a century of growth to a stiff wind.
+  14.69  The air was warm, moist, and heavy with oxygen; the ground a sponge of waterlogged peat.
+  20.69  No birds, no bats, no flowering plants.
+  24.85  Temnospondyls and the first amniotes prowled the margins, but arthropods ruled air and forest floor.
+  31.47  Why did every fallen trunk linger, piling into walls of dead wood that would not rot for millions of years?
+  38.27  One hypothesis argues that the fungi capable of digesting lignin had not yet evolved, with genetic clocks placing the key enzymes in the Permian.
+  47.33  A competing view contends that the period's paleogeography did the preserving: a continent parked on the equator, its basins sinking rapidly as mountains rose, and polar ice sheets driving sea-level cycles that buried peat before decay could take hold.
+  62.52  The debate remains open.
+SCENE 03 (length 78.5s)
+  0.40  That missing decomposition is why ninety percent of the coal we burn today comes from this single geological period.
+  7.53  Biochemist Nick Lane calculates that coal formed six hundred times faster in the Carboniferous than at any other time in Earth's history.
+  15.66  Ward and Kirschvink call it forest burial on a spectacular scale: trunks and branches stacked like cordwood in anoxic swamps, compressed by their own weight into peat, then buried by sediment as sea levels rose and fell in hundred-thousand-year cycles driven by Gondwanan ice sheets.
+  32.65  Each cyclothem — a repeating package of coal, shale, limestone, and sandstone — records one glacial heartbeat.
+  40.86  The carbon those trees pulled from the air stayed locked in the ground, driving atmospheric CO2 down to one hundred and eighty parts per million during the early Kasimovian, the lowest level of the entire Phanerozoic.
+  53.66  Oxygen, a byproduct of that buried photosynthesis, climbed in response.
+  59.09  But the rise was not steady.
+  61.55  Halite gas inclusions from three hundred thirty-seven million years ago suggest oxygen as low as fifteen percent, while charcoal records and pyrite isotopes push it above twenty-five percent later in the Pennsylvanian.
+  74.99  The world breathed in pulses.
+SCENE 04 (length 90.5s)
+  0.40  On the forest floor, something heavier than a Labrador retriever dragged its bulk through the leaf litter.
+  6.60  Arthropleura, the largest land arthropod ever discovered, stretched up to eight feet two inches long and weighed an estimated fifty kilograms — one hundred and ten pounds.
+  17.00  Its body was a tank of thirty-two jointed segments, each armored with tuberculate plates, moving on sixty-four short legs that left trackways twenty inches wide in the mud of ancient riverbanks.
+  28.37  For a century and a half, scientists knew it only from fragments: a railway cut near Friedrichsthal, Germany, yielded the first pieces in 1849, and Hermann von Meyer mistook them for a giant crustacean.
+  41.95  It took until 1911 for Lewis Moysey and Henry Woodward to recognize it as a myriapod, a relative of millipedes.
+  49.79  Even then, the head remained a mystery.
+  52.87  What Waterlot described as mandibles in 1934 turned out to be protective sclerites.
+  59.43  The true mouthparts — two pairs of maxillae and a set of internal mandibles — were not seen until 2024, when Micro-CT scans of juvenile fossils from Montceau-les-Mines in France finally revealed the head in three dimensions.
+  74.37  Arthropleura was a detritivore, not a predator, grazing decaying plant matter in open, sparsely wooded floodplains near water.
+  82.67  And it reached its gigantic size when oxygen was only about twenty-three percent, barely above modern levels.
+SCENE 05 (length 82.7s)
+  0.40  The Carboniferous was not a hothouse.
+  3.44  It was an icehouse — the Late Paleozoic Ice Age, the most extensive glaciation of the last five hundred million years.
+  11.70  Gondwana sat over the South Pole, and ice centers dotted eastern Australia, southern Africa, South America, and Antarctica.
+  19.94  Global average temperature during the main glacial phase hovered around seventeen degrees Celsius, sixty-two Fahrenheit, but at the Permo-Carboniferous glacial maximum, two hundred ninety-nine to two hundred ninety-three million years ago, the planetary average dropped to thirteen Celsius, fifty-five Fahrenheit.
+  38.72  Tropical seas were a mild twenty-four Celsius, seventy-five Fahrenheit, while polar regions plunged to minus twenty-three Celsius, minus ten Fahrenheit.
+  48.62  These swings drove sea level up and down by a hundred meters or more, exposing and drowning the coastal plains where coal swamps grew.
+  57.05  The growing Central Pangean Mountains, thrown up by the collision of Laurussia and Gondwana, drew moist air from the Paleo-Tethys, feeding monsoons that watered the equatorial wetlands.
+  68.34  At the same time, mountain weathering scrubbed CO2 from the atmosphere, deepening the chill.
+  74.70  It was a world of extremes — and in that volatility, arthropods grew to sizes never seen before or since.
+SCENE 06 (chapter card: THE FIRST CLUES) (length 69.6s)
+  0.40  Those extremes wrote themselves into the very architecture of the griffenfly's wings.
+  5.83  Unlike any modern odonate, the hindwing radius ran unbranched from base to margin, while the forewing radius split into two veins emerging almost distinctly side by side.
+  16.96  A narrow precostal strip lay bare of venation between the costal edge and the leading vein, and the subcostal veins stretched nearly to the very wingtips, bracing the outer wing without the nodal flexion lines that let dragonflies twist and turn.
+  31.46  Near each wing base a subtle gibbosity rose from the membrane, and a single subnodal crossvein sat distal to the subcosta posterior — a pattern shared only with the earlier Tupus and Gallotupus.
+  43.08  The legs, too, carried their own signature: every tarsus comprised four segments instead of the usual three, and each segment bore stout spines, forming a grasping array that turned the hindlimbs into a flying trap.
+  56.15  Without the wing flexibility of later odonates, Meganeura could not hunt in cluttered woods; it patrolled open water and canopy gaps, snatching prey on the wing with a mechanics built for reach, not agility.
+SCENE 07 (length 87.3s)
+  0.40  Each of Arthropleura's leg pairs sat framed by three pairs of ventral plates — K-plates, B-plates, and rosette plates — arranged along the median sternite in life.
+  10.73  For decades, anatomists argued whether the K-plates or B-plates functioned as gills, their sac-like interiors and pierced tubercules suggesting respiratory surfaces where the animal's rhythmic limb movement pumped hemolymph through bag-like chambers.
+  25.17  Rolfe and Ingham countered in 1967 that all three plates were merely sclerotized cuticle, buttressing the limb bases so the massive animal could walk without buckling.
+  35.50  Wilson's 1999 re-examination revived the gill hypothesis: the K-plate's reticulate interior and pitted setae looked like a breathing organ, its pierced tubercules possibly marking spiracle openings into a bag-like cavity, while its creases formed internal apodemes for muscle attachment.
+  53.38  The rosette plate's triangular lobes and the B-plate's continuity with it — the B-plate possibly homologous with the basal leg segment in other arthropods — reinforced the leg's mechanical leverage, directing thrust backward and down with little forward play.
+  68.16  This debate — respiration versus reinforcement — mirrored the wider uncertainty over whether Arthropleura lived in water or on land.
+  76.72  The plates themselves remain ambiguous: hollow enough for gas exchange, sturdy enough for load-bearing.
+  83.58  Neither function excludes the other.
+SCENE 08 (length 62.2s)
+  0.40  The ventral plates that framed each leg pair have kept the habitat debate alive for decades, but the fossil map settles one question decisively.
+  8.92  Every documented Arthropleura body fossil and trackway, from the Viséan through the Sakmarian, lies within ten degrees of the palaeoequator.
+  17.63  This equatorial lock held for fifty million years, spanning both the Carboniferous and the Permian.
+  24.10  The animal never colonized higher latitudes, not even during glacial intervals when ice sheets reached toward the tropics.
+  31.74  Its range coincided with the seasonally dry floodplains that bordered the Paleo-Tethys, where open, sparsely wooded channels gave it room to move and moult.
+  41.06  No polar populations persisted, no high-latitude refugia have been found.
+  46.84  The giant myriapod was a creature of the tropical belt, bound to the narrow climatic envelope where its preferred habitats remained viable.
+  55.23  That geographical constraint, more than any plate morphology, defines the limits of its world.
+SCENE 09 (length 81.8s)
+  0.40  For a century and three-quarters, Arthropleura's head was a blank in the textbook.
+  5.56  Waterlot's 1934 "mandibles" were actually ventral sclerites, curved plates protecting the front of the head like a bumper.
+  14.14  The true mouthparts — two pairs of maxillae, the outer pair long and pointed like a centipede's, the inner pair short and plate-like, plus a set of small, three-segmented mandibles fully tucked inside the head capsule — were invisible until Micro-CT photons penetrated the siderite nodules of Montceau-les-Mines.
+  33.12  The 2024 scans revealed paired antennae with at least seven articles, and large stalked compound eyes unlike any living myriapod.
+  41.79  Stalked eyes are known in the extinct euthycarcinoids, likely stem-myriapods that were aquatic to amphibious.
+  48.74  This, combined with trackways found in both submerged and emergent sediments at Joggins, Nova Scotia, suggests Arthropleura could walk underwater and on land.
+  59.02  Moulting may have occurred in water, where buoyancy supported the soft new cuticle of a fifty-kilogram animal.
+  65.78  Wilson's alternative — worm-like moulting in humid burrows or hollow lycopsid trunks — remains plausible.
+  72.85  But the stalked eyes are a derived trait, evolved independently, pointing to a semi-aquatic lifestyle for at least the juveniles.
+SCENE 10 (length 80.8s)
+  0.40  The discrepancies between proxies are not noise — they are the signal.
+  5.27  Halite bubbles trap single seasons; charcoal and pyrite integrate across million-year spans.
+  11.98  Rock layers paced to orbital cycles record oxygen swings tied to glacial–interglacial rhythms.
+  18.58  When ice sheets grew, falling seas exposed lowlands where wetlands buried carbon and oxygen surged.
+  25.42  When ice melted, rising waters drowned those wetlands and the rise stalled.
+  30.53  This pulsed atmosphere meant different arthropod groups met peak oxygen at different life stages.
+  36.72  Flying griffenflies and giant mayflies, whose nymphs developed in water, would have felt hyperoxia's full force in streams during glacial maxima — where dissolved gas scales with atmospheric pressure.
+  49.16  The giant myriapod, by contrast, attained its maximum bulk earlier in the period, before the main surge.
+  56.58  Stonefly experiments confirm that larger aquatic instars are more thermally sensitive, more vulnerable to oxygen limitation.
+  64.73  So gigantism did not follow a single oxygen curve.
+  68.96  It tracked the intersection of each group's larval ecology with the rollercoaster's peaks.
+  74.42  The giants were not made by a plateau.
+  77.56  They were timed to the pulses.
+SCENE 11 (chapter card: THE OXYGEN THEORY) (length 93.5s)
+  0.40  The idea that oxygen drove gigantism began with a railway engineer.
+  5.34  In 1911, Édouard Harlé proposed that Meganeura could fly only because the atmosphere held more oxygen than today's twenty-one percent.
+  14.10  The hypothesis was dismissed for decades — until geochemical models confirmed the Carboniferous oxygen spike.
+  21.54  Then, in 1995, Graham, Dudley, Aguilar, and Gans formalized the mechanism in Nature: insect tracheal systems deliver oxygen by diffusion through blind-ending tracheoles, and the diffusion distance scales with body size.
+  36.95  Higher atmospheric oxygen, they argued, steepened the gradient, allowing larger bodies before diffusion failed.
+  44.50  The theory became textbook canon.
+  47.29  It explained Meganeura's seventy-five-centimeter wingspan, Meganeuropsis permiana's seventy-centimeter wings from the Permian of Kansas, and the forty-five-centimeter mayflies of the Carboniferous.
+  59.13  It even fit the polar gigantism pattern Chapelle and Peck documented in 1999: amphipods in cold, oxygen-rich waters grow larger, and their maximum size correlates linearly with dissolved oxygen, not temperature.
+  73.08  But there was a problem.
+  75.11  Giant meganisopterans persisted into the Late Permian at Lodève, France, when oxygen had fallen far below the Carboniferous peak.
+  83.72  And Arthropleura reached its maximum size at twenty-three percent oxygen, before the main rise.
+  90.22  The correlation was cracking.
+SCENE 12 (length 83.5s)
+  0.40  For thirty years, the diffusion limitation hypothesis rested on a plausible assumption: as insects get bigger, their tracheoles — the microscopic tubes that exchange oxygen with tissue — must occupy more space to keep diffusion distances short.
+  15.93  But nobody had measured it across the full size range.
+  19.79  In 2026, Edward Snelling and colleagues did.
+  23.85  They analyzed thirteen hundred and twenty micrographs from forty-four insect species spanning ten orders, a ten-thousand-fold body mass range from tiny flies to the giant dragonfly Petalura ingentissima.
+  36.62  The relative space occupied by tracheoles in flight muscle increased only one point eight fold.
+  43.06  In most species, it was one percent or less.
+  46.87  They then extended the relationship to Meganeuropsis permiana, estimated at one hundred grams — the heaviest griffenfly — and found it fell on the same line.
+  56.72  The tracheolar system does not scale up to meet a diffusion crisis.
+  61.39  It stays tiny.
+  63.37  The space requirement is minimal, and the lack of a strong increase with body size, despite clear evolutionary potential to expand, means diffusive oxygen transport through the tracheolar-muscle system does not constrain maximum body size in extant or prehistoric insects.
+  79.67  The thirty-year-old mechanism was wrong.
+SCENE 13 (length 85.6s)
+  0.40  Snelling's team didn't just measure tracheoles.
+  3.89  They looked at the whole respiratory chain.
+  7.00  Oxygen moves by convection — bulk flow — through the large tracheae and air sacs, especially during flight.
+  14.48  Diffusion only dominates in the final micrometers at the tracheoles.
+  19.38  Because the tracheolar investment stays constant, the diffusion distance does not grow with body size.
+  25.83  Larger insects simply have more tracheoles in parallel, not longer ones.
+  31.20  The partial pressure gradient needed to drive oxygen to the mitochondria is maintained by convection, not by atmospheric oxygen.
+  39.47  This means a giant griffenfly in twenty-one percent oxygen could, in principle, supply its flight muscles — if it could ventilate its tracheae effectively.
+  49.16  The Carboniferous atmosphere, at one point five to one point six bar total pressure, would have made convection easier and reduced the wingbeat power needed for flight.
+  59.10  Cannell calculated Meganeura's wingbeat at three hertz versus eighteen hertz for the largest modern dragonfly.
+  66.10  Lower power means less heat.
+  68.80  In the dense, oxygen-rich air, a giant insect could fly without overheating — a problem May identified in 1982 and Cannell revisited in 2018.
+  79.37  The air itself, not just its oxygen fraction, changed the physics of flight.
+SCENE 14 (length 96.7s)
+  0.40  If oxygen didn't set the ceiling, what did?
+  3.72  In 2004, Günter Bechly proposed a different limit: the absence of aerial vertebrate predators.
+  10.71  During the Carboniferous and Permian, the only things flying were insects.
+  15.78  Pterosaurs would not appear for another thirty million years.
+  20.10  Birds, another hundred million.
+  22.96  Bechly suggested an evolutionary arms race between plant-feeding Palaeodictyoptera and predatory Meganisoptera drove both groups larger, unchecked by agile vertebrate hunters.
+  33.85  The fossil record supports the ecology.
+  36.97  Nel and colleagues' 2019 study of Meganeurites gracilipes — the best-preserved griffenfly, from the same Commentry beds as Meganeura — showed hypertrophied dorsal eyes meeting along the midline, exactly like modern hawker dragonflies that hunt on the wing above open water and canopy gaps.
+  54.89  Strong mandibles, spined tibiae and tarsi, and a skewed thorax that angled the legs forward created a "flying trap" for snatching prey midair.
+  64.33  Meganeurites patrolled open habitats — rivers, lakes, forest edges — not dense woods where its thirty-two-centimeter wings would snag.
+  73.49  Its prey were large Palaeodictyoptera.
+  76.74  Its predators were larger griffenflies like Meganeura.
+  80.70  When pterosaurs and early birds finally took to the skies, the giant insects vanished.
+  86.64  The Permian-Triassic extinction finished the job.
+  90.33  The predator vacuum, not the oxygen pulse, may have defined the window of gigantism.
+SCENE 15 (length 86.8s)
+  0.40  But there is a third thread, and it returns to oxygen — not in the air, but in the water.
+  6.18  Verberk and Bilton's 2011 experiments on stonefly nymphs showed that upper thermal limits respond to oxygen supply in aquatic larvae.
+  15.10  In hyperoxia, critical thermal maximum rose one point five three degrees Celsius.
+  21.12  In hypoxia, it fell two point nine two degrees.
+  25.47  Larger instars had higher thermal sensitivity, making them more vulnerable to oxygen limitation.
+  31.99  Many Carboniferous giants — griffenflies, giant mayflies, stoneflies, and likely Arthropleura — had aquatic larval stages.
+  41.23  Water holds far less oxygen than air, and diffusion is ten thousand times slower.
+  47.04  In the Carboniferous, with atmospheric oxygen at thirty percent and total pressure elevated, dissolved oxygen in streams and lakes would have been exceptionally high.
+  56.72  Verberk and Bilton proposed that oxygen toxicity, not limitation, may have selected for larger body size in aquatic stages: bigger larvae have lower mass-specific metabolic rates, reducing oxidative damage.
+  69.94  When oxygen fell, the largest species — those closest to the physiological ceiling — disappeared first.
+  77.41  This could explain why gigantism appears in multiple arthropod groups with aquatic larvae, and why it collapsed when the oxygen pulse ended.
+SCENE 16 (chapter card: THE COAL WE BURN) (length 65.2s)
+  0.40  Gene trees from basidiomycete fungi date the origin of lignin-degrading peroxidases to the Permian, Floudas and colleagues showed in 2012, yet white-rot decay surfaces in Late Devonian fossils, and thick Mesozoic coal seams accumulated long after those enzymes had spread worldwide.
+  18.65  The decisive filter was tectonic, not enzymatic: Laurussia straddled the equator, its foreland basins sinking rapidly beside the rising Central Pangean Mountains, while Gondwanan ice sheets drove hundred-thousand-year sea-level cycles that paced cyclothem stacking.
+  34.78  This convergence of equatorial position, rapid subsidence, and Milankovitch-forced burial created a preservation window unique in Earth history.
+  43.49  No other interval combines a continental landmass parked on the thermal equator, foreland subsidence driven by continental collision, and glacial sea-level oscillations tuned to orbital eccentricity.
+  55.49  The coal we mine is not merely a biological accident — it is a tectonic singularity.
+  61.47  We are burning a one-time deposit.
+SCENE 17 (length 71s)
+  0.40  Nick Lane's six-hundred-times-normal rate is not a metaphor.
+  4.63  During the Pennsylvanian, peat accumulated meters thick across thousands of square kilometers of coastal plain, buried by cyclothems paced to the hundred-thousand-year Milankovitch rhythm of Gondwanan ice sheets.
+  17.27  Each glacial advance dropped sea level, exposing shelves where rivers carved channels and peat mires spread.
+  24.28  Each retreat drowned them under sediment.
+  27.28  The Central Pangean Mountains funneled monsoonal rain into these basins.
+  32.52  Weathering of the rising mountains drew down CO2, deepening the ice age, lowering sea level, making more room for peat.
+  40.96  It was a feedback loop: mountains grow, CO2 falls, ice grows, sea falls, peat buries carbon, oxygen rises.
+  50.39  The system ran for millions of years until the Permian desertification broke the cycle.
+  56.12  The coal seams we mine — in the Ruhr, the Appalachians, the Donbas, the Powder River Basin — are the compressed remains of that loop.
+  64.93  Each ton of coal represents roughly two tons of Carboniferous wood that never rotted.
+SCENE 18 (length 89.3s)
+  0.40  New physiological work sharpens that debate.
+  3.96  The 2026 respirometry survey of thirteen hundred micrographs across forty-four species — including the giant dragonfly Petalura ingentissima — shows that tracheolar space occupies one percent or less of flight muscle and barely increases across a ten-thousand-fold mass range.
+  22.03  Convection through air sacs maintains the oxygen gradient to mitochondria; diffusion operates only in the final micrometers.
+  30.39  Extending the scaling to the hundred-gram griffenfly Meganeuropsis permiana places it on the same line, meaning a giant insect in twenty-one percent oxygen could supply its flight muscles if ventilation keeps pace.
+  43.53  Separately, stonefly nymph experiments demonstrate that hyperoxia lifts critical thermal maxima by one point five three degrees while hypoxia depresses them by two point nine two, with larger instars suffering steeper thermal sensitivity.
+  58.22  In Carboniferous streams at thirty percent oxygen and elevated pressure, dissolved oxygen would have been extreme, making oxidative damage the larval bottleneck — a pressure that selects for larger size and lower mass-specific metabolism.
+  72.15  Flight models add that at one-point-five bars total pressure, wingbeat frequency falls to three hertz from eighteen, cutting power demand and heat load.
+  81.58  Together these lines map the physiological envelope that permitted gigantism without invoking a single cause.
+SCENE 19 (length 69.6s)
+  0.40  New fossils still rewrite the story.
+  3.50  The 2021 Northumberland Arthropleura pushed the maximum size larger and the date earlier.
+  9.79  The 2024 Montceau Micro-CT scans solved the head mystery after a hundred seventy-five years.
+  16.91  Commentry shales still yield undescribed insects in the drawers of the Paris museum.
+  22.60  Joggins Fossil Cliffs in Nova Scotia expose new trackways every winter storm.
+  28.16  The Wellington Formation in Kansas holds Meganeuropsis wings waiting to be measured.
+  33.52  And the oxygen curve itself is being refined: new halite inclusions, better charcoal quantification, improved carbon isotope models.
+  42.55  The debate between diffusion limitation, predator release, and larval oxygen toxicity is not settled — each mechanism may have played a role at different times, in different groups, in different habitats.
+  55.23  What is clear is that the Carboniferous was a unique planetary state: a world where biology, geology, and atmosphere aligned to produce giants, and where the carbon they buried now powers — and threatens — our civilization.
+SCENE 20 (chapter card: WHAT REMAINS) (length 34.7s)
+  0.40  The next time you flip a light switch, remember: the electrons flowing through the grid were likely liberated from bonds formed in the leaves of a scale tree three hundred million years ago, in air a dragonfly the size of a hawk could breathe but you could not.
+  14.82  The coal seam is a time capsule.
+  17.72  The fossil is a window.
+  19.97  And the atmosphere we are building now — rising CO2, falling O2 — is the reverse of the Carboniferous engine, running in fast-forward.
+  29.24  We are the decomposers that arrived late, burning the wood that waited.
