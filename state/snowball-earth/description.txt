@@ -1,0 +1,48 @@
+When the Whole Earth Froze
+
+Seven hundred seventeen million years ago, glaciers flowed at the equator. The rocks prove it — and they also hold the secret of how life survived the deepest freeze in planetary history.
+
+Scenes of the distant past are AI reconstructions based on the scientific papers listed below; photos, maps and footage of real sites and fossils are credited. Where scientists still disagree, the video says so.
+
+Chapters:
+0:00 THE IMPOSSIBLE OUTcrop
+1:17 The Impossible Rocks
+5:28 The Model That Predicted A Frozen World
+9:40 Namibia And The Cap Carbonate Clue
+13:45 The Elatina Deposit
+18:17 How Life Survived The Ice
+22:41 The Great Thaw
+25:22 Why It Matters Now
+
+Sources:
+- Hoffman et al. 2017, Science Advances (Snowball Earth climate dynamics and Cryogenian geology-geobiology): https://pmc.ncbi.nlm.nih.gov/articles/PMC5677351/
+- Kirschvink 1992, The Proterozoic Biosphere (term "Snowball Earth" coined, banded iron formations, CO2 escape mechanism): https://en.wikipedia.org/wiki/Snowball_Earth
+- Harland 1964, Philosophical Transactions of the Royal Society (paleomagnetic data for tropical glacial deposits): https://en.wikipedia.org/wiki/Snowball_Earth
+- Budyko 1969, Tellus (energy-balance model predicting ice-albedo runaway): https://en.wikipedia.org/wiki/Snowball_Earth
+- Faegre 1971, Journal of Geophysical Research (three stable climate states including snowball): https://en.wikipedia.org/wiki/Snowball_Earth
+- Hoffman et al. 1998, Science (Namibia cap carbonates and Snowball Earth elaboration): https://en.wikipedia.org/wiki/Snowball_Earth
+- Macdonald et al. 2010, Science (Rodinia at equatorial latitude during Sturtian): https://en.wikipedia.org/wiki/Snowball_Earth
+- Song et al. 2023, Nature Communications (mid-latitude open water during Marinoan, algae fossils in black shale): https://www.smithsonianmag.com/smart-news/how-life-could-have-survived-the-frozen-snowball-earth-180981939/
+- Gernon et al. 2016, Nature Geoscience (shallow-ridge hypothesis for cap carbonate thickness): https://en.wikipedia.org/wiki/Snowball_Earth
+- Cox et al. 2024, Geology (low CO2 degassing from mid-ocean ridges triggered Sturtian): https://en.wikipedia.org/wiki/Sturtian_glaciation
+- Halverson et al. 2025, Geology (Marinoan duration 639-635 Ma): https://en.wikipedia.org/wiki/Marinoan_glaciation
+- Eyles & Young 1994, Geological Society of America Bulletin (global distribution of Neoproterozoic glaciogenic deposits): https://en.wikipedia.org/wiki/Cryogenian
+- Porter 2000, Paleobiology (new eukaryotic groups evolving during Cryogenian): https://en.wikipedia.org/wiki/Cryogenian
+- Bentley et al. 2023, Historical Geology LibreTexts (evidence for glaciation, low-latitude deposits, cap carbonates, BIF return): https://geo.libretexts.org/Bookshelves/Geology/Historical_Geology_(Bentley_et_al.)/20:_%28Case_Study%29_Snowball_Earth_glaciations/20.02:_Evidence_of_glaciation
+- Ruppert, Lacy & Haddad 2024, Introduction to Historical Geology LibreTexts (Proterozoic glaciations overview): https://geo.libretexts.org/Bookshelves/Geology/Introduction_to_Historical_Geology_(Ruppert_Lacy_and_Haddad)/11%3A_Proterozoic_Eon/11.02%3A_Proterozoic_Glaciations
+
+Credits:
+Music: "Deep Haze", "Dreams Become Real", "Ossuary 1 - A Beginning", "The Descent", "Dark Fog" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)
+Photos: 155 real photos from Wikimedia Commons by 93 photographers and institutions (CC BY-SA 4.0, CC BY 2.0, Public domain, CC0, CC BY 4.0, CC BY 2.5); full list with links in the pinned comment.
+Stock footage: 11 clips, RobertoMyLife / Pixabay, JustYøu / Pixabay, Cristian-Manieri / Pixabay, _tahasultan / Pixabay, DistillVideos / Pixabay, conghuynh8 / Pixabay, Gylfi / Pixabay, xBriantcx / Pixabay, NickyPe / Pixabay, YakupIpek / Pixabay.
+AI reconstructions (8 stills, tagged on screen): FLUX on Kaggle, based on the papers above. No real person is AI-generated.
+
+DEEP TIME: the Earth you never knew. Voiceover documentaries about the discoveries that rewrote our planet's past.
+
+#DeepTime #EarthHistory #Documentary
+
+----- tags (YouTube Studio → Tags) -----
+Snowball Earth, Cryogenian, Sturtian glaciation, Marinoan glaciation, Paul Hoffman, Joseph Kirschvink, cap carbonates, banded iron formations, paleomagnetism, Rodinia, Francis Macdonald, Huyue Song, Shuhai Xiao, Earth history, geology documentary, earth history, science documentary, Deep Time, prehistoric earth, geology, discovery
+
+----- tick in YouTube Studio -----
+Altered or synthetic content: YES (realistic AI reconstructions)

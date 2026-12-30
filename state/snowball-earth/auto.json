@@ -102,16 +102,36 @@
    "error": null
   },
   "delivery": {
-   "status": "failed",
-   "error": "cloud render failure: https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/52729865680",
-   "started": "2026-12-30T10:20:05.073Z",
-   "at": "2026-12-30T10:44:48.753Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T11:05:21.615Z",
+   "at": "2026-12-30T11:33:13.420Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/52737135533"
+   },
+   "seconds": 1670
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/snowball-earth.mp4"
+   },
+   "at": "2026-12-30T11:33:13.419Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T11:33:13.420Z",
+   "at": "2026-12-30T11:33:26.942Z",
+   "result": {
+    "descriptionChars": 4127,
+    "chapters": 8,
+    "pinnedComments": 4,
+    "thumbs": 3
+   },
+   "seconds": 12
   }
  },
  "log": [
@@ -179,7 +199,12 @@
    "at": "2026-12-30T09:41:24.700Z",
    "stage": "approve_draft",
    "note": "approved online"
+  },
+  {
+   "at": "2026-12-30T11:33:13.419Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-30T10:44:48.753Z"
+ "updated": "2026-12-30T11:33:26.942Z"
 }

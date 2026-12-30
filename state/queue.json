@@ -78,7 +78,8 @@
     "Snowball Earth",
     "Cryogenian"
    ],
-   "status": "active"
+   "status": "done",
+   "doneAt": "2026-12-30"
   },
   {
    "slug": "carboniferous-giants",
