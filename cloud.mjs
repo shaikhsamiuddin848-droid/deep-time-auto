@@ -27,7 +27,7 @@ export function gh(p, { method = "GET", body, file, accept = "application/vnd.gi
   need();
   const url = upload ? p : `https://api.github.com/repos/${REPO}${p}`;
   for (let i = 1; ; i++) {
-    const args = ["-s", "-L", "-m", upload ? "3600" : "90", "-X", method, "-H", `Authorization: Bearer ${TOKEN}`, "-H", `Accept: ${accept}`, "-H", "X-GitHub-Api-Version: 2022-11-28", "-w", "\n%{http_code}"];
+    const args = ["-s", "-L", "-m", upload ? "10800" : "90", "-X", method, "-H", `Authorization: Bearer ${TOKEN}`, "-H", `Accept: ${accept}`, "-H", "X-GitHub-Api-Version: 2022-11-28", "-w", "\n%{http_code}"];
     if (body !== undefined) args.push("-H", "Content-Type: application/json", "--data-binary", "@-");
     if (file) args.push("-H", "Content-Type: application/octet-stream", "--data-binary", `@${file}`);
     const r = spawnSync("curl", [...args, url], { input: body !== undefined ? JSON.stringify(body) : undefined, maxBuffer: 1 << 30 });
