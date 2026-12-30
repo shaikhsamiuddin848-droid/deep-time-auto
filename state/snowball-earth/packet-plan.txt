@@ -1,0 +1,396 @@
+You are the picture editor for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs). Video: "When the Whole Earth Froze".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least ONE THIRD of the running time must be REAL material (cNNN photos: fossils, cores, sites, ships, museum specimens, maps). AI renders (aNN) show what no camera could: the past, extinct animals, the deep, cut-aways. Never show a real photo of a DIFFERENT site/fossil while the narration names this one; mark wrong-place, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds (never under 3.5 s, never over 9 s); every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; vary render / real photo / graphic; reuse a picture at most 3 times in the whole video.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open.
+- Big numbers on 4–8 key facts the narration says: on a picture beat add "num": {"big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "short line", "to": 6.5 (optional count-up, plain number)}.
+- Era strip when the story jumps in time: {"t": …, "s": "g:era", "era": {"label": "66 MILLION YEARS AGO", "pos": 0.0-1.0 (where on the strip; 1 = today), "left": "OLDEST POINT", "right": "TODAY", "title": "SHORT TITLE"}}.
+- Timeline for a sequence of dated discoveries: {"s": "g:timeline", "timeline": [["1909", "the giant jaw"], ["2022", "3D model"]], "hi": index of the item to light}.
+- A short quote the narration reads from a paper/interview: {"s": "g:quote", "quote": {"text": "…", "by": "WHO · PAPER YEAR"}}.
+- "note": "SHORT TRUE CAPTION" on real photos where it adds information (what, where, year); not on every shot. "pos": "50% 20%" to keep the top of a portrait photo.
+- music: 4–7 sections [track, first scene] from: dark-fog, deep-haze, dreams-become-real, ossuary-1, the-descent (slow ambient / wonder / low tension; switch at chapters).
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "era": "66 MILLION YEARS AGO" (optional), "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words total that do NOT repeat the title, one big focal subject, no real people.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{
+ "kinds": { "c001": "real", "c002": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "MEGALODON TOOTH · FLORIDA", "num": { "big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "three times a great white's" } }, { "t": 11.9, "s": "g:era", "era": { "label": "23 MILLION YEARS AGO", "pos": 0.6, "left": "66 MYA", "right": "TODAY", "title": "THE MIOCENE" } } ],
+  "02": [ { "t": 0, "s": "c019" } ]
+ },
+ "music": [["deep-haze", "01"], ["the-descent", "05"]],
+ "thumbs": [ { "img": "a03", "l1": "NOT A", "hl": "GREAT WHITE", "side": "left", "era": "23–3.6 MILLION YEARS AGO", "pos": "90% 10%", "zoom": "118%", "size": "96" } ]
+}
+```
+"kinds": give "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | PlanetMars-VallesMarineris-VikingOrbiter-1980.jpg | Mars Viking Hemisphere Point Perspectives - Viking orbiter - 1980 Planet Mars https://astrogeology.usgs.gov/maps/mars-vi | 1980 | scene 19
+c002 | real | Snowball Huronian.jpg | Artistic depiction of Earth during the Huronian glaciation. | April 28,  | scene 1
+c003 | real | Glacial striations (Straight Lake West roadcut, north of Temagami, Ontario, Cana | Glacially-smoothed &amp; striated tillite in the Precambrian of Ontario, Canada. Tillites are ancient, lithified tills ( | 2012-07-14 | scene 2
+c004 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These horizontally-laminated dolostones make up a “cap carbonate”  | 2006-08-19 | scene 9
+c005 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c006 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c007 | real | Snowball Earth Testing the Limits of Climate Change (20900468815).jpg | These are my personal notes taken during a geology presentation. I give them here because they may be of some interest.  | 2015-08-26 | scene 12
+c008 | real | Leptothrix discophora Film and Iron Oxide Floc along the Vermilion River.jpg | What is important to notice about this photo is the fragmentation of the film, which indicates that this is not an oil s | 2010-08-31 | scene 13
+c009 | real | Arctic and Antarctic Sea Ice Approached Historic Lows (153457 - antarctic nsidc  | Arctic sea ice retreated to near-historic lows in the Northern Hemisphere this summer, likely melting to its minimum ext | 2024-09-19 | scene 18
+c010 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c011 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These horizontally-laminated dolostones make up a “cap carbonate”  | 2006-08-19 | scene 9
+c012 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c013 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c014 | real | Leptothrix discophora Film with Iron-Oxide-Encrusted Sheaths in the Vermilion Ri | What is important to notice about this photo is the fragmentation of the film, which indicates that this is not an oil s | 2009-09-12 | scene 13
+c015 | real | Arctic and Antarctic Sea Ice Approached Historic Lows (153457 - arctic nsidc 202 | Arctic sea ice retreated to near-historic lows in the Northern Hemisphere this summer, likely melting to its minimum ext | 2024-09-11 | scene 18
+c016 | real | Earth system tipping points risk register.png | Temperature-threshold-based risk assessment showing when different tipping points may be triggered under various warming | 2025-11-10 | scene 18
+c017 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c018 | real | Streaming Snow and “Sea Smoke” (153509 - oli 20241010 lrg).jpg | Pine Island Glacier, along with neighboring Thwaites Glacier, garners attention as one of the main pathways for ice flow | Taken on 1 | scene 4
+c019 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c020 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c021 | real | Tidalites (Elatina Formation, Neoproterozoic; Pichi Richi Pass stream cut, South | Tidalites in siltstone in the Precambrian of South Australia. Tidalites (tidal rhythmites) are rhythmically laminated se | 2006-08-18 | scene 11
+c022 | real | The Roman Space Telescope's Simulated Ultra-Deep Field Image (SVS13921).jpg | This video demonstrates how Roman could expand on Hubble’s iconic Ultra Deep Field image. While a similar Roman observat | 10 January | scene 19
+c023 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c024 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c025 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c026 | real | Tidalites (Elatina Formation, Neoproterozoic; Pichi Richi Pass stream cut, South | Tidalites in siltstone in the Precambrian of South Australia. (lens cap for scale) Tidalites (tidal rhythmites) are rhyt | 2006-08-18 | scene 11
+c027 | real | The English Channel (MODIS 2019-02-19).jpg | Connecting the Atlantic Ocean and the North Sea, and lying between southern England from France, Belgium and the Netherl | Taken on 1 | scene 19
+c028 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c029 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c030 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c031 | real | Tidalites (Elatina Formation, Neoproterozoic; Pichi Richi Pass stream cut, South | Tidalites in siltstone in the Precambrian of South Australia. (lens cap for scale) Tidalites (tidal rhythmites) are rhyt | 2006-08-18 | scene 11
+c032 | real | Earth-DSCOVR-20150706-IFV.jpg | NASA Captures "EPIC" Earth Image A NASA camera on the Deep Space Climate Observatory satellite has returned its first vi | Taken on 6 | scene 19
+c033 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c034 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These horizontally-laminated dolostones make up a “cap carbonate”  | 2006-08-19 | scene 9
+c035 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c036 | real | Overshooting 1.5°C risks crossing Earth system tipping points.png | Illustrative temperature overshoot pathway, exceeding and then returning to below 1.5°C (solid black line) and other sta | 2025-11-10 | scene 18
+c037 | real | Floodwaters Reach Australia's Channel Country (MODIS 2022-03-07).jpg | Torrential rains over eastern Australia brought severe flooding to parts of Queensland and New South Wales in early Marc | Taken on 3 | scene 19
+c038 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c039 | real | Meltwater Ponds on the Amery Ice Shelf (153841 - oli 20250101 lrg).jpg | Toward the end of 2024, less than halfway through the melt season in Antarctica, the icy continent had already seen bout | Taken on 1 | scene 4
+c040 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c041 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c042 | real | Climate tipping points in Earth’s climate system ESA25352067.jpg | Click on each circle in the image to learn more about that tipping element.Climate tipping points are specific threshold | 6 December | scene 18
+c043 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c044 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c045 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c046 | real | Tipping risk for Earth system tipping systems with and without temperature overs | Tipping risk for Earth system tipping systems with and without temperature overshoot. (a) Cumulative number of tipped sy | 2025-11-10 | scene 18
+c047 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c048 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c049 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c050 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c051 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c052 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c053 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c054 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c055 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c056 | real | Risk currency translation framework, showing how Earth system tipping point impa | Risk currency translation framework, showing how Earth system tipping point impacts are converted into policy-relevant s | 2025-11-10 | scene 18
+c057 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c058 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c059 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c060 | real | Fig 1 Parts of the Earth system featuring tipping points.jpg | Parts of the Earth system identified in the 2023 Global Tipping Points report as featuring tipping points. | 2023 | scene 18
+c061 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c062 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These horizontally-laminated dolostones make up a “cap carbonate”  | 2006-08-19 | scene 9
+c063 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c064 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c065 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These horizontally-laminated dolostones make up a “cap carbonate”  | 2006-08-19 | scene 9
+c066 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c067 | real | Wunderling 2021 tipping cascade.png | A scientific graphic which represents a tipping cascade simulated in some modelling experiments. The four simulated elem | 2021-06-03 | scene 18
+c068 | real | Glacial striations on sandstone (Mississagi Formation, Paleoproterozoic, ~2.3-2. | Glacial striations (glacial scratches) on Precambrian sandstone in Ontario, Canada. Glaciers are rivers of ice. Ice is a | 2012-07-15 | scene 2
+c069 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These horizontally-laminated dolostones make up a “cap carbonate”  | 2006-08-19 | scene 9
+c070 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c071 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c072 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c073 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c074 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c075 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These horizontally-laminated dolostones make up a “cap carbonate”  | 2006-08-19 | scene 9
+c076 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c077 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c078 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c079 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c080 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c081 | real | Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flin | Cap carbonates in the Precambrian of South Australia. These structurally-tilted, horizontally-laminated dolostones make  | 2006-08-19 | scene 9
+c082 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c083 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c084 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c085 | real | Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Rang | Tillite in the Precambrian of South Australia. Tillite is a lithified till, a poorly-sorted, coarse-grained, non-bedded  | 2006-08-19 | scene 11
+c086 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c087 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c088 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c089 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c090 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c091 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c092 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c093 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c094 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c095 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c096 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c097 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c098 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c099 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c100 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c101 | real | Glacial striations from Pleistocene glaciation on Mud Lake sequence sedimentary  | Pleistocene-aged glacial grooves on Precambrian sedimentary rocks in Minnesota, USA. Glaciers are rivers of ice. Ice is  | 2015-06-10 | scene 2
+c102 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c103 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c104 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c105 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c106 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c107 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c108 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c109 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+c110 | real | Teepee structure in cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama | Teepee structure in cap carbonate in the Precambrian of South Australia. These horizontally-laminated dolostones make up | 2006-08-19 | scene 9
+c111 | real | Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neop | This is a "GSSP", a global stratotype section and point. Stratigraphers have been establishing these for important bound | 2006-08-19 | scene 11
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: ICESat-2 Land Ice Height Change (SVS4984 - is2 land-ice-change antar | ICESat-2 ground tracks converge at the 88 degrees north and south latitudes. In Antarctica, some of the most subtle elev | scene 4
+v02 | VIDEO CLIP 10s, real | VIDEO CLIP: ICESat-2 Land Ice Height Change (SVS4984 - is2 land-ice-change antar | ICESat-2 ground tracks converge at the 88 degrees north and south latitudes. In Antarctica, some of the most subtle elev | scene 4
+v03 | VIDEO CLIP 10s, real | VIDEO CLIP: The Roman Space Telescope's Simulated Ultra-Deep Field Image (SVS139 | This video demonstrates how Roman could expand on Hubble’s iconic Ultra Deep Field image. While a similar Roman observat | scene 19
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Red rock formations in the Australian outback Video | Aerial view of red rock formations in the Australian outback at sunset. rocky, outback, nature, landscape, rock, dry, su | scene 13
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Antique globe showing Australia video | Close-up of an antique globe showing Australia and the surrounding oceans. australia, map, geography, earth, world, glob | scene 15
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Green mountain ridge above a sea of clouds Video | Aerial view of a green mountain ridge above a sea of clouds in Bali. mountain, mountain ridge, ridge, cloud, fog, aerial | scene 16
+v08 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Open book and lilac in a spring garden Video | An open book rests on a wooden table beside blooming lilacs in a spring garden. book, lilac, garden, literature, educati | scene 6
+v09 | VIDEO CLIP 6s, STOCK | VIDEO CLIP: Abandoned Chernobyl information board Video | Weathered information board with a portrait in an abandoned Chernobyl forest zone. Chernobyl, Ukraine, Pripyat, abandone | scene 7
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Isle of Man Coastline Aerial Video | Aerial view of coastal cliffs, road and green countryside on the Isle of Man. Isle of Man, coast, aerial view, drone, cl | scene 5
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Moraine Lake and Rocky Mountains Video | Turquoise Moraine Lake and majestic Rocky Mountains in Canada's Banff National Park. moraine lake, banff national park,  | scene 10
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rocky outcrop over farmland at sunset video | Rocky outcrop overlooks rural fields beneath a colorful sunset sky. sunset, rock, rock formation, outcrop, farmland, fie | scene 11
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sailboat at sunset Video | A sailboat glides across the sea beneath a glowing orange sun at sunset. sunset, sailboat, ocean, silhouette, orange, se | scene 20
+a01 | AI RENDER | snowball-earth-from-space | Earth fully ice-covered viewed from space, brilliant white sphere with faint continental outlines, harsh sunlight, cinem | scene 1
+a02 | AI RENDER | equatorial-glacier-sea-level | glacier terminus at sea level on tropical coast, ice cliffs meeting warm-toned ocean, palm-like vegetation absent, cinem | scene 2
+a03 | AI RENDER | cryogenian-ice-sheet-interior | deep inside continental ice sheet, blue ice caves, compressed ancient air bubbles, stratified ice layers, cinematic natu | scene 3
+a04 | AI RENDER | rodinia-breakup-750-ma | supercontinent Rodinia rifting apart, magma welling up along fractures, shallow seas flooding rift valleys, cinematic na | scene 4
+a05 | AI RENDER | franklin-large-igneous-province | massive basalt lava flows erupting in tropics, columnar jointing forming, weathering surfaces reacting with CO2, cinemat | scene 5
+a06 | AI RENDER | budyko-energy-balance-model | abstract visualization of ice-albedo feedback loop, expanding white ice cover reflecting sunlight, temperature dropping, | scene 7
+a07 | AI RENDER | kirschvink-banded-iron-formation | banded iron formation layers forming in anoxic ocean under sea ice, iron-rich water upwelling, cinematic nature document | scene 8
+a08 | AI RENDER | hoffman-namibia-cap-carbonate | Paul Hoffman examining sharp contact between glacial diamictite and cap carbonate in Namibian outcrop, cinematic nature  | scene 9
+a09 | AI RENDER | macdonald-rodinia-equatorial | Francis Macdonald pointing to glacial dropstones in tropical paleolatitude rocks on Arctic island, cinematic nature docu | scene 10
+a10 | AI RENDER | elatina-deposit-australia | Elatina Formation laminated glacial lake sediments in Flinders Ranges, dropstones piercing varves, cinematic nature docu | scene 11
+a11 | AI RENDER | cap-carbonate-precipitation | acidic carbonic acid rain weathering glacial debris, calcium-rich runoff entering ocean, carbonate precipitating in text | scene 12
+a12 | AI RENDER | cryogenian-bif-ocean | anoxic deep ocean with dissolved ferrous iron, hydrothermal vents, sea ice ceiling above, cinematic nature documentary s | scene 13
+a13 | AI RENDER | algae-refuge-mid-latitude | patch of open ocean at 35 degrees north, sunlight penetrating, microscopic algae blooming, cinematic nature documentary  | scene 14
+a14 | AI RENDER | songluo-biota-seafloor | macroscopic carbonaceous fossils on Cryogenian seafloor, Doushantuophyton fronds, Chuaria spheres, cinematic nature docu | scene 15
+a15 | AI RENDER | methanogen-degassing-permafrost | methane bubbles rising from thawing equatorial permafrost under ice sheet, microbial mats, cinematic nature documentary  | scene 16
+a16 | AI RENDER | deglaciation-dust-albedo | dust storms blowing from newly ice-free mid-latitudes onto adjacent ice sheets, darkening surface, cinematic nature docu | scene 17
+a17 | AI RENDER | post-glacial-nutrient-pulse | glacial meltwater carrying phosphorus-rich sediment into ocean, cyanobacteria explosion, cinematic nature documentary st | scene 18
+a18 | AI RENDER | ediacaran-oxygenation | shallow seas oxygenating, first large Ediacaran organisms appearing on seafloor, cinematic nature documentary still, pho | scene 19
+a19 | AI RENDER | modern-ice-sheet-vulnerability | Greenland ice sheet surface melt lakes, darkening ice, climate feedback visualization, cinematic nature documentary stil | scene 20
+a20 | AI RENDER | snowball-earth-thaw-initiation | first open water band forming at mid-latitudes, ice margin retreating, sunlight absorbing, cinematic nature documentary  | scene 21
+a21 | AI RENDER | cryogenian-testate-amoeba | microscopic testate amoeba in Cryogenian ocean, shell built from sand grains, cinematic nature documentary still, photor | scene 22
+a22 | AI RENDER | mawson-south-australia-1940s | Douglas Mawson examining Sturtian tillite in Adelaide hills, field notebook, cinematic nature documentary still, photore | scene 24
+a23 | AI RENDER | reusch-moraine-norway | Hans Reusch standing beside terminal moraine in northern Norway, 1891, cinematic nature documentary still, photorealisti | scene 26
+a24 | AI RENDER | faegre-1971-climate-states | three stable Earth climate states visualization, snowball, slushball, ice-free, cinematic nature documentary still, phot | scene 27
+a25 | AI RENDER | carbon-isotope-excursion-record | δ13C curve plunging negative during Cryogenian, cap carbonate spike, cinematic nature documentary still, photorealistic, | scene 28
+a26 | AI RENDER | boron-isotope-ocean-acidity | boron isotope proxy showing ocean pH crash before and after Marinoan, cinematic nature documentary still, photorealistic | scene 29
+a27 | AI RENDER | iridium-anomaly-cap-carbonate | cosmic dust layer concentrated at base of cap carbonate, iridium spike, cinematic nature documentary still, photorealist | scene 30
+a28 | AI RENDER | port-askaig-cyclic-glaciation | Port Askaig Tillite Scotland, interbedded glacial and shallow marine cycles, cinematic nature documentary still, photore | scene 31
+a29 | AI RENDER | slushball-equatorial-ocean | narrow band of open water at equator, sea ice edges, wave-formed ripples, cinematic nature documentary still, photoreali | scene 32
+a30 | AI RENDER | hoffman-skeptic-algae-pools | Paul Hoffman at desk, scientific paper, skeptical expression, cinematic nature documentary still, photorealistic, deep n | scene 33
+a31 | AI RENDER | song-lab-china-university | Huyue Song analyzing black shale samples, microscope, cinematic nature documentary still, photorealistic, deep natural c | scene 34
+a32 | AI RENDER | xiao-virginia-tech-lab | Shuhai Xiao examining Cryogenian microfossils, cinematic nature documentary still, photorealistic, deep natural colour,  | scene 35
+a33 | AI RENDER | cryogenian-interglacial-warm | brief warm interval between Sturtian and Marinoan, anoxic ocean, no ice, cinematic nature documentary still, photorealis | scene 36
+a34 | AI RENDER | gaskiers-glaciation-late | smaller Gaskiers glaciation after Marinoan, limited extent, cinematic nature documentary still, photorealistic, deep nat | scene 37
+a35 | AI RENDER | shallow-ridge-hyaloclastite | Gernon 2016 hypothesis: hyaloclastite ridges altering under ice, alkalinity flux, cinematic nature documentary still, ph | scene 38
+a36 | AI RENDER | cryoconite-holes-ice | cryoconite holes on ice surface, psychrophilic microbes, volcanic ash, cinematic nature documentary still, photorealisti | scene 39
+a37 | AI RENDER | quiet-frozen-equator-sunrise | final shot: equatorial ice margin at dawn, first light on 700-million-year-old landscape, cinematic nature documentary s | scene 40
+a38 | AI RENDER | scotland-islay-geology-field | J. Thomson examining ancient tillite outcrop on Islay island, cinematic nature documentary still, photorealistic, deep n | scene 41
+a39 | AI RENDER | svalbard-paleomagnetic-strata | Svalbard sedimentary rock successions showing ancient tropical paleomagnetic orientation, cinematic nature documentary s | scene 42
+a40 | AI RENDER | namibia-nuccaleena-formation | Nuccaleena Formation cap carbonate layered over Chuos diamictite in Namibian canyon, cinematic nature documentary still, | scene 43
+a41 | AI RENDER | shennongjia-black-shale-outcrop | black shale cliff exposure in Shennongjia National Forest, south China, cinematic nature documentary still, photorealist | scene 44
+a42 | AI RENDER | ediacaran-biota-fossil-bed | ancient seafloor fossil bed with preserved complex Ediacaran impressions, cinematic nature documentary still, photoreali | scene 45
+a43 | AI RENDER | greenland-ice-sheet-meltwater | modern Greenland ice sheet surface meltwater drainage channels and moulin, cinematic nature documentary still, photoreal | scene 46
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 71.1s)
+  0.40  Seven hundred seventeen million years ago, a glacier flowed into the ocean at the equator.
+  6.27  Not a high mountain glacier — sea level ice, calving bergs into tropical water that should have been bath-warm.
+  13.44  The rocks do not lie: dropstones the size of fists punched into laminated mud, striations gouged into bedrock, and unsorted, unstratified glacial till or diamictite deposits, all formed within ten degrees of the equator.
+  27.75  Today those rocks sit in the Flinders Ranges of South Australia, in the Elatina Formation, preserving varves that record an ancient glacial lake.
+  36.87  They are the only deposit in the world whose low-latitude origin is indubitable, whose age is well-constrained, and whose magnetic signal is demonstrably original.
+  46.56  When sedimentary rocks form, magnetic minerals align with Earth's field, locking in the latitude of deposition.
+  53.72  If you stood on that shore seven hundred seventeen million years ago, you would have felt air as cold as modern Antarctica at the equator, driven by an ice age that initiated the Cryogenian Period.
+  65.34  The question is how the planet got that way — and how anything survived it.
+SCENE 02 (chapter card: THE IMPOSSIBLE ROCKS) (length 82s)
+  0.40  Before the ice came, the supercontinent Rodinia straddled the tropics.
+  5.13  Around seven hundred fifty million years ago, the cratons that made up Rodinia began to tear apart, and rift valleys opened with shallow seas flooding in.
+  14.64  Simultaneously, the Franklin Large Igneous Province erupted across what is now northern Canada, sending millions of square kilometers of basalt pouring out in the tropics.
+  25.13  Because tropical continents are subject to more rainfall and fresh basalt weathers fast, rain falling on these enormous continental flood basalts pulled carbon dioxide from the air.
+  35.92  This chemical weathering locked the carbon into carbonate minerals that washed to the sea, driven by the breakup of Rodinia which exposed flood basalts to warmer, moister conditions closer to the coast.
+  47.64  With continents clustered at low latitudes, weathering ran hot even as the planet cooled.
+  53.33  The negative feedback that usually stops a freeze — where cold slows weathering, carbon dioxide builds up, and warming returns — broke down because high weathering rates continued on land.
+  65.05  The sun was six percent fainter than today, and atmospheric oxygen was rising during the Neoproterozoic Oxygenation Event, oxidizing methane, a potent greenhouse gas, into weaker carbon dioxide.
+  77.96  The stage was set for a runaway freeze.
+SCENE 03 (length 85.8s)
+  0.40  The runaway freeze began as ice sheets nucleated on continents at tropical latitudes, their high albedo reflecting sunlight back to space that tropical oceans would have otherwise absorbed.
+  11.79  Once ice advanced to within thirty degrees latitude, the feedback became self-sustaining: more ice, more reflection, more cooling, and more ice, driven partly by a younger sun emitting significantly less radiation than today.
+  25.96  Climate models indicate the transition to a fully frozen state could take less than a million years, and the initial ice advance indeed lasted under a million years.
+  36.00  Global temperatures plummeted until tropical latitudes matched present-day Antarctica, and the hydrological cycle effectively shut down as water vapor froze out of the air, stripping away heat-trapping clouds.
+  48.58  A recent 2024 study proposed that carbon dioxide degassing along mid-ocean ridges dropped sharply as the supercontinent fragmented, which may have helped the glaciation persist; earlier work had only speculated about low degassing.
+  63.01  With no weathering sink and no volcanic source to replenish the atmosphere, the icehouse stabilized for tens of millions of years.
+  70.99  The Sturtian glaciation ultimately lasted fifty-seven million years, making it the longest and most severe glaciation in the geologic record in Earth's history after the much earlier Huronian, which occurred two billion years earlier.
+SCENE 04 (length 83.2s)
+  0.40  If you dropped through the ice into the ocean below, you would find darkness.
+  5.21  Sea ice one to two kilometers thick blocked the sun.
+  9.10  Photosynthesis stopped.
+  11.51  Oxygen vanished from the water, restricting it from reaching the depths and hindering primary production in shallow seas.
+  18.78  Dissolved iron, normally oxidized and insoluble, built up in the anoxic deep.
+  24.48  Yet life persisted.
+  26.59  Testate amoeba — single-celled organisms that build shells from sand grains — appear in the fossil record for the first time during the Cryogenian.
+  35.84  Molecular clocks suggest red algae, green algae, stramenopiles, ciliates, dinoflagellates, and testate amoeba all evolved new groups during this period, with unicellular algae undergoing a diversification explosion and populations rising by a factor of a hundred to a thousand.
+  53.88  Some scientists think the ice itself created refuges: cryoconite holes, melt ponds on the ice surface where dust and microbes gathered, tiny ecosystems fueled by whatever light penetrated.
+  66.10  Others argue for geothermal oases, or patches of open water that models say may have persisted at mid-latitudes, supported by black shale findings containing fossil algae and oxygenated nitrogen compounds.
+  79.42  The evidence is still being debated.
+SCENE 05 (chapter card: THE MODEL THAT PREDICTED A FROZEN WORLD) (length 90.6s)
+  0.40  The trail to this discovery began in eighteen seventy-one on the Scottish island of Islay, where geologist J. Thomson found ancient glacier-reworked material, known as tillite, in rocks far older than any known ice age.
+  13.74  Thirteen years later, similar deposits turned up in Australia, followed by finds in India in eighteen eighty-seven, and in eighteen ninety-one, when Hans Reusch reported a spectacular moraine in northern Norway, still called Reusch's Moraine.
+  28.44  Many other findings followed across the globe, but without continental drift, these scattered glacial deposits made no sense.
+  36.51  Early geologists assumed the continents had always been where they are now, leading them to believe that the geographic positions of Australia and other continents had remained constant through time.
+  47.31  Consequently, geologists assumed the rocks told a local story, and the only way to get glaciers in Scotland, Australia, India, and Norway at the same time seemed to be a global ice age, an idea that most dismissed as impossible because they mistakenly assumed the geographic position of the continents had remained constant.
+  66.40  Douglas Mawson, the Australian Antarctic explorer and geologist, spent much of his career studying the thick Neoproterozoic glacial sediments and stratigraphy of South Australia.
+  77.61  Late in his career he speculated about the possibility of global glaciation, but he thought Australia had always been at high latitude, believing the rocks told a local story rather than a global one.
+SCENE 06 (length 84.3s)
+  0.40  In nineteen sixty-four, W.
+  3.38  Brian Harland published paleomagnetic data from Svalbard and Greenland that changed everything.
+  9.82  When sedimentary rocks form, magnetic minerals align with Earth's field, locking in the latitude of deposition.
+  16.98  Harland's measurements showed glacial tillites in the high Arctic had been deposited in the tropics.
+  22.88  The sediments interrupted successions of rocks typical of tropical to temperate latitudes — carbonates, evaporites, shallow marine sands.
+  31.75  Harland argued for an ice age so extreme it deposited marine glacial rocks at the equator.
+  37.96  The paper was careful, the data solid, but the implication was staggering.
+  43.00  Most geologists still preferred the alternative: maybe the magnetic signal had been reset by later heating, or maybe Earth's ancient magnetic field was weird — four poles, eight poles, or a dipole tilted so the magnetic poles sat near the equator.
+  58.38  Critics noted that mountain-building orogenies release hot water that can circulate for thousands of kilometers, resetting magnetic signatures in rocks far from the deformation.
+  68.94  Others pointed out that many glacial features — diamictites, striations, dropstones — can form from debris flows or tectonic movements.
+  78.49  Harland's tropical tillites remained a curiosity, not a consensus.
+SCENE 07 (length 76.8s)
+  0.40  While Harland wrestled with rocks, Mikhail Budyko, a Soviet climatologist, wrestled with equations.
+  7.48  In the nineteen sixties he built a simple energy-balance model: ice reflects sunlight, so more ice means more cooling, which means more ice.
+  16.31  The math showed a runaway threshold.
+  19.25  If ice sheets advanced far enough out of the polar regions — past thirty degrees latitude — the feedback would not stop until the entire planet was ice-covered, stabilized in a new equilibrium.
+  31.08  Budyko's model proved a snowball Earth was physically possible.
+  35.47  But he concluded it had never happened — because his model offered no way out.
+  40.42  Once the planet froze, the weathering sink shut down.
+  44.62  Volcanoes still erupted, but with no rain on silicate rocks, CO2 could not be drawn down.
+  51.64  The ice would stay forever.
+  54.01  The trap required carbon dioxide to build up to three hundred fifty times modern levels, thirteen percent of the atmosphere, a concentration that would take four to thirty million years of volcanic outgassing to accumulate.
+  67.21  Only then could an ultra-greenhouse effect break the ice.
+  71.14  Budyko had found the trap.
+  73.70  He did not know the key.
+SCENE 08 (chapter card: NAMIBIA AND THE CAP CARBONATE CLUE) (length 103s)
+  0.40  In nineteen seventy-one, American physicist Aron Faegre showed that energy-balance models could have three stable states: ice-free, snowball, and an intermediate "slushball.
+  11.07  The concept of intransitivity entered climate science — the climate could jump between states.
+  17.36  Years before Kirschvink, geologist Franklyn Van Houten had studied phosphorus deposits and banded iron formations, discovering a cyclic pattern in ancient lake levels now called the Van Houten cycle, and became an early adherent of the idea that the planet froze over more than six hundred fifty million years ago.
+  35.68  Then in nineteen ninety-two, in a short paper buried in a volume on Proterozoic biology titled The Proterozoic Biosphere: A Multidisciplinary Study, Caltech geobiologist Joseph Kirschvink coined the term "Snowball Earth," writing that from space the planet would have looked like a giant snowball.
+  53.57  He made two crucial contributions.
+  56.72  First, he recognized that banded iron formations — layered iron oxide and chert not seen since the Paleoproterozoic eighteen hundred million years ago — reappeared exactly with Cryogenian glacial deposits.
+  70.17  An ocean sealed by sea ice would become anoxic, allowing dissolved iron to accumulate until the ice melted and oxygen returned, precipitating the bands.
+  80.03  Second, Kirschvink gave the snowball an escape hatch: volcanoes.
+  84.98  Over millions of years, CO2 would accumulate in the atmosphere because the weathering sink was frozen.
+  91.79  At three hundred fifty times modern levels — thirteen percent of the atmosphere — the greenhouse effect would finally break the ice.
+  100.05  The trap had a timer.
+SCENE 09 (length 76.1s)
+  0.40  Paul Hoffman, a Harvard geologist, took Kirschvink's ideas into the field.
+  5.63  In nineteen ninety-eight, he and his co-workers published in Science a study of Neoproterozoic rocks in Namibia, documenting the sharp contact he had predicted: glacial diamictite overlain by a cap carbonate — a chemically precipitated limestone or dolomite, meters to tens of meters thick, with a carbon isotope signature near minus five per mil, the value of Earth's mantle.
+  28.57  Cap carbonates sit atop glacial deposits on most continents.
+  33.14  They are laminated, depleted in carbon-thirteen, and their formation implies a catastrophic shift in ocean chemistry.
+  40.46  Hoffman argued the cap carbonates formed when the snowball melted: volcanic CO2 had accumulated to extraordinary levels, perhaps one hundred thousand parts per million; carbonic acid rain attacked the freshly exposed glacial debris, releasing a pulse of calcium and alkalinity that precipitated as distinctively textured carbonate layers.
+  61.18  The paper galvanized the field.
+  64.05  Snowball Earth moved from a fringe hypothesis to the central debate in Neoproterozoic geology, triggering a wave of new fieldwork and modeling that tested the hypothesis on every continent.
+SCENE 10 (length 66.6s)
+  0.40  The strongest test came in twenty ten.
+  3.60  Francis Macdonald, then at Harvard, and his team reported evidence from the Canadian Arctic that the Sturtian glacial deposits there — dropstones, diamictites, striated pavements — were deposited at sea level within ten degrees of the equator.
+  18.69  They used paleomagnetism on the very strata holding glacial features, not adjacent rocks, and found a primary signal.
+  26.59  Rodinia, they showed, sat squarely on the equator at seven hundred seventeen million years ago, and glacial ice reached sea level there.
+  35.07  They concluded that the associated Sturtian glaciation was global in extent.
+  40.39  The Elatina deposit in Australia, studied for decades, gave the same answer: low latitude, sea level, primary magnetization.
+  49.66  For the first time, the "impossible" rocks had an impossible address confirmed by multiple independent lines of evidence.
+  57.31  Yet opponents still contest the evidence and geophysical feasibility; whether Earth was a full snowball or slushball remains unresolved.
+SCENE 11 (chapter card: THE ELATINA DEPOSIT) (length 85.9s)
+  0.40  Opponents still argue that most tropical glacial deposits fail one or more critical tests.
+  6.55  Paleomagnetic signals may be reset by orogeny-driven hot water circulating thousands of kilometers away, overwriting original magnetic signatures in rocks far from the deformation zone; this makes authenticity difficult to determine without painstaking mineralogical observations, and large-scale remagnetization events further complicate paleopole positions.
+  28.35  Diamictites and striations can form from debris flows or tectonic movements rather than glacial action, and even dropstones and varves have plausible non-glacial origins.
+  39.17  The Port Askaig Tillite in Scotland shows cycles of glacial and shallow marine sediments, but its age is only loosely constrained by a dated bed eight kilometers stratigraphically above, leaving its correlation to the Sturtian tentative — glacial sediments are difficult to date, and the beds may represent advance or retreat of a snowball Earth.
+  58.78  These objections apply broadly across the Cryogenian rock record, where only one very reliable datum point identifies tropical tillites, making statements of equatorial ice cover somewhat presumptuous.
+  71.24  Critics concede one Australian deposit meets all tests, but maintain that one locality cannot confirm a global snowball today.
+  79.78  The debate centers on whether the exceptions prove the rule or expose its limits.
+SCENE 12 (length 95s)
+  0.40  Above the glacial record, the cap carbonates tell the story of the thaw.
+  5.41  Two end-member models now vie to explain their genesis.
+  9.71  The physical stratification model proposes that beneath the global ice cover, the ocean developed a steep carbon isotopic gradient; when deglaciation commenced, vigorous postglacial upwelling transported alkaline, carbon-thirteen-depleted deep water onto flooded continental platforms, precipitating massive carbonate sequences as a direct by-product of continental flooding.
+  32.52  The methane clathrate model targets the most anomalous caps, where carbon-thirteen values plunge to minus forty-eight per mil and sedimentary fabrics resemble those of cold methane seeps; in this view, catastrophic destabilization of methane hydrates released a massive pulse of isotopically light carbon, driving carbonate precipitation and generating seep-like textures.
+  54.78  One Chinese section exemplifies this extreme depletion, pointing to methane hydrate release rather than carbon dioxide weathering alone.
+  63.52  Both models confront a shared paradox: a carbon-dioxide-choked atmosphere should have acidified the surface ocean, favoring carbonate dissolution rather than precipitation.
+  73.97  Moreover, some caps exceed plausible accumulation rates for a deglaciation lasting only a few thousand years, and their absence above many clear glacial sequences deepens the puzzle.
+  85.56  The mechanism remains unresolved.
+  88.52  The cap carbonates are the receipt for the thaw, but the itemized bill is still disputed.
+SCENE 13 (length 91s)
+  0.40  Banded iron formations vanished after the Paleoproterozoic, when the ocean oxygenated, and reappear only in the Cryogenian, interbedded with glacial sediments.
+  10.50  The logic is tight: a sea-ice lid cuts gas exchange.
+  15.01  The deep ocean goes anoxic.
+  17.64  Hydrothermal vents and weathering feed dissolved ferrous iron into the water.
+  22.63  It accumulates until the ice retreats, oxygen returns, and the iron precipitates as oxide bands.
+  29.58  The bands record the transition.
+  32.20  In some sections, iron isotope ratios shift from lower to upper layers, suggesting the ocean acidified as melting ice exposed the water to the carbon-dioxide-choked atmosphere.
+  43.21  Proponents of the hypothesis argue that the reappearance of banded iron formations in the sedimentary record is a result of limited oxygen levels in an ocean sealed by sea-ice, and that near the end of a glaciation period, a reestablishment of gas exchange between the ocean and atmosphere oxidized seawater rich in ferrous iron.
+  62.73  But skeptics note that banded iron formations are rare, suggesting they might have formed in isolated inland seas, like today's Black Sea, rather than a global ocean.
+  73.00  Furthermore, they are interbedded with glacial sediments, which could mean Milankovitch cycles repeatedly cracked the ice lid, allowing gas exchange and precipitation in pulses.
+  83.46  The banded iron formations are a smoking gun, but the caliber remains heavily debated by scientists.
+SCENE 14 (chapter card: HOW LIFE SURVIVED THE ICE) (length 96.2s)
+  0.40  In twenty twenty-three, a team led by Huyue Song at China University of Geosciences analyzed black shale from the Nantuo Formation in Shennongjia National Forest, south China, to answer how photosynthetic life survived fifty-seven million years of darkness.
+  16.94  The black shale, a type of sediment rich in organic matter that was deposited during the Marinoan glaciation six hundred thirty-five to six hundred fifty-four million years ago, contained fossil algae and nitrogen compounds indicating oxygenated water.
+  32.16  Paleomagnetism suggests this shale formed at thirty to forty degrees north, far from the equator.
+  38.94  Until then, ice-free oases had only been modeled in peri-equatorial regions, such as five to fifteen degrees, or perhaps twenty to thirty degrees, away from the equator.
+  50.10  Song's work suggests patchy open water existed much more widely during the waning stage of the Marinoan Ice Age.
+  57.73  Shuhai Xiao, a co-author at Virginia Tech, told Science that you have to envision some sort of refuge where these algae can survive, since organisms like algae need sunlight and open water, and would otherwise struggle to persist if the ocean's surface was globally frozen over.
+  74.12  Paul Hoffman, a Harvard University geologist who contributed to the Snowball Earth theory and did not participate, remains skeptical; he thinks the fossilized algae lived in melt ponds on top of the ice, not in open ocean.
+  87.65  The debate is active.
+  89.86  But if Song is right, the snowball was a slushball, and life had room to breathe.
+SCENE 15 (length 83.7s)
+  0.40  During the early Marinoan, something remarkable appears in the Nantuo Formation: the Songluo Biota.
+  7.24  Macroscopic carbonaceous fossils — Doushantuophyton, Chuaria, Vendotaenia — large enough to see with the naked eye.
+  15.70  These are the first known macroscopic fossils in Cryogenian rocks.
+  20.51  They imply that even during the second snowball, ecosystems complex enough to support visible organisms persisted in the photic zone.
+  28.81  Benthic macroalgae survived along mid-latitude continental coasts, indicating that suitable habitats remained there during the glaciation.
+  37.43  Between the Sturtian and Marinoan, during the Cryogenian interglacial, global biodiversity was very low while the oceans were anoxic but warm.
+  46.95  Biomarkers and body fossils show an increase in biological complexity after the Sturtian.
+  53.08  The unicellular algae, belonging to Archaeplastida, underwent a diversification explosion, their populations rising by a factor of a hundred to a thousand.
+  63.00  Heterotrophic plankton originated around the end of the period, feeding on unicellular algae and prokaryotes, and ending the bacterial dominance of the oceans.
+  72.84  The snowballs did not sterilize the planet, and the extreme climates with massive expanses of ice sheets blocking off sunlight nevertheless saw life persist and innovate.
+SCENE 16 (length 84.1s)
+  0.40  The final push out of the Marinoan snowball may have come from below.
+  4.94  As mid-latitude ice sheets melted, dust blown from newly exposed land darkened the remaining ice, lowering its albedo and accelerating the melt.
+  14.37  But a stronger feedback may have been methane.
+  17.75  Methanogens — archaea that produce methane — flourished in the anoxic, nutrient-rich waters under the ice, driven by the return of high primary productivity in surficial waters that fueled extensive microbial sulphur reduction and caused deeper waters to become highly euxinic, which formed large amounts of methyl sulphides converted into methane.
+  38.40  A major negative nickel isotope excursion in Marinoan rocks confirms high methanogenic activity during this period of deglaciation and global warming.
+  48.05  Destabilization of substantial deposits of methane hydrates locked up in low-latitude permafrost could also have acted as a trigger and/or strong positive feedback for deglaciation and warming, releasing a massive pulse of greenhouse gas.
+  62.09  The end of the Marinoan is dated to between six hundred thirty-nine and six hundred thirty-five million years ago by a twenty twenty-five study.
+  70.77  The deglaciation, once started, may have taken less than a thousand years — a geological instant.
+  77.59  But replenishing atmospheric oxygen and drawing down CO2 took millennia more.
+SCENE 17 (chapter card: THE GREAT THAW) (length 85.3s)
+  0.40  When the ice sheets collapsed, they released massive amounts of glacial sediment — phosphorus-rich, ground fine by kilometers of ice.
+  8.84  Washed into the ocean, this fertilizer met a carbon-dioxide-rich atmosphere and sunlight returning to open water, and cyanobacteria exploded.
+  18.25  The resulting oxygen production began to reoxygenate the atmosphere and ocean.
+  23.43  The timing is striking: the Ediacaran biota appear shortly after the Marinoan, and the Cambrian explosion follows, as higher oxygen concentrations allow larger bodies and more active metabolisms.
+  35.91  Some scientists think the snowball-glaciation cycle repeated until continents drifted to higher latitudes, where weathering could regulate carbon dioxide again.
+  45.98  The shallow-ridge hypothesis adds another piece: hyaloclastites altering under the ice on mid-ocean ridges pumped alkalinity into the ocean, explaining the extraordinary thickness of cap carbonates.
+  57.69  The thaw was not just a melt — it was a geochemical revolution.
+  62.13  On the continents, the melting of glaciers released massive amounts of glacial deposits that eroded and weathered, supplying high amounts of nutrients like phosphorus to the ocean.
+  72.45  The most recent snowball episode may have triggered the evolution of multicellularity, occurring before the sudden radiations of multicellular bioforms known as the Avalon and Cambrian explosions.
+SCENE 18 (length 75.1s)
+  0.40  Not everyone accepts the hard snowball.
+  3.52  Computer models show the hydrological cycle slows so extremely that new glacial formation stops before the equator freezes — a "slushball" with a narrow equatorial band of open water, and opponents of the hypothesis contest the geophysical feasibility of an ice- or slush-covered ocean.
+  21.20  Wave-formed ripples, far-traveled ice-rafted debris, and photosynthetic indicators in Cryogenian sediments all suggest some open water persisted.
+  30.82  Cyclic climate fluctuations — chemical weathering indices rising and falling in glacial successions — look more like Pleistocene ice age cycles than a single frozen state.
+  41.75  The Port Askaig cycles in Scotland, if they are Sturtian, show repeated advance and retreat.
+  47.83  The Gaskiers glaciation, a shorter event after the Marinoan, was not global, and other Cryogenian glaciations were probably small and not global as compared to the Marinoan or Sturtian glaciations.
+  60.43  The evidence suggests the planet may have hovered at the edge, a slushball more than a snowball.
+  66.04  But the distinction matters less than the fact: ice reached the equator, life survived, and the world that emerged was fundamentally different.
+SCENE 19 (chapter card: WHY IT MATTERS NOW) (length 67.3s)
+  0.40  The snowball Earth is not just ancient history.
+  3.76  It is a proof of concept for planetary climate tipping points, showing that the climate system possesses multiple stable states and that jumps between them can be abrupt, severe, and biologically transformative.
+  16.28  The ice-albedo feedback that froze the equator 717 Ma is the same physics driving Arctic sea ice loss today; once ice reached low latitudes, the feedback became self-sustaining.
+  28.69  The CO2 threshold for escape — three hundred fifty times preindustrial — required millions of years of volcanic outgassing to accumulate, yet the resulting deglaciation was near-instantaneous.
+  41.30  That failure initiated a glaciation lasting tens of millions of years, the longest in the record after the Huronian.
+  49.10  The stratified records of the Flinders Ranges, the thick laminated cap carbonates of Namibia with their distinctive carbon isotope signature, the mid-latitude black shales of South China holding fossil algae — they are not mere curiosities.
+  63.73  They are warnings written in stone.
+SCENE 20 (length 42.4s)
+  0.40  Those warnings describe a climate system with multiple stable states and a capacity for abrupt jumps.
+  7.04  The silicate weathering thermostat that failed when continents clustered in the tropics is the same regulator operating today.
+  14.42  But carbon now enters the atmosphere at rates that dwarf volcanic outgassing by orders of magnitude, compressing millions of years of geological forcing into decades.
+  24.70  No Cryogenian analogue exists for this pace.
+  28.64  The archive of varved lakes, cap carbonates, banded iron, and refuge shales does more than record survival — it defines the operational limits of a planetary thermostat now pushed beyond its design envelope.
