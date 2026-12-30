@@ -1,0 +1,65 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Ichthyotitan",
+  "url": "https://en.wikipedia.org/wiki/Ichthyotitan",
+  "file": "wiki-Ichthyotitan.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Shastasaurus",
+  "url": "https://en.wikipedia.org/wiki/Shastasaurus",
+  "file": "wiki-Shastasaurus.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Ichthyosaur",
+  "url": "https://en.wikipedia.org/wiki/Ichthyosaur",
+  "file": "wiki-Ichthyosaur.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "A giant Late Triassic ichthyosaur from the UK and a reinterpretation of the Aust Cliff ‘dinosaurian’ bones",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5890986",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "The 80-foot-long <i>Ichthyotitan</i> was the killer whale of its time",
+  "url": "https://www.nationalgeographic.com/science/article/ichthyotitan-severensis-fossil-discovery",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "How we found a giant ichthyosaur almost as big as a blue whale",
+  "url": "http://theconversation.com/how-we-found-a-giant-ichthyosaur-almost-as-big-as-a-blue-whale-92618",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Absence of Suction Feeding Ichthyosaurs and Its Implications for Triassic Mesopelagic Paleoecology",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3859474",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "The last giants: New evidence for giant Late Triassic (Rhaetian) ichthyosaurs from the UK",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11023487",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "The dinosaurs that weren’t: osteohistology supports giant ichthyosaur affinity of enigmatic large bone segments from the European Rhaetian",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11011611",
+  "file": "web-9.md"
+ }
+]
