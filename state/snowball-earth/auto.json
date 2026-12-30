@@ -81,14 +81,23 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "note": "130 real photos added, unrelated clips and invented scientists removed, 3 script lines corrected (Claude)",
-   "at": "2026-12-30T05:22:22.908Z"
+   "at": "2026-12-30T07:24:10.065Z",
+   "started": "2026-12-30T06:00:31.303Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-snowball-earth/draft-preview.mp4",
+    "realPct": 86,
+    "aiPct": 5,
+    "warnings": 1,
+    "summary": "286 shots · 27.2 min · real 86% · AI 5% · graphics 1% · stock 8% · 23 video clips · 29 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 5017
   },
   "approve_draft": {
-   "status": "todo",
-   "at": "2026-12-30T05:22:22.910Z"
+   "status": "waiting",
+   "at": "2026-12-30T07:24:10.065Z"
   },
   "delivery": {
    "status": "todo"
@@ -162,5 +171,5 @@
    "note": "130 real photos added, unrelated clips and invented scientists removed, 3 script lines corrected (Claude)"
   }
  ],
- "updated": "2026-12-30T05:22:22.910Z"
+ "updated": "2026-12-30T07:24:10.065Z"
 }
