@@ -49,10 +49,21 @@
    "seconds": 614
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T14:37:03.279Z",
+   "at": "2026-12-30T15:15:14.784Z",
+   "result": {
+    "photos": 140,
+    "searched": 58
+   },
+   "seconds": 2290
   },
   "renders": {
-   "status": "todo"
+   "status": "failed",
+   "error": "Kaggle login is missing in the cloud: the PC makes the AI renders (node projects/deep-time-auto/cloud.mjs pc-renders carboniferous-giants; keep the PC on). To skip AI renders set \"aiRenders\": false for this topic.",
+   "started": "2026-12-30T15:15:14.784Z",
+   "at": "2026-12-30T15:15:16.308Z"
   },
   "plan": {
    "status": "todo"
@@ -110,5 +121,5 @@
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-30T14:34:55.255Z"
+ "updated": "2026-12-30T15:15:16.308Z"
 }
