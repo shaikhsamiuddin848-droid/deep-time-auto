@@ -96,17 +96,42 @@
    "seconds": 5685
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T01:46:24.371Z"
+   "status": "done",
+   "at": "2026-12-30T01:51:10.360Z",
+   "note": "approved online",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T01:51:10.405Z",
+   "at": "2026-12-30T02:43:07.184Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/52658091193"
+   },
+   "seconds": 3115
   },
   "mix": {
-   "status": "todo"
+   "status": "done",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/missoula-floods.mp4"
+   },
+   "at": "2026-12-30T02:43:07.183Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-30T02:43:07.185Z",
+   "at": "2026-12-30T02:43:12.039Z",
+   "result": {
+    "descriptionChars": 2541,
+    "chapters": 7,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 4
   }
  },
  "log": [
@@ -189,7 +214,17 @@
    "at": "2026-12-29T23:18:41.908Z",
    "stage": "draft",
    "note": "pictures, labels and two script lines corrected by Claude"
+  },
+  {
+   "at": "2026-12-30T01:51:10.360Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2026-12-30T02:43:07.183Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-30T01:46:24.371Z"
+ "updated": "2026-12-30T02:43:12.039Z"
 }
