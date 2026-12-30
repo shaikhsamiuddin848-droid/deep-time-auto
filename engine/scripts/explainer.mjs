@@ -92,6 +92,15 @@ function wholeVoice(text, base) {
 }
 // The free service sometimes refuses a long paragraph but takes the same voice in short pieces: 2-3 sentences at a time,
 // the silence after each piece cut to a normal pause, then joined, with the subtitles moved to their new times.
+// One long sentence it never takes is cut once more at a natural place near its middle (after a comma, or before a small word).
+function halves(s) {
+  let best = 0, score = Infinity;
+  for (const m of s.matchAll(/[,;:]\s+|\s(?=(?:and|but|that|which|who|y|que|para|dan|yang|untuk|serta|et|qui|e|und)\s)/giu)) {
+    const at = m.index + m[0].length, d = Math.abs(at / s.length - 0.5) + (/[,;:]/.test(m[0]) ? 0 : 0.08);
+    if (d < 0.32 && d < score) { best = at; score = d; }
+  }
+  return best ? [s.slice(0, best), s.slice(best)] : null;
+}
 function voiceInParts(p, base, v) {
   const parts = [];
   for (const s of p.match(/[^.!?]+(?:[.!?]+(?![\s"”’)]|$)[^.!?]*)*[.!?]*["”’)]*\s*/g) || [p]) { if (parts.length && (parts.at(-1) + s).length <= 260) parts[parts.length - 1] += s; else parts.push(s); }
@@ -100,19 +109,21 @@ function voiceInParts(p, base, v) {
   const fmt = (x) => { const ms = Math.round(x * 1000), z = (k, w = 2) => String(k).padStart(w, "0"); return `${z(Math.floor(ms / 3600000))}:${z(Math.floor(ms / 60000) % 60)}:${z(Math.floor(ms / 1000) % 60)},${z(ms % 1000, 3)}`; };
   const files = [], srt = []; let at = 0, whole = false;
   try {
-    for (const [k, part] of parts.entries()) {
-      const b = `${base}-part${k + 1}`; files.push(b);
+    for (let k = 0; k < parts.length; k++) {
+      const part = parts[k], two = part.trim().length > 90 ? halves(part) : null;
+      const b = `${base}-part${k + 1}`; if (!files.includes(b)) files.push(b);
       // a piece made in an earlier run from this very text and voice is used again, so every run gets further
       const key = JSON.stringify([v.id, v.rate, v.pitch, part]);
       let ok = existsSync(`${b}.key`) && readFileSync(`${b}.key`, "utf8") === key && existsSync(`${b}.srt`) && existsSync(`${b}.mp3`) && wholeVoice(part, b);
       if (!ok) rmSync(`${b}.key`, { force: true });
       writeFileSync(`${b}.txt`, part.trim());
-      for (let tries = 0; tries < 10 && !ok; tries++) {
+      for (let tries = 0; tries < (two ? 4 : 10) && !ok; tries++) {
         if (tries) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, Math.min(3000 * tries, 12000));
         rmSync(`${b}.mp3`, { force: true });
         speak(v, b);
         ok = existsSync(`${b}.mp3`) && wholeVoice(part, b);
       }
+      if (!ok && two) { parts.splice(k, 1, ...two); k--; continue; }
       if (!ok) return false;
       writeFileSync(`${b}.key`, key);
       const rows = [...readFileSync(`${b}.srt`, "utf8").replace(/\r/g, "").matchAll(/([\d:,.]+) --> ([\d:,.]+)\n([\s\S]*?)(?=\n\n|\s*$)/g)];
