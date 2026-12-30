@@ -12,6 +12,7 @@ permissions: { contents: write }
 defaults: { run: { shell: bash, working-directory: engine } }
 jobs:
   scene:
+    if: inputs.scenes != '[]'   # [] = only join + mix again
     runs-on: ubuntu-latest
     timeout-minutes: 180
     strategy: { fail-fast: false, max-parallel: 20, matrix: { n: '${{ fromJson(inputs.scenes) }}' } }
@@ -35,8 +36,9 @@ jobs:
           gh release upload "dt-${{ inputs.slug }}" "scene-${{ matrix.n }}.mp4" --clobber -R "${{ github.repository }}"
   mix:
     needs: scene
+    if: always() && (needs.scene.result == 'success' || needs.scene.result == 'skipped')
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -50,6 +52,12 @@ jobs:
           tar xzf bundle.tgz && rm bundle.tgz && mkdir -p "$d" out && mv scene-*.mp4 "$d/"
           (cd "$d" && for f in scene-*.mp4; do echo "file '$f'"; done > list.txt && ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy joined.mp4)
           node scripts/mix-explainer.mjs "deep-time/$s" "$d" --no-watermark --music "projects/deep-time/$s/work/music-bed.mp3" --out "out/$s.mp4"
+          # GitHub takes files up to 2 GB: a bigger film is compressed just enough to fit
+          if [ "$(stat -c %s "out/$s.mp4")" -gt 1950000000 ]; then
+            secs=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$s.mp4" | cut -d. -f1); k=$(( 1850000000 * 8 / secs / 1000 - 330 )); [ "$k" -gt 9000 ] && k=9000
+            echo "too big for GitHub: compressing to at most $k kbit/s"
+            ffmpeg -v error -y -i "out/$s.mp4" -map 0 -c copy -c:v libx264 -preset fast -crf 18 -maxrate "${k}k" -bufsize "$((k * 2))k" -pix_fmt yuv420p -movflags +faststart small.mp4 && mv small.mp4 "out/$s.mp4"
+          fi
           gh release upload "dt-$s" out/* --clobber -R "${{ github.repository }}"
       - name: Remove the per-scene files from the release
         if: success()

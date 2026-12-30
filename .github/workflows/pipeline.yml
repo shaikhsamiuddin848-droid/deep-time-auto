@@ -26,7 +26,10 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           cd engine
-          if gh release download "dt-${{ inputs.slug }}" -p project.tgz -R "${{ github.repository }}" 2>/dev/null; then tar xzf project.tgz && rm project.tgz && echo "restored"; else echo "new video"; fi
+          s="${{ inputs.slug }}"; ok=
+          for w in 0 15 45; do sleep $w; if gh release download "dt-$s" -p project.tgz --clobber -R "${{ github.repository }}" 2>/dev/null; then tar xzf project.tgz && rm project.tgz && ok=1 && echo "restored"; break; fi; grep -q '"status": *"done"' "../state/$s/auto.json" 2>/dev/null || break; done
+          # a video that already has finished steps must never start again from zero because its files could not be fetched
+          if [ -z "$ok" ]; then if grep -q '"status": *"done"' "../state/$s/auto.json" 2>/dev/null; then echo "::error::project files missing although steps are done: stopped"; exit 1; else echo "new video"; fi; fi
       - name: Keys (only for this run, never committed)
         env:
           AI33_API_KEY: '${{ secrets.AI33_API_KEY }}'
