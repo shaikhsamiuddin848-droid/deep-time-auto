@@ -103,9 +103,9 @@
   },
   "delivery": {
    "status": "failed",
-   "error": "cloud render failure: https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/52723600506",
-   "started": "2026-12-30T09:41:24.737Z",
-   "at": "2026-12-30T10:15:59.892Z"
+   "error": "cloud render failure: https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/52729865680",
+   "started": "2026-12-30T10:20:05.073Z",
+   "at": "2026-12-30T10:44:48.753Z"
   },
   "mix": {
    "status": "todo"
@@ -181,5 +181,5 @@
    "note": "approved online"
   }
  ],
- "updated": "2026-12-30T10:15:59.892Z"
+ "updated": "2026-12-30T10:44:48.753Z"
 }
