@@ -1,0 +1,23 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Nadir crater",
+  "url": "https://en.wikipedia.org/wiki/Nadir_crater",
+  "file": "wiki-Nadir_crater.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "web",
+  "title": "The Nadir Crater offshore West Africa: A candidate Cretaceous-Paleogene impact structure",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9385158",
+  "file": "web-2.md"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "3D anatomy of the Cretaceous–Paleogene age Nadir Crater",
+  "url": "https://www.nature.com/articles/s43247-024-01700-4",
+  "file": "web-3.md"
+ }
+]
