@@ -1,0 +1,349 @@
+You are the picture editor for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs). Video: "What They Found Inside the Oldest Ice on Earth".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least ONE THIRD of the running time must be REAL material (cNNN photos: fossils, cores, sites, ships, museum specimens, maps). AI renders (aNN) show what no camera could: the past, extinct animals, the deep, cut-aways. Never show a real photo of a DIFFERENT site/fossil while the narration names this one; mark wrong-place, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds (never under 3.5 s, never over 9 s); every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; vary render / real photo / graphic; reuse a picture at most 3 times in the whole video.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open.
+- Big numbers on 4–8 key facts the narration says: on a picture beat add "num": {"big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "short line", "to": 6.5 (optional count-up, plain number)}.
+- Era strip when the story jumps in time: {"t": …, "s": "g:era", "era": {"label": "66 MILLION YEARS AGO", "pos": 0.0-1.0 (where on the strip; 1 = today), "left": "OLDEST POINT", "right": "TODAY", "title": "SHORT TITLE"}}.
+- Timeline for a sequence of dated discoveries: {"s": "g:timeline", "timeline": [["1909", "the giant jaw"], ["2022", "3D model"]], "hi": index of the item to light}.
+- A short quote the narration reads from a paper/interview: {"s": "g:quote", "quote": {"text": "…", "by": "WHO · PAPER YEAR"}}.
+- "note": "SHORT TRUE CAPTION" on real photos where it adds information (what, where, year); not on every shot. "pos": "50% 20%" to keep the top of a portrait photo.
+- music: 4–7 sections [track, first scene] from: dark-fog, deep-haze, dreams-become-real, ossuary-1, the-descent (slow ambient / wonder / low tension; switch at chapters).
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "era": "66 MILLION YEARS AGO" (optional), "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words total that do NOT repeat the title, one big focal subject, no real people.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{
+ "kinds": { "c001": "real", "c002": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "MEGALODON TOOTH · FLORIDA", "num": { "big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "three times a great white's" } }, { "t": 11.9, "s": "g:era", "era": { "label": "23 MILLION YEARS AGO", "pos": 0.6, "left": "66 MYA", "right": "TODAY", "title": "THE MIOCENE" } } ],
+  "02": [ { "t": 0, "s": "c019" } ]
+ },
+ "music": [["deep-haze", "01"], ["the-descent", "05"]],
+ "thumbs": [ { "img": "a03", "l1": "NOT A", "hl": "GREAT WHITE", "side": "left", "era": "23–3.6 MILLION YEARS AGO", "pos": "90% 10%", "zoom": "118%", "size": "96" } ]
+}
+```
+"kinds": give "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Antarctica 6400px from Blue Marble.jpg | Antarctica. An orthographic projection of NASA's Blue Marble data set (1 km resolution global satellite composite). "MOD | 2006-10-05 | scene 9
+c002 | real | Pluto-01 Stern 03 Pluto Color TXT.jpg | NASA's New Horizons spacecraft captured this high-resolution enhanced color view of Pluto on July 14, 2015. The image co | 2015-07-14 | scene 8
+c003 | real | Jerusalem-2013(2)-Temple Mount-Dome of the Chain (south exposure).jpg | The Dome of the Chain (Arabic: قبة السلسلة, Qubbat al-Silsila), on the Temple Mount in the Old City of Jerusalem. The Do | 2013-11-14 | scene 5
+c004 | real | Les Corvettes L'Astrolabe, watercolour by A. Mayer 1838 slnsw.jpg | The Astrolabe and the Zelee caught in Antarctic ice, watercolour by A. Mayer. (1838), State Library of New South Wales V | 1838 | scene 1
+c005 | real | Scientist examines an ice core.jpg | This ice core was recovered as part of the WAIS DIvide ice core project, which recovered the most detailed record yet of | 2008-01-18 | scene 2
+c006 | real | Hydraulic-drill-rig-was-transported-using-snow-machines 7846667532 o (4008328664 | NGEE Arctic field research in Alaska | 2012-04-13 | scene 2
+c007 | real | Europa Clipper's Mass Spectrometer.jpg | Europa Clipper MASPEX Instrument PATLO MASPEX instrument setup and testing with SwRI (Southwest Research Institute) team | 2022-12-20 | scene 3
+c008 | real | Antarctica High Plateau (ann14031a).tif | A 3D view of Antarctica, highlighting its high plateau ridge where the best astronomical sites lie. The ridge runs acros | 4 November | scene 4
+c009 | real | 201 Dome Mosque 02.jpg | Top view of 201 Dome Mosque, Tangail District, Bangladesh. | Taken on 2 | scene 5
+c010 | real | Nivas Ramisetty Speaks - Icebreaker Activity - Pre Conference Session - Wikiconf | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c011 | real | Alaska Marine Lines refrigerated containers.jpg | Alaska Marine Lines refrigerated containers at the Port of Whittier in Whittier, Alaska. Lynden Transport operates barge | Taken on 1 | scene 6
+c012 | real | 1994 dallmann05 hg.jpg | Dallmann laboratory on King George Island, Antarctica. The lab ist operated by the Alfred Wegener Institute for Polar an | 1994-02 | scene 7
+c013 | real | Cathode surface 2.jpg | Color-enhanced scanning electron microscopy (SEM) image of a field emission cathode surface after use. Field of view = 2 | 2020-05-20 | scene 8
+c014 | real | Cotswold Hills Panorama, 2008.jpg | Cotswold Hills Panorama, 2008. View from tank top. | 2008-12-08 | scene 9
+c015 | real | VIEW OF PLANT FABRICATED EQUIPMENT IN THE COATINGS LABORATORY. A MASS SPECTROMET |  | scene 10
+c016 | real | Former Australian Antarctic Program Caterpillar D4 tractor on display at the Nat | A former Australian Antarctic Program Caterpillar D4 tractor on display at the National Museum of Australia | 2026-08-01 | scene 12
+c017 | real | USAF, RAAF integrate aircrew during 3-ship (7525370).jpg | Soldiers assigned to the Royal Australian Army 176th Air Dispatch Squadron load cargo onto a U.S. Air Force C-17 Globema | Taken on 1 | scene 12
+c018 | real | CLB-6 Participates in Polar Plunge as Part of Extreme Cold Weather Training Cour | U.S. Marines with Combat Logistics Battalion 6, Combat Logistics Regiment 2, 2nd Marine Logistics Group, hike back to ca | Taken on 2 | scene 12
+c019 | real | Annual greenhouse gas index (1980-2017)-ar.png | مؤشر غازات الدفيئة السنوي: يشهد التأثير الإشعاعي (تأثير الاحترار) لغازات الدفيئة طويلة العمر في الغلاف الجوي للأرض نمواً | 2022-10-07 | scene 17
+c020 | real | Landforms in and around Shalbatana Vallis in Xanthe Terra (DLR 5c589f2b).jpg | The 'main attraction' in this approximately 220 by 110 kilometre section of the Xanthe Terra highland region is the Shal | 8 May 2026 | scene 18
+c021 | real | Electrical conductivity meter.jpg | View of an electrical conductivity meter. Radiometer Copenhagen CDM210. | 2007-09-25 | scene 18
+c022 | real | Liu 2023 tipping point teleconnections.png |  | scene 19
+c023 | real | Ponds on the Ocean, ICESCAPE.jpg | NASA image acquired July 12, 2011 If you have never been north of the Arctic Circle, it is easy to imagine that the “ice | 2011-07-14 | scene 2
+c024 | real | HR-ICP-MS, high-resolution inductively coupled plasma ionization mass spectromet | HR-ICP-MS: high-resolution inductively coupled plasma ionization mass spectrometer used for multi-element analysis of wi | 2021-01-08 | scene 3
+c025 | real | Antarctica High Plateau (ann14031a).jpg | A 3D view of Antarctica, highlighting its high plateau ridge where the best astronomical sites lie. The ridge runs acros | 4 November | scene 4
+c026 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c027 | real | Dallmann-lab awi hg.jpg | Dallmann laboratory on King George Island, Antarctica. The lab ist operated by the Alfred Wegener Institute for Polar an | 1994-02 | scene 7
+c028 | real | From coffee bean to instant coffee 01.jpg | Coffee bean, imaged by scanning electron microscope | 2020-10-25 | scene 8
+c029 | real | Misty landscape - Flickr - sharp pics.jpg | The view of the Tuggeranong Valley from Urambi Hills is one of my favourites. The light and mood are always changing. | Taken on 6 | scene 9
+c030 | real | Air-tractor in motion.jpg | Air-tractor sledge (damaged Vickers REP monoplane used minus its mainplanes as a tractor.), Australasian Antarctic Exped | 1912 | scene 12
+c031 | real | USAF, RAAF deliver cargo during bilateral exercise (7525438).jpg | A joint precision airdrop system bundle is deployed from a U.S. Air Force C-17 Globemaster III during Exercise Global De | Taken on 1 | scene 12
+c032 | real | CLB-6 Participates in Polar Plunge as Part of Extreme Cold Weather Training Cour | U.S. Marines with Combat Logistics Battalion 6, Combat Logistics Regiment 2, 2nd Marine Logistics Group, hike back to ca | Taken on 2 | scene 12
+c033 | real | Estimating Greenhouse Gas Concentration from Space using Machine Learning at Lab | Estimating Greenhouse Gas Concentration from Space using Machine Learning This year, two satellites are challenging the  | 2025-04-28 | scene 17
+c034 | real | Ice core drill head.jpg | This drill was used as part of the WAIS Divide ice core project to collect an ice core that contained a record of how an | 2011-01-12 | scene 18
+c035 | real | Antarctic snow pit.jpg | This covered snow pit in Antarctica is illuminated by sun light shining through the snow from an adjacent pit. The dark  | 2008-12-30 | scene 2
+c036 | real | Jerusalem-2013-Temple Mount-Dome of the Rock & Chain 02.jpg | The Dome of the Chain (Arabic: قبة السلسلة, Qubbat al-Silsila) in front of The Dome of the Rock (Arabic: مسجد قبة الصخرة | 2013-03-24 | scene 5
+c037 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c038 | real | 1994 dallmann08 hg.jpg | Dallmann laboratory of the Alfred Wegener Institute on King George Island, northern tip of Antarctic Peninsula, during i | 1994 | scene 7
+c039 | real | Lunatisporites transversundatus (Jansonius, 1962) Fisher, 1979.jpg | Early Triassic (251 Ma) gymnosperm pollen Lunatisporites transversundatus (Jansonius) Fisher from the Vologda Region (Eu | 2022-08-03 | scene 8
+c040 | real | 2010 Spring on the Antarctic Peninsula.jpg | Nearly cloud-free view of the northern tip of the Antarctic Peninsula. The peninsula and the surrounding islands are rap | 2010-11-15 | scene 9
+c041 | real | Air-tractor1.jpg | Portrait of Francis Bickerton with air-tractor (made using Vickers REP damaged in Australia minus mainplane), Australasi | 1912 | scene 12
+c042 | real | USAF, RAAF deliver cargo during bilateral exercise (7525437).jpg | A joint precision airdrop system bundle is deployed from a U.S. Air Force C-17 Globemaster III during Exercise Global De | Taken on 1 | scene 12
+c043 | real | Estimating Greenhouse Gas Concentration from Space using Machine Learning at Lab | Estimating Greenhouse Gas Concentration from Space using Machine Learning This year, two satellites are challenging the  | 2025-04-28 | scene 17
+c044 | real | Conductivity meter.JPG | View of an electical conductivity meter | 2012-02-18 | scene 18
+c045 | real | NASA's GROVER Debuts On Greenland’s Ice Sheet.jpg | NASA's new Earth-bound rover began testing on the Greenland ice sheet this week. GROVER, which stands for both Greenland | 2013-05-10 | scene 2
+c046 | real | Dome of Cappella Paolina in Santa Maria Maggiore (Roma).jpg | The Dome of Cappella Paolina in Santa Maria Maggiore (Roma) | scene 5
+c047 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c048 | real | Mass-spectrometer awi hg.jpg | Mass-spectrometer (Finnigan MAT251) for measuring stable carbon (12C/13C) and oxygen (16O/18O) isotopes in carbonaceous  | Photograph | scene 7
+c049 | real | Дыхальце куколки бабочки.jpg | The spiracle of a butterfly pupa in a scanning electron microscope | 2022-03-25 | scene 8
+c050 | real | Bickerton repairs the Air-tractor, Antarctica, 1912-1913, Frank Hurley.jpg | Bickerton repairs the Air-tractor in the hangar (left to right Bage, Ninnis, Bickerton, Cape Denison, Antarctica, 1912-1 | 2019-11-25 | scene 12
+c051 | real | USAF, RAAF deliver cargo during bilateral exercise (7525440).jpg | A joint precision airdrop system bundle is readied to be deployed from a U.S. Air Force C-17 Globemaster III during Exer | Taken on 1 | scene 12
+c052 | real | Global CO2 Emissions in 2022.png | The graph was produced for the International Energy Agency's CO2 Emissions in 2022 report. | 2023-03-02 | scene 17
+c053 | real | Annual greenhouse gas index (1980-2017).png | Warming influence of greenhouse gases over the past several decades Outdated description: The warming influence of green | 2020-08-24 | scene 17
+c054 | real | NGRIP ice core 3070.10–3070.40 m depth.png | en:NGRIP Ice core at 3070.10–3070.40 m depth, bag 5583. Shows unusually large crystals (up to 10cm) formed at this depth | 2011-02-28 | scene 18
+c055 | real | NASA's GROVER Debuts On Greenland’s Ice Sheet (wallpaper).jpg | NASA's new Earth-bound rover began testing on the Greenland ice sheet this week. GROVER, which stands for both Greenland | 2013-05-10 | scene 2
+c056 | real | US Capitol dome Jan 2006.jpg | The dome of the US Capitol building. | 2006-01 | scene 5
+c057 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c058 | real | 1994 dallmann02 hg.jpg | Opening of the Dallmann-Laboratory, station of the Alfred Wegener Institute on King George Island, close to station Juba | 1994 | scene 7
+c059 | real | Stone Flower (Кам’яна квітка).jpg | Image of indium phosphide nanocrystalline surface obtained by electrochemical etching. On the surface, crystals of indiu | 2015-04-05 | scene 8
+c060 | real | USAF, RAAF deliver cargo during bilateral exercise (7525439).jpg | U.S. Air Force Senior Airman Jo Besse, 535th Airlift Squadron loadmaster, prepares to deploy a joint precision airdrop s | Taken on 1 | scene 12
+c061 | real | Imaging Spectrometer Methane Test Setup (PIA26097).jpg | Methane, a potent greenhouse gas, is contained in a glowing cylinder during a September 2023 test conducted by engineers | Taken on 1 | scene 17
+c062 | real | Neutrophil with anthrax copy.jpg | Neutrophil engulfing anthrax bacteria, taken with a Leo 1550 scanning electron microscope. Scale bar is 5 micrometers. | 2005-11 | scene 8
+c063 | real | Jerusalem-2013(2)-Aerial-Temple Mount-(south exposure).jpg | Southern aerial view of the Temple Mount (Hebrew: הַר הַבַּיִת‎, Har HaBáyit, Arabic: الحرم الشريف‎, al-Ḥaram al-Šarīf), | 2013-11-15 | scene 5
+c064 | real | Ice core drill.jpg | This drill was used as part of the WAIS Divide ice core project to collect an ice core that contained a record of how an | 1899-11-30 | scene 18
+c065 | real | Building the dome of the ESO 3 6-metre telescope (ehpa-10-1975-360-dome-c).jpg | A beam for the dome of the ESO 3.6-metre telescope. | 16 March 2 | scene 5
+c066 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c067 | real | Giant-box-corer hg.jpg | Giant box corer (spade corer); used on research vessels to take undisturbed surface samples (50 x 50 cm, 50 cm deep) fro | 1985 | scene 7
+c068 | real | A tractor at Scott Base begins its journey to the Antarctic Plateau during the C | A unit of the New Zealand tractor train, with sledge in tow, setting out across the Ross Ice Shelf, beginning the journe | 1957 | scene 12
+c069 | real | USAF, RAAF deliver cargo during bilateral exercise (7525436).jpg | U.S. Air Force, Royal Australian Air Force, and Royal Australian Army personnel prepare a joint precision airdrop system | Taken on 1 | scene 12
+c070 | real | Annual CO2 emissions by region, 2021.png | Annual CO2 emissions by region | 2023-11-02 | scene 17
+c071 | real | Ice core researchers from AWI drilling at the EastGRIP ice core site, Greenland  | Ice core researchers from AWI drilling at the EastGRIP ice core site, Greenland | 2017-07-09 | scene 18
+c072 | real | Building the dome of the ESO 3 6-metre telescope (ehpa-10-1975-360-dome-c).tiff | A beam for the dome of the ESO 3.6-metre telescope. | 16 March 2 | scene 5
+c073 | real | Sailesh Patnaik Speaks - Icebreaker Activity - Pre Conference Session - Wikiconf | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c074 | real | Magnet separator hg.jpg | Magnetic Separator - Magnet to separate heavy minerals from sediments and to differentiate minerals by its magnetic prop | scene 7
+c075 | real | Leaf epidermis.jpg | Scanning electron microscope image of Nicotiana alata upper leaf surface, showing tricomes and a few stomates. Instrumen | Unknown da | scene 8
+c076 | real | A tractor towing a load of tractor fuel at Scott Base during the Commonwealth Tr | A tractor with a load of vital tractor fuel. From a collection of photographs depicting the departure from Scott Base of | 1957 | scene 12
+c077 | real | USAF, RAAF integrate aircrew during 3-ship (7525367).jpg | U.S. Air Force Staff Sgt. Justin Pavlicek, 535th Airlift Squadron loadmaster, loads cargo with soldiers assigned to the  | Taken on 1 | scene 12
+c078 | real | Imaging Spectrometer Instrument's Data Shows Methane Intensity (PIA26096).jpg | The data captured here is one of the outputs of a September 2023 test conducted at NASA's Jet Propulsion Laboratory of a | Taken on 1 | scene 17
+c079 | real | Wdc ice core winter deltad last 2000 years 1.png | Wdc ice core winter delta-D last 2000 years | 2023-12-27 | scene 18
+c080 | real | Pohľad na výstavné panely v Dome J. C. Hronského.jpg | Pohľad na výstavné panely v Dome J. C. Hronského | 2026-02-23 | scene 5
+c081 | real | Neechalkaran Speaks - Icebreaker Activity - Pre Conference Session - Wikiconfere | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c082 | real | Snow crystals 2b.png | Ordinary hexagonal dendrite snowflake, highly magnified by a low-temperature scanning electron microscope. This version  | scene 8
+c083 | real | USAF, RAAF integrate aircrew during 3-ship (7525366).jpg | Cargo is dropped from a Royal Australian Air Forces C-17 Globemaster III while in a 3-ship formation during Exercise Glo | Taken on 1 | scene 12
+c084 | real | Imaging Spectrometer Vibration Test (PIA26093).jpg | Engineers and technicians prepare the Carbon Mapper imaging spectrometer, which will measure the greenhouse gases methan | Taken on 1 | scene 17
+c085 | real | Wdc ice core summer deltad last 6000 years 1.png | Wdc ice core summer delta-D last 6000 years | 2023-12-27 | scene 18
+c086 | real | Manavpreet Kaur - Icebreaker Activity - Pre Conference Session - Wikiconference  | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c087 | real | Hapag Lloyd 40' high cube refrigerated containers HLBU 929811-7 622428-1.jpg | Hapag Lloyd 40' high cube refrigerated containers HLBU 929811-7 622428-1 | 2026-08-24 | scene 6
+c088 | real | Snow crystals.png | Snow flakes highly magnified by a low-temperature scanning electron microscope (SEM). The colours are called "pseudo col | Unknown da | scene 8
+c089 | real | RAAF C-130 pilot in 2017.jpg | A No. 37 Squadron Royal Australian Air Force pilot looks out the window of a RAAF C-130J Hercules during a dissimilar fo | 2017-07-18 | scene 12
+c090 | real | Imaging Spectrometer Inside Thermal Vacuum Chamber (PIA26098).jpg | A technician slides an imaging spectrometer instrument, which will measure the greenhouse gases methane and carbon dioxi | Taken on 1 | scene 17
+c091 | real | GISP2D1837.jpg |  | scene 18
+c092 | real | Rubin Observatory Dome (rubin-Summit-Facility-Dome).jpg | A diagram of the Vera C. Rubin Observatory dome. | 4 February | scene 5
+c093 | real | Dhanalakshmi KT Speaks - Icebreaker Activity - Pre Conference Session - Wikiconf | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c094 | real | Hapag Lloyd 40' high cube refrigerated containers HLBU 991869-2 977725-4.jpg | Hapag Lloyd 40' high cube refrigerated containers HLBU 991869-2 977725-4 | 2026-08-24 | scene 6
+c095 | real | SARS-CoV-2 scanning electron microscope image.jpg | Novel Coronavirus SARS-CoV-2 ; This scanning electron microscope image shows SARS-CoV-2 (round gold objects) emerging fr | 2020-02-19 | scene 8
+c096 | real | 1.Magukbaforduló ikerszelvényesek 72dpi.jpg | Introverted Millipede. Earth had been conquered 350 million years ago by the representatives of the arthropods, among wh | 2009-09-29 | scene 8
+c097 | real | USAF, RAAF integrate aircrew during 3-ship (7525374).jpg | U.S. Air Force Senior Airman Kaycee Orns, 535th Airlift Squadron loadmaster, and Royal Australian Air Forces Corporal Sh | Taken on 1 | scene 12
+c098 | real | Wdc ice core winter deltad last 4000 years 1.png | Wdc ice core winter deltad last 4000 years | 2023-12-27 | scene 18
+c099 | real | Rubin Observatory Dome (rubin-Summit-Facility-Dome).tiff | A diagram of the Vera C. Rubin Observatory dome. | 4 February | scene 5
+c100 | real | Rangan Datta Speaks - Icebreaker Activity - Pre Conference Session - Wikiconfere | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c101 | real | 20240807 Metrans 386003.jpg | 383 006 of Metrans works a train of refrigerated containers along the east bank of the Elbe towards Lysá nad Labem | Taken on 7 | scene 6
+c102 | real | A97-448 landing at Andersen Air Force Base in December 2017.jpg | A Royal Australian Air Force C-130J Super Hercules cargo aircraft lands during Operation Christmas Drop 2017, Dec. 6, 20 | 2017-12-05 | scene 12
+c103 | real | Wdc ice core summer deltad last 11000 years 1.png | Wdc ice core summer delta-D - last 11000 years | 2023-12-27 | scene 18
+c104 | real | Rubin Observatory's Open Dome (rubin-Open-Dome-CC).tiff | A close up of the NSF–DOE Vera C. Rubin Observatory with its dome open. | 2 May 2025 | scene 5
+c105 | real | Rangan Datta Speaks - Icebreaker Activity - Pre Conference Session - Wikiconfere | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c106 | real | Lbnl-researcher-samples-static-chambers-for-greenhouse-gases 7846938406 o (40083 | NGEE Arctic field research in Alaska | 2012-08-14 | scene 17
+c107 | real | Wdc ice core summer deltad last 2000 years 1.png | Wdc ice core summer delta-D last 2000 years | 2023-12-27 | scene 18
+c108 | real | Rubin Observatory's Open Dome (rubin-Open-Dome-CC).jpg | A close up of the NSF–DOE Vera C. Rubin Observatory with its dome open. | 2 May 2025 | scene 5
+c109 | real | Erfan Ebrahim Sait Speaks - Icebreaker Activity - Pre Conference Session - Wikic | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c110 | real | Projected carbon dioxide emissions and atmospheric concentrations over the 21st  | These two graphs show projected changes over the 21st century in carbon dioxide (CO2) emissions and atmospheric concentr | 2013-07-19 | scene 17
+c111 | real | Wdc ice core winter deltad last 11000 years 1.png | Winter delta-D in Antarctica WDC ice core - last 11000 years | 2023-12-27 | scene 18
+c112 | real | Rubin Observatory with Dome Open (rubin-Rubin-Dome-Open-CC).jpg | NSF-DOE Vera C. Rubin Observatory staff members are trained to open and close the dome manually. | 20 March 2 | scene 5
+c113 | real | Praveen Das - Rachit Sharma - Manavpreet Kaur - Icebreaker Activity - Pre Confer | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c114 | real | K.A.Colorado Ice Core Sculptures Series.jpg | K.A. Colorado’s proprietary series of Ice Core Sculptures include this group portraying climate change and ocean health, | 2015-12-20 | scene 18
+c115 | real | Rubin Observatory with Dome Open (rubin-Rubin-Dome-Open-CC).tiff | NSF-DOE Vera C. Rubin Observatory staff members are trained to open and close the dome manually. | 20 March 2 | scene 5
+c116 | real | Dhanalakshmi KT Speaks - Icebreaker Activity - Pre Conference Session - Wikiconf | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c117 | real | Ice Core Vitals (5433412179).jpg | On Dec. 8, 2010, Michelle Koutnik, of the University of Copenhagen's Center for Ice and Climate, prepared a core of Anta | 2010-12-08 | scene 18
+c118 | real | C130 and opening of Dome Charlie camp, 1977.jpg | C130 and opening of Dome Charlie camp, 1977 | 1977 | scene 5
+c119 | real | Tradescantia tolmukakarvad ja õietolm.JPG | SEM (Scanning electron microscope) image of Tradescantia pollen and stamens. | 2013-11-11 | scene 8
+c120 | real | Pollen on scanning electron microscope.jpg | Pollen on scanning electron microscope | 2018-10-30 | scene 8
+c121 | real | Greenland ice-core temperature curve with estimated times of ANE admixture event | Greenland ice-core temperature curve with estimated times of ANE admixture event at Cuzoul Vers (inferred using DATES) i | 2026 | scene 18
+c122 | real | Άγιος Μηνάς, Φηρά 0069.jpg | The church of Saint Menas in Fira. It was built in 16th-17th century. | 2020-07-11 | scene 5
+c123 | real | Scanning electron microscope view of iron crystal (S72-55208).jpg | A scanning electron microscope photograph of iron crystals which grow in a small vug or cavity in a recrystallized brecc | Taken on 1 | scene 8
+c124 | real | A Cloudy Day for Rubin (Rubin dome jfuentes-CC).tiff | The Vera C. Rubin Observatory is shown here on a cloudy day. | 12 January | scene 5
+c125 | real | GISP2D1837 crop rotated.jpg |  | scene 18
+c126 | real | Inside the dome of the Vera C Rubin Observatory (20210714 111203-CC).jpg | Inside the dome of the Vera C. Rubin Observatory in July 2021. | 9 August 2 | scene 5
+c127 | real | A Cloudy Day for Rubin (Rubin dome jfuentes-CC).jpg | The Vera C. Rubin Observatory is shown here on a cloudy day. | 12 January | scene 5
+c128 | real | Inside the dome of the Vera C Rubin Observatory (20210714 111203-CC).tiff | Inside the dome of the Vera C. Rubin Observatory in July 2021. | 9 August 2 | scene 5
+c129 | real | Scanning Electron Microscope 02.jpg | Scanning Electron Microscope (SEM) (FEI Tecnai series) used for high-resolution surface imaging of materials and biologi | 2025-12-15 | scene 8
+c130 | real | Past 740 kyrs Dome-Concordia ice core temperature reconstructions.png | Graphic 740,000 year profile of temperature &amp; CO2 variation (available data plotted) as derived from Dome-Concordia  | 19 Novembe | scene 5
+c131 | real | Scanning Electron Microscope 01.jpg | Scanning Electron Microscope (SEM) (FEI Tecnai series) used for high-resolution surface imaging of materials and biologi | 2025-12-15 | scene 8
+c132 | real | Inside the dome of the Vera C Rubin Observatory (20210714 111733-CC).tiff | Inside the dome of the Vera C. Rubin Observatory in July 2021. | 9 August 2 | scene 5
+c133 | real | Snow crystals 2b.jpg | Snow crystals 2b | 2007-03-10 | scene 8
+c134 | real | Inside the dome of the Vera C Rubin Observatory (20210714 111733-CC).jpg | Inside the dome of the Vera C. Rubin Observatory in July 2021. | 9 August 2 | scene 5
+c135 | real | Photo of earthworm head (Eisenia hortensis) taken with a scanning electron micro | Scanning electron micrograph of the dorsal side of a newly hatched European nightcrawler (Eisenia hortensis). Clearly de | 2019-09-26 | scene 8
+v02 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Sleeping tabby cat on a desk Video | A tabby cat sleeps peacefully on a wooden desk beside a laptop. cat, kitty, sleep, kitten, pet, animal, cute, adorable,  | scene 5
+v03 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Mountain observatories above the clouds on La Palma Video | Mountain observatories on La Palma rise above a sea of clouds at dusk. observatory, telescope, astronomy, La Palma, Cana | scene 4
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Slicing fresh zucchini in the kitchen Video | A hand slices fresh green zucchini on a wooden cutting board in a kitchen. zucchini, knife, cutting, slicing, vegetable, | scene 2
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Spiral galaxy animation Video | An animated spiral galaxy zooms in to reveal its luminous core. galaxy, spiral galaxy, space, universe, star, nebula, ga | scene 20
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial scrap metal recycling Video | Aerial view of scrap metal loading at a recycling yard beside a port. scrap metal, recycling, scrapyard, port, cargo shi | scene 6
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy forest and frozen river aerial video | Aerial view of a snow-covered conifer forest and a winding river in a winter landscape. winter, snow, nature, landscape, | scene 16
+v07 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Partly frozen mountain waterfall Video | Water flows over a partly frozen waterfall surrounded by snow and dark mountain rocks. waterfall, ice, water, melting, c | scene 7
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Iceberg in an Antarctic bay Video | A large iceberg floats before snow-covered mountains in an Antarctic bay. icebergs, antarctica, ice, arctic, cold, glaci | scene 1
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Green field and stone barn Video | Green field sways in the wind beside a stone barn at the forest edge. meadow, grass, spring, wind, nature, landscape, ba | scene 9
+a01 | AI RENDER | ancient-atmosphere-render | Ancient atmosphere, prehistoric sky with pale sun and pristine snow-covered landscape, low golden light, cinematic natur | scene 1
+a02 | AI RENDER | ice-core-cutaway-render | Cross section of Antarctic ice sheet showing compressed annual snowfall layers down to bedrock, subsurface strata, cool  | scene 2
+a03 | AI RENDER | trapped-air-bubbles-render | Microscopic view of ancient air bubbles trapped inside crystal clear glacial ice under extreme pressure, warm amber inte | scene 3
+a04 | AI RENDER | polar-plateau-drilling-render | Remote Antarctic drilling rig operating under a brilliant polar sky on the high ice plateau, wind-blown snow crystals, s | scene 4
+a05 | AI RENDER | core-barrel-extraction-render | Mechanical drill core barrel being extracted from a deep borehole in polar ice, frost-covered equipment, dim blue interi | scene 5
+a06 | AI RENDER | ship-ocean-crossing-render | Modern polar research icebreaker ploughing through heavy Southern Ocean swell beneath grey overcast skies, spray on hull | scene 6
+a07 | AI RENDER | continuous-flow-render | Laboratory continuous flow analysis melting system processing ancient ice core sections, glowing analytical instruments, | scene 7
+a08 | AI RENDER | glacial-strata-render | Exposed cliff of ancient blue glacial ice revealing millions of years of folded and compressed snow layers, wind-scoured | scene 8
+a09 | AI RENDER | ancient-climate-shift-render | Vast ancient Antarctic ice sheet during a transitional climate epoch, dramatic cloudscapes over infinite white horizons, | scene 9
+a10 | AI RENDER | convoy-transport-render | Specialized refrigerated transport truck hauling climate samples across snowy highway, headlights cutting through twilig | scene 10
+a11 | AI RENDER | deep-ice-bedrock-render | Deep basal ice layer just above the dark rocky Antarctic bedrock, twisted ice crystals and entrained mineral dust, cold  | scene 11
+a12 | AI RENDER | tractor-traverse-render | Heavy polar tractors and cargo sleds hauling equipment across the vast sastrugi-covered Antarctic plateau, blowing snow  | scene 12
+a13 | AI RENDER | ice-crystal-lattice-render | Close up abstract rendering of hexagonal ice crystal lattice under polarized light showing microscopic stress fractures, | scene 13
+a14 | AI RENDER | stratigraphic-timeline-render | Geological time scale ribbon overlaid against a multi-layered core sample cross section, conceptual scientific visualiza | scene 14
+a15 | AI RENDER | glacial-meltwater-render | Subglacial meltwater pool beneath deep Antarctic ice showing crystal blue liquid channels, subterranean darkness, eerie  | scene 15
+a16 | AI RENDER | air-fractionation-render | Molecular diffusion diagram visualization inside porous firn snow layer, glowing gas molecules settling under gravity, c | scene 16
+a17 | AI RENDER | ice-dome-landscape-render | Dome C high altitude polar station resting on a vast dome of white ice beneath a clear stratosphere, bright glare, cinem | scene 17
+a18 | AI RENDER | subglacial-radar-render | Ground penetrating radar sled towed across desolate snow surface probing hidden structures deep within the ice sheet, fa | scene 18
+a19 | AI RENDER | climate-transition-graph-render | Abstract data visualization of the Mid-Pleistocene Transition showing shifting 41,000-year and 100,000-year glacial cycl | scene 19
+a20 | AI RENDER | final-core-sanctuary-render | Rows of cylindrical ice cores resting safely in metallic supports inside an underground ice cave archive, dim frost-blue | scene 20
+a21 | AI RENDER | frozen-firn-layers-render | Cross-section of compressed snow transforming into dense firn layers under unrelenting weight, granular ice crystals, co | scene 21
+a22 | AI RENDER | blue-ice-scoured-render | Windswept blue ice plateau with exposed multi-million-year-old strata scoured by katabatic winds, harsh polar glare, cin | scene 22
+a23 | AI RENDER | ice-core-processing-render | Precision cutting and logging of ice core segments in sub-zero polar trench laboratory, frost-rimmed tools, amber task l | scene 23
+a24 | AI RENDER | polar-twilight-render | Vast Antarctic plateau bathed in deep purple and gold twilight hues, long shadows across snow dunes, freezing silence, c | scene 24
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 102.4s)
+  0.40  As historical deep drilling campaigns extract cylindrical core samples extending thousands of meters down into polar ice sheets, researchers rely on a diverse range of analytical techniques to decode the multi-layered records trapped within.
+  14.70  The proportions of different oxygen and hydrogen isotopes within the ice molecules provide direct information about ancient temperatures, as heavier isotopes are depleted in polar precipitation and cold periods exhibit lower levels of both oxygen-18 and deuterium.
+  30.53  Alongside isotopic proxies, investigators examine impurities such as sea salt ions in coastal regions, wind-blown dust layers from cold deserts that correlate with arid glacial epochs, and radioactive elements or widespread volcanic fallout that help synchronize timelines across multiple cores.
+  49.10  Because heat flows very slowly through large ice sheets, borehole temperatures serve as an additional indicator of past climate conditions.
+  57.44  To measure greenhouse gases directly, scientists isolate tiny ancient air bubbles trapped inside the ice by subliming core samples in a vacuum at low temperatures, avoiding contamination from organic impurities or wind-blown dust.
+  71.88  Mass spectrometer analysis of these recovered gas samples reveals historical concentrations of carbon dioxide, methane, and nitrous oxide across successive glacial cycles.
+  83.46  Furthermore, the ratio of oxygen to nitrogen molecules in the trapped air preserves an imprint of historical summer insolation intensity, allowing researchers to combine diverse gas proxies into robust chronologies that link polar climate dynamics with global solar forcing and astronomical orbital cycles.
+SCENE 02 (length 90.7s)
+  0.40  Unlike drilled boreholes, blue ice areas such as the Allan Hills form when fierce katabatic winds scour away surface snow while upwelling ice pushes ancient strata toward the exposed surface against mountain barriers.
+  13.60  These natural horizontal sequences bring millions-of-years-old ice and trapped air pockets within arm's reach of field researchers, offering a vital complement to traditional deep domes.
+  24.58  Analyzing the tiny gas bubbles preserved within both blue ice deposits and multi-thousand-meter cores reveals direct measurements of prehistoric atmospheric chemistry.
+  34.82  This paleoatmospheric data demonstrates that ancient carbon dioxide levels during past warm intervals never exceeded pre-industrial baselines.
+  44.26  Furthermore, the overlapping records prove that current anthropogenic greenhouse gas concentrations are roughly fifty percent higher than at any point across hundreds of millennia.
+  54.75  This critical empirical constraint provides essential context as scientists examine earlier interglacial worlds that evolved under different orbital configurations long before human civilization began altering the atmosphere.
+  68.14  As modern global temperatures rise in response to unprecedented atmospheric carbon dioxide increases, these paleoclimate records run diagnostic checks on Earth's operating system, offering vital foresight into how ice sheets and marine ecosystems will react in the centuries ahead and helping researchers understand the tipping points of our planet's climate machinery.
+SCENE 03 (length 69.4s)
+  0.40  By subliming ice core samples in a vacuum at low temperatures, scientists release trapped ancient air without wind-blown dust or organic impurities contaminating the sample, allowing mass spectrometers to provide direct measurements of prehistoric carbon dioxide and methane.
+  16.62  Robert Mulvaney, a glaciologist with the British Antarctic Survey, notes that while temperature is inferred indirectly through water isotopes, atmospheric gases are measured completely directly.
+  28.41  These analyses demonstrated that atmospheric carbon dioxide levels during the last glacial maximum were roughly thirty percent lower than pre-industrial baselines, uncovering an undeniable, long-term correlation between greenhouse gas concentrations and global temperatures over successive glacial cycles.
+  46.79  Furthermore, other trace gases like nitrous oxide are preserved in polar ice cores, and the relative ratio of oxygen and nitrogen molecules retains an imprint of historical summer insolation intensity.
+  59.21  Combining these diverse gas proxies enables researchers to construct robust chronologies that link polar climate dynamics with global solar forcing.
+SCENE 04 (chapter card: THE FROZEN ARCHIVE) (length 98.7s)
+  0.40  To construct a longer narration segment that smoothly follows the preceding text while remaining strictly within the permitted word count and factual scope, here is the text for scene 4: This milestone core achieved at Concordia Station on Dome C, situated 3,233 meters above sea level and 560 kilometers from Vostok Station, ultimately reached a depth of 3,270.2 meters, stopping just five meters above the bedrock.
+  29.30  Published in Nature on June 10, 2004, the results revealed an unbroken climate record spanning 740,000 years and capturing eight previous glacial cycles.
+  41.03  Present-day annual average air temperature at this location is minus 54.5 degrees Celsius with a snow accumulation of 25 millimeters per year.
+  51.20  The data showed that interglacial periods prior to 400,000 years ago were noticeably cooler and occupied a larger proportion of each climate cycle compared to more recent epochs.
+  62.36  Furthermore, the interglacial period 400,000 years ago lasted 28 years and serves as an approximate analogue to our current interglacial.
+  72.04  However, this remarkable core had a definitive limit governed by basal heat fluxes and ice thinning.
+  78.49  To look further back into Earth's history, scientists needed to locate a much older, undisturbed ice sheet that had not been melted from below by geothermal heat escaping from the Earth's mantle, prompting an extensive international search for a location where the ice was thick enough for a well-resolved record yet thin enough to prevent basal melting.
+SCENE 05 (length 84.5s)
+  0.40  Finding ice older than one million years required an exhaustive search across the Antarctic continent for a very specific set of glaciological conditions.
+  9.81  Dr. Robert Mulvaney and his colleagues carried out extensive radar surveys to identify ideal drilling locations that possessed a delicate balance of factors.
+  19.41  If the ice sheet is too thin, the climate record lacks high-resolution detail; if the ice is too thick, geothermal heat escaping from the Earth's mantle acts as an insulating blanket, melting the lowest and oldest layers at the bedrock.
+  33.41  Researchers needed a specific site where the ice was thick enough for a well-resolved climate record at the greatest depth, but not too thick that the oldest ice had already melted away.
+  43.94  They targeted a remote site in East Antarctica known as Little Dome C, where the ice was thick enough to preserve ancient layers but thin enough to prevent basal melting.
+  53.86  Sustained work at this site involved operating at an altitude of approximately 3,200 meters above sea level with an average summer temperature of minus 35 degrees Celsius.
+  65.51  This meticulous site selection paved the way for an ambitious international collaboration designed to push the boundaries of human knowledge beyond previous chronological limits, uniting twelve scientific institutions from ten European nations to unveil a continuous record of Earth's climate and atmospheric past.
+SCENE 06 (length 95s)
+  0.40  The Beyond EPICA Oldest Ice project united twelve scientific institutions across ten European countries in a historic quest to retrieve ice dating back 1.5 million years.
+  11.95  Coordinated by Italy through the Institute of Polar Sciences of the National Research Council and led by Professor Carlo Barbante, the multinational team endured punishing conditions on the high Antarctic plateau across multiple grueling field seasons.
+  27.03  Operating at an altitude of approximately 3,200 meters with average summer temperatures plummeting to minus 35 degrees Celsius, the project achieved a monumental milestone in early January 2025 by successfully drilling a 2,800-meter-long ice core at Little Dome C. Julien Westhoff, chief scientist in the field and a postdoctoral researcher at the University of Copenhagen, confirmed that the uppermost 2,480 meters contained an exceptionally high-resolution climate record stretching back more than
+  59.67  1.2 million years, with up to 13,000 years compressed into a single meter of ice.
+  66.51  Supported by funding from the European Commission and national agencies, the endeavor succeeded after more than two hundred days of drilling operations.
+  75.63  Researchers from institutions including the British Antarctic Survey played a central role by conducting continuous flow analysis on the deepest sections, revealing an unbroken sequence of climate cycles that helps explain why global rhythms shifted from 41,000-year to 100,000-year cycles.
+SCENE 07 (length 102.1s)
+  0.40  Following its extraction from the borehole, the precious ice core required an intricate logistics operation to preserve its structural and chemical integrity.
+  9.54  In late 2025, a dedicated team of thirty researchers, engineers, and specialists at the British Antarctic Survey in Cambridge completed the intensive melting and analysis of 190 meters of ice recovered from the bottom of the 2,800-meter core.
+  26.18  Dr. Liz Thomas, Head of the Ice Cores team at BAS, described the achievement as a historic moment that provides a definitive blueprint of Earth's climate evolution.
+  36.30  The BAS team utilized cutting-edge continuous flow analysis, a technique involving the ultra-slow melting of ice sections to simultaneously measure a suite of chemical elements, dust particles, and isotopic data.
+  49.58  This rigorous process yielded an unbroken sequence of climate cycles capturing a pivotal turning point in planetary history.
+  57.25  As part of this international collaboration funded by the European Commission, the project brought together experts from twelve institutions across ten European nations, including institutions dedicated to analysing greenhouse gases like carbon dioxide and methane.
+  73.34  Operating after successful drilling campaigns at Little Dome C in East Antarctica, the team's meticulous laboratory work directly addresses the fundamental mystery of why global climate rhythms shifted around one million years ago.
+  87.40  By processing these ancient sections under high pressure and strict protocols, the researchers successfully unlocked the oldest continuous ice core archive ever recovered, providing essential data to improve future climate predictions.
+SCENE 08 (chapter card: DRILLING BEYOND EPICA) (length 89.4s)
+  0.40  The primary scientific motivation behind retrieving a 1.2-million-year ice core involves solving one of the greatest puzzles in recent geological history.
+  10.23  Approximately one million years ago, Earth's climate system underwent a mysterious shift known as the Mid-Pleistocene Transition.
+  18.36  Before this transition, global ice ages followed a regular 41,000-year cycle dictated by subtle variations in Earth's orbital parameters.
+  28.04  Afterwards, the rhythm of the ice ages slowed dramatically, shifting into a dominant 100,000-year cycle of deep glaciation followed by brief interglacial warmth.
+  38.66  Scientists previously relied solely on marine sediment cores to study this era, but marine records cannot capture direct samples of ancient air.
+  47.84  By extending the continuous ice core record across this transition zone, researchers can finally measure how greenhouse gas concentrations evolved as the planet's fundamental climate rhythm transformed.
+  59.79  Because heat flows very slowly through large polar ice sheets, analyzing these deep cores provides an unbroken sequence of climate cycles capturing this pivotal turning point in planetary history.
+  71.42  Supported by funding from the European Commission, the international Beyond EPICA project recovered this unique record from Little Dome C to help explain why global rhythms shifted, yielding essential data to improve future climate predictions and understand natural greenhouse gas limits.
+SCENE 09 (length 93.1s)
+  0.40  Transporting ancient ice cores across oceans and continents without letting them melt presents a staggering engineering challenge.
+  7.79  In March 2025, the 1.2-million-year-old samples left Antarctica aboard the Italian icebreaker RV Laura Bassi, maintained at a strict storage temperature of minus 50 degrees Celsius.
+  21.89  The ship sailed to New Zealand before navigating global shipping routes to the port of Trieste in Italy, after which a specialized intermodal logistics operation managed by Lorma Logistic loaded the ice cores into advanced ISO twenty-foot C-Store containers equipped with clip-on generator units.
+  39.24  Gianluca Bianchi Fasani, lead researcher from the ENEA Antarctic Technical Unit, monitored internal thermal conditions in real time as three dedicated transport vehicles departed Trieste on April 23, 2025, for a 1,350-kilometer one-way road journey to Bremerhaven, Germany.
+  59.21  To ensure full environmental sustainability for the entire process, the vehicles, generators, and clip-on units were powered exclusively by hydrotreated vegetable oil derived from renewable sources, which significantly reduced carbon dioxide emissions along the route.
+  75.74  The convoy successfully completed its journey on April 25, 2025, delivering the ice safely to the Alfred Wegener Institute, where subsequent analyses conducted throughout the year confirmed beyond doubt that the samples preserve an unbroken atmospheric archive.
+SCENE 10 (length 103.5s)
+  0.40  Every technical and logistical detail of the overland transport was managed with absolute precision to safeguard the integrity of the priceless scientific samples collected from the Mario Zucchelli scientific station in Antarctica.
+  13.54  These ancient samples, extracted from a depth of up to 2,800 meters, contain crucial information about the Earth's climatic and atmospheric history, providing valuable data dating back over 1.2 million years.
+  28.04  Two backup vehicles were prepared alongside the primary transport truck to guard against any mechanical anomalies during the 1,350-kilometer one-way road journey from the port of Trieste, which departed on Wednesday, April 23rd, 2025.
+  43.88  To ensure full environmental sustainability for the operation, the transport vehicles, generators, and refrigeration units were powered exclusively by hydrotreated vegetable oil derived from renewable sources, drastically reducing carbon dioxide emissions along the route.
+  60.77  For the journey, three vehicles were equipped with ISO 20-foot C-Store containers featuring advanced temperature control systems and clip-on genset units capable of maintaining a constant temperature of minus 50 degrees Celsius throughout, while Gianluca Bianchi Fasani, lead researcher from the ENEA Antarctic Technical Unit, monitored internal thermal conditions in real time.
+  83.22  The convoy successfully completed its journey on April 25, 2025, delivering the ice safely to the Alfred Wegener Institute, where subsequent analyses conducted throughout the year confirmed beyond doubt that the extracted ice samples preserve an unbroken atmospheric archive more than 1.2 million years old.
+SCENE 11 (length 79.3s)
+  0.40  Beneath the main climate record, the deepest 210 meters of the Beyond EPICA core resting just above the bedrock presented an entirely different scientific puzzle.
+  10.50  This basal ice is heavily deformed, potentially mixed or refrozen, and originates from ancient processes largely unmapped by standard glaciology.
+  20.25  Researchers hope that advanced analysis of this lowest segment will test existing theories about the mechanical behavior of subglacial ice and reveal the long-term glaciation history of East Antarctica.
+  31.88  The old ice forming this base segment is of unknown origin, and it is hoped that advanced analysis could help test previous theories about the behavior of refrozen ice under the Antarctic ice sheet.
+  43.33  There remains even a tantalizing possibility that pre-Quaternary ice, dating back more than 2.58 million years, could be discovered within these twisted basal layers.
+  54.18  Dating the underlying rock formations could ultimately reveal precisely when this sector of the Antarctic continent was last free of ice.
+  62.57  Furthermore, the 2800-metre ice core samples containing this foundational data must now be transported carefully back to Europe using specialized cold containers maintained under a strict logistics strategy to preserve their invaluable scientific contents.
+SCENE 12 (chapter card: THE MID-PLEISTOCENE SHIFT) (length 71.4s)
+  0.40  During late 2025, the Australian Antarctic Program kicked off a major field season for the Million Year Ice Core project at Dome C North, complementing the Beyond EPICA team's historic core processing.
+  13.35  A massive tractor-traverse team led by Damien Beloin departed Casey station on November 1 for a grueling 1,168-kilometer journey across the polar plateau, taking fifteen to eighteen days to reach the drilling site.
+  28.07  Using six heavy tractors and twenty sleds, the team hauled nearly 500 tonnes—specifically 493 tonnes—of scientific equipment, fuel, and food to establish a remote drilling camp.
+  41.28  Royal Australian Air Force C-17A Globemaster III aircraft supported the mission by airdropping sixty hundred kilograms per drop, totaling twelve tonnes of specialized drilling supplies directly onto the ice at Casey station in preparation for the summer season.
+  57.27  This airdrop operation formed part of Operation Southern Discovery 2025–26 and marked a decade of military logistical backing for deep Antarctic science since the Australian Defence Force began its support.
+SCENE 13 (length 85.2s)
+  0.40  To decode the multi-layered records trapped within ice sheets, investigators perform various physical property analyses on the retrieved core samples.
+  9.42  These detailed laboratory methods include visual layer counting to examine annual snowfall bands, electrical conductivity tests to identify seasonal changes and major volcanic events, and specific assays for solid particle inclusions such as volcanic ash, cosmic-ray-produced beryllium-10 isotopes, and wind-blown dust layers that correlate with arid glacial epochs.
+  32.17  Placing electrodes with a high voltage on the surface of an ice core measures electrical conductivity along its length, revealing periodic variations and non-seasonal events like forest fires and volcanic eruptions.
+  44.97  Furthermore, researchers examine impurities such as sea salt ions in coastal regions, alongside radioactive elements that help synchronize timelines across multiple cores.
+  56.06  Because heat flows very slowly through large ice sheets, borehole temperatures serve as an additional indicator of past climate conditions.
+  64.39  By combining visual inspections, physical property measurements, and impurity assays with isotopic proxies, investigators reconstruct ancient temperature histories and atmospheric dynamics over hundreds of millennia, providing essential empirical constraints on past climate evolution and the future stability of Earth's climate machinery.
+SCENE 14 (length 80.2s)
+  0.40  In early 2025, the international Beyond EPICA Oldest Ice project reached a monumental milestone at Little Dome C, successfully drilling a 2,800-meter-long ice core from the Antarctic ice sheet.
+  13.96  Chief scientist Julien Westhoff confirmed that the uppermost 2,480 meters contain an exceptionally high-resolution climate record stretching back more than 1.2 million years, with up to 13,000 years compressed into a single meter of ice.
+  30.05  Supported by funding from the European Commission, the multinational project united twelve scientific institutions from ten European countries to unveil this continuous archive.
+  41.20  Operating on the high Antarctic plateau at an altitude of approximately 3,200 meters with average summer temperatures of minus 35 degrees Celsius, the team endured punishing conditions across more than two hundred days of drilling operations.
+  56.40  Meanwhile, natural blue ice regions like the Allan Hills expose horizontal sequences of ancient strata alongside multi-thousand-meter cores.
+  65.66  Analyzing the tiny gas bubbles preserved within both of these deposits yields direct measurements of paleoatmospheric chemistry, revealing how greenhouse gas concentrations evolved as the planet's fundamental climate rhythm transformed.
+SCENE 15 (length 84.3s)
+  0.40  In addition to carbon dioxide, ice cores preserve records of other potent atmospheric trace gases, including methane and nitrous oxide.
+  9.46  Methane is naturally produced in wetlands and lakes, linking its atmospheric concentration directly to the strength of low-latitude monsoons and tropical summer insolation.
+  19.99  Because insolation is governed by predictable astronomical orbital cycles, shifts in ancient methane levels provide an independent dating mechanism to synchronize core depths with established astronomical timescales.
+  32.96  Furthermore, nitrous oxide levels are also correlated with glacial cycles, and measurements of gases such as methane can be used to connect the chronology of a Greenland core with an Antarctic core.
+  44.90  Similarly, the relative ratio of oxygen and nitrogen molecules trapped in the ice retains an imprint of historical summer insolation intensity, as oxygen is lost more easily than nitrogen when air is gradually trapped by snow turning to firn and then ice.
+  60.17  Combining these diverse gas proxies allows researchers to construct robust, multi-parameter chronologies that link polar climate dynamics with global solar forcing, while diffusion processes in the trapped air—determined by measuring the nitrogen-15 to nitrogen-14 ratio alongside neon, krypton, and xenon—help infer firn layer thickness and past mean ocean temperatures.
+SCENE 16 (chapter card: THE ALLAN HILLS SECRET) (length 90.2s)
+  0.40  To retrieve ice core samples extending thousands of meters down into polar ice sheets, researchers utilize specialized mechanical systems such as hand augers for shallow holes, or electromechanical and thermal drills for deeper depths.
+  14.57  Below roughly four hundred meters, dry drilling becomes impractical as the weight of overlying ice causes holes to close, requiring the deployment of liquid-filled wet drilling techniques.
+  25.66  To maintain borehole stability and balance surrounding pressures, drilling fluids must possess low kinematic viscosity in order to reduce tripping times while also minimizing environmental toxicity and contamination.
+  39.01  Historically, these fluid compounds include alcohol solutions, esters like n-butyl acetate, and kerosene-based products mixed with fluorocarbons or foam-expansion agents.
+  50.26  While traditional rotary systems require the continuous disconnection and reconnection of long strings of drill pipe, modern wireline and cable-suspended downhole assemblies allow the core barrel to be hoisted directly to the surface on an armored cable.
+  64.98  These cable-suspended systems are powered through the cable and utilize anti-torque devices such as leaf-springs against the borehole wall, while storing cuttings in an upper downhole chamber.
+  76.02  When thermal drills are used in temperate ice, melted water can refreeze on bits or fracture cores under high stress, making cable-suspended electromechanical designs the most reliable approach for deep coring operations.
+SCENE 17 (length 82.4s)
+  0.40  The analysis of ancient air bubbles extracted from both deep cores and blue ice deposits has fundamentally reshaped our understanding of Earth's natural greenhouse gas limits, providing vital context for contemporary climate studies.
+  14.50  Data compiled across the overlapping records demonstrate that atmospheric carbon dioxide concentrations during the warmest interglacial periods of the past 800,000 years never exceeded the baseline levels experienced before the dawn of the industrial era.
+  30.15  Coordinator Carlo Barbante noted that current anthropogenic carbon dioxide levels are now roughly fifty percent higher than at any point in the past 800,000 years.
+  41.02  By pushing the observational window back past 1.2 million years, scientists can now examine earlier interglacial worlds that experienced different orbital configurations, testing climate models against conditions that occurred long before human civilization began altering the atmosphere.
+  58.44  These paleoclimate records run diagnostic checks on Earth's operating system, offering critical foresight into how ice sheets and marine ecosystems will react in the centuries ahead while helping researchers understand the fundamental tipping points of our planet's climate machinery as modern global temperatures continue to rise in response to unprecedented atmospheric carbon dioxide increases.
+SCENE 18 (length 73.1s)
+  0.40  Over the depth range known as the brittle ice zone, bubbles of air are trapped in the ice under great pressure, which can exert a stress exceeding the tensile strength of the ice and result in cracks and spall when the core is brought to the surface.
+  13.89  To address these challenges and mitigate damage, several techniques can be employed during drilling and recovery operations.
+  21.38  Liners can be placed inside the drill barrel to enclose the core before it is brought to the surface, though this can make it difficult to clean off the drilling fluid.
+  30.66  Another approach involves breaking the cores into one-meter lengths directly in the hole, since cores are most brittle right at the surface, while extruding the core from the drill barrel into a net helps keep it together if it shatters.
+  43.58  Furthermore, brittle cores are frequently allowed to rest in storage at the drill site for some time, sometimes up to a full year between drilling seasons, which allows the ice to gradually relax.
+  54.97  Keeping the processing facilities at very low temperatures also limits thermal shocks.
+  60.49  At greater depths, the air disappears into clathrates and the ice becomes stable again, returning higher quality samples for ongoing scientific analysis across international research projects.
+SCENE 19 (length 77.8s)
+  0.40  Understanding how Earth's climate responded to natural greenhouse gas fluctuations in deep time is no mere academic exercise.
+  8.73  As modern global temperatures rise in response to unprecedented atmospheric carbon dioxide increases, paleoclimate records provide the only empirical constraint on how ice sheets, sea levels, and marine ecosystems will react in the centuries ahead.
+  24.36  The transition from 41,000-year glacial cycles to 100,000-year cycles remains one of the critical keys to understanding the tipping points of our planet's climate machinery.
+  35.70  By recovering and analyzing ice that formed over a million years ago, researchers are effectively running diagnostic checks on Earth's operating system, gaining vital foresight into where our current trajectory may lead.
+  48.57  Because heat flows very slowly through large polar ice sheets, analyzing these deep cores provides an unbroken sequence of climate cycles capturing this pivotal turning point in planetary history.
+  60.19  Supported by funding from the European Commission, international research teams recovered these unique records from East Antarctica to help explain why global rhythms shifted, yielding essential data to improve future climate predictions and understand natural greenhouse gas limits.
+SCENE 20 (length 61.9s)
+  0.40  Deep within refrigerated vaults around the world, archived segments of ancient ice rest quietly in metallic supports, waiting for future analytical breakthroughs as a substantial fraction of each core is archived for future tests.
+  14.06  These frozen cylinders represent fragile fragments of lost worlds, preserving the silent breath of atmospheres that existed long before humans walked the Earth.
+  23.84  As laboratory techniques continue to advance, the microscopic air bubbles locked inside these ice cores will yield even finer details about the rhythms of our dynamic planet, allowing researchers to measure greenhouse gases directly by subliming core samples in a vacuum at low temperatures.
+  41.02  The ice remembers every warm summer and every crushing glacial advance, holding the physical evidence of a planetary past that continues to shape our shared future while scientists make samples available for testing and run diagnostic checks on Earth's operating system.
+  56.67  Subscribe to Deep Time for more journeys into Earth's lost history.
