@@ -81,14 +81,23 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "note": "pictures, labels and two script lines corrected by Claude",
-   "at": "2026-12-29T23:18:41.908Z"
+   "at": "2026-12-30T01:46:24.370Z",
+   "started": "2026-12-30T00:11:37.844Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-missoula-floods/draft-preview.mp4",
+    "realPct": 61,
+    "aiPct": 28,
+    "warnings": 33,
+    "summary": "169 shots · 22.6 min · real 61% · AI 28% · graphics 2% · stock 9% · 15 video clips · 17 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 5685
   },
   "approve_draft": {
-   "status": "todo",
-   "at": "2026-12-29T23:18:41.910Z"
+   "status": "waiting",
+   "at": "2026-12-30T01:46:24.371Z"
   },
   "delivery": {
    "status": "todo"
@@ -182,5 +191,5 @@
    "note": "pictures, labels and two script lines corrected by Claude"
   }
  ],
- "updated": "2026-12-29T23:18:41.910Z"
+ "updated": "2026-12-30T01:46:24.371Z"
 }
