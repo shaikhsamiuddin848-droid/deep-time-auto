@@ -96,11 +96,16 @@
    "seconds": 5017
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T07:24:10.065Z"
+   "status": "done",
+   "at": "2026-12-30T09:41:24.700Z",
+   "note": "approved online",
+   "error": null
   },
   "delivery": {
-   "status": "todo"
+   "status": "failed",
+   "error": "cloud render failure: https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/52723600506",
+   "started": "2026-12-30T09:41:24.737Z",
+   "at": "2026-12-30T10:15:59.892Z"
   },
   "mix": {
    "status": "todo"
@@ -169,7 +174,12 @@
    "at": "2026-12-30T05:22:22.908Z",
    "stage": "draft",
    "note": "130 real photos added, unrelated clips and invented scientists removed, 3 script lines corrected (Claude)"
+  },
+  {
+   "at": "2026-12-30T09:41:24.700Z",
+   "stage": "approve_draft",
+   "note": "approved online"
   }
  ],
- "updated": "2026-12-30T07:24:10.065Z"
+ "updated": "2026-12-30T10:15:59.892Z"
 }
