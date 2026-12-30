@@ -14,6 +14,19 @@ const STOP = new Set("the and for with from into over under about after before m
 const strip = (h) => String(h || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const keyWords = (s) => String(s).toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !STOP.has(w));
 
+// too exact phrases ("J Thomson 1871 tillite Islay Scotland") find nothing: try the same words with one less, down to two
+// (never a person's name alone: "J Thomson" brings other people of that name; the last two words only with a place or name in them, "aerial view" is anything)
+const cap = (w) => /^\p{Lu}/u.test(w);
+const shorter = (q) => {
+  const w = String(q).replace(/\b(1[5-9]|20)\d\d\b/g, "").split(/\s+/).filter(Boolean), out = [];
+  for (let n = w.length - 1; n >= 2 && out.length < 4; n--) if (!w.slice(0, n).every(cap)) out.push(w.slice(0, n).join(" "));
+  const end = w.slice(-2); if (w.length > 2 && end.some(cap)) out.push(end.join(" "));
+  return out;
+};
+const NOT_PICTURES = /\b(logo|narrator|microphone|render|intro|outro|title card)\b/i; // phrases about the video itself, not about its subject
+// one photographer's series ("Tillite (Elatina Formation …) 1…40") filled Snowball Earth with the same cliff: five of a kind are enough
+const SERIES = 5, kin = (title) => title.replace(/^File:/, "").replace(/\.[^.]+$/, "").toLowerCase().replace(/[^\p{L}]+/gu, " ").trim().slice(0, 32);
+
 export default async function photos(slug) {
   const t = topicOf(slug), dir = dirOf(slug), log = logTo(slug, "photos"), t0 = Date.now();
   const foot = path.join(dir, "footage"); mkdirSync(foot, { recursive: true });
@@ -21,14 +34,22 @@ export default async function photos(slug) {
   const Q = [...(t.photoQueries || [])].map((q) => [q, 0]);
   for (const s of outline.scenes) for (const q of s.photoQueries || []) Q.push([q, s.n]);
   if (!Q.length) Q.push([t.topic, 0]);
+  for (let i = Q.length - 1; i >= 0; i--) if (Q.length > 1 && NOT_PICTURES.test(Q[i][0])) Q.splice(i, 1);
   const exclude = t.photoExclude?.length ? new RegExp(t.photoExclude.join("|"), "i") : null;
   // 1. search (api.wikimedia.org; commons.wikimedia.org's own API is blocked on the PC's network)
-  const seen = new Map();
+  const seen = new Map(), kinds = new Map(), room = (title) => { const k = kin(title), n = kinds.get(k) || 0; if (n >= SERIES) return false; kinds.set(k, n + 1); return true; };
   for (const [query, scene] of Q) {
     let j = {};
-    try { j = JSON.parse(curl(`https://api.wikimedia.org/core/v1/commons/search/page?q=${encodeURIComponent(query)}&limit=30`)); } catch (e) { log("· search failed:", query); continue; }
+    for (const q of [query, ...shorter(query)]) {
+      let r = null;
+      for (let k = 0; k < 3 && !r; k++) try { r = JSON.parse(curl(`https://api.wikimedia.org/core/v1/commons/search/page?q=${encodeURIComponent(q)}&limit=30`)); } catch { await sleep(4000 * (k + 1)); }
+      if (!r) { log("· search failed:", q); continue; }
+      if ((r.pages || []).length > (j.pages || []).length) j = r;
+      if ((j.pages || []).filter((p) => /\.(jpe?g|png|tiff?)$/i.test(p.title)).length >= 4) { if (q !== query) log(`· "${query}" was too exact, used "${q}"`); break; }
+      await sleep(500);
+    }
     let k = 0;
-    for (const p of j.pages || []) if (/^File:.*\.(jpe?g|png|tiff?)$/i.test(p.title) && !SKIP.test(p.title) && !seen.has(p.title)) seen.set(p.title, { query, scene, rank: k++ });
+    for (const p of j.pages || []) if (/^File:.*\.(jpe?g|png|tiff?)$/i.test(p.title) && !SKIP.test(p.title) && !seen.has(p.title) && room(p.title)) seen.set(p.title, { query, scene, rank: k++ });
     log(`· "${query}" → ${k} new`);
     await sleep(500);
   }
