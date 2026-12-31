@@ -24,76 +24,101 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T06:19:13.372Z",
+   "status": "todo",
+   "at": "2026-12-31T00:55:24.402Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 3955 words",
-   "request": null,
+   "request": "Write a completely new script. The current one repeats whole sentences and reads instructions aloud. Every scene tells something new and concrete, in everyday spoken language like a storyteller talking to a friend; short sentences; max three numbers per scene; answer clearly why it is so. Never mention maps being drawn, sources or scenes.",
    "error": null
   },
   "approve_script": {
-   "status": "done",
-   "at": "2026-12-30T18:01:18.515Z",
-   "note": "approved online: automatic approval",
-   "error": null
+   "status": "todo",
+   "at": "2026-12-31T00:55:24.404Z",
+   "note": null,
+   "error": null,
+   "request": null
   },
   "voice": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T18:24:04.333Z",
-   "at": "2026-12-30T18:32:13.840Z",
-   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "at": "2026-12-31T00:55:24.406Z",
+   "note": null,
    "result": {
     "credits": 0,
     "minutes": 28.6
    },
-   "seconds": 490
+   "seconds": 490,
+   "request": null
   },
   "photos": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T18:34:09.680Z",
-   "at": "2026-12-30T19:12:58.643Z",
+   "at": "2026-12-31T00:55:24.408Z",
    "result": {
     "photos": 135,
     "searched": 60
    },
-   "seconds": 2328
+   "seconds": 2328,
+   "request": null,
+   "note": null
   },
   "renders": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "started": "2026-12-30T19:24:10.655Z",
-   "at": "2026-12-30T20:26:12.855Z",
-   "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)",
+   "at": "2026-12-31T00:55:24.409Z",
+   "note": null,
    "result": {
     "ai": 24,
     "real": 144,
     "sheets": 9,
     "skipped": null
    },
-   "seconds": 3722
+   "seconds": 3722,
+   "request": null
   },
   "plan": {
-   "status": "done",
-   "at": "2026-12-30T22:58:46.054Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: ",
+   "status": "todo",
+   "at": "2026-12-31T00:55:24.411Z",
+   "note": null,
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:55:24.412Z"
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:55:24.414Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:55:24.415Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:55:24.416Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2026-12-31T00:55:24.418Z"
   }
  },
  "log": [
@@ -168,5 +193,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-30T22:58:46.054Z"
+ "updated": "2026-12-31T00:55:24.418Z"
 }
