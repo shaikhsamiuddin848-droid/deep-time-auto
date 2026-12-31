@@ -1,0 +1,570 @@
+You are the picture editor for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs). Video: "What They Found Inside the Oldest Ice on Earth".
+I am attaching 6 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least ONE THIRD of the running time must be REAL material (cNNN photos: fossils, cores, sites, ships, museum specimens, maps). AI renders (aNN) show what no camera could: the past, extinct animals, the deep, cut-aways. Never show a real photo of a DIFFERENT site/fossil while the narration names this one; mark wrong-place, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds (never under 3.5 s, never over 9 s); every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; vary render / real photo / graphic; reuse a picture at most 3 times in the whole video.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open.
+- Big numbers on 4–8 key facts the narration says: on a picture beat add "num": {"big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "short line", "to": 6.5 (optional count-up, plain number)}.
+- Era strip when the story jumps in time: {"t": …, "s": "g:era", "era": {"label": "66 MILLION YEARS AGO", "pos": 0.0-1.0 (where on the strip; 1 = today), "left": "OLDEST POINT", "right": "TODAY", "title": "SHORT TITLE"}}.
+- Timeline for a sequence of dated discoveries: {"s": "g:timeline", "timeline": [["1909", "the giant jaw"], ["2022", "3D model"]], "hi": index of the item to light}.
+- A short quote the narration reads from a paper/interview: {"s": "g:quote", "quote": {"text": "…", "by": "WHO · PAPER YEAR"}}.
+- "note": "SHORT TRUE CAPTION" on real photos where it adds information (what, where, year); not on every shot. "pos": "50% 20%" to keep the top of a portrait photo.
+- music: 4–7 sections [track, first scene] from: dark-fog, deep-haze, dreams-become-real, ossuary-1, the-descent (slow ambient / wonder / low tension; switch at chapters).
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "era": "66 MILLION YEARS AGO" (optional), "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words total that do NOT repeat the title, one big focal subject, no real people.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{
+ "kinds": { "c001": "real", "c002": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "MEGALODON TOOTH · FLORIDA", "num": { "big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "three times a great white's" } }, { "t": 11.9, "s": "g:era", "era": { "label": "23 MILLION YEARS AGO", "pos": 0.6, "left": "66 MYA", "right": "TODAY", "title": "THE MIOCENE" } } ],
+  "02": [ { "t": 0, "s": "c019" } ]
+ },
+ "music": [["deep-haze", "01"], ["the-descent", "05"]],
+ "thumbs": [ { "img": "a03", "l1": "NOT A", "hl": "GREAT WHITE", "side": "left", "era": "23–3.6 MILLION YEARS AGO", "pos": "90% 10%", "zoom": "118%", "size": "96" } ]
+}
+```
+"kinds": give "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Antarctica 6400px from Blue Marble.jpg | Antarctica. An orthographic projection of NASA's Blue Marble data set (1 km resolution global satellite composite). "MOD | 2006-10-05 | scene 9
+c002 | real | Pluto-01 Stern 03 Pluto Color TXT.jpg | NASA's New Horizons spacecraft captured this high-resolution enhanced color view of Pluto on July 14, 2015. The image co | 2015-07-14 | scene 8
+c003 | real | Jerusalem-2013(2)-Temple Mount-Dome of the Chain (south exposure).jpg | The Dome of the Chain (Arabic: قبة السلسلة, Qubbat al-Silsila), on the Temple Mount in the Old City of Jerusalem. The Do | 2013-11-14 | scene 5
+c004 | real | Les Corvettes L'Astrolabe, watercolour by A. Mayer 1838 slnsw.jpg | The Astrolabe and the Zelee caught in Antarctic ice, watercolour by A. Mayer. (1838), State Library of New South Wales V | 1838 | scene 1
+c005 | real | Scientist examines an ice core.jpg | This ice core was recovered as part of the WAIS DIvide ice core project, which recovered the most detailed record yet of | 2008-01-18 | scene 2
+c006 | real | Hydraulic-drill-rig-was-transported-using-snow-machines 7846667532 o (4008328664 | NGEE Arctic field research in Alaska | 2012-04-13 | scene 2
+c007 | real | Europa Clipper's Mass Spectrometer.jpg | Europa Clipper MASPEX Instrument PATLO MASPEX instrument setup and testing with SwRI (Southwest Research Institute) team | 2022-12-20 | scene 3
+c008 | real | Antarctica High Plateau (ann14031a).tif | A 3D view of Antarctica, highlighting its high plateau ridge where the best astronomical sites lie. The ridge runs acros | 4 November | scene 4
+c009 | real | 201 Dome Mosque 02.jpg | Top view of 201 Dome Mosque, Tangail District, Bangladesh. | Taken on 2 | scene 5
+c010 | real | Nivas Ramisetty Speaks - Icebreaker Activity - Pre Conference Session - Wikiconf | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c011 | real | Alaska Marine Lines refrigerated containers.jpg | Alaska Marine Lines refrigerated containers at the Port of Whittier in Whittier, Alaska. Lynden Transport operates barge | Taken on 1 | scene 6
+c012 | real | 1994 dallmann05 hg.jpg | Dallmann laboratory on King George Island, Antarctica. The lab ist operated by the Alfred Wegener Institute for Polar an | 1994-02 | scene 7
+c013 | real | Cathode surface 2.jpg | Color-enhanced scanning electron microscopy (SEM) image of a field emission cathode surface after use. Field of view = 2 | 2020-05-20 | scene 8
+c014 | real | Cotswold Hills Panorama, 2008.jpg | Cotswold Hills Panorama, 2008. View from tank top. | 2008-12-08 | scene 9
+c015 | real | VIEW OF PLANT FABRICATED EQUIPMENT IN THE COATINGS LABORATORY. A MASS SPECTROMET |  | scene 10
+c016 | real | Former Australian Antarctic Program Caterpillar D4 tractor on display at the Nat | A former Australian Antarctic Program Caterpillar D4 tractor on display at the National Museum of Australia | 2026-08-01 | scene 12
+c017 | real | USAF, RAAF integrate aircrew during 3-ship (7525370).jpg | Soldiers assigned to the Royal Australian Army 176th Air Dispatch Squadron load cargo onto a U.S. Air Force C-17 Globema | Taken on 1 | scene 12
+c018 | real | CLB-6 Participates in Polar Plunge as Part of Extreme Cold Weather Training Cour | U.S. Marines with Combat Logistics Battalion 6, Combat Logistics Regiment 2, 2nd Marine Logistics Group, hike back to ca | Taken on 2 | scene 12
+c019 | real | Annual greenhouse gas index (1980-2017)-ar.png | مؤشر غازات الدفيئة السنوي: يشهد التأثير الإشعاعي (تأثير الاحترار) لغازات الدفيئة طويلة العمر في الغلاف الجوي للأرض نمواً | 2022-10-07 | scene 17
+c020 | real | Landforms in and around Shalbatana Vallis in Xanthe Terra (DLR 5c589f2b).jpg | The 'main attraction' in this approximately 220 by 110 kilometre section of the Xanthe Terra highland region is the Shal | 8 May 2026 | scene 18
+c021 | real | Electrical conductivity meter.jpg | View of an electrical conductivity meter. Radiometer Copenhagen CDM210. | 2007-09-25 | scene 18
+c022 | real | Liu 2023 tipping point teleconnections.png |  | scene 19
+c023 | real | Ponds on the Ocean, ICESCAPE.jpg | NASA image acquired July 12, 2011 If you have never been north of the Arctic Circle, it is easy to imagine that the “ice | 2011-07-14 | scene 2
+c024 | real | HR-ICP-MS, high-resolution inductively coupled plasma ionization mass spectromet | HR-ICP-MS: high-resolution inductively coupled plasma ionization mass spectrometer used for multi-element analysis of wi | 2021-01-08 | scene 3
+c025 | real | Antarctica High Plateau (ann14031a).jpg | A 3D view of Antarctica, highlighting its high plateau ridge where the best astronomical sites lie. The ridge runs acros | 4 November | scene 4
+c026 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c027 | real | Dallmann-lab awi hg.jpg | Dallmann laboratory on King George Island, Antarctica. The lab ist operated by the Alfred Wegener Institute for Polar an | 1994-02 | scene 7
+c028 | real | From coffee bean to instant coffee 01.jpg | Coffee bean, imaged by scanning electron microscope | 2020-10-25 | scene 8
+c029 | real | Misty landscape - Flickr - sharp pics.jpg | The view of the Tuggeranong Valley from Urambi Hills is one of my favourites. The light and mood are always changing. | Taken on 6 | scene 9
+c030 | real | Air-tractor in motion.jpg | Air-tractor sledge (damaged Vickers REP monoplane used minus its mainplanes as a tractor.), Australasian Antarctic Exped | 1912 | scene 12
+c031 | real | USAF, RAAF deliver cargo during bilateral exercise (7525438).jpg | A joint precision airdrop system bundle is deployed from a U.S. Air Force C-17 Globemaster III during Exercise Global De | Taken on 1 | scene 12
+c032 | real | CLB-6 Participates in Polar Plunge as Part of Extreme Cold Weather Training Cour | U.S. Marines with Combat Logistics Battalion 6, Combat Logistics Regiment 2, 2nd Marine Logistics Group, hike back to ca | Taken on 2 | scene 12
+c033 | real | Estimating Greenhouse Gas Concentration from Space using Machine Learning at Lab | Estimating Greenhouse Gas Concentration from Space using Machine Learning This year, two satellites are challenging the  | 2025-04-28 | scene 17
+c034 | real | Ice core drill head.jpg | This drill was used as part of the WAIS Divide ice core project to collect an ice core that contained a record of how an | 2011-01-12 | scene 18
+c035 | real | Antarctic snow pit.jpg | This covered snow pit in Antarctica is illuminated by sun light shining through the snow from an adjacent pit. The dark  | 2008-12-30 | scene 2
+c036 | real | Jerusalem-2013-Temple Mount-Dome of the Rock & Chain 02.jpg | The Dome of the Chain (Arabic: قبة السلسلة, Qubbat al-Silsila) in front of The Dome of the Rock (Arabic: مسجد قبة الصخرة | 2013-03-24 | scene 5
+c037 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c038 | real | 1994 dallmann08 hg.jpg | Dallmann laboratory of the Alfred Wegener Institute on King George Island, northern tip of Antarctic Peninsula, during i | 1994 | scene 7
+c039 | real | Lunatisporites transversundatus (Jansonius, 1962) Fisher, 1979.jpg | Early Triassic (251 Ma) gymnosperm pollen Lunatisporites transversundatus (Jansonius) Fisher from the Vologda Region (Eu | 2022-08-03 | scene 8
+c040 | real | 2010 Spring on the Antarctic Peninsula.jpg | Nearly cloud-free view of the northern tip of the Antarctic Peninsula. The peninsula and the surrounding islands are rap | 2010-11-15 | scene 9
+c041 | real | Air-tractor1.jpg | Portrait of Francis Bickerton with air-tractor (made using Vickers REP damaged in Australia minus mainplane), Australasi | 1912 | scene 12
+c042 | real | USAF, RAAF deliver cargo during bilateral exercise (7525437).jpg | A joint precision airdrop system bundle is deployed from a U.S. Air Force C-17 Globemaster III during Exercise Global De | Taken on 1 | scene 12
+c043 | real | Estimating Greenhouse Gas Concentration from Space using Machine Learning at Lab | Estimating Greenhouse Gas Concentration from Space using Machine Learning This year, two satellites are challenging the  | 2025-04-28 | scene 17
+c044 | real | Conductivity meter.JPG | View of an electical conductivity meter | 2012-02-18 | scene 18
+c045 | real | NASA's GROVER Debuts On Greenland’s Ice Sheet.jpg | NASA's new Earth-bound rover began testing on the Greenland ice sheet this week. GROVER, which stands for both Greenland | 2013-05-10 | scene 2
+c046 | real | Dome of Cappella Paolina in Santa Maria Maggiore (Roma).jpg | The Dome of Cappella Paolina in Santa Maria Maggiore (Roma) | scene 5
+c047 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c048 | real | Mass-spectrometer awi hg.jpg | Mass-spectrometer (Finnigan MAT251) for measuring stable carbon (12C/13C) and oxygen (16O/18O) isotopes in carbonaceous  | Photograph | scene 7
+c049 | real | Дыхальце куколки бабочки.jpg | The spiracle of a butterfly pupa in a scanning electron microscope | 2022-03-25 | scene 8
+c050 | real | Bickerton repairs the Air-tractor, Antarctica, 1912-1913, Frank Hurley.jpg | Bickerton repairs the Air-tractor in the hangar (left to right Bage, Ninnis, Bickerton, Cape Denison, Antarctica, 1912-1 | 2019-11-25 | scene 12
+c051 | real | USAF, RAAF deliver cargo during bilateral exercise (7525440).jpg | A joint precision airdrop system bundle is readied to be deployed from a U.S. Air Force C-17 Globemaster III during Exer | Taken on 1 | scene 12
+c052 | real | Global CO2 Emissions in 2022.png | The graph was produced for the International Energy Agency's CO2 Emissions in 2022 report. | 2023-03-02 | scene 17
+c053 | real | Annual greenhouse gas index (1980-2017).png | Warming influence of greenhouse gases over the past several decades Outdated description: The warming influence of green | 2020-08-24 | scene 17
+c054 | real | NGRIP ice core 3070.10–3070.40 m depth.png | en:NGRIP Ice core at 3070.10–3070.40 m depth, bag 5583. Shows unusually large crystals (up to 10cm) formed at this depth | 2011-02-28 | scene 18
+c055 | real | NASA's GROVER Debuts On Greenland’s Ice Sheet (wallpaper).jpg | NASA's new Earth-bound rover began testing on the Greenland ice sheet this week. GROVER, which stands for both Greenland | 2013-05-10 | scene 2
+c056 | real | US Capitol dome Jan 2006.jpg | The dome of the US Capitol building. | 2006-01 | scene 5
+c057 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c058 | real | 1994 dallmann02 hg.jpg | Opening of the Dallmann-Laboratory, station of the Alfred Wegener Institute on King George Island, close to station Juba | 1994 | scene 7
+c059 | real | Stone Flower (Кам’яна квітка).jpg | Image of indium phosphide nanocrystalline surface obtained by electrochemical etching. On the surface, crystals of indiu | 2015-04-05 | scene 8
+c060 | real | USAF, RAAF deliver cargo during bilateral exercise (7525439).jpg | U.S. Air Force Senior Airman Jo Besse, 535th Airlift Squadron loadmaster, prepares to deploy a joint precision airdrop s | Taken on 1 | scene 12
+c061 | real | Imaging Spectrometer Methane Test Setup (PIA26097).jpg | Methane, a potent greenhouse gas, is contained in a glowing cylinder during a September 2023 test conducted by engineers | Taken on 1 | scene 17
+c062 | real | Neutrophil with anthrax copy.jpg | Neutrophil engulfing anthrax bacteria, taken with a Leo 1550 scanning electron microscope. Scale bar is 5 micrometers. | 2005-11 | scene 8
+c063 | real | Jerusalem-2013(2)-Aerial-Temple Mount-(south exposure).jpg | Southern aerial view of the Temple Mount (Hebrew: הַר הַבַּיִת‎, Har HaBáyit, Arabic: الحرم الشريف‎, al-Ḥaram al-Šarīf), | 2013-11-15 | scene 5
+c064 | real | Ice core drill.jpg | This drill was used as part of the WAIS Divide ice core project to collect an ice core that contained a record of how an | 1899-11-30 | scene 18
+c065 | real | Building the dome of the ESO 3 6-metre telescope (ehpa-10-1975-360-dome-c).jpg | A beam for the dome of the ESO 3.6-metre telescope. | 16 March 2 | scene 5
+c066 | real | Icebreaker Activity - Pre Conference Session - Wikiconference India 2023 - Hyder | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c067 | real | Giant-box-corer hg.jpg | Giant box corer (spade corer); used on research vessels to take undisturbed surface samples (50 x 50 cm, 50 cm deep) fro | 1985 | scene 7
+c068 | real | A tractor at Scott Base begins its journey to the Antarctic Plateau during the C | A unit of the New Zealand tractor train, with sledge in tow, setting out across the Ross Ice Shelf, beginning the journe | 1957 | scene 12
+c069 | real | USAF, RAAF deliver cargo during bilateral exercise (7525436).jpg | U.S. Air Force, Royal Australian Air Force, and Royal Australian Army personnel prepare a joint precision airdrop system | Taken on 1 | scene 12
+c070 | real | Annual CO2 emissions by region, 2021.png | Annual CO2 emissions by region | 2023-11-02 | scene 17
+c071 | real | Ice core researchers from AWI drilling at the EastGRIP ice core site, Greenland  | Ice core researchers from AWI drilling at the EastGRIP ice core site, Greenland | 2017-07-09 | scene 18
+c072 | real | Building the dome of the ESO 3 6-metre telescope (ehpa-10-1975-360-dome-c).tiff | A beam for the dome of the ESO 3.6-metre telescope. | 16 March 2 | scene 5
+c073 | real | Sailesh Patnaik Speaks - Icebreaker Activity - Pre Conference Session - Wikiconf | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c074 | real | Magnet separator hg.jpg | Magnetic Separator - Magnet to separate heavy minerals from sediments and to differentiate minerals by its magnetic prop | scene 7
+c075 | real | Leaf epidermis.jpg | Scanning electron microscope image of Nicotiana alata upper leaf surface, showing tricomes and a few stomates. Instrumen | Unknown da | scene 8
+c076 | real | A tractor towing a load of tractor fuel at Scott Base during the Commonwealth Tr | A tractor with a load of vital tractor fuel. From a collection of photographs depicting the departure from Scott Base of | 1957 | scene 12
+c077 | real | USAF, RAAF integrate aircrew during 3-ship (7525367).jpg | U.S. Air Force Staff Sgt. Justin Pavlicek, 535th Airlift Squadron loadmaster, loads cargo with soldiers assigned to the  | Taken on 1 | scene 12
+c078 | real | Imaging Spectrometer Instrument's Data Shows Methane Intensity (PIA26096).jpg | The data captured here is one of the outputs of a September 2023 test conducted at NASA's Jet Propulsion Laboratory of a | Taken on 1 | scene 17
+c079 | real | Wdc ice core winter deltad last 2000 years 1.png | Wdc ice core winter delta-D last 2000 years | 2023-12-27 | scene 18
+c080 | real | Pohľad na výstavné panely v Dome J. C. Hronského.jpg | Pohľad na výstavné panely v Dome J. C. Hronského | 2026-02-23 | scene 5
+c081 | real | Neechalkaran Speaks - Icebreaker Activity - Pre Conference Session - Wikiconfere | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c082 | real | Snow crystals 2b.png | Ordinary hexagonal dendrite snowflake, highly magnified by a low-temperature scanning electron microscope. This version  | scene 8
+c083 | real | USAF, RAAF integrate aircrew during 3-ship (7525366).jpg | Cargo is dropped from a Royal Australian Air Forces C-17 Globemaster III while in a 3-ship formation during Exercise Glo | Taken on 1 | scene 12
+c084 | real | Imaging Spectrometer Vibration Test (PIA26093).jpg | Engineers and technicians prepare the Carbon Mapper imaging spectrometer, which will measure the greenhouse gases methan | Taken on 1 | scene 17
+c085 | real | Wdc ice core summer deltad last 6000 years 1.png | Wdc ice core summer delta-D last 6000 years | 2023-12-27 | scene 18
+c086 | real | Manavpreet Kaur - Icebreaker Activity - Pre Conference Session - Wikiconference  | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c087 | real | Hapag Lloyd 40' high cube refrigerated containers HLBU 929811-7 622428-1.jpg | Hapag Lloyd 40' high cube refrigerated containers HLBU 929811-7 622428-1 | 2026-08-24 | scene 6
+c088 | real | Snow crystals.png | Snow flakes highly magnified by a low-temperature scanning electron microscope (SEM). The colours are called "pseudo col | Unknown da | scene 8
+c089 | real | RAAF C-130 pilot in 2017.jpg | A No. 37 Squadron Royal Australian Air Force pilot looks out the window of a RAAF C-130J Hercules during a dissimilar fo | 2017-07-18 | scene 12
+c090 | real | Imaging Spectrometer Inside Thermal Vacuum Chamber (PIA26098).jpg | A technician slides an imaging spectrometer instrument, which will measure the greenhouse gases methane and carbon dioxi | Taken on 1 | scene 17
+c091 | real | GISP2D1837.jpg |  | scene 18
+c092 | real | Rubin Observatory Dome (rubin-Summit-Facility-Dome).jpg | A diagram of the Vera C. Rubin Observatory dome. | 4 February | scene 5
+c093 | real | Dhanalakshmi KT Speaks - Icebreaker Activity - Pre Conference Session - Wikiconf | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c094 | real | Hapag Lloyd 40' high cube refrigerated containers HLBU 991869-2 977725-4.jpg | Hapag Lloyd 40' high cube refrigerated containers HLBU 991869-2 977725-4 | 2026-08-24 | scene 6
+c095 | real | SARS-CoV-2 scanning electron microscope image.jpg | Novel Coronavirus SARS-CoV-2 ; This scanning electron microscope image shows SARS-CoV-2 (round gold objects) emerging fr | 2020-02-19 | scene 8
+c096 | real | 1.Magukbaforduló ikerszelvényesek 72dpi.jpg | Introverted Millipede. Earth had been conquered 350 million years ago by the representatives of the arthropods, among wh | 2009-09-29 | scene 8
+c097 | real | USAF, RAAF integrate aircrew during 3-ship (7525374).jpg | U.S. Air Force Senior Airman Kaycee Orns, 535th Airlift Squadron loadmaster, and Royal Australian Air Forces Corporal Sh | Taken on 1 | scene 12
+c098 | real | Wdc ice core winter deltad last 4000 years 1.png | Wdc ice core winter deltad last 4000 years | 2023-12-27 | scene 18
+c099 | real | Rubin Observatory Dome (rubin-Summit-Facility-Dome).tiff | A diagram of the Vera C. Rubin Observatory dome. | 4 February | scene 5
+c100 | real | Rangan Datta Speaks - Icebreaker Activity - Pre Conference Session - Wikiconfere | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c101 | real | 20240807 Metrans 386003.jpg | 383 006 of Metrans works a train of refrigerated containers along the east bank of the Elbe towards Lysá nad Labem | Taken on 7 | scene 6
+c102 | real | A97-448 landing at Andersen Air Force Base in December 2017.jpg | A Royal Australian Air Force C-130J Super Hercules cargo aircraft lands during Operation Christmas Drop 2017, Dec. 6, 20 | 2017-12-05 | scene 12
+c103 | real | Wdc ice core summer deltad last 11000 years 1.png | Wdc ice core summer delta-D - last 11000 years | 2023-12-27 | scene 18
+c104 | real | Rubin Observatory's Open Dome (rubin-Open-Dome-CC).tiff | A close up of the NSF–DOE Vera C. Rubin Observatory with its dome open. | 2 May 2025 | scene 5
+c105 | real | Rangan Datta Speaks - Icebreaker Activity - Pre Conference Session - Wikiconfere | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c106 | real | Lbnl-researcher-samples-static-chambers-for-greenhouse-gases 7846938406 o (40083 | NGEE Arctic field research in Alaska | 2012-08-14 | scene 17
+c107 | real | Wdc ice core summer deltad last 2000 years 1.png | Wdc ice core summer delta-D last 2000 years | 2023-12-27 | scene 18
+c108 | real | Rubin Observatory's Open Dome (rubin-Open-Dome-CC).jpg | A close up of the NSF–DOE Vera C. Rubin Observatory with its dome open. | 2 May 2025 | scene 5
+c109 | real | Erfan Ebrahim Sait Speaks - Icebreaker Activity - Pre Conference Session - Wikic | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c110 | real | Projected carbon dioxide emissions and atmospheric concentrations over the 21st  | These two graphs show projected changes over the 21st century in carbon dioxide (CO2) emissions and atmospheric concentr | 2013-07-19 | scene 17
+c111 | real | Wdc ice core winter deltad last 11000 years 1.png | Winter delta-D in Antarctica WDC ice core - last 11000 years | 2023-12-27 | scene 18
+c112 | real | Rubin Observatory with Dome Open (rubin-Rubin-Dome-Open-CC).jpg | NSF-DOE Vera C. Rubin Observatory staff members are trained to open and close the dome manually. | 20 March 2 | scene 5
+c113 | real | Praveen Das - Rachit Sharma - Manavpreet Kaur - Icebreaker Activity - Pre Confer | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c114 | real | K.A.Colorado Ice Core Sculptures Series.jpg | K.A. Colorado’s proprietary series of Ice Core Sculptures include this group portraying climate change and ocean health, | 2015-12-20 | scene 18
+c115 | real | Rubin Observatory with Dome Open (rubin-Rubin-Dome-Open-CC).tiff | NSF-DOE Vera C. Rubin Observatory staff members are trained to open and close the dome manually. | 20 March 2 | scene 5
+c116 | real | Dhanalakshmi KT Speaks - Icebreaker Activity - Pre Conference Session - Wikiconf | Pre-conference day (27th April, 2023) activity of the 'WikiConference India 2023' or WCI2023. It was held at the Hyatt h | 2023-04-27 | scene 6
+c117 | real | Ice Core Vitals (5433412179).jpg | On Dec. 8, 2010, Michelle Koutnik, of the University of Copenhagen's Center for Ice and Climate, prepared a core of Anta | 2010-12-08 | scene 18
+c118 | real | C130 and opening of Dome Charlie camp, 1977.jpg | C130 and opening of Dome Charlie camp, 1977 | 1977 | scene 5
+c119 | real | Tradescantia tolmukakarvad ja õietolm.JPG | SEM (Scanning electron microscope) image of Tradescantia pollen and stamens. | 2013-11-11 | scene 8
+c120 | real | Pollen on scanning electron microscope.jpg | Pollen on scanning electron microscope | 2018-10-30 | scene 8
+c121 | real | Greenland ice-core temperature curve with estimated times of ANE admixture event | Greenland ice-core temperature curve with estimated times of ANE admixture event at Cuzoul Vers (inferred using DATES) i | 2026 | scene 18
+c122 | real | Άγιος Μηνάς, Φηρά 0069.jpg | The church of Saint Menas in Fira. It was built in 16th-17th century. | 2020-07-11 | scene 5
+c123 | real | Scanning electron microscope view of iron crystal (S72-55208).jpg | A scanning electron microscope photograph of iron crystals which grow in a small vug or cavity in a recrystallized brecc | Taken on 1 | scene 8
+c124 | real | A Cloudy Day for Rubin (Rubin dome jfuentes-CC).tiff | The Vera C. Rubin Observatory is shown here on a cloudy day. | 12 January | scene 5
+c125 | real | GISP2D1837 crop rotated.jpg |  | scene 18
+c126 | real | Inside the dome of the Vera C Rubin Observatory (20210714 111203-CC).jpg | Inside the dome of the Vera C. Rubin Observatory in July 2021. | 9 August 2 | scene 5
+c127 | real | A Cloudy Day for Rubin (Rubin dome jfuentes-CC).jpg | The Vera C. Rubin Observatory is shown here on a cloudy day. | 12 January | scene 5
+c128 | real | Inside the dome of the Vera C Rubin Observatory (20210714 111203-CC).tiff | Inside the dome of the Vera C. Rubin Observatory in July 2021. | 9 August 2 | scene 5
+c129 | real | Scanning Electron Microscope 02.jpg | Scanning Electron Microscope (SEM) (FEI Tecnai series) used for high-resolution surface imaging of materials and biologi | 2025-12-15 | scene 8
+c130 | real | Past 740 kyrs Dome-Concordia ice core temperature reconstructions.png | Graphic 740,000 year profile of temperature &amp; CO2 variation (available data plotted) as derived from Dome-Concordia  | 19 Novembe | scene 5
+c131 | real | Scanning Electron Microscope 01.jpg | Scanning Electron Microscope (SEM) (FEI Tecnai series) used for high-resolution surface imaging of materials and biologi | 2025-12-15 | scene 8
+c132 | real | Inside the dome of the Vera C Rubin Observatory (20210714 111733-CC).tiff | Inside the dome of the Vera C. Rubin Observatory in July 2021. | 9 August 2 | scene 5
+c133 | real | Snow crystals 2b.jpg | Snow crystals 2b | 2007-03-10 | scene 8
+c134 | real | Inside the dome of the Vera C Rubin Observatory (20210714 111733-CC).jpg | Inside the dome of the Vera C. Rubin Observatory in July 2021. | 9 August 2 | scene 5
+c135 | real | Photo of earthworm head (Eisenia hortensis) taken with a scanning electron micro | Scanning electron micrograph of the dorsal side of a newly hatched European nightcrawler (Eisenia hortensis). Clearly de | 2019-09-26 | scene 8
+v02 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Sleeping tabby cat on a desk Video | A tabby cat sleeps peacefully on a wooden desk beside a laptop. cat, kitty, sleep, kitten, pet, animal, cute, adorable,  | scene 5
+v03 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Mountain observatories above the clouds on La Palma Video | Mountain observatories on La Palma rise above a sea of clouds at dusk. observatory, telescope, astronomy, La Palma, Cana | scene 4
+v01 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Slicing fresh zucchini in the kitchen Video | A hand slices fresh green zucchini on a wooden cutting board in a kitchen. zucchini, knife, cutting, slicing, vegetable, | scene 2
+v05 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Spiral galaxy animation Video | An animated spiral galaxy zooms in to reveal its luminous core. galaxy, spiral galaxy, space, universe, star, nebula, ga | scene 20
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Aerial scrap metal recycling Video | Aerial view of scrap metal loading at a recycling yard beside a port. scrap metal, recycling, scrapyard, port, cargo shi | scene 6
+v04 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Snowy forest and frozen river aerial video | Aerial view of a snow-covered conifer forest and a winding river in a winter landscape. winter, snow, nature, landscape, | scene 16
+v07 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Partly frozen mountain waterfall Video | Water flows over a partly frozen waterfall surrounded by snow and dark mountain rocks. waterfall, ice, water, melting, c | scene 7
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Iceberg in an Antarctic bay Video | A large iceberg floats before snow-covered mountains in an Antarctic bay. icebergs, antarctica, ice, arctic, cold, glaci | scene 1
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Green field and stone barn Video | Green field sways in the wind beside a stone barn at the forest edge. meadow, grass, spring, wind, nature, landscape, ba | scene 9
+a01 | AI RENDER | ancient-atmosphere-render | Ancient atmosphere, prehistoric sky with pale sun and pristine snow-covered landscape, low golden light, cinematic natur | scene 1
+a02 | AI RENDER | ice-core-cutaway-render | Cross section of Antarctic ice sheet showing compressed annual snowfall layers down to bedrock, subsurface strata, cool  | scene 2
+a03 | AI RENDER | trapped-air-bubbles-render | Microscopic view of ancient air bubbles trapped inside crystal clear glacial ice under extreme pressure, warm amber inte | scene 3
+a04 | AI RENDER | polar-plateau-drilling-render | Remote Antarctic drilling rig operating under a brilliant polar sky on the high ice plateau, wind-blown snow crystals, s | scene 4
+a05 | AI RENDER | core-barrel-extraction-render | Mechanical drill core barrel being extracted from a deep borehole in polar ice, frost-covered equipment, dim blue interi | scene 5
+a06 | AI RENDER | ship-ocean-crossing-render | Modern polar research icebreaker ploughing through heavy Southern Ocean swell beneath grey overcast skies, spray on hull | scene 6
+a07 | AI RENDER | continuous-flow-render | Laboratory continuous flow analysis melting system processing ancient ice core sections, glowing analytical instruments, | scene 7
+a08 | AI RENDER | glacial-strata-render | Exposed cliff of ancient blue glacial ice revealing millions of years of folded and compressed snow layers, wind-scoured | scene 8
+a09 | AI RENDER | ancient-climate-shift-render | Vast ancient Antarctic ice sheet during a transitional climate epoch, dramatic cloudscapes over infinite white horizons, | scene 9
+a10 | AI RENDER | convoy-transport-render | Specialized refrigerated transport truck hauling climate samples across snowy highway, headlights cutting through twilig | scene 10
+a11 | AI RENDER | deep-ice-bedrock-render | Deep basal ice layer just above the dark rocky Antarctic bedrock, twisted ice crystals and entrained mineral dust, cold  | scene 11
+a12 | AI RENDER | tractor-traverse-render | Heavy polar tractors and cargo sleds hauling equipment across the vast sastrugi-covered Antarctic plateau, blowing snow  | scene 12
+a13 | AI RENDER | ice-crystal-lattice-render | Close up abstract rendering of hexagonal ice crystal lattice under polarized light showing microscopic stress fractures, | scene 13
+a14 | AI RENDER | stratigraphic-timeline-render | Geological time scale ribbon overlaid against a multi-layered core sample cross section, conceptual scientific visualiza | scene 14
+a15 | AI RENDER | glacial-meltwater-render | Subglacial meltwater pool beneath deep Antarctic ice showing crystal blue liquid channels, subterranean darkness, eerie  | scene 15
+a16 | AI RENDER | air-fractionation-render | Molecular diffusion diagram visualization inside porous firn snow layer, glowing gas molecules settling under gravity, c | scene 16
+a17 | AI RENDER | ice-dome-landscape-render | Dome C high altitude polar station resting on a vast dome of white ice beneath a clear stratosphere, bright glare, cinem | scene 17
+a18 | AI RENDER | subglacial-radar-render | Ground penetrating radar sled towed across desolate snow surface probing hidden structures deep within the ice sheet, fa | scene 18
+a19 | AI RENDER | climate-transition-graph-render | Abstract data visualization of the Mid-Pleistocene Transition showing shifting 41,000-year and 100,000-year glacial cycl | scene 19
+a20 | AI RENDER | final-core-sanctuary-render | Rows of cylindrical ice cores resting safely in metallic supports inside an underground ice cave archive, dim frost-blue | scene 20
+a21 | AI RENDER | frozen-firn-layers-render | Cross-section of compressed snow transforming into dense firn layers under unrelenting weight, granular ice crystals, co | scene 21
+a22 | AI RENDER | blue-ice-scoured-render | Windswept blue ice plateau with exposed multi-million-year-old strata scoured by katabatic winds, harsh polar glare, cin | scene 22
+a23 | AI RENDER | ice-core-processing-render | Precision cutting and logging of ice core segments in sub-zero polar trench laboratory, frost-rimmed tools, amber task l | scene 23
+a24 | AI RENDER | polar-twilight-render | Vast Antarctic plateau bathed in deep purple and gold twilight hues, long shadows across snow dunes, freezing silence, c | scene 24
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Scrap metal recycling facility aerial video | Aerial view of machinery sorting scrap metal at an industrial recycling facility. scrap metal, recycling, waste, recycli | scene 10
+v11 | VIDEO CLIP 7.67s, STOCK | VIDEO CLIP: Rock cliff in the Caucasus Video | Layered rock cliff in the Caucasus rises beneath a blue sky. rock formation, cliff, rock strata, sedimentary rock, geolo | scene 8
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Researcher conducting laboratory research Video | A researcher handles petri dishes and liquid samples beside a microscope in a modern laboratory. laboratory, experiment, | scene 13
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Man walks past a swirling sand vortex in the desert Video | A man walks across orange desert dunes as wind lifts a swirling column of sand. man, desert, sand, dune, dust devil, wal | scene 1
+v14 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Bubbling geothermal mud pool video | Close-up of bubbling gray mud in a geothermal pool in Iceland. boiling mud, icelandic, mud, geothermal, hot, thermal, bo | scene 2
+v15 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rising bubbles in fizzy liquid Video | Close-up of bubbles rising through a golden, fizzy liquid. bubble, carbonation, effervescence, liquid, foam, fizz, spark | scene 3
+v16 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Cow grazing in a snowy meadow Video | A cow grazes in a snow-covered meadow in Drenthe, Netherlands, beneath the winter sun. netherlands, drenthe, snow, cold, | scene 4
+v17 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: People walking through a snowy forest Video | Two people walk along a snowy forest path as snow falls quietly. winter, snow, people, walking, strolling, landscape, wi | scene 6
+v18 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Scientists discussing research Video | Two scientists in lab coats discuss research while reviewing a tablet in the laboratory. scientist, laboratory, research | scene 7
+v19 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Cable-Stayed Bridge and Port Video | Aerial view of a cable-stayed bridge beside a busy container port. bridge, terminal, architecture, traffic, cargo, light | scene 9
+v21 | VIDEO CLIP 8s, STOCK | VIDEO CLIP: Power transmission tower against cloudy sky Video | Low-angle view of a steel transmission tower and power lines beneath a cloudy sky. electricity, energy, transmission, py | scene 13
+v20 | VIDEO CLIP 8.33s, STOCK | VIDEO CLIP: Supermarket trucks on a rural road Video | Supermarket trucks drive along a rural road in the United Kingdom. articulated truck, lorry, semi-trailer, supermarket d | scene 10
+v23 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Industrial smokestack releasing smoke Video | An industrial smokestack releases smoke into a cloudy sky. smokestack, chimney, factory, smoke, emission, air-pollution, | scene 2
+v22 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rising air bubbles in liquid Video | Air bubbles rise through clear liquid in an abstract close-up. bubble, liquid, water, air-bubble, rising, movement, macr | scene 1
+v24 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Ice Floes on a Frozen Lake at Sunset Video | Ice floes and a frozen shoreline glow at sunset over a winter lake. ice, cold, winter, frozen, river, water, shore, lake | scene 4
+v25 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Urban construction site from above Video | Aerial view of an urban construction site with excavation, concrete foundation, and cranes. construction, construction s | scene 6
+v26 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Highway traffic in tilt-shift style Video | Cars and trucks travel along a highway in a tilt-shift miniature effect. car, highway, transportation, vehicle, driving, | scene 9
+v27 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sigiriya rock fortress from above Video | Aerial view of Sigiriya rock fortress above a misty tropical forest in Sri Lanka. Sigiriya, Sri Lanka, rock fortress, ae | scene 11
+v28 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Jet contrail in a purple sky video | An airplane contrail stretches across a vivid purple sky. clouds, jet, plane, sky, aircraft, fly, airplane, air, flight, | scene 12
+v29 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Rising steam and swirling smoke Video | Dense white steam and smoke rise and swirl against a dark background. smoke, steam, vapor, gaseous, mist, fog, cloud, at | scene 2
+v31 | VIDEO CLIP 6.77s, STOCK | VIDEO CLIP: Hand reaching for dairy in a refrigerator Video | A hand reaches for dairy products inside an open refrigerator. refrigerator, kitchen, home, cold, hand, reach, food, dai | scene 7
+v30 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Geothermal sulfur fumarole Video | A yellow sulfur fumarole bubbles and releases steam in a geothermal area. volcano, sulfur, fumarole, geothermal, hot-spr | scene 4
+v32 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Boat among Greenland icebergs Video | A boat sails through an Arctic fjord among Greenland icebergs in the evening light. drone, landscape, greenland, iceberg | scene 8
+v33 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Freight train in heavy snowfall Video | A freight train passes through a snow-covered railway in heavy snowfall in Japan. railway, freight, train, snow, blizzar | scene 11
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 64s)
+  0.40  Hold a piece of ice up to the light, and you will see bubbles.
+  4.54  We never think about them.
+  6.83  They are just air.
+  8.64  But in one kind of ice, in one place on Earth, those bubbles are the rarest thing in the world.
+  14.89  The air inside them went in before there was a single modern human being.
+  19.64  Nobody has breathed it since.
+  22.27  It has been sitting there in the dark, under almost two miles of ice, for more than a million years.
+  28.61  In January twenty twenty-five, a small group of people in Antarctica pulled some of it up.
+  34.75  They had been trying for years.
+  37.40  They had lived in tents, in a place so cold that a summer's day feels like the inside of a freezer, and worse.
+  44.26  And they did it because of a mystery.
+  46.85  Around a million years ago, something went wrong with the rhythm of our planet.
+  51.97  The ice ages changed.
+  54.26  They became longer, and colder, and far more brutal.
+  58.33  Nobody knows why.
+  60.55  And the only witness is the air.
+SCENE 02 (chapter card: THE FROZEN HEARTBEAT) (length 69.5s)
+  0.40  To see how strange it was, you need to know how it used to be.
+  4.69  The Earth has a kind of pulse.
+  7.25  For a long time it is cold, and ice spreads over the land.
+  11.38  Then it warms up, and the ice goes back.
+  14.66  Cold, warm, cold, warm.
+  17.93  What sets the beat is the way our planet moves.
+  21.67  It leans over a little, then straightens up again.
+  25.46  It wobbles, like a spinning top.
+  28.49  Each time, the sunlight falls on the poles in a slightly different way.
+  33.32  For well over a million years, the beat came about every forty-one thousand years.
+  39.26  You could almost have set a clock by it.
+  42.27  And then, somewhere around a million years ago, it began to slip.
+  46.97  The beat grew slower.
+  49.17  In the end it came only once in about a hundred thousand years.
+  53.54  The cold parts became much colder, and the ice grew much bigger.
+  57.93  And here is the puzzle.
+  60.02  The planet was still leaning and wobbling exactly as before.
+  64.10  The drummer had not changed.
+  66.59  But the music had.
+SCENE 03 (length 64.5s)
+  0.40  So how do you ask a question about air that is a million years old?
+  4.89  You go to a place where it snows and never melts.
+  8.49  In the middle of Antarctica, a snowflake falls, and another falls on top of it.
+  13.96  At first the snow is loose, and the wind can still move through it.
+  18.52  But year after year, more weight comes down.
+  22.10  The flakes are pressed together, and the gaps between them get smaller.
+  26.48  Then, about as deep as a twenty- or thirty-floor building is high, something happens.
+  32.49  The last gaps close.
+  34.89  The air that was moving through the snow cannot get out any more.
+  39.04  It is caught.
+  40.77  And from that day on, it goes down with the ice, a little deeper every year, under everything that falls later.
+  47.60  Nobody planned it.
+  49.65  But Antarctica has been collecting samples of our air, one after another, and putting them away in order.
+  56.42  The newest are at the top.
+  58.77  The oldest are at the bottom.
+  61.11  All you have to do is reach them.
+SCENE 04 (length 62.9s)
+  0.40  People had tried before.
+  2.76  In the years around two thousand, a European team drilled at a place called Dome C, high on the ice of East Antarctica.
+  10.46  They went down for more than ten thousand feet, and stopped only a few metres above the rock.
+  16.47  What came up was a treasure.
+  18.80  Eight hundred thousand years of air, without a break.
+  22.51  Eight ice ages, one after another.
+  25.45  It is still one of the most important things anyone has ever pulled out of the ground.
+  30.55  But look at the number.
+  32.52  Eight hundred thousand.
+  34.71  The great change came just before that.
+  37.83  It was like finding a diary, and seeing that the first pages were torn out.
+  42.84  So why not simply drill where the ice is even thicker?
+  46.64  Because the Earth is warm inside.
+  49.41  Ice is a blanket, and the thicker it is, the better it keeps that warmth in.
+  54.28  Under the very thickest ice, the bottom melts.
+  57.80  The oldest pages of all had turned to water, and run away.
+SCENE 05 (chapter card: THE GOLDILOCKS SITE) (length 64.1s)
+  0.40  So they needed a strange kind of place.
+  3.50  The ice had to be thick, but not too thick.
+  6.80  The snow had to fall slowly, so that many years fitted into a little ice.
+  12.08  The rock below had to be cold.
+  14.74  And the ice must not have moved much, because moving ice folds, and folded ice mixes up the pages.
+  21.38  How do you find a place like that, when all you can see is white in every direction?
+  26.88  You drive.
+  28.61  For years, scientists like Robert Mulvaney crossed the plateau with radar behind them.
+  34.29  Radar goes down through ice, and comes back with a picture of the layers.
+  39.21  Day after day, the same white, the same cold, and lines on a screen.
+  44.63  And then, about twenty miles from the old camp at Dome C, the lines looked right.
+  50.34  They were smooth.
+  52.16  They went down, and down, and stayed in order almost to the rock.
+  56.84  The place had a very small name for what it might be hiding.
+  60.75  They called it Little Dome C.
+SCENE 06 (length 63.4s)
+  0.40  Now picture the morning it ends.
+  3.09  It is January, the middle of the Antarctic summer.
+  6.76  That means the sun never sets, and it is about thirty-five degrees below zero, Celsius.
+  13.01  The camp is a handful of tents and containers, with nothing around it for hundreds of miles.
+  18.81  In one of the tents, a hole goes down into the ice.
+  22.80  It is hardly wider than a hand, and it is almost two miles deep.
+  27.59  The drill has been coming up from down there, again and again, for years.
+  32.71  And this time, when the winch stops, there is something different.
+  37.24  The drill has reached the end of the ice.
+  40.26  Below that, there is only rock.
+  43.18  Nobody can say much about it yet.
+  46.14  The dating will take time.
+  48.58  But the first tests say what they had all been hoping for.
+  52.53  In the ice they have just brought up, there is a record that goes back at least one million two hundred thousand years.
+  59.57  The torn-out pages were there after all.
+SCENE 07 (length 65.8s)
+  0.40  It sounds simple, to drill a hole.
+  3.41  So why did it take years?
+  5.98  Think about the distance.
+  8.27  The drill hangs on a cable.
+  10.77  It goes down for almost two miles, cuts out a stick of ice about as long as a tall person, or two, and then it has to come all the way up again.
+  19.75  Near the end, a single trip takes hours.
+  23.23  Then they take the ice out, clean the drill, and send it back down.
+  27.93  For one more stick.
+  30.14  And the hole itself does not want to stay open.
+  33.49  Ice looks hard, but under that much weight it flows, very slowly, like cold honey.
+  39.04  Leave the hole alone, and it would close, with your drill still inside.
+  43.85  So it has to be kept full of a special liquid that pushes back against the walls.
+  48.86  If the drill gets stuck, it can be over.
+  52.04  It has happened before, to others.
+  54.89  Years of work, and a very expensive machine, frozen into the ice for good.
+  60.21  Everybody in the tent knows that, every time the winch begins to turn.
+SCENE 08 (chapter card: THE BRITTLE ZONE) (length 60.1s)
+  0.40  And when the ice reaches the surface, it is still in danger.
+  4.59  Down there, it has been under enormous pressure.
+  7.97  The bubbles are squeezed so hard that some of them disappear.
+  11.95  The air goes into the ice itself, and the ice becomes as clear as glass.
+  16.92  Then, in a few hours, you bring it up to where there is almost no pressure at all.
+  22.25  The ice does not like that.
+  24.58  Some of it, from the middle of the hole, is so full of tension that it can break if you knock it, or even if you only look at it wrong, as the drillers like to joke.
+  33.81  It can crack along its whole length with a sound like a shot.
+  37.91  So the ice has to rest.
+  40.22  It lies in the cold, sometimes for months, until it has calmed down.
+  45.21  Only then does anybody dare to cut it.
+  48.22  Imagine it.
+  49.82  You have waited years for this piece of ice.
+  53.12  It is finally in front of you.
+  55.90  And the best thing you can do is leave it alone.
+SCENE 09 (length 70.2s)
+  0.40  But is this really the oldest ice on Earth?
+  3.57  No.
+  4.89  And this is where it gets interesting.
+  7.71  At the edge of Antarctica there is a place called the Allan Hills.
+  11.98  Here, the moving ice runs into mountains, and it cannot go on.
+  16.60  So it is pushed up.
+  18.62  At the same time, a terrible wind blows over it, and takes away the snow.
+  23.70  What is left is bare, blue, and very, very old.
+  28.08  You can stand on it.
+  30.19  In twenty sixteen, scientists took ice from just under the surface here and tested it.
+  35.86  Some of it was two million seven hundred thousand years old.
+  40.10  That is more than twice as old as the ice from Little Dome C.
+  44.26  And since then, even older pieces have been reported.
+  48.12  So why did anybody bother with the deep hole?
+  51.39  Because the ice at the Allan Hills has been pushed, folded and broken on its way up.
+  56.71  You get one moment from here, and another from there.
+  60.18  It is like finding a few loose pages from a much older book.
+  64.42  They are priceless.
+  66.39  But they do not tell you what came next.
+SCENE 10 (length 66.6s)
+  0.40  The Allan Hills have one more story, and it is hard to walk past it.
+  5.05  When dark stones lie on blue ice, you can see them from far away.
+  10.11  And many of them did not come from Antarctica.
+  13.44  They fell from the sky.
+  15.77  In nineteen eighty-four, somebody picked up a stone here that turned out to be from Mars.
+  21.51  It had been knocked off that planet by an impact, had drifted through space, and had landed on the ice.
+  28.00  Twelve years later, scientists looked at it with a powerful microscope, and saw tiny shapes.
+  34.35  They looked like bacteria.
+  36.74  Could it be?
+  38.21  The news went around the world.
+  41.02  The American president stood in front of the cameras and spoke about it.
+  45.54  And then came the slow part, the part that nobody puts on television.
+  50.09  Other scientists checked.
+  52.51  Most of them decided that ordinary chemistry could make shapes like that.
+  57.16  It is a good story to keep in mind.
+  60.15  Ice gives you wonderful evidence.
+  62.87  But it does not tell you what to believe.
+SCENE 11 (chapter card: THE COLD CHAIN) (length 62.4s)
+  0.40  Back to the deep hole.
+  2.49  The ice is out of the ground.
+  4.99  Now it has to get to Europe, and it must not melt.
+  8.69  Not a little.
+  10.38  Not once.
+  12.10  Because the moment it melts, the air is gone, and there is no second copy.
+  16.91  So the ice was packed into boxes, and the boxes went into containers that hold about fifty degrees below zero.
+  24.17  It travelled across the plateau to the coast.
+  27.40  An icebreaker called the Laura Bassi took it on board.
+  31.31  It crossed some of the roughest water in the world.
+  34.78  And then it went through the tropics.
+  37.49  Think about that for a second.
+  40.13  Outside, it is hot enough to fry an egg on the deck.
+  44.06  Inside a steel box, there is air from before the first modern humans, and the only thing protecting it is a cooling machine and the people who check it.
+  52.85  In April twenty twenty-five it drove through Europe on a truck, past people on their way to work, who had no idea what was in the next lane.
+SCENE 12 (length 64.5s)
+  0.40  And then, after all that care, they melted it.
+  3.88  That is the part that sounds like madness.
+  7.17  In a laboratory in Cambridge, in England, a thin stick of the ice is placed on end on a warm plate.
+  13.69  It melts slowly, from the bottom, a tiny amount at a time.
+  18.39  The water from the clean middle goes one way, and the air from the bubbles goes another.
+  23.78  All of it runs through thin tubes into machines, and the machines start to read.
+  29.09  Dust: were the deserts large that year?
+  32.40  Salt: how far away was the sea ice?
+  36.20  Ash: did a volcano go off?
+  39.06  And in the air, the gases.
+  41.54  About thirty people worked on it for seven weeks, day after day.
+  46.24  The ice went down, and the lines moved across the screens.
+  50.54  When it is melted, it is gone.
+  53.34  You only get to read this book once, and it disappears as you turn the pages.
+  58.40  But a part of the ice was not melted.
+  61.39  We will come back to that.
+SCENE 13 (length 67.1s)
+  0.40  So what are they hoping to see?
+  2.96  There are a few suspects.
+  5.38  The first one is carbon dioxide.
+  8.62  That is the gas that keeps heat in.
+  11.50  Perhaps there was slowly less and less of it in the air.
+  15.13  Then every ice age started a little colder than the one before, until the ice became so big that one warm spell was no longer enough to melt it.
+  23.88  The second suspect is the ground.
+  26.71  When ice spreads over land for the first time, it slides, because it lies on soft soil.
+  33.01  But after many ice ages the soil has been scraped away.
+  37.02  Then the ice sits on hard rock.
+  39.75  It grips, and it can grow much thicker.
+  42.89  The third answer is that it was both, and one pushed the other.
+  47.09  From mud at the bottom of the sea, you can see that it got colder.
+  51.48  But you cannot see the air.
+  53.74  In the ice, you can see both, side by side.
+  57.89  Which one moved first?
+  60.34  That is the question.
+  62.36  And as we speak, people are still working on the answer.
+SCENE 14 (chapter card: THE TURNING POINT) (length 63.9s)
+  0.40  While we wait, there is something the old ice has already told us.
+  4.83  It is about today.
+  6.89  For eight hundred thousand years, we can see how much carbon dioxide was in the air.
+  12.83  It goes up, and it goes down.
+  15.58  In the cold times it is low.
+  18.08  In the warm times it is high.
+  20.70  But it always stays between the same two lines, like a swimmer in a pool.
+  25.86  It never leaves.
+  27.91  And now look at the end of the graph.
+  30.77  At our time.
+  32.67  The line goes up, and it does not stop at the edge.
+  36.34  One of the leaders of the project, Carlo Barbante, says that today there is about fifty percent more of it than at any moment in those eight hundred thousand years.
+  45.75  No ice age did that.
+  48.03  No warm time did that.
+  50.37  It took us about two hundred years.
+  53.42  The ice does not shout about it.
+  56.10  It does not have an opinion.
+  58.46  It only shows you where the line has always been, and where it is now.
+SCENE 15 (length 62.4s)
+  0.40  Now let's go back down the hole, to the very bottom.
+  4.26  Because below the good ice, there was something else.
+  7.85  The last part, just above the rock, does not look like the rest.
+  12.47  The layers are gone.
+  14.52  The ice there has been pressed and dragged over the ground, and some of it may have melted and frozen again.
+  20.62  There is dirt in it.
+  22.61  For the big story, it is useless.
+  25.61  You cannot read it from top to bottom.
+  28.49  But nobody threw it away.
+  30.93  Because that ice may be much, much older.
+  34.24  It could come from a time before the regular layers begin.
+  38.04  It might even remember the ground as it was before the ice sheet covered it.
+  42.53  And that is a question that matters.
+  45.26  When was this place last free of ice?
+  48.44  Was there ever a time when the sun shone on that rock?
+  52.19  We do not know.
+  54.13  There is a dirty, broken piece of ice in a freezer that might.
+  58.50  It just does not give its answer easily.
+SCENE 16 (length 64.1s)
+  0.40  But wait.
+  1.88  How can anyone say how old a piece of ice is?
+  5.47  Or how warm it was, on a day a million years ago?
+  9.42  There is no thermometer down there.
+  12.08  There is a trick.
+  13.86  Water is not all the same.
+  16.51  Some of it is a tiny bit heavier.
+  19.39  When it is very cold, the heavy water falls out of the clouds early, before they reach the middle of Antarctica.
+  26.18  So the snow there gets lighter in colder times.
+  29.89  Measure the water, and you have a kind of thermometer.
+  33.46  It is not perfect.
+  35.67  It has to be checked against other clues.
+  38.69  And there is a catch with the air as well.
+  41.63  Remember, the bubbles close deep down in the snow, long after it has fallen.
+  46.92  So the air is younger than the ice around it.
+  50.29  Sometimes by thousands of years.
+  53.34  If you forget that, you get everything in the wrong order.
+  57.24  And in this story, the order is everything.
+  60.58  We want to know what came first.
+SCENE 17 (chapter card: THE LAST BREATH) (length 58.4s)
+  0.40  There is another gas in those bubbles, and it comes from a place you would never expect.
+  5.67  Methane.
+  7.23  A lot of it is made in swamps and wet, warm places, where plants rot under water.
+  12.91  So here is a lovely thought.
+  15.61  When heavy rain fell on the tropics, the swamps grew.
+  19.69  More methane went into the air.
+  22.37  The wind carried it around the world, and some of it ended up in the snow at the bottom of the Earth.
+  28.20  That means that in a piece of ice from the driest, coldest desert there is, you can see whether it was raining in the jungle.
+  35.34  And because the whole world shares the same air, the same methane was caught in the ice of Greenland too.
+  41.64  So scientists can lay the two side by side, and match them up, like two halves of a torn photograph.
+  48.72  What happened in the south, what happened in the north, and who was first.
+  53.32  All of it from the smell of a swamp that dried up before we were here.
+SCENE 18 (length 60.5s)
+  0.40  It is easy to forget the people.
+  3.01  So let's stay in the camp for a moment.
+  6.18  You are more than ten thousand feet up.
+  9.22  The air is thin, and in the first few days it hurts to climb out of your sleeping bag.
+  14.90  There is no smell.
+  16.91  There is no bird, and no tree, and nothing to look at.
+  21.12  It is so dry that your lips crack.
+  24.20  The sun goes round and round, and it never goes down, so you have to decide for yourself when it is night.
+  30.82  You work in shifts, because the drill does not wait.
+  34.47  And you do it for weeks, and then you go home, and next year you do it again.
+  39.45  Why?
+  40.95  Nobody there will get rich.
+  43.33  Most people will never hear their names.
+  46.56  But every few hours, something comes up on the end of a cable that no living thing has ever touched.
+  52.59  You put your glove on it.
+  54.78  For a few seconds, you are the only person in the world who has met it.
+SCENE 19 (length 65.6s)
+  0.40  Remember the ice they did not melt?
+  3.12  Part of every piece was kept.
+  5.64  It is lying in a freezer now, cut, numbered and packed, waiting.
+  10.45  And not for us.
+  12.36  It is for people who may not have been born yet.
+  15.87  That is not a romantic idea.
+  18.77  It is experience.
+  20.86  Half a century ago, nobody could read the air in the ice.
+  25.14  Then someone found a way to do it, and the old ice from the old drill holes suddenly became valuable.
+  31.20  So today's scientists ask themselves what they cannot see yet.
+  35.82  Perhaps one day a machine will need only a crumb.
+  39.45  Perhaps it will find things in there that have no name today.
+  43.56  And at the same time, all over the world, glaciers are melting that nobody has ever drilled.
+  49.37  In some places, teams are now racing up mountains to save a few sticks of ice before they are gone.
+  55.78  It is a strange library.
+  58.22  It has books in it that nobody can read yet.
+  61.44  And outside, the shelves are on fire.
+SCENE 20 (length 48s)
+  0.40  So here is where we are.
+  2.79  A million years ago, the pulse of the Earth changed, and we do not know why.
+  8.17  But for the first time, we have the air from those years, and people are reading it right now.
+  14.09  The answer may come next year.
+  16.74  It may come in ten.
+  18.81  When it does, it will not just be about the past.
+  22.61  It will tell us how easily this planet can slip from one rhythm into another, and how much it takes to push it.
+  29.32  Somewhere in a freezer, a bubble is still closed.
+  33.13  Inside it is one breath, from a world where nobody had ever wondered about anything.
+  38.58  We are the first ones who can ask it a question.
+  42.13  If you like stories from the deep past, stay with us here on Deep Time.
