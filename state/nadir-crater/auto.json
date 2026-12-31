@@ -32,7 +32,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2026-12-31T08:50:15.906Z",
+   "at": "2026-12-31T08:52:19.670Z",
    "note": "Scenes 1-10 are good, keep their story. Scenes 11, 12, 13, 14, 17 and 19 say the same thing again (3D scans, archives, no samples): replace them with new story, e.g. how the wave formed minute by minute, who died and survived in the sea, how drilling would work. Say timing is uncertain by a million years from the start; never 'exact same time'. Plain spoken words."
   },
   "voice": {
@@ -170,5 +170,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 3071 words · ⚠ 1 unconfirmed points, see the fact check"
   }
  ],
- "updated": "2026-12-31T08:50:15.906Z"
+ "updated": "2026-12-31T08:52:19.670Z"
 }
