@@ -60,13 +60,22 @@
    "seconds": 2167
   },
   "renders": {
-   "status": "failed",
-   "error": "Kaggle login is missing in the cloud: the PC makes the AI renders (node projects/deep-time-auto/cloud.mjs pc-renders nadir-crater; keep the PC on). To skip AI renders set \"aiRenders\": false for this topic.",
-   "started": "2026-12-31T16:22:29.545Z",
-   "at": "2026-12-31T16:22:30.823Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T16:24:25.967Z",
+   "at": "2026-12-31T16:33:11.107Z",
+   "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)",
+   "result": {
+    "ai": 20,
+    "real": 156,
+    "sheets": 9,
+    "skipped": null
+   },
+   "seconds": 525
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T16:33:11.110Z"
   },
   "draft": {
    "status": "todo"
@@ -199,7 +208,12 @@
    "at": "2026-12-31T09:25:13.801Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-31T16:24:25.889Z",
+   "stage": "renders",
+   "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)"
   }
  ],
- "updated": "2026-12-31T16:22:30.824Z"
+ "updated": "2026-12-31T16:33:11.110Z"
 }
