@@ -24,15 +24,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2026-12-30T11:59:14.601Z",
+   "status": "waiting",
+   "at": "2026-12-31T00:51:28.092Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 3183 words · ⚠ 5 unconfirmed points, see the fact check",
-   "request": null,
+   "request": "Scenes 1-10 are good, keep their story. Scenes 11, 12, 13, 14, 17 and 19 say the same thing again (3D scans, archives, no samples): replace them with new story, e.g. how the wave formed minute by minute, who died and survived in the sea, how drilling would work. Say timing is uncertain by a million years from the start; never 'exact same time'. Plain spoken words.",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-30T12:01:08.105Z"
+   "status": "rejected",
+   "at": "2026-12-31T00:51:28.052Z",
+   "note": "Scenes 1-10 are good, keep their story. Scenes 11, 12, 13, 14, 17 and 19 say the same thing again (3D scans, archives, no samples): replace them with new story, e.g. how the wave formed minute by minute, who died and survived in the sea, how drilling would work. Say timing is uncertain by a million years from the start; never 'exact same time'. Plain spoken words."
   },
   "voice": {
    "status": "todo"
@@ -107,7 +108,12 @@
    "at": "2026-12-30T11:59:14.601Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 3183 words · ⚠ 5 unconfirmed points, see the fact check"
+  },
+  {
+   "at": "2026-12-31T00:51:28.052Z",
+   "stage": "approve_script",
+   "note": "Scenes 1-10 are good, keep their story. Scenes 11, 12, 13, 14, 17 and 19 say the same thing again (3D scans, archives, no samples): replace them with new story, e.g. how the wave formed minute by minute, who died and survived in the sea, how drilling would work. Say timing is uncertain by a million years from the start; never 'exact same time'. Plain spoken words."
   }
  ],
- "updated": "2026-12-30T12:01:08.105Z"
+ "updated": "2026-12-31T00:51:28.092Z"
 }
