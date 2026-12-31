@@ -49,6 +49,8 @@ narration paragraph
 ========== CHANNEL RULES ==========
 # Deep Time: channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 New faceless Earth-discovery channel, set up 2026-12-09 from the niche study in `channels/_research/discovery-niche.md` (New Nature, Astrum Earth, Mr. Science: ~1M+ median views with honest curiosity titles and cinematic visuals). Read `profile.json` first.
 
 ## Lane (vs. Strange Earth)
@@ -326,35 +328,290 @@ Food at various stages of digestion has been found in the intestines of several 
 An adult of 6 tonnes would need to eat 180 kg (400 lb) daily and may have foraged as long as 20 hours every day. The two-fingered tip of the trunk was probably adapted for picking up the short plants of the last ice age (Quaternary glaciation, 2.58 million years ago to present) by wrapping around them. In contrast, modern elephants curl their trunks around the longer grass of their tropical environments. The trunk could be used for pulling off large grass tufts, delicately picking buds and flowers, and tearing off leaves and branches where trees and shrubs were present. The "Yukagir mammoth" had ingested plant matter that contained spores of dung fungus. Isotope analysis shows that woolly mammoths fed mainly on C3 plants, unlike horses and rhinos. Dental microwear of woolly mammoths indicates that they were predominantly grazers, though with some populations being exceptions to this trend.
 Scientists identified milk in the stomach and faecal matter in the intestines of the mammoth calf "Lyuba". The faecal matter may have been eaten by "Lyuba" to pro
 
-### SOURCE S3: Status of Wrangel and Other Arctic Islands
-http://2001-2009.state.gov/p/eur/rls/fs/20922.htm
+### SOURCE S3: Mammoth
+https://en.wikipedia.org/wiki/Mammoth
 
-Status of Wrangel and Other Arctic Islands
-http://2001-2009.state.gov/p/eur/rls/fs/20922.htm
+Mammoth
+https://en.wikipedia.org/wiki/Mammoth
 
-Title: Status of Wrangel and Other Arctic Islands
-
-URL Source: http://2001-2009.state.gov/p/eur/rls/fs/20922.htm
-
-Final URL: https://2001-2009.state.gov/p/eur/rls/fs/20922.htm
-
-Markdown Content:
-Fact Sheet  
-Bureau of European and Eurasian Affairs  
-Washington, DC  
-May 20, 2003
-No negotiations regarding the U.S.-Russia maritime boundary have occurred since 1990, when the U.S.-USSR Maritime Boundary Agreement was signed. The negotiations that led to that agreement did not address the status of Wrangel Island, Herald Island, Bennett Island, Jeannette Island, or Henrietta Island, all of which lie off Russia's Arctic coast, or Mednyy (Copper) Island or rocks off the coast of Mednyy Island in the Bering Sea. None of the islands or rocks above were included in the U.S. purchase of Alaska from Russia in 1867, and they have never been claimed by the United States, although Americans were involved in the discovery and exploration of some of them.
-
-The U.S.-USSR Maritime Boundary Agreement, signed by the United States and the Soviet Union on June 1, 1990, defines our maritime boundary in the Arctic Ocean, Bering Sea, and northern Pacific Ocean. The U.S.-USSR Maritime Boundary Agreement is a treaty that requires ratification by both parties before it formally enters into force. The treaty was made public at the time of its signing. In a separate exchange of diplomatic notes, the two countries agreed to apply the agreement provisionally. The United States Senate gave its advice and consent to ratification of the U.S.-USSR Maritime Boundary Agreement on September 16, 1991.
-
-The Russian Federation informed the United States Government by diplomatic note dated January 13, 1992, that it “continues to perform the rights and fulfill the obligations flowing from the international agreements” signed by the Soviet Union. The United States and the Russian Federation, which is considered to be the sole successor state to the treaty rights and obligations of the former Soviet Union for the purposes of the U.S.-USSR Maritime Boundary Agreement, are applying the treaty on a provisional basis, pending its ratification by the Russian Federation.
-
-The United States regularly holds discussions with Russia on Bering Sea issues, but these discussions do not affect the placement of the U.S.-Russia boundary or the jurisdiction over any territory or the sovereignty of any territory. The U.S. has no intention of reopening discussion of the 1990 Maritime Boundary Treaty.
-
-![Image 1: Map depicting the U.S.-Russia maritime boundary, with notation that 'Names are not necessarily authoritative'. Island groups shown and labeled in the Bering Sea/Arctic Ocean area are New Siberian Islands, Komandorskiye Ostrova, and Aleutian Islands. Individual Islands shown and labeled are Ostrov Bennetta (Bennett Island), Ostrov Genriyetty (Henrietta Island), Ostrov Zhannetty (Jeannette Island), Ostrov Vrangelya (Wrangel Island), Ostrov Geral'd (Herald Island), and Ostrov Mednyy (Copper Island) with asterisked notation reading 'Kekur Sevuchiy Kamen (Sea Lion Rock) and Kamni Bobrovyye (Sea Otter Rocks) lie just off the north coast of Ostrov Mednyy.' May 20, 2003.](https://2001-2009.state.gov/cms_images/2003-05-20_arctic_islands_map.jpg)
+A mammoth is a member of the extinct elephantid genus Mammuthus. They lived from the late Miocene epoch (from around 6.2 million years ago) into the Holocene until about 4,000 years ago, with mammoth species at various times inhabiting Africa, Asia, Europe and North America. Mammoths are distinguished from living elephants by their (typically large) spirally twisted tusks and, in some later species, the development of numerous adaptions to living in cold environments, including a thick layer of fur.
+Mammoths and Asian elephants are more closely related to each other than they are to African elephants. The oldest mammoth representative, Mammuthus subplanifrons, appeared around 6 million years ago during the late Miocene in southern and Eastern Africa. Later in the Pliocene, by about three million years ago, mammoths dispersed into Eurasia, eventually covering most of Eurasia before migrating into North America around 1.5–1.3 million years ago, becoming ancestral to the Columbian mammoth (M. columbi). The woolly mammoth (M. primigenius) evolved about 700–400,000 years ago in Siberia, with some surviving on Russia's Wrangel Island in the Arctic Ocean until as recently as 4,000 years ago, still extant during the existence of the earliest civilisations in ancient Egypt and Mesopotamia.
 
 
-### SOURCE S4: Mammoths' extinction not due to inbreeding, study finds
+== Etymology and early observations ==
+According to The American Heritage Dictionary, the word "mammoth" likely originates from *mān-oŋt, a word in the Mansi languages of western Siberia meaning "earth horn", in reference to mammoth tusks. Mammoths appear in the narratives of the indigenous people of Siberia, who were impressed by the great size of their remains. In the narratives of the Evenk people, mammoths were responsible for the creation of the world, digging up the land from the ocean floor with their tusks. The Selkup thought that mammoths lived underground and guarded the underworld, while the Nenets and the Mansi (the latter of whom, along with the Khanty, conceived mammoths as giant birds) thought that mammoths were responsible for the creation of mountains and lakes, while the Yakuts regarded mammoths as water spirits.
+The word mammoth was first used in Europe during the early 17th century, when referring to maimanto tusks discovered in Siberia, as recorded in the 1618 edition of the Dictionariolum Russico-Anglicum. The earliest scientific research paper on mammoths was by Vasily Tatishchev in 1725. John Bell, who was on the Ob River in 1722, said that mammoth tusks were well known in the area. They were called "mammon's horn" and were often found in washed-out river banks. Bell bought one and presented it to Hans Sloan who pronounced it an elephant's tooth.
+In the American colonies around 1725, enslaved Africans digging in the vicinity of the Stono River in South Carolina unearthed molar teeth recognised in modern times to belong to Columbian mammoths, with the remains subsequently examined by the British naturalist Mark Catesby, who visited the site, and later published an account of his visit in 1743. Catesby noted that the slaves unanimously agreed that the objects were the teeth of elephants similar to those from their African homeland, to which Catesby concurred, marking the first technical identification of any fossil animal in North America.
+In 1796, French biologist Georges Cuvier was the first to identify woolly mammoth remains not as modern elephants transported to the Arctic, but as an entirely new species. He argued this species had gone extinct and no longer existed, a concept that was not widely accepted at the time. Following Cuvier's identification, German naturalist Johann Friedrich Blumenbach gave the woolly mammoth its scientific name, Elephas primigenius, in 1799, placing it in the Elephas, the genus which today contains the Asian elephant (Elephas maximus). Originally the African elephants, as well as the American mastodon (described in 1792) were also placed in Elephas. Cuvier coined the synonym Elephas mammonteus for the woolly mammoth a few months later, but E. primigenius became the widely used name for the species, including by Cuvier. The genus name Mammuthus was coined by British anatomist Joshua Brookes in 1828, as part of a survey of his museum collection.
+Thomas Jefferson, who famously had a keen interest in paleontology, is partially responsible for transforming the word mammoth from a noun describing the prehistoric elephant to an adjective describing anything of surprisingly large size. The first recorded use of the word as an adjective was in a description of a large wheel of cheese (the "Cheshire Mammoth Cheese") given to Jefferson in 1802.
+
+
+== Evolution ==
+The earliest known proboscideans, the clade that contains the elephants, arose about 55 million years ago on the landmass of Afro-Arabia. The closest relatives of the Proboscidea are the sirenians and the hyraxes. The family Elephantidae arose a million years ago in Africa, including the living elephants and mammoths. Among many now-extinct clades, the mastodon is only a distant relative of the mammoths and part of the separate Mammutidae family, which diverged 25 million years before the mammoths evolved.
+Following the publication of the woolly mammoths mitochondrial genome sequence in 1997, it has since become widely accepted that mammoths and Asian elephants share a closer relationship with each other than either do to African elephants.
+The following cladogram shows the placement of the genus Mammuthus among other proboscideans, based on hyoid characteristics and genetics:
+
+It is possible to reconstruct the evolutionary history of the genus through morphological studies. Mammoth species can be identified from the number of enamel ridges/lamellae on their molars; the primitive species had few ridges, which increased gradually as new species evolved and replaced the former ones. At the same time, the crowns of the teeth became longer, and the skulls became higher from top to bottom and shorter from the back to the front over time to accommodate this.
+The earliest mammoths, assigned to the species Mammuthus subplanifrons, are known from southern and eastern Africa, with the earliest records dating to the Late Miocene, around 6.2–5.3 million years ago. By the Late Pliocene, mammoths had become confined to the northern portions of the African continent with remains from this time assigned to Mammuthus africanavus. During the Late Pliocene, by 3.2 million years ago, mammoths dispersed into Eurasia via the Sinai Peninsula. The earliest mammoths in Eurasia are assigned to the species Mammuthus rumanus. The youngest remains of mammoths in Africa are from Aïn Boucherit, Algeria dating to the Early Pleistocene, around 2.3–2 million years ago (with a possible later record from Aïn Hanech, Algeria, dating to 1.95–1.78 million years ago).
+Mammuthus rumanus is thought to be the ancestor of Mammuthus meridionalis, which first appeared at the beginning of the Pleistocene, around 2.6 million years ago. Mammuthus meridionalis subsequently gave rise to Mammuthus trogontherii (the steppe mammoth) in Eastern Asia around 1.7 million years ago. Around 1.5–1.3 million years ago, M. trogontherii crossed the Bering Land Bridge into North America, becoming ancestral to Mammuthus columbi (the Columbian mammoth). At the end of the Early Pleistocene Mammuthus trogontherii migrated into Europe, replacing M. meridionalis around 1–0.8 million years ago. Mammuthus primigenius (the woolly mammoth) had evolved from M. trogontherii in Siberia by around 600,000–500,000 years ago, replacing M. trogontherii in Europe by around 200,000 years ago, and migrated into North America during the Late Pleistocene.
+Several dwarf mammoth species, with small body sizes, evolved on islands as a result of insular dwarfism. These include Mammuthus lamarmorai on Sardinia (late Middle-Late Pleistocene), Mammuthus exilis on the Channel Islands of California (Late Pleistocene), and Mammuthus creticus on Crete (Early Pleistocene).
+
+
+== Description ==
+
+Like living elephants, mammoths typically had large body sizes. The largest known species like Mammuthus meridionalis and Mammuthus trogontherii (the steppe mammoth) were considerably larger than modern elephants, with mature adult males having an average height of approximately 3.8–4.2 m (12 ft 6 in – 13 ft 9 in) at the shoulder and weights of 9.6–12.7 tonnes (21,000–28,000 lb), while exceptionally large males may have reached 4.5 m (14 ft 9 in) at the shoulder and 14.3 tonnes (32,000 lb) in weight. However, woolly mammoths were considerably smaller, only about as large as modern African bush elephants with males around 2.8–3.15 m (9 ft 2 in – 10 ft 4 in) high at the shoulder, and 4.5–6 tonnes (9,900–13,200 lb) in weight on average, with the largest recorded individuals being around 3.49 m (11 ft 5 in) tall and 8.2 tonnes (18,000 lb) in weight. The insular dwarf mammoth species were considerably smaller, with the smallest species M. creticus estimated to have a shoulder height of only around one metre (three feet) and a weight of about 180 kilograms (400 lb), making it one of the smallest elephantids known.
+
+The number of lamellae (ridge-like structures) on the molars, particularly on the third molars, substantially increased over the course of mammoth evolution. The earliest Eurasian species M. rumanus have around 8–10 lamellae on the third molars, while Late Pleistocene woolly mammoths have 20–28 lamellae on the third molars. These changes also corresponded with reduced enamel thickness and increasing tooth height (hypsodonty). These changes are thought to be adaptations to increasing abrasion resulting from the shift in the diet of mammoths from a browsing based diet in M. rumanus, towards a grazing diet in later species.
+
+Both sexes bore tusks. A first, small set appeared at about the age of six months, and these were replaced at about 18 months by the permanent set. Growth of the permanent set was at a rate of about 2.5 to 15 cm (1 to 6 in) per year. The tusks display a strong spiral twisting. Mammoth tusks are among the largest known among proboscideans with some specimens over 4 m (13 ft) in length and likely 200 kg (440 lb) in weight with some historical reports suggesting tusks of Columbian mammoths could reach lengths of around 5 m (16 ft), substantially surpassing the largest known modern elephant tusks.
+
+The heads of mammoths were prominently domed. The first several thoracic vertebrae of mammoths typically had long neural spines. The back was typically sloping, with the body being wider than that of African elephants. The tails of mammoths were relatively short compared to living elephants.While early mammoth species like M. meridionalis were probably relatively hairless, similar to modern elephants, M. primigenius and likely M. trogontherii had a substantial coat of fur, among other physiological adaptations for living in cold environments. Genetic sequencing of M. trogontherii-like mammoths, over 1 million years old from Siberia suggests that they had already developed many of the genetic changes found in woolly mammoths responsible for tolerance of cold conditions. Scientists discovered and studied the remains of a mammoth calf, and found that fat greatly influenced its form, and enabled it to store large amounts of nutrients necessary for survival in temperatures as low as −50 °C (−60 °F). The fat also allowed the mammoths to increase their muscle mass, allowing the mammoths to fight against enemies and live longer.  Woolly mammoths evolved a suite of adaptations for arctic life, including morphological traits such as small ears and tails to minimize heat loss, a thick layer of subcutaneous fat, and numerous sebaceous glands for insulation, as well as a large brown-fat hump like deposit behind the neck that may have functioned as a heat source and fat reservoir during winter.
+
+
+== Behaviour and palaeoecology ==
+
+Based on studies of their close relatives, the modern elephants and mammoths probably had a gestation period of 22 months, resulting in a single calf being born. Their social structure was probably the same as that of living elephants, with females and juveniles residing in herds headed by a matriarch, whilst bulls lived solitary lives or formed loose groups after sexual maturity, with analysis of testosterone levels in tusks indicating that adult males experienced periods of musth like modern elephants, where they entered a state of heightened aggression.
+The earliest mammoth species like M. subplanifrons and M. rumanus were mixed feeders (both browsing and grazing) to browsers. Throughout mammoth evolution in Eurasia, their diet shifted towards mixed feeding-grazing in M. trogontherii, culminating in the woolly mammoth, which was largely a grazer, with stomach contents of woolly mammoths suggesting that they largely fed on grass and forbs. M. columbi is thought to have been a mixed feeder.
+Like living elephants, mammoth adults may have been largely invulnerable to non-human predation, though evidence has been found for the hunting of mammoth calves by predators, such as by the scimitar-toothed cat (Homotherium).
+In living proboscideans, broken tusks sometimes occur during, for example, fights between males or when elephants of both sexes shove each other to reach critical resources such as water. The fracture surface of the remaining (rooted) tooth then becomes smoothed from use. It is very likely that this also occurred in extinct proboscideans such as mammoths as seen from a tusk found at Fenstanton Gravels (Cambs, UK) which still had some of the outer layers of cementum preserved and had a smooth, polished surface on an old, fractured surface ('faceting').
+
+
+== Relationship with early humans ==
+
+Evidence that humans interacted with mammoths extends back to around 1.8 million years ago. A number of bones of Mammuthus meridionalis from the Dmanisi site in Georgia have marks which suggest butchery by archaic humans, likely as a result of scavenging. During the Last Glacial Period, modern humans hunted woolly mammoths, used their remains to create art and tools, and depicted them in works of art. Woolly mammoth bones were used as construction material for dwellings by both Neanderthals and modern humans during the ice age. More than 70 such dwellings are known, mainly from the East European Plain. The huts' bases were circular, ranging from 8 to 24 m2 (86 to 258 sq ft). Large bones were used as foundations for the huts, tusks for the entrances, and the roofs were probably skins held in place by bones or tusks. Remains of Columbian mammoths at a number of sites suggest that they were hunted by Paleoindians, the first humans to inhabit the Americas. A probable bone engraving of a Columbian mammoth made by Paleoindians is known from Vero Beach, Florida.
+
+
+== Extinction ==
+
+Following the end of the Last Glacial Maximum, the range of the woolly mammoth began to contract, disappearing from most of Europe by 14,000 years ago. By the Younger Dryas (around 12,900-11,700 years Before Present), woolly mammoths were confined to the northernmost regions of Siberia. This contraction is suggested to have been caused by the warming induced expansion of unfavourable wet tundra and forest environments at the expense of the preferred dry open mammoth steppe, with the possible additional pressure of human hunting. The last woolly mammoths in mainland Siberia became extinct around 10,000 years ago, during the early Holocene. The final extinction of mainland woolly mammoths may have been driven by human hunting. Relict populations survived on Saint Paul island in the Bering Strait until around 5,600 years ago, with their extinction likely due to the degradation of freshwater sources, and on Wrangel Island off the coast of Northeast Siberia until around 4,000 years ago. 
+The last reliable dates of the Columbian mammoth date to around 12,500 years ago. Columbian mammoths became extinct as part of the end-Pleistocene extinction event where most large mammals across the Americas became extinct approximately simultaneously at the end of the Late Pleistocene. Hunting of Columbian mammoths by Paleoindians may have been a contributory factor in their extinction. The timing of the extinction of the dwarf Sardinian mammoth Mammuthus lamarmorai is difficult to constrain precisely, though the youngest specimen likely dates to sometime around 57–29,000 years ago. The youngest records of the pygmy mammoth (Mammuthus exillis) date to around 13,000 years ago, coinciding with the reducing of the area of the Californian Channel Islands as a result of rising sea level, the earliest known humans in the Channel Islands, and climatic change resulting in the decline of the previously dominant conifer forest ecosystems and expansion of scrub and grassland.
+
+
+== See also ==
+
+Ivory trade
+La Brea Tar Pits
+List of mammoths
+The Mammoth Site in Hot Springs, South Dakota
+Niederweningen Mammoth Museum
+Pleistocene Park
+Waco Mammoth National Monument
+
+
+== References ==
+
+
+== Further reading ==
+
+Bahn, Paul G.; Lister, Adrian (1994). Mammoths. New York: Macmillan USA. ISBN 978-0-02-572985-8.
+Capelli, C.; MacPhee, R. D. E.; Roca, A. L.; Brisighelli, F.; Georgiadis, N.; O'Brien, S. J.; Greenwood, A. D. (2006). "A nuclear DNA phylogeny of the woolly mammoth (Mammuthus primigenius)". Molecular Phylogenetics and Evolution. 40 (2): 620–627. Bibcode:2006MolPE..40..620C. doi:10.1016/j.ympev.2006.03.015. PMID 16631387.
+Conniff, R. (2010). "Mammoths and Mastodons: All American Monsters". Smithsonian Magazine. Retrieved 2012-03-07.
+"Mammoth genome cracked: key to cloning". COSMOS magazine. 2008. Archived from the original on 2012-03-22. Retrieved 2012-03-07.
+"National Park Service Findings 'Good News' For Waco Mammoth Site". Baylor University. 2007-03-27. Retrieved 2012-03-07.
+Hayes, J. (2006). "Back from the dead". COSMOS magazine. Archived from the original on 2012-03-22. Retrieved 2012-03-07.
+Haynes, G. (1991). Mammoths, mastodons, and elephants. Biology, behavior, and the fossil record. Cambridge: Cambridge University Press. ISBN 0-521-38435-4.
+Keddie, G. "The Mammoth Story" (PDF). Royal BC Museum. Archived from the original (PDF) on 2011-12-25. Retrieved 2012-03-07.
+Levy, S. (2006). "Clashing with Titans". BioScience. 56 (4): 292. doi:10.1641/0006-3568(2006)56[292:CWT]2.0.CO;2.
+Martin, Paul (2005). Twilight of the mammoths: ice age extinctions and the rewilding of America. Berkeley: University of California Press. ISBN 978-0-520-23141-2.
+Mercer, Henry Chapman (2010) [1885]. The Lenape Stone: Or The Indian And The Mammoth (1885). Kessinger Publishing, LLC. ISBN 978-1-161-69753-7.
+Rodgers, J. (2006). "Mammoth skeleton found in Siberia". BBC News. Retrieved 2012-03-07.
+Stone, Richard G. (2003). Mammoth: The Resurrection of an Ice Age Giant. Fourth Estate Ltd. ISBN 978-1-84115-518-0.
+
+### SOURCE S4: Insular dwarfism
+https://en.wikipedia.org/wiki/Insular_dwarfism
+
+Insular dwarfism
+https://en.wikipedia.org/wiki/Insular_dwarfism
+
+Insular dwarfism, a form of phyletic dwarfism, is the process and condition of large animals evolving or having a reduced body size when their population's range is limited to a small environment, primarily islands. This natural process is distinct from the intentional creation of dwarf breeds, called dwarfing. This process has occurred many times throughout evolutionary history, with examples including various species of dwarf elephants that evolved during the Pleistocene epoch, as well as more ancient examples, such as the dinosaurs Europasaurus and Magyarosaurus. This process, and other "island genetics" artifacts, can occur not only on islands, but also in other situations where an ecosystem is isolated from external resources and breeding. This can include caves, desert oases, isolated valleys and isolated mountains ("sky islands"). 
+Insular dwarfism is one aspect of the more general "island effect" or "Foster's rule", which posits that when mainland animals colonize islands, small species tend to evolve larger bodies (island gigantism), and large species tend to evolve smaller bodies. This is itself one aspect of island syndrome, which describes the differences in morphology, ecology, physiology and behaviour of insular species compared to their continental counterparts. Arguably the most famous case is that of the Shetland pony, an animal only half the height of its parent species, although this, through both artificial breeding and its presence on the Shetland Islands to begin with, may partially be the work of man. 
+
+
+== Possible causes ==
+
+There are several proposed explanations for the mechanism which produces such dwarfism.
+One is a selective process where only smaller animals trapped on the island survive, as food periodically declines to a borderline level. The smaller animals need fewer resources and smaller territories, and so are more likely to get past the break-point where population decline allows food sources to replenish enough for the survivors to flourish.  Smaller size is also advantageous from a reproductive standpoint, as it entails shorter gestation periods and generation times.
+In the tropics, small size should make thermoregulation easier.
+Among herbivores, large size confers advantages in coping with both competitors and predators, so a reduction or absence of either would facilitate dwarfing; competition appears to be the more important factor.
+Among carnivores, the main factor is thought to be the size and availability of prey resources, and competition is believed to be less important. In tiger snakes, insular dwarfism occurs on islands where available prey is restricted to smaller sizes than are normally taken by mainland snakes. Since prey size preference in snakes is generally proportional to body size, small snakes may be better adapted to take small prey.
+
+
+== Differences of dwarfism and gigantism ==
+The inverse process, wherein small animals breeding on isolated islands lacking the predators of large land masses may become much larger than normal, is called island gigantism. An excellent example is the dodo, the ancestors of which were normal-sized pigeons.  There are also several species of giant rats, one still extant, that coexisted with both Homo floresiensis and the dwarf stegodonts on Flores.
+The process of insular dwarfing can occur relatively rapidly by evolutionary standards. This is in contrast to increases in maximum body size, which are much more gradual. When normalized to generation length, the maximum rate of body mass decrease during insular dwarfing was found to be over 30 times greater than the maximum rate of body mass increase for a ten-fold change in mammals. The disparity is thought to reflect the fact that pedomorphism offers a relatively easy route to evolve smaller adult body size; on the other hand, the evolution of larger maximum body size is likely to be interrupted by the emergence of a series of constraints that must be overcome by evolutionary innovations before the process can continue.
+
+
+== Factors influencing the extent of dwarfing ==
+For both herbivores and carnivores, island size, the degree of island isolation and the size of the ancestral continental species appear not to be of major direct importance to the degree of dwarfing. However, when considering only the body masses of recent top herbivores and carnivores, and including data from both continental and island land masses, the body masses of the largest species in a land mass were found to scale to the size of the land mass, with slopes of about 0.5 log(body mass/kg) per log(land area/km2). There were separate regression lines for endothermic top predators, ectothermic top predators, endothermic top herbivores and (on the basis of limited data) ectothermic top herbivores, such that food intake was 7- to 24-fold higher for top herbivores than for top predators, and about the same for endotherms and ectotherms of the same trophic level (this leads to ectotherms being 5 to 16 times heavier than corresponding endotherms).
+It has been suggested that for dwarf elephants, competition was an important factor in body size, with islands with competing herbivores having significantly larger dwarf elephants than those where competing herbivores were absent.
+
+
+== Examples ==
+
+
+=== Non-avian dinosaurs ===
+Recognition that insular dwarfism could apply to dinosaurs arose through the work of Ferenc Nopcsa, a Hungarian-born aristocrat, adventurer, scholar, and paleontologist. Nopcsa studied Transylvanian dinosaurs intensively, noticing that they were smaller than their cousins elsewhere in the world. For example, he unearthed six-meter-long sauropods, a group of dinosaurs which elsewhere commonly grew to 30 meters or more. Nopcsa deduced that the area where the remains were found was an island, Hațeg Island (now the Haţeg or Hatzeg basin in Romania) during the Mesozoic era. Nopcsa's proposal of dinosaur dwarfism on Hațeg Island is today widely accepted after further research confirmed that the remains found are not from juveniles.
+
+
+==== Sauropods ====
+
+
+==== Other ====
+
+In addition, the genus Balaur was initially described as a Velociraptor-sized dromaeosaurid (and in consequence a dubious example of insular dwarfism), but has been since reclassified as a secondarily flightless stem bird, closer to modern birds than Jeholornis (thus actually an example of insular gigantism).
+
+
+=== Birds ===
+
+
+=== Squamates ===
+
+
+=== Mammals ===
+
+
+==== Pilosans ====
+
+
+==== Proboscideans ====
+
+
+==== Primates ====
+
+
+==== Carnivorans ====
+
+
+==== Non-ruminant ungulates ====
+
+
+==== Bovids ====
+
+
+==== Cervids and relatives ====
+
+
+=== Plants ===
+
+
+== See also ==
+
+Island gigantism
+Island syndrome
+Island tameness
+Pleistocene extinctions
+
+
+== Notes ==
+
+
+== References ==
+
+
+== External links ==
+Strange world of island species October 31, 2004 The Observer
+
+### SOURCE S5: Ancient DNA
+https://en.wikipedia.org/wiki/Ancient_DNA
+
+Ancient DNA
+https://en.wikipedia.org/wiki/Ancient_DNA
+
+Ancient DNA (aDNA) is DNA isolated from ancient sources (typically specimens, but also environmental DNA). Due to degradation processes (including cross-linking, deamination and fragmentation) ancient DNA is more degraded in comparison with present-day genetic material. Genetic material has been recovered from paleo/archaeological and historical skeletal material, mummified tissues, archival collections of non-frozen medical specimens, preserved plant remains, ice and from permafrost cores, marine and lake sediments and excavation dirt.
+Even under the best preservation conditions, there is an estimated upper boundary of 0.4–1.5 million years for a sample to contain sufficient DNA for sequencing technologies. In 2022, two-million-year-old genetic material was recovered from sediments in Greenland, and is currently considered the oldest DNA discovered so far.. Before that, the oldest DNA sequenced from physical specimens were from mammoth molars in Siberia over 1 million years old.
+
+
+== History of ancient DNA studies ==
+
+
+=== 1980s ===
+The first study of what would come to be called aDNA was conducted in 1984, when Russ Higuchi and colleagues at the University of California, Berkeley reported that traces of DNA from a museum specimen of the Quagga not only remained in the specimen over 150 years after the death of the individual, but could be extracted and sequenced. Over the next two years, through investigations into naturally and artificially mummified specimens, Svante Pääbo confirmed that this phenomenon was not limited to relatively recent museum specimens but could apparently be replicated in a range of mummified human samples that dated as far back as several thousand years.
+The laborious processes that were required at that time to sequence such DNA (through bacterial cloning) were an effective brake on the study of ancient DNA (aDNA) and the field of museomics. However, with the development of the polymerase chain reaction (PCR) in the late 1980s, the field began to progress rapidly. Double primer PCR amplification of aDNA (jumping-PCR) can produce highly skewed and non-authentic sequence artifacts. Multiple primer, nested PCR strategy was used to overcome those shortcomings.
+
+
+=== 1990s ===
+
+The post-PCR era heralded a wave of publications as numerous research groups claimed success in isolating aDNA. Soon a series of incredible findings had been published, claiming authentic DNA could be extracted from specimens that were millions of years old, into the realms of what Lindahl (1993b) has labelled Antediluvian DNA. The majority of such claims were based on the retrieval of DNA from organisms preserved in amber. Insects such as stingless bees, termites, and wood gnats, as well as plant and bacterial sequences were said to have been extracted from Dominican amber dating to the Oligocene epoch. Still older sources of Lebanese amber-encased weevils, dating to within the Cretaceous epoch, reportedly also yielded authentic DNA. Claims of DNA retrieval were not limited to amber.
+Reports of several sediment-preserved plant remains dating to the Miocene were published. Then, in 1994, Woodward et al. reported what at the time was called the most exciting results to date — mitochondrial cytochrome b sequences that had apparently been extracted from dinosaur bones dating to more than 80 million years ago. When, in 1995, two further studies reported dinosaur DNA sequences extracted from a Cretaceous egg, it seemed that the field would revolutionize knowledge of the Earth's evolutionary past. Even these extraordinary ages were topped by the claimed retrieval of 250-million-year-old halobacterial sequences from halite.
+The development of a better understanding of the kinetics of DNA preservation, the risks of sample contamination and other complicating factors led the field to view these results more skeptically. Numerous careful attempts failed to replicate many of the findings, and all of the decade's claims of multi-million year old aDNA would come to be dismissed as inauthentic.
+
+
+=== 2000s ===
+Single primer extension amplification was introduced in 2007 to address postmortem DNA modification damage. Since 2009, the field of aDNA studies has been revolutionized with the introduction of much cheaper research techniques,  and, since 2010, been able to sequence ancient human DNA, recovering complete genomes. The use of high-throughput Next Generation Sequencing (NGS) techniques in the field of ancient DNA research has been essential for reconstructing the genomes of ancient or extinct organisms. A single-stranded DNA (ssDNA) library preparation method has sparked great interest among ancient DNA (aDNA) researchers.
+
+In addition to these technical innovations, the start of the decade saw the field begin to develop better standards and criteria for evaluating DNA results, as well as a better understanding of the potential pitfalls.
+
+
+=== 2020s ===
+The 2022 Nobel Prize in Physiology or Medicine was awarded to Svante Pääbo "for his discoveries concerning the genomes of extinct hominins and human evolution". A few days later, on the 7th of December 2022, a study in Nature reported that two-million year old genetic material was found in Greenland, and is currently considered the oldest DNA discovered so far.
+
+
+== Problems and errors ==
+
+
+=== Degradation processes ===
+Due to degradation processes (including cross-linking, deamination and fragmentation), ancient DNA is of lower quality than modern genetic material. The damage characteristics and ability of aDNA to survive through time restricts possible analyses and places an upper limit on the age of successful samples. There is a theoretical correlation between time and DNA degradation, although differences in environmental conditions complicate matters. Samples subjected to different conditions are unlikely to predictably align to a uniform age-degradation relationship. The environmental effects may even matter after excavation, as DNA decay-rates may increase, particularly under fluctuating storage conditions. Even under the best preservation conditions, there is an upper boundary of 0.4 to 1.5 million years for a sample to contain sufficient DNA for contemporary sequencing technologies.
+Research into the decay of mitochondrial and nuclear DNA in moa bones has modelled mitochondrial DNA degradation to an average length of 1 base pair after 6,830,000 years at −5 °C.  The decay kinetics have been measured by accelerated aging experiments, further displaying the strong influence of storage temperature and humidity on DNA decay. Nuclear DNA degrades at least twice as fast as mtDNA. Early studies that reported recovery of much older DNA, for example from Cretaceous dinosaur remains, may have stemmed from contamination of the sample.
+
+
+=== Age limit ===
+A critical review of ancient DNA literature through the development of the field highlights that few studies have succeeded in amplifying DNA from remains older than several hundred thousand years. A greater appreciation for the risks of environmental contamination and studies on the chemical stability of DNA have raised concerns over previously reported results. The alleged dinosaur DNA was later revealed to be human Y-chromosome. The DNA reported from encapsulated halobacteria has been criticized based on its similarity to modern bacteria, which hints at contamination, or they may be the product of long-term, low-level metabolic activity.
+aDNA may contain a large number of postmortem mutations, increasing with time. Some regions of polynucleotide are more susceptible to this degradation, allowing erroneous sequence data to bypass statistical filters used to check the validity of data. Due to sequencing errors, great caution should be applied to interpretation of population size. Substitutions resulting from deamination of cytosine residues are vastly over-represented in the ancient DNA sequences. Miscoding of C to T and G to A accounts for the majority of errors.
+
+
+=== Contamination ===
+Another problem with ancient DNA samples is contamination by modern human DNA and by microbial DNA (most of which is also ancient). Reported instances of recovered ancient DNA from millions of years ago in samples of salt crystals are called into question by skeptic scientists, who claim that they are often the result of mere contamination from the environment. New methods have emerged in recent years to prevent possible contamination of aDNA samples, including conducting extractions under extreme sterile conditions, using special adapters to identify endogenous molecules of the sample (distinguished from those introduced during analysis), and applying bioinformatics to resulting sequences based on known reads in order to approximate rates of contamination.
+
+
+== Authentication of aDNA ==
+Development in the aDNA field in the 2000s increased the importance of authenticating recovered DNA to confirm that it is indeed ancient and not the result of recent contamination. As DNA degrades over time, the nucleotides that make up the DNA may change, especially at the ends of the DNA molecules. The deamination of cytosine to uracil at the ends of DNA molecules has become a way of authentication. During DNA sequencing, the DNA polymerases will incorporate an adenine (A) across from the uracil (U), leading to cytosine (C) to thymine (T) substitutions in the aDNA data. These substitutions increase in frequency as the sample gets older. Frequency measurement of the C-T level, ancient DNA damage, can be made using various software such as mapDamage2.0 or PMDtools  and interactively on metaDMG. Due to hydrolytic depurination, DNA fragments into smaller pieces, leading to single-stranded breaks. Combined with the damage pattern, this short fragment length can also help differentiate between modern and ancient DNA.
+
+
+== Non-human aDNA ==
+Despite the problems associated with aDNA, a wide and ever-increasing range of aDNA sequences have now been published from a range of animal and plant taxa. Tissues examined include artificially or naturally mummified animal remains, bone, shells, paleofaeces, alcohol preserved specimens, rodent middens, dried plant remains, and recently, extractions of animal and plant DNA directly from soil samples.
+In June 2013, a group of researchers including Eske Willerslev, Marcus Thomas Pius Gilbert and Orlando Ludovic of the Centre for Geogenetics, Natural History Museum of Denmark at the University of Copenhagen, announced that they had sequenced the DNA of a 560–780 thousand year old horse, using material extracted from a leg bone found buried in permafrost in Canada's Yukon territory. A German team also reported in 2013 the reconstructed mitochondrial genome of a bear, Ursus deningeri, more than 300,000 years old, proving that authentic ancient DNA can be preserved for hundreds of thousand years outside of permafrost.  The DNA sequence of even older nuclear DNA was reported in 2021 from the permafrost-preserved teeth of two Siberian mammoths, both over a million years old.
+Researchers in 2016 measured chloroplast DNA in marine sediment cores, and found diatom DNA dating back to 1.4 million years. This DNA had a half-life significantly longer than previous research, of up to 15,000 years. Kirkpatrick's team also found that DNA only decayed along a half-life rate until about 100 thousand years, at which point it followed a slower, power-law decay rate.
+
+
+== Human aDNA ==
+
+Due to the considerable anthropological, archaeological, and public interest directed toward human remains, they have received considerable attention from the DNA community.  There are also more profound contamination issues, since the specimens belong to the same species as the researchers collecting and evaluating the samples.
+
+
+=== Sources ===
+Due to the morphological preservation in mummies, many studies from the 1990s and 2000s used mummified tissue as a source of ancient human DNA. Examples include both naturally preserved specimens, such as the Ötzi the Iceman frozen in a glacier and bodies preserved through rapid desiccation at high altitude in the Andes, as well as various chemically treated preserved tissue such as the mummies of ancient Egypt. However, mummified remains are a limited resource. The majority of human aDNA studies have focused on extracting DNA from two sources much more common in the archaeological record: bones and teeth. The bone that is most often used for DNA extraction is the petrous ear bone, since its dense structure provides good conditions for DNA preservation. Several other sources have also yielded DNA, including paleofaeces, and hair. Contamination remains a major problem when working on ancient human material.
+Ancient pathogen DNA has been successfully retrieved from samples dating to more than 5,000 years old in humans and as long as 17,000 years ago in other species. In addition to the usual sources of mummified tissue, bones and teeth, such studies have also examined a range of other tissue samples, including calcified pleura, tissue embedded in paraffin, and formalin-fixed tissue. Efficient computational tools have been developed for pathogen and microorganism aDNA analyses in a small (QIIME) and large scale (FALCON ).
+
+
+=== Results ===
+Taking preventative measures in their procedure against such contamination though, a 2012 study analyzed bone samples of a Neanderthal group in the El Sidrón cave, finding new insights on potential kinship and genetic diversity from the aDNA. In November 2015, scientists reported finding a 110,000-year-old tooth containing DNA from the Denisovan hominin, an extinct species of human in the genus Homo.
+The research has added new complexity to the peopling of Eurasia. A study from 2018  showed that a Bronze Age mass migration had greatly impacted the genetic makeup of the British Isles, bringing with it the Bell Beaker culture from mainland Europe.
+It has also revealed new information about links between the ancestors of Central Asians and the indigenous peoples of the Americas. In Africa, older DNA degrades quickly due to the warmer tropical climate, although, in September 2017, ancient DNA samples, as old as 8,100 years old, have been reported.
+Moreover, ancient DNA has helped researchers to estimate modern human divergence. By sequencing African genomes from three Stone Age hunter gatherers (2000 years old) and four Iron Age farmers (300 to 500 years old), Schlebusch and colleagues were able to push back the date of the earliest divergence between human populations to between 350,000 and 260,000 years ago.
+As of 2021, the oldest completely reconstructed human genomes are ~45,000 years old. Such genetic data provides insights into the migration and genetic history – e.g. of Europe – including about interbreeding between archaic and modern humans like a common admixture between initial European modern humans and Neanderthals.
+
+
+== Researchers specializing in ancient DNA ==
+
+
+== See also ==
+
+
+== References ==
+
+
+== Further reading ==
+
+
+== External links ==
+"Ancient DNA". Ancestral journeys. Archived from the original on October 3, 2016.
+Famous mtDNA, isogg wiki
+Ancient mtDNA, isogg wiki
+Ancient DNA Archived 2020-03-06 at the Wayback Machine, y-str.org
+Evidence of the Past: A Map and Status of Ancient Remains – samples from USA no sequence data here.
+"Unravelling the mummy mystery – using DNA". Archived from the original on December 14, 2009 – no data on YDNA only mtDNA
+
+### SOURCE S6: Mammoths' extinction not due to inbreeding, study finds
 https://www.bbc.co.uk/news/science-environment-17457561
 
 Mammoths' extinction not due to inbreeding, study finds
@@ -597,7 +854,7 @@ Previous Next, 2 to 4 of 20
 *   0:32 Will it snow in the UK? 00:00:32, play video Will it snow in the UK?![Image 18: People walking in the snow alongside the River Thames towards Tower Bridge at night time.
 ](https://ichef.bbci.co.uk/ace/standard
 
-### SOURCE S5: Excess of genomic defects in a woolly mammoth on Wrangel island
+### SOURCE S7: Excess of genomic defects in a woolly mammoth on Wrangel island
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333797
 
 Excess of genomic defects in a woolly mammoth on Wrangel island
@@ -657,172 +914,480 @@ We identify 27228 deletions over 1 kb long in the Wrangel island genome, and 213
 
 Maya the Indian elephant shows a larger number of deletions than the Oimyakon mammoth, but with different character from the Wrangel Island mammoth. The bulk of these are derived from 22,954 hemizygous deletions ([S3 Table](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333797#pgen.1006601.s004)). Maya houses only 5141 homozygous deletions, similar to the mainland mammoth ([S3 Table](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333797#pgen.1006601.s004)). There is an increase in the number of hemizygous deletions that affect gene sequences, but only a modest increase in the number of homozygous deletions that affect gene sequen
 
-### SOURCE S6: Late Quaternary dynamics of Arctic biota from ancient environmental genomics
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272
+### SOURCE S8: nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html?action=click&module=RelatedLinks&pgtype=Article
+https://www.nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html?action=click&module=RelatedLinks&pgtype=Article
 
-Late Quaternary dynamics of Arctic biota from ancient environmental genomics
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272
+nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html?action=click&module=RelatedLinks&pgtype=Article
+https://www.nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html?action=click&module=RelatedLinks&pgtype=Article
 
-Title: Late Quaternary dynamics of Arctic biota from ancient environmental genomics
+Title: The Woolly Mammoth’s Last Stand
 
-URL Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272
+URL Source: https://www.nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html?action=click&module=RelatedLinks&pgtype=Article
 
-Markdown Content:
-## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272)Abstract
-
-During the last glacial–interglacial cycle, Arctic biotas experienced substantial climatic changes, yet the nature, extent and rate of their responses are not fully understood[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR1)–[8](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR8). Here we report a large-scale environmental DNA metagenomic study of ancient plant and mammal communities, analysing 535 permafrost and lake sediment samples from across the Arctic spanning the past 50,000 years. Furthermore, we present 1,541 contemporary plant genome assemblies that were generated as reference sequences. Our study provides several insights into the long-term dynamics of the Arctic biota at the circumpolar and regional scales. Our key findings include: (1) a relatively homogeneous steppe–tundra flora dominated the Arctic during the Last Glacial Maximum, followed by regional divergence of vegetation during the Holocene epoch; (2) certain grazing animals consistently co-occurred in space and time; (3) humans appear to have been a minor factor in driving animal distributions; (4) higher effective precipitation, as well as an increase in the proportion of wetland plants, show negative effects on animal diversity; (5) the persistence of the steppe–tundra vegetation in northern Siberia enabled the late survival of several now-extinct megafauna species, including the woolly mammoth until 3.9 ± 0.2 thousand years ago (ka) and the woolly rhinoceros until 9.8 ± 0.2 ka; and(6) phylogenetic analysis of mammoth environmental DNA reveals a previously unsampled mitochondrial lineage. Our findings highlight the power of ancient environmental metagenomics analyses to advance understanding of population histories and long-term ecological dynamics.
-
-## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272)Abstract
-
-A large-scale metagenomic analysis of plant and mammal environmental DNA reveals complex ecological changes across the circumpolar region over the past 50,000 years, as biota responded to changing climates, culminating in the postglacial extinction of large mammals and emergence of modern ecosystems.
-
-**Subject terms:**Ecological networks, Palaeoecology, Metagenomics, Next-generation sequencing, Climate-change ecology
-
-## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272)Main
-
-Climate changes are amplified at high latitudes and have pronounced effects on Arctic ecosystems[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR1). Their effects on Arctic plant and animal communities, as well as the human populations who are dependent on them, would have been especially pronounced during the extremely cold and arid Last Glacial Maximum (LGM) (26.5–19 ka)[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR2) and later during the rapid warming that preceded the Holocene. However, precisely what those effects were, and how they played out across the Arctic, are not fully understood. These dynamics were further complicated by differences in the timing and extent of glaciation in different regions across this vast and topographically complex landscape. Previous studies based on pollen and plant macrofossils have documented substantial spatiotemporal variations in Arctic vegetation over the past 50,000 years (50 kyr)[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR1),[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR3), yet it continues to be debated how climatic changes during this period affected plant communities in different regions of the Arctic, and how changes in climate and vegetation may have affected large mammals (that is, megafauna)[4](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR4)–[6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR6). Skeletal remains show that several megafaunal species, including woolly mammoth (_Mammuthus primigenius_), woolly rhinoceros (_Coelodonta antiquitatis_), steppe bison (_Bison priscus_) and horse (_Equus_ spp.), were abundant in the Arctic during the Pleistocene epoch, but are thought to have become regionally or globally extinct by the onset of the Holocene[4](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR4),[5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR5). However, the precise timing of megafaunal extinctions, and whether and to what extent some of these taxa survived into the Holocene, is uncertain. Similarly, the contribution of various abiotic and biotic drivers to the extinction process of different taxa remains an open question[7](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR7),[8](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR8).
-
-To address these knowledge gaps, we performed a metagenomics analysis of ancient environmental DNA (eDNA) of plants and animals recovered from sediments from sites distributed across much of the Arctic covering the past 50 kyr. Relative to other palaeoecological proxies (such as pollen and macrofossils), ancient eDNA offers distinct advantages—including greater taxonomic resolution across the full tree of life[9](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR9) and higher spatial and temporal precision than pollen—as eDNA mainly derives from the local community[10](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR10). We used metagenomic analysis rather than the widely used metabarcoding approach because it enables the sequencing of DNA fragments from entire genomes without taxon-specific amplifications, therefore improving the specificity and sensitivity of taxonomic identification, as well as facilitating the authentication of endogenous ancient DNA from modern contaminants[9](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR9). However, metagenomic analysis requires genome-scale reference data, which are limited for most regions of the world, including the Arctic. Thus, a key component of our study is the generation of a substantial corpus of plant reference sequences.
-
-## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272)Metagenomic dataset and database
-
-We generated the eDNA metagenomic dataset from 535 sediment samples obtained at 74 circumpolar sites (Fig. [1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Fig1)). Samples come from lake sediments and stratigraphic exposures (unconsolidated permafrost). For the purpose of understanding regional variability, we grouped sites into four regions: North Atlantic; northwest and central Siberia; northeast Siberia; and North America (Fig. [1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Fig1)). Sample ages span the past 50 kyr, albeit in varying numbers, from all regions with the notable exception of the North Atlantic, which was largely covered by ice sheets that often erased pre-LGM deposits[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR2),[11](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR11).Fig. 1Site distribution (North Pole-centred view).Samples (_n_ = 535) from a total of 74 circumpolar sites were grouped into four geographical regions (Supplementary Information[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#MOESM1)). The grey dashed circle indicates the Arctic Circle (66.5° N). Site IDs are labelled on the map. The corresponding information is provided in Supplementary Data[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#MOESM3).
-
-From the 535 samples, we generated 10.2 billion sequencing reads that passed the filtering criteria and were used for analysis ([Methods](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Sec9)). We created a comprehensive reference database for taxonomic identification by merging the NCBI-nt and NCBI-RefSeq databases, and supplemented the limited genomic-scale public reference data for Arctic species with 12 Arctic animals and an extensive sequencing effort of 1,541 modern Holarctic plant genome skims (PhyloNorway; [Methods](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Sec9)). These new sequences comprise 311.3 million whole-genome contigs and provide a broader and more reliable plant reference database than previously available. The merged reference database contains a total of 380.4 million entries and covers about 1.47 million organisms. We developed a _k_-mer-based method to evaluate the availability and coverage of our combined reference database for different taxa ([Methods](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Sec9)) and found that it covers a wide range of both Arctic and non-Arctic species (Supplementary Information[9.2.3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#MOESM1)). Accordingly, the addition of our new reference genomes did not cause bias towards Arctic taxa, providing confidence in our identifications. We used robust approaches to identify taxa from individual reads and collated the resulting taxonomic composition at the generic or familial level ([Methods](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Sec9)). We applied several methods to authenticate the plant and animal taxonomic profiles; the identifications were reliably classified despite the short DNA sequences that were preserved in these samples ([Methods](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Sec9)).
-
-Moreover, 131 samples in this dataset were processed for metabarcoding, targeting the short DNA barcodes of plants[12](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR12), enabling a comparison between the two approaches ([Methods](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Sec9)). The results showed that the metagenomic analysis captured greater floristic and faunal diversity and achieved better taxonomic resolution (Supplementary Information[11.2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#MOESM1)). We also found that only about 1.26% of the plant DNA reads are of ribosomal and chloroplast origin (Supplementary Information[9.2.5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#MOESM1)), suggesting that the metabarcoding approach—which relies on organelle DNA—makes use of only a small fraction of preserved DNA. However, we acknowledge that these comparisons are sample- and method-specific; more studies are needed before broader conclusions about the relative merits of the two approaches can be reached.
-
-## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272)Circum-Arctic vegetation dynamics
-
-We combined plant assemblages that were reconstructed from all of the samples to describe the temporal changes in floristic composition, diversity and community structure across the Arctic (Fig. [2a](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Fig2) and Extended Data Fig. [1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Fig5)). Our results show substantial and repeated responses of Arctic vegetation to changing climates over the past 50 kyr.Fig. 2Climate and vegetation changes over the past 50 kyr.**a**, Pan-Arctic climate changes and vegetation variations. LGM (26.5−19 ka) and Younger Dryas (YD) (12.9−11.7 ka) are indicated by grey bars. The six time intervals are indicated by light blue bars (Supplementary Information[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#MOESM1)). The error bands denote s.e. From top to bottom (see[Methods](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Sec9) for detailed calculations): the Greenlandic ice-core δ 18 O ratio and snow accumulation rate; the plant Shannon diversity and the Greenlandic ice-core calcium concentration; the average modelled annual temperature and precipitation for all eDNA sampling sites; the proportion of plant growth forms; the proportion of the herbaceous plant growth forms; and the vegetation turnover rates. **b**, The number of observed genera in different regions. **c**, Regional vegetation turnovers. **d**, Regional vegetation morphological compositions. The sample sizes for each region and time interval are provided in Supplementary Information[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#MOESM1). Calculations are supplied in the Methods.
-
-The overall floristic diversity increased steadily from 50 ka and reached its highest levels at the onset of the LGM (about 26.5 ka), when the climate reached its coldest and driest point at many locations[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR2),[11](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR11) (Fig. [2a](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Fig2)). Vegetation turnover was high before about 38 ka, and the identified shrubs, forbs and grasses suggest a shifting mosaic of steppe–tundra vegetation. Herbaceous plants were the dominant plant group until about 19 ka, with forbs more abundant than graminoids (Fig. [2a](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Fig2)), but not as dominant as suggested by a previous metabarcoding study[12](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#CR12). Trees and aquatic plants were limited in distribution to lower-latitude sites—consistent with overall dry and cold climate conditions during this period. The scarcity of cold-tolerant trees such as _Pinus_ and _Picea_,and absence of _Larix_, reflect low precipitation and strong winds (Fig. [2a](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Fig6) and Extended Data Fig. [1a](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Fig5)).
-
-The transition into the LGM featured declining temperature and precipitation (Fig. [2a](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272#Fig2)). Across the Arctic, trees remained absent, and there was a sharp decrease in floristic diversity, mainly caused by
-
-### SOURCE S7: BBC NEWS | Science/Nature | Baby mammoth discovery unveiled
-http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm
-
-BBC NEWS | Science/Nature | Baby mammoth discovery unveiled
-http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm
-
-Title: BBC NEWS | Science/Nature | Baby mammoth discovery unveiled
-
-URL Source: http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm
+Published Time: 2017-03-02T19:00:20.000Z
 
 Markdown Content:
-[](http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm)
-*   [Skip to main content](http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm#startcontent)
-*   [Low Graphics](http://news.bbc.co.uk/text_only.stm)
-*   [Access keys help](http://www.bbc.co.uk/accessibility/accesskeys/keys.shtml)
+[Skip to content](https://www.nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html?action=click&module=RelatedLinks&pgtype=Article#gateway-content)[Skip to site index](https://www.nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html?action=click&module=RelatedLinks&pgtype=Article#site-index)Search & Section Navigation Section Navigation
 
-[![Image 1: BBC](http://newsimg.bbc.co.uk/shared/img/v3/masthead/bbc.gif) Home](http://www.bbc.co.uk/go/toolbar/-/home/d/)[Explore the BBC](http://www.bbc.co.uk/go/toolbar/-/a-z/)
+Search
 
-[Low graphics](http://news.bbc.co.uk/text_only.stm)|[Accessibility help](http://www.bbc.co.uk/accessibility/)
+[Science](https://www.nytimes.com/section/science)
 
-[![Image 3: BBC News](http://newsimg.bbc.co.uk/nol/shared/img/v3/bbc_logo.gif)](http://news.bbc.co.uk/)[![Image 4: Launch console](http://newsimg.bbc.co.uk/nol/shared/img/v3/icons/video_live.gif)BBC NEWS CHANNEL](http://www.bbc.co.uk/mediaselector/check/player/nol/newsid_7350000/newsid_7352600?redirect=7352691.stm&news=1&nbram=1&bbram=1&nbwm=1&bbwm=1&asb=1)[![Image 5: mobiles](http://newsimg.bbc.co.uk/nol/shared/img/v3/icons/services_gen.gif)**News services** Your news when you want it](http://news.bbc.co.uk/go/news/int/banner/story/services/-/1/hi/help/products_and_services/default.stm)
+[](https://www.nytimes.com/)
 
-[News Front Page](http://news.bbc.co.uk/1/hi/default.stm)
+[$1/week for your first year](https://www.nytimes.com/subscription?campaignId=79FKF&source=bar1)[Log in](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2017%252F03%252F02%252Fscience%252Fwoolly-mammoth-extinct-genetics.html%253Faction%253Dclick%2526module%253DRelatedLinks%2526pgtype%253DArticle&asset=masthead)[](https://myaccount.nytimes.com/auth/login?response_type=cookie&client_id=vi&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2Fsubscription%2Fonboarding-offer%3FcampaignId%3D7JFJX%26EXIT_URI%3Dhttps%253A%252F%252Fwww.nytimes.com%252F2017%252F03%252F02%252Fscience%252Fwoolly-mammoth-extinct-genetics.html%253Faction%253Dclick%2526module%253DRelatedLinks%2526pgtype%253DArticle&asset=masthead)
 
-[World](http://news.bbc.co.uk/1/hi/world/default.stm)
+Thursday, December 31, 2026
 
-[UK](http://news.bbc.co.uk/1/hi/uk/default.stm)
+[Today’s Paper](https://www.nytimes.com/section/todayspaper)
 
-[England](http://news.bbc.co.uk/1/hi/england/default.stm)
+[$1/week for your first year](https://www.nytimes.com/subscription?campaignId=79FKF&source=bar1)
 
-[Northern Ireland](http://news.bbc.co.uk/1/hi/northern_ireland/default.stm)
+Go
+*   [Home](https://www.nytimes.com/)
+*   U.S.
 
-[Scotland](http://news.bbc.co.uk/1/hi/scotland/default.stm)
+### SECTIONS
 
-[Wales](http://news.bbc.co.uk/1/hi/wales/default.stm)
+    *   [U.S.](https://www.nytimes.com/section/us)
+    *   [Politics](https://www.nytimes.com/section/politics)
+    *   [New York](https://www.nytimes.com/section/nyregion)
+    *   [California](https://www.nytimes.com/spotlight/california-news)
+    *   [Education](https://www.nytimes.com/section/education)
+    *   [Health](https://www.nytimes.com/section/health)
+    *   [Obituaries](https://www.nytimes.com/section/obituaries)
+    *   [Science](https://www.nytimes.com/section/science)
+    *   [Climate](https://www.nytimes.com/section/climate)
+    *   [Weather](https://www.nytimes.com/weather)
+    *   [Sports](https://www.nytimes.com/section/sports)
+    *   [Business](https://www.nytimes.com/section/business)
+    *   [Tech](https://www.nytimes.com/section/technology)
+    *   [The Upshot](https://www.nytimes.com/section/upshot)
+    *   [The Magazine](https://www.nytimes.com/section/magazine)
 
-[Business](http://news.bbc.co.uk/1/hi/business/default.stm)
+### TOP STORIES
 
-[Politics](http://news.bbc.co.uk/1/hi/uk_politics/default.stm)
+    *   [Donald Trump](https://www.nytimes.com/spotlight/donald-trump)
+    *   [Supreme Court](https://www.nytimes.com/topic/organization/us-supreme-court)
+    *   [Congress](https://www.nytimes.com/topic/organization/us-congress)
+    *   [Immigration](https://www.nytimes.com/news-event/immigration-us)
+    *   [Abortion](https://www.nytimes.com/spotlight/abortion-news)
+    *   [Latest Polls](https://www.nytimes.com/interactive/polls/latest-polls.html)
 
-[Health](http://news.bbc.co.uk/1/hi/health/default.stm)
+### NEWSLETTERS
 
-[Education](http://news.bbc.co.uk/1/hi/education/default.stm)
+    *   [The Morning Make sense of the day’s news and ideas.](https://www.nytimes.com/newsletters/morning-briefing)
+    *   [The Evening Catch up on big news, and wind down to end your day.](https://www.nytimes.com/newsletters/evening-briefing)
 
-[Science & Environment](http://news.bbc.co.uk/1/hi/sci/tech/default.stm)
+[See all newsletters](https://www.nytimes.com/newsletters)
 
-[Technology](http://news.bbc.co.uk/1/hi/technology/default.stm)
+### PODCASTS
 
-[Entertainment](http://news.bbc.co.uk/1/hi/entertainment/default.stm)
+    *   [The Daily The biggest stories of our time, in 20 minutes a day.](https://www.nytimes.com/column/the-daily)
 
-[Also in the news](http://news.bbc.co.uk/1/hi/also_in_the_news/default.stm)
+[See all podcasts](https://www.nytimes.com/spotlight/podcasts)
 
------------------
+*   World
 
-[Video and Audio](http://news.bbc.co.uk/1/hi/video_and_audio/default.stm)
+### SECTIONS
 
------------------
+    *   [World](https://www.nytimes.com/section/world)
+    *   [Africa](https://www.nytimes.com/section/world/africa)
+    *   [Americas](https://www.nytimes.com/section/world/americas)
+    *   [Asia](https://www.nytimes.com/section/world/asia)
+    *   [Australia](https://www.nytimes.com/section/world/australia)
+    *   [Canada](https://www.nytimes.com/section/world/canada)
+    *   [Europe](https://www.nytimes.com/section/world/europe)
+    *   [Middle East](https://www.nytimes.com/section/world/middleeast)
+    *   [Science](https://www.nytimes.com/section/science)
+    *   [Climate](https://www.nytimes.com/section/climate)
+    *   [Weather](https://www.nytimes.com/weather)
+    *   [Health](https://www.nytimes.com/section/health)
+    *   [Obituaries](https://www.nytimes.com/section/obituaries)
 
-[Have Your Say](http://news.bbc.co.uk/1/hi/talking_point/default.stm)
+### TOP STORIES
 
-[Magazine](http://news.bbc.co.uk/1/hi/magazine/default.stm)
+    *   [Middle East Crisis](https://www.nytimes.com/news-event/israel-hamas-gaza)
+    *   [Russia-Ukraine War](https://www.nytimes.com/news-event/ukraine-russia)
+    *   [China International Relations](https://www.nytimes.com/spotlight/china-relations)
+    *   [The Global Profile](https://www.nytimes.com/column/the-global-profile)
+    *   [Leer en Español](https://www.nytimes.com/es/)
 
-[In Pictures](http://news.bbc.co.uk/1/hi/in_pictures/default.stm)
+### NEWSLETTERS
 
-[Country Profiles](http://news.bbc.co.uk/1/hi/country_profiles/default.stm)
+    *   [The World A guide to understanding the news, made for readers around the globe.](https://www.nytimes.com/newsletters/the-world)
 
-[Special Reports](http://news.bbc.co.uk/1/hi/in_depth/default.stm)
+    *   [Your Places: Global Update The latest news for any part of the world you select.](https://www.nytimes.com/newsletters/your-places-global-update)
+    *   [Canada Letter Backstories and analysis from our Canadian correspondents.](https://www.nytimes.com/newsletters/canada-letter)
 
-RELATED BBC SITES
+[See all newsletters](https://www.nytimes.com/newsletters)
 
-*   [SPORT](http://news.bbc.co.uk/sport1/hi/default.stm "Home of BBC Sport on the internet")
-*   [WEATHER](http://www.bbc.co.uk/weather/d/ "Weather information from around the world")
-*   [CBBC NEWSROUND](http://news.bbc.co.uk/cbbcnews/default.stm "CBBC News")
-*   [ON THIS DAY](http://www.bbc.co.uk/onthisday "BBC On This Day")
-*   [EDITORS' BLOG](http://www.bbc.co.uk/blogs/theeditors/ "Editors' Blog")
+*   Business
 
-![Image 6](http://stats.bbc.co.uk/o.gif?~RS~s~RS~News~RS~t~RS~HighWeb_Story~RS~i~RS~6284214~RS~p~RS~38161~RS~a~RS~Domestic~RS~u~RS~/1/hi/sci/tech/6284214.stm~RS~r~RS~%28none%29~RS~q~RS~~RS~z~RS~37~RS~)![Image 7](http://newsimg.bbc.co.uk/shared/img/o.gif)[](http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm)Last Updated: Tuesday, 10 July 2007, 09:45 GMT 10:45 UK![Image 8](http://newsimg.bbc.co.uk/shared/img/o.gif) ![Image 9](http://newsimg.bbc.co.uk/nol/shared/img/v3/dot_629.gif) [![Image 10](http://newsimg.bbc.co.uk/nol/shared/img/v3/email.gif) E-mail this to a friend](http://newsvote.bbc.co.uk/mpapps/pagetools/email/news.bbc.co.uk/1/hi/sci/tech/6284214.stm)[![Image 11](http://newsimg.bbc.co.uk/nol/shared/img/v3/print.gif) Printable version](http://newsvote.bbc.co.uk/mpapps/pagetools/print/news.bbc.co.uk/1/hi/sci/tech/6284214.stm) Baby mammoth discovery unveiled By Paul Rincon Science reporter, BBC News ![Image 12](http://newsimg.bbc.co.uk/shared/img/999999.gif) ![Image 13](http://newsimg.bbc.co.uk/shared/img/o.gif)[![Image 14](http://news.bbc.co.uk/nol/shared/spl/hi/pop_ups/07/sci_nat_enl_1184007948/img/laun.jpg)](http://news.bbc.co.uk/1/shared/spl/hi/pop_ups/07/sci_nat_enl_1184007948/html/1.stm) The mammoth's trunk and eyes are still intact ![Image 15](http://news.bbc.co.uk/nol/shared/img/v3/inline_dashed_line.gif) [![Image 16](http://newsimg.bbc.co.uk/nol/shared/img/v3/icons/open_icon.gif)Enlarge Image](http://news.bbc.co.uk/1/shared/spl/hi/pop_ups/07/sci_nat_enl_1184007948/html/1.stm) **A baby mammoth unearthed in the permafrost of north-west Siberia could be the best preserved specimen of its type, scientists have said.** The frozen carcass is to be sent to Japan for detailed study. The six-month-old female calf was discovered on the Yamal peninsula of Russia and is thought to have died 10,000 years ago. The animal's trunk and eyes are still intact and some of its fur remains on the body. ![Image 17](http://newsimg.bbc.co.uk/shared/img/o.gif)![Image 18](http://newsimg.bbc.co.uk/nol/shared/img/v3/start_quote_rb.gif)**In terms of its state of preservation, this is the world's most valuable discovery**![Image 19](http://newsimg.bbc.co.uk/nol/shared/img/v3/end_quote_rb.gif) Alexei Tikhonov, Russian Academy of Sciences Mammoths are an extinct member of the elephant family. Adults often possessed long, curved tusks and a coat of long hair. The 130cm (4ft 3ins) tall, 50kg Siberian specimen dates to the end of the last Ice Age, when the great beasts were vanishing from the planet. It was discovered by a reindeer herder in May this year. Yuri Khudi stumbled across the carcass near the Yuribei River, in Russia's Yamal-Nenets autonomous district. **Missing tail** Last week, an international delegation of experts convened in the town of Salekhard, near the discovery site, to carry out a preliminary examination of the animal. "The mammoth has no defects except that its tail was bit off," said Alexei Tikhonov, deputy director of the Zoological Institute of the Russian Academy of Sciences and a member of the delegation. ![Image 20: Map, BBC](http://newsimg.bbc.co.uk/media/images/42482000/gif/_42482004_russ_yamal_map203.gif) "In terms of its state of preservation, this is the world's most valuable discovery," he said. Larry Agenbroad, director of the Mammoth Site of Hot Springs research centre in South Dakota, US, said: "To find a juvenile mammoth in any condition is extremely rare." Dr Agenbroad added that he knew of only three other examples. Some scientists hold out hope that well preserved sperm or other cells containing viable DNA could be used to resurrect the mammoth lineage. Despite the inherent difficulties, Dr Agenbroad remains optimistic about the potential for cloning. "When we got the Jarkov mammoth \[found frozen in Taimyr, Siberia, in 1997\], the geneticists told me: 'if you can get us good DNA, we'll have a baby mammoth for you in 22 months'," he told BBC News. **Lucrative trade** That specimen failed to yield DNA of sufficient quality, but some researchers believe it may only be a matter of time until the right find emerges from Siberia. Bringing mammoths back from the dead could take the form of injecting sperm into the egg of a relative, such as the Asian elephant, to try to create a hybrid. Alternatively, scientists could attempt to clone a pure mammoth by fusing the nucleus of a mammoth cell with an elephant egg cell stripped of its DNA. But Dr Agenbroad warned that scientifically valuable Siberian mammoth specimens were being lost to a lucrative trade in ivory, skin, hair and other body parts. The city of Yakutsk in Russia's far east forms the hub for this trade. Local people are scouring the Siberian permafrost for remains to sell on, and, according to Dr Agenbroad, more carcasses could be falling into the hands of dealers than are finding their way to scientists. **Japan transfer** "These products are primarily for collectors and it is usually illicit," he explained. "Originally it was for ivory, now it is everything. You can now go on almost any fossil marketing website and find mammoth hair for $50 an inch. It has grown beyond anyone's imagination." Dr Agenbroad added: "Russia says that any mammoth remains are the property of the Russian government, but nobody really pays attention to that." The Yamal mammoth is expected to be transferred to Jikei University in Tokyo, Japan, later this year. A team led by Professor Naoki Suzuki will carry out an extensive study of the carcass, including CT scans of its internal organs. Mammoths first appeared in the Pliocene Epoch, 4.8 million years ago. What caused their widespread disappearance at the end of the last Ice Age remains unclear; but climate change, overkill by human hunters, or a combination of both could have been to blame. One population of mammoths lived on in isolation on Russia's remote Wrangel Island until about 5,000 years ago. [_Paul.Rincon-INTERNET@bbc.co.uk_](mailto:Paul.Rincon-INTERNET@bbc.co.uk) [![Image 21](http://newsimg.bbc.co.uk/nol/shared/img/v3/email.gif) E-mail this to a friend](http://newsvote.bbc.co.uk/mpapps/pagetools/email/news.bbc.co.uk/1/hi/sci/tech/6284214.stm)[![Image 22](http://newsimg.bbc.co.uk/nol/shared/img/v3/print.gif) Printable version](http://newsvote.bbc.co.uk/mpapps/pagetools/print/news.bbc.co.uk/1/hi/sci/tech/6284214.stm) ### Bookmark with: * [Delicious](http://del.icio.us/post?url=http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm&title=Baby%20mammoth%20discovery%20unveiled "Post this story to Delicious") * [Digg](http://digg.com/submit?url=http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm&title=Baby%20mammoth%20discovery%20unveiled "Post this story to Digg") * [reddit](http://reddit.com/submit?url=http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm&title=Baby%20mammoth%20discovery%20unveiled "Post this story to reddit") * [Facebook](http://www.facebook.com/sharer.php?u=http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm "Post this story to Facebook") * [StumbleUpon](http://www.stumbleupon.com/submit?url=http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm&title=Baby%20mammoth%20discovery%20unveiled "Post this story to StumbleUpon") [What are these?](http://news.bbc.co.uk/1/hi/help/6915817.stm)![Image 23](http://newsimg.bbc.co.uk/shared/img/o.gif)VIDEO AND AUDIO NEWS [**The mammoth unveiled** ![Image 24](http://newsimg.bbc.co.uk/nol/shared/img/v3/icons/video_text.gif)](http://www.bbc.co.uk/mediaselector/check/player/nol/newsid_6290000/newsid_6291200?redirect=6291236.stm&news=1&nbram=1&bbwm=1&bbram=1&nbwm=1&asb=1) ![Image 25](http://newsimg.bbc.co.uk/nol/shared/img/v3/line_av.gif) ![Image 26](http://newsimg.bbc.co.uk/shared/img/o.gif) SEE ALSO [Siberian window on the Ice Age](http://news.bbc.co.uk/1/hi/sci/tech/6246926.stm) 02 Jul 07| Science/Nature [Gene reveals mammoth coat colour](http://news.bbc.co.uk/1/hi/sci/tech/5154892.stm) 06 Jul 06| Science/Nature [Mammoth skeleton found in Siberia](http://news.bbc.co.uk/1/hi/world/europe/5008664.stm) 23 May 06| Europe [Extinct mammoth DNA decoded](http://news.bbc.co.uk/1/hi/sci/tech/4535190.stm) 21 Dec 05| Science/Nature ![Image 27](http://newsimg.bbc.co.uk/shared/img/o.gif) RELATED BBC LINKS [Woolly Mammoth - Wildfacts](http://www.bbc.co.uk/nature/wildfacts/factfiles/458.shtml) ![Image 28](http://newsimg.bbc.co.uk/shared/img/o.gif) RELATED INTERNET LINKS [The Jikei University](http://www.jikei.ac.jp/eng/index.html) The BBC is not responsible for the content of external internet sites ![Image 29](http://newsimg.bbc.co.uk/shared/img/o.gif) [TOP SCIENCE & ENVIRONMENT STORIES](http://news.bbc.co.uk/1/hi/sci/tech/default.stm) [Night-sky image is biggest ever](http://www.bbc.co.uk/news/science-environment-12167011) [Phantom Eye 'spy plane' unveiled](http://www.bbc.co.uk/news/10617075) [Higgs discovery rumour is denied](http://www.bbc.co.uk/news/10625172) ![Image 30](http://newsimg.bbc.co.uk/shared/img/o.gif) #### [MOST POPULAR STORIES NOW](http://news.bbc.co.uk/1/shared/bsp/hi/live_stats/html/map.stm) * MOST SHARED * [MOST READ](http://news.bbc.co.uk/1/shared/bsp/hi/live_stats/html/map.stm) [Most popular now, in detail](http://news.bbc.co.uk/1/shared/bsp/hi/live_stats/html/map.stm) * [MOST SHARED](http://news.bbc.co.uk/1/shared/bsp/hi/live_stats/html/map.stm) * MOST READ * [BBC News](http://www.bbc.co.uk/news/uk-england-devon-40364632) * [BBC News](http://www.bbc.co.uk/news/uk-40366646) * [BBC News](http://www.bbc.co.uk/news/uk-england-birmingham-40366976) * [BBC News](http://www.bbc.co.uk/news/technology-40366816) * [BBC News](http://www.bbc.co.uk/news/business-40367686) * [BBC News](http://www.bbc.co.uk/news/uk-40363063) * [Church 'colluded' with sex abuse bishop](http://www.bbc.co.uk/news/uk-england-40368573) * [UK rail ticket machines hit by IT glitch](http://www.bbc.co.uk/news/technology-40367628) * [BBC News](http://www.bbc.co.uk/news/uk-england-birmingham-40364821) * [BBC News](http://www.bbc.co.uk/news/world-europe-40362094) [Most popular now, in detail](http://news.bbc.co.uk/1/shared/bsp/hi/live_stats/html/map.stm) ![Image 31](http://news.bbcimg.co.uk/shared/img/o.gif)FEATURES, VIEWS, ANALYSIS [![Image 32: Horses sculpture in memory of Genghis Khan, Ordos, Inner Mongolia](http://news.bbcimg.co.uk/media/images/59123000/jpg/_59123716_125673327_ordos_horses_afp_144.jpg)](http://www.bbc.co.uk/news/magazine-17390729)[Ghost town](http://www.bbc.co.uk/news/magazine-17390729) Has China's housing bubble burst?![Image 33](http://news.bbcimg.co.uk/shared/img/o.gif)[![Image 34: Afo - the world's oldest clove tree ](http://news.bbcimg.co.uk/media/images/61082000/jpg/_61082421_swatafo_worrall.jpg)](http://www.bbc.co.uk/news/magazine-18551857)[The guerilla plant](http://www.bbc.co.uk/news/magazine-18551857) How the world's oldest
+### SECTIONS
 
-### SOURCE S8: Mammoth Genomes Provide Recipe for Creating Arctic Elephants
-http://www.scientificamerican.com/article/mammoth-genomes-provide-recipe-for-creating-arctic-elephants/
+    *   [Business](https://www.nytimes.com/section/business)
+    *   [Tech](https://www.nytimes.com/section/technology)
+    *   [Economy](https://www.nytimes.com/section/business/economy)
+    *   [Media](https://www.nytimes.com/section/business/media)
+    *   [Finance and Markets](https://www.nytimes.com/section/markets-overview)
+    *   [DealBook](https://www.nytimes.com/section/business/dealbook)
+    *   [Personal Tech](https://www.nytimes.com/section/technology/personaltech)
+    *   [Energy Transition](https://www.nytimes.com/section/business/energy-environment)
+    *   [Your Money](https://www.nytimes.com/section/your-money)
 
-Mammoth Genomes Provide Recipe for Creating Arctic Elephants
-http://www.scientificamerican.com/article/mammoth-genomes-provide-recipe-for-creating-arctic-elephants/
+### TOP STORIES
 
-Title: Mammoth Genomes Provide Recipe for Creating Arctic Elephants
+    *   [U.S. Economy](https://www.nytimes.com/news-event/economy-business-us)
+    *   [Stock Market](https://www.nytimes.com/section/markets-overview)
+    *   [Artificial Intelligence](https://www.nytimes.com/spotlight/artificial-intelligence)
 
-URL Source: http://www.scientificamerican.com/article/mammoth-genomes-provide-recipe-for-creating-arctic-elephants/
+### NEWSLETTERS
 
-Final URL: https://www.scientificamerican.com/article/mammoth-genomes-provide-recipe-for-creating-arctic-elephants/
+    *   [DealBook The most crucial business and policy news you need to know.](https://www.nytimes.com/newsletters/dealbook)
+    *   [On Tech Our best tech reporting from the week.](https://www.nytimes.com/newsletters/on-tech)
 
-Published Time: 2015-05-04T15:00:00-04:00
+[See all newsletters](https://www.nytimes.com/newsletters)
+
+### PODCASTS
+
+    *   [Hard Fork Our tech journalists help you make sense of the rapidly changing tech world.](https://www.nytimes.com/column/hard-fork)
+
+[See all podcasts](https://www.nytimes.com/spotlight/podcasts)
+
+*   Arts
+
+### SECTIONS
+
+    *   [Today's Arts](https://www.nytimes.com/section/arts)
+    *   [Book Review](https://www.nytimes.com/section/books)
+    *   [Best Sellers](https://www.nytimes.com/books/best-sellers)
+    *   [Dance](https://www.nytimes.com/section/arts/dance)
+    *   [Movies](https://www.nytimes.com/section/movies)
+    *   [Music](https://www.nytimes.com/section/arts/music)
+    *   [Television](https://www.nytimes.com/section/arts/television)
+    *   [Theater](https://www.nytimes.com/section/theater)
+    *   [Pop Culture](https://www.nytimes.com/spotlight/pop-culture)
+    *   [T Magazine](https://www.nytimes.com/section/t-magazine)
+    *   [Visual Arts](https://www.nytimes.com/section/arts/design)
+
+### RECOMMENDATIONS
+
+    *   [100 Best Movies of the 21st Century](https://www.nytimes.com/interactive/2025/movies/best-movies-21st-century.html)
+    *   [Critic’s Picks](https://www.nytimes.com/spotlight/critics-picks)
+    *   [What to Read](https://www.nytimes.com/spotlight/books-to-read)
+    *   [What to Watch](https://www.nytimes.com/spotlight/what-to-watch)
+    *   [What to Listen To](https://www.nytimes.com/column/playlist)
+    *   [5 Minutes to Make You Love Music](https://www.nytimes.com/interactive/2023/10/27/arts/music/music-fivemins-collection.html)
+
+### NEWSLETTERS
+
+    *   [Books Reviews, news and features to help you find your next read.](https://www.nytimes.com/newsletters/books-review)
+    *   [Watching Streaming TV and movie recommendations.](https://www.nytimes.com/newsletters/watching)
+
+[See all newsletters](https://www.nytimes.com/newsletters)
+
+### PODCASTS
+
+    *   [Book Review The podcast that takes you inside the literary world.](https://www.nytimes.com/column/book-review-podcast)
+    *   [Popcast Pop music news, new songs and albums, and artists of note.](https://www.nytimes.com/column/popcast-pop-music-podcast)
+
+[See all podcasts](https://www.nytimes.com/spotlight/podcasts)
+
+*   Lifestyle
+
+### SECTIONS
+
+    *   [All Lifestyle](https://www.nytimes.com/spotlight/lifestyle)
+    *   [Well](https://www.nytimes.com/section/well)
+    *   [Travel](https://www.nytimes.com/section/travel)
+    *   [Style](https://www.nytimes.com/section/style)
+    *   [Real Estate](https://www.nytimes.com/section/realestate)
+    *   [Food](https://www.nytimes.com/section/food)
+    *   [Love](https://www.nytimes.com/section/fashion/weddings)
+    *   [Your Money](https://www.nytimes.com/section/your-money)
+    *   [Personal Tech](https://www.nytimes.com/section/technology/personaltech)
+    *   [T Magazine](https://www.nytimes.com/section/t-magazine)
+
+### COLUMNS
+
+    *   [36 Hours](https://www.nytimes.com/column/36-hours)
+    *   [Ask Well](https://www.nytimes.com/column/ask-well)
+    *   [The Hunt](https://www.nytimes.com/column/the-hunt)
+    *   [Modern Love](https://www.nytimes.com/column/modern-love)
+    *   [Where to Eat](https://www.nytimes.com/spotlight/best-restaurants)
+    *   [Vows](https://www.nytimes.com/column/vows)
+    *   [Social Q’s](https://www.nytimes.com/column/social-qs)
+    *   [The Ethicist](https://www.nytimes.com/column/the-ethicist)
+    *   [Ask the Therapist](https://www.nytimes.com/column/ask-the-therapist)
+
+### NEWSLETTERS
+
+    *   [The Weekender Unwind with stories about culture and the way we live.](https://www.nytimes.com/newsletters/weekender)
+    *   [Well Essential news and guidance to live your healthiest life.](https://www.nytimes.com/newsletters/well)
+
+[See all newsletters](https://www.nytimes.com/newsletters)
+
+### PODCASTS
+
+    *   [Modern Love The complicated love lives of real people.](https://www.nytimes.com/column/modern-love-podcast)
+
+[See all podcasts](https://www.nytimes.com/spotlight/podcasts)
+
+*   Opinion
+
+### SECTIONS
+
+    *   [Opinion](https://www.nytimes.com/section/opinion)
+    *   [Guest Essays](https://www.nytimes.com/section/opinion/contributors)
+    *   [Editorials](https://www.nytimes.com/section/opinion/editorials)
+    *   [Op-Docs](https://www.nytimes.com/column/op-docs)
+    *   [Videos](https://www.nytimes.com/spotlight/opinion-video)
+    *   [Letters](https://www.nytimes.com/section/opinion/letters)
+
+### TOPICS
+
+    *   [Politics](https://www.nytimes.com/section/opinion/politics)
+    *   [World](https://www.nytimes.com/section/opinion/international-world)
+    *   [Business](https://www.nytimes.com/section/opinion/business-economics)
+    *   [Tech](https://www.nytimes.com/section/opinion/technology)
+    *   [Climate](https://www.nytimes.com/section/opinion/environment)
+    *   [Health](https://www.nytimes.com/section/opinion/health)
+    *   [Culture](https://www.nytimes.com/section/opinion/culture)
+
+### COLUMNISTS
+
+    *   [Jamelle Bouie](https://www.nytimes.com/by/jamelle-bouie)
+    *   [Maureen Dowd](https://www.nytimes.com/by/maureen-dowd)
+    *   [David French](https://www.nytimes.com/by/david-french)
+    *   [Thomas L. Friedman](https://www.nytimes.com/by/thomas-l-friedman)
+    *   [M. Gessen](https://www.nytimes.com/by/m-gessen)
+    *   [Michelle Goldberg](https://www.nytimes.com/by/michelle-goldberg)
+    *   [Ezra Klein](https://www.nytimes.com/by/ezra-klein)
+    *   [Nicholas Kristof](https://www.nytimes.com/by/nicholas-kristof)
+    *   [Carlos Lozada](https://www.nytimes.com/by/carlos-lozada)
+    *   [Tressie McMillan Cottom](https://www.nytimes.com/by/tressie-mcmillan-cottom)
+    *   [Lydia Polgreen](https://www.nytimes.com/by/lydia-polgreen)
+    *   [Bret Stephens](https://www.nytimes.com/by/bret-stephens)
+
+### PODCASTS
+
+    *   [Interesting Times Mapping the new world order through interviews and conversations.](https://www.nytimes.com/column/interesting-times)
+    *   [The Opinions You've heard the news, here's what to make of it.](https://www.nytimes.com/column/the-opinions)
+    *   [The Ezra Klein Show Discussions of ideas that matter, plus book recommendations.](https://www.nytimes.com/column/ezra-klein-podcast)
+
+[See all podcasts](https://www.nytimes.com/spotlight/podcasts)
+
+*   Video
+
+### Playlists
+
+    *   [Today's Videos](https://www.nytimes.com/video/watch)
+    *   [U.S.](https://www.nytimes.com/video/u-s)
+    *   [Politics](https://www.nytimes.com/video/politics)
+    *   [Immigration](https://www.nytimes.com/video/immigration)
+    *   [NY Region](https://www.nytimes.com/video/n-y-region)
+    *   [Science](https://www.nytimes.com/video/science)
+    *   [Business](https://www.nytimes.com/video/business)
+    *   [Culture](https://www.nytimes.com/video/arts)
+    *   [Books](https://www.nytimes.com/video/Books)
+    *   [Wellness](https://www.nytimes.com/video/health-well)
+    *   [World](https://www.nytimes.com/video/world)
+    *   [Africa](https://www.nytimes.com/video/africa)
+    *   [Americas](https://www.nytimes.com/video/americas)
+    *   [Asia](https://www.nytimes.com/video/asia-pacific)
+    *   [South Asia](https://www.nyt
+
+### SOURCE S9: livescience.com/14-surviving-extinction-woolly-mammoths-endured.html
+http://www.livescience.com/14-surviving-extinction-woolly-mammoths-endured.html
+
+livescience.com/14-surviving-extinction-woolly-mammoths-endured.html
+http://www.livescience.com/14-surviving-extinction-woolly-mammoths-endured.html
+
+Title: Surviving Extinction: Where Woolly Mammoths Endured
+
+URL Source: http://www.livescience.com/14-surviving-extinction-woolly-mammoths-endured.html
+
+Final URL: https://www.livescience.com/14-surviving-extinction-woolly-mammoths-endured.html
+
+Published Time: 2004-10-19T07:00:00+00:00
 
 Markdown Content:
-Unlike their elephant cousins, woolly mammoths were creatures of the cold, with long hairy coats, thick layers of fat and small ears that kept heat loss to a minimum. For the first time, scientists have comprehensively catalogued the hundreds of genetic mutations that gave rise to these differences.
+*   ![Image 2](https://cdn.mos.cms.futurecdn.net/flexiimages/udbdr0i8mn1782373796.png)  
 
-The research reveals how woolly mammoths (_Mammuthus primigenius_) evolved from the ancestor they share with Asian elephants (_Elephas maximus_). It could even serve as a recipe for engineering elephants that are able to survive in Siberia.
+Welcome to Live Science club! 
 
-“These are genes we would need to alter in an elephant genome to create an animal that was mostly an elephant, but actually able to survive somewhere cold,” says Beth Shapiro, an evolutionary geneticist at the University of California, Santa Cruz who was not involved in the latest research. As fanciful as it sounds, such an effort is at a very early stage in a research lab in Boston, Massachusetts.
+Hi, 
 
-The[first woolly mammoth genome](https://www.nature.com/news/2008/081119/full/456310a.html)was published in 2008, but it contained too many errors to reliably distinguish how the mammoth genome differs from those of elephants. Other studies singled out individual mammoth genes for close inspection, identifying mutations that would have endowed the animals with light coats and oxygen-carrying haemoglobin proteins that work in the cold.
+Your membership journey starts here.
 
-**Fatty secrets**  
-In the latest study, Vincent Lynch, an evolutionary geneticist at the University of Chicago in Illinois, and his team describe how they sequenced the genomes of three Asian elephants and two woolly mammoths (one died 20,000 years ago, another 60,000 years ago) to a very high quality. They found about 1.4 million DNA letters that differ between mammoths and elephants, which altered the sequence of more than 1,600 protein-coding genes. The study was posted on the biology preprint server bioRxiv.org on April 23.
+Keep exploring and earning more as a member.
 
-Combing the literature for information about what those proteins do in other organisms revealed dozens of genes implicated in skin and hair development, fat storage and metabolism, temperature sensation and other aspects of biology potentially relevant to life in the Arctic.
+[MY ACCOUNT](https://www.livescience.com/my-account)
 
-For instance, several of the genes with changes unique to the mammoths were involved in setting the circadian clock, a potential adaptation to living in a world with dark winters and 24 hours of daylight in summer. Other Arctic animals such as some reindeer have similar mutations.
+* * *
 
-The mammoth genomes also contained extra copies of a gene that controls the production of fat cells and variations in genes linked to insulin signalling, which are in turn linked to diabetes and diabetes prevention. And several of the genes that differ between mammoths and elephants are involved in sensing heat and transmitting that information to the brain.
+![Image 3: Badge picture](https://cdn.mos.cms.futurecdn.net/flexiimages/we0zj6nmet1782302746.svg)
 
-**Resurrected gene**  
-The team ‘resurrected’ the mammoth version of one of the heat-sensing genes, which encodes a protein called TRPV3 that is expressed in skin and also regulates hair growth. They inserted the gene sequence into the genomes of human cells in the lab and exposed them to different temperatures, revealing that the mammoth TRPV3 protein is less responsive to heat than the elephant version is. The result chimes with a previous finding that mice with a deactivated version of TRPV3 are more likely to spend time in colder parts of their cage compared with normal rodents, and boast wavier hair.
+ Earn your first badge 
 
-The next step, says Lynch, is to insert the same gene into elephant cells that have been chemically programmed to behave like embryonic cells, and so can be turned into a variety of cell types. Such induced pluripotent stem (iPS) cells could then be used to examine expression of mammoth proteins in different tissues. Lynch's team also plans to test the effects of other mammoth mutations in iPS cells.
+ Complete any activity to unlock your first badge. 
 
-**Mammoth task**  
-Similar work is already being carried out in the lab of George Church, a geneticist at Harvard Medical School in Boston. Using a[technology known as CRISPR/Cas9 that allows genes to be easily edited](https://www.nature.com/news/mini-enzyme-moves-gene-editing-closer-to-the-clinic-1.17234), his team claims to have engineered elephant cells that contain the mammoth version of 14 genes potentially involved in cold tolerance—although the team has not yet tested how this affects the elephant cells. Church plans to do these experiments in “organoids” created from elephant iPS cells.
+ Keep earning badges 
 
-The work, says Church, is a preamble to editing an entire woolly mammoth genome—and perhaps even resurrecting the woolly mammoth, or at least giving an Asian elephant enough mammoth genes to survive in the Arctic. The second option would be easier to do because it would require fewer mutations than the first option. A 16-square-kilometre reserve in north Siberia, known as Pleistocene Park, has even been proposed as a potential home for such a population of cold-tolerant elephants.
+ Explore ways to get more involved as a member. 
 
-However, whether anyone would want to do such a thing is a different question, says Lynch, and Shapiro agrees. In her book _How to Clone a Mammoth_(Princeton University Press, 2015), she outlines the innumerable hurdles that stand in the way of breeding genetically modified ‘woolly elephants’—from the ethics of applying reproductive technologies to an endangered species to the fact that the field of elephant reproductive biology is still immature.
+![Image 4: Live Science Quizzes](https://cdn.mos.cms.futurecdn.net/flexiimages/byf7s2fnsz1782302761.svg)
 
-“I probably should have called the book _How One Might Go About Cloning a Mammoth (Should It Become Technically Possible, And If It Were, In Fact, a Good Idea, Which It's Probably Not)_,” Shapiro says. “But that was a much less compelling title.”
+Live Science Quizzes
 
-_This article is reproduced with permission and was_[_first published_](https://www.nature.com/news/mammoth-genomes-provide-recipe-for-creating-arctic-elephants-1.17462)_on May 1, 2015._
+Play quick, fun science games
 
+[Explore](https://www.livescience.com/play)
+
+![Image 5: Animal facts](https://cdn.mos.cms.futurecdn.net/flexiimages/8gbdn3mov31782302759.svg)
+
+Animal facts
+
+Learn about the natural world
+
+[Explore](https://www.livescience.com/animals)
+
+![Image 6: Latest space news](https://cdn.mos.cms.futurecdn.net/flexiimages/ajyabqw3lb1782302763.svg)
+
+Latest space news
+
+Read about discoveries from beyond Earth
+
+[Explore](https://www.livescience.com/space)
+
+* * *
+
+ See what you’ve unlocked. 
+
+Explore your membership benefits.
+
+[Explore](https://www.livescience.com/membership)
+
+![Image 7: Go beyond the headlines](https://cdn.mos.cms.futurecdn.net/flexiimages/frnebddrwp1782302907.png)
+
+Go beyond the headlines
+
+Cancel anytime
+
+[Start Browsing](https://www.livescience.com/premium)
+
+* * *
+
+[Sign Out](https://www.livescience.com/14-surviving-extinction-woolly-mammoths-endured.html)
+
+*   ![Image 8](https://cdn.mos.cms.futurecdn.net/flexiimages/s2qytrzyss1782302992.png)  
+
+Hi, 
+
+Keep exploring with your premium access.
+
+[START BROWSING](https://www.livescience.com/premium)
+
+* * *
+
+ Content 
+
+*   [![Image 9: Science Spotlight](https://cdn.mos.cms.futurecdn.net/flexiimages/f8hyonkiwd1782368195.svg) Science Spotlight](https://www.livescience.com/tag/science-spotlight)
+*   [![Image 10: Interviews](https://cdn.mos.cms.futurecdn.net/flexiimages/cqsxwb5zrf1782368198.svg) Book Excerpts](https://www.livescience.com/tag/book-excerpts)
+*   [![Image 11: Interviews](https://cdn.mos.cms.futurecdn.net/flexiimages/cqsxwb5zrf1782368198.svg) Interviews](https://www.livescience.com/interviews)
+*   [![Image 12: Analysis](https://cdn.mos.cms.futurecdn.net/flexiimages/hmrmsc8jin1782368202.svg) Analysis](https://www.livescience.com/tag/news-analyses)
+*   [![Image 13: Opinion](https://cdn.mos.cms.futurecdn.net/flexiimages/ggdckddshi1782368226.svg) Opinion](https://www.livescience.com/opinion)
+
+* * *
+
+*   [![Image 14: My Account](https://cdn.mos.cms.futurecdn.net/flexiimages/gnsvsxkgc61782368241.svg) My Account](https://www.livescience.com/my-account)
+
+* * *
+
+[Sign Out](https://www.livescience.com/14-surviving-extinction-woolly-mammoths-endured.html)
+
+![Image 15:  ](https://cdn.mos.cms.futurecdn.net/flexiimages/eicsa1yjst1782286397.png)Read Science without the ads+ exclusive reporting, interviews & more![Image 16:  ](https://cdn.mos.cms.futurecdn.net/flexiimages/eicsa1yjst1782286397.png)
+
+ Discover Pro  Discover Pro 
+
+## Choose your Live Science experience
+
+### Live Science plus
+
+Read more news stories for free, receive our daily newsletter, post comments, play games and earn badges.
+
+[JOIN FREE](https://www.livescience.com/membership)
+### Live Science pro
+
+Unlimited access to our exclusive features, expert analysis and in-depth interviews, all ad-free.
+
+![Image 17](https://cdn.mos.cms.futurecdn.net/flexiimages/xtcqiyatql1786353156.svg)Unlimited, ad-free reading
+
+![Image 18](https://cdn.mos.cms.futurecdn.net/flexiimages/s4im6jpniv1786353165.svg)Exclusive, original reporting
+
+![Image 19](https://cdn.mos.cms.futurecdn.net/flexiimages/2ad9yt2yns1786353173.svg)Scientist interviews and videos
+
+![Image 20](https://cdn.mos.cms.futurecdn.net/flexiimages/2gw4h7m7lb1786353180.svg)Members-only features
+
+[See what’s in pro](https://www.livescience.com/membership)
+
+## Go beyond the headlines with Live Science Pro Go beyond the headlines with Live Science Pro
+
+Rigorously fact-checked science, expert commentary and an ad-free experience built for those who want to go beyond the headlines
+
+[See what’s in Pro](https://www.livescience.com/membership)
+Not ready for Pro? [Join Live Science Plus](https://www.livescience.com/login)
+
+![Image 21: Unlimited, ad-free reading](https://cdn.mos.cms.futurecdn.net/flexiimages/xklpt5dpzi1781856734.svg)
+### Unlimited, ad-free reading
+
+No ads on any Live Science articles. No pop-ups. Full access to everything.
+
+![Image 22: Exclusive content](https://cdn.mos.cms.futurecdn.net/flexiimages/6yz0brmufm1781856982.svg)
+### Exclusive content
+
+Trusted, in-depth, pro-science features that are available only to Pro members.
+
+![Image 23: Scientist interviews and video](https://cdn.mos.cms.futurecdn.net/flexiimages/tr9ymtbal61781856996.svg)
+### Scientist interviews and video
+
+The latest science direct from the most respected people in their fields.
+
+![Image 24: Members-only features](https://cdn.mos.cms.futurecdn.net/flexiimages/etc8kude421781857008.svg)
+### Members-only features
+
+Exclusive newsletter. Members-only area. Early access to content.
+
+1 of 4
+
+![Image 25: Unlimited, ad-free reading](https://cdn.mos.cms.futurecdn.net/flexiimages/xklpt5dpzi1781856734.svg)
+
+### Unlimited, ad-free reading
+
+![Image 26: Exclusive content](https://cdn.mos.cms.futurecdn.net/flexiimages/6yz0brmufm1781856982.svg)
+
+### Exclusive content
+
+![Image 27: Scientist interviews and video](https://cdn.mos.cms.futurecdn.net/flexiimages/tr9ymtbal61781856996.svg)
+
+### Scientist interviews and video
+
+![Image 28: Members-only features](https://cdn.mos.cms.futurecdn.net/flexiimages/etc8kude421781857008.svg)
+
+### Members-only features
+
+[See what’s in Pro](https://www.livescience.com/membership)
+Not ready for Pro? [Join Live Science Plus](https://www.livescience.com/login)
+
+[Livescience](https://www.livescience.com/)
+
+×Search
+
+Sign in
+
+*   View Profile
+*   Sign out
+
+*   [Sign up for our newsletters Newsletter](https://www.livescience.com/newsletter)
+[](https://www.facebook.com/livescience?cmpid=556687)[](https://twitter.com/LiveScience?cmpid=556688)[](https://www.instagram.com/live_science/?hl=en)[](https://www.youtube.com/user/LiveScienceVideos)[](https://flipboard.com/@L
