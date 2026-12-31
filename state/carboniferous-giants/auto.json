@@ -25,14 +25,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-30T23:52:45.159Z",
+   "at": "2026-12-31T06:34:30.606Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 3546 words",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-30T23:52:45.162Z",
+   "at": "2026-12-31T06:34:30.609Z",
    "note": "approved online: automatic approval",
    "error": null,
    "request": null
@@ -41,7 +41,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T14:24:40.938Z",
-   "at": "2026-12-30T23:52:45.163Z",
+   "at": "2026-12-31T06:34:30.611Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T14:37:03.279Z",
-   "at": "2026-12-30T23:52:45.165Z",
+   "at": "2026-12-31T06:34:30.612Z",
    "result": {
     "photos": 140,
     "searched": 58
@@ -66,7 +66,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T15:24:11.417Z",
-   "at": "2026-12-30T23:52:45.167Z",
+   "at": "2026-12-31T06:34:30.614Z",
    "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)",
    "result": {
     "ai": 43,
@@ -79,7 +79,7 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T23:52:45.168Z",
+   "at": "2026-12-31T06:34:30.616Z",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: ",
    "request": null,
    "error": null
@@ -88,40 +88,31 @@
    "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T02:26:07.966Z",
-   "started": "2026-12-31T00:35:28.177Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-carboniferous-giants/draft-preview.mp4",
-    "realPct": 66,
-    "aiPct": 25,
-    "warnings": 60,
-    "summary": "200 shots · 26.0 min · real 66% · AI 25% · graphics 0% · stock 9% · 17 video clips · 29 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 6639
+   "at": "2026-12-31T06:34:30.617Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T02:26:07.968Z"
+   "at": "2026-12-31T06:34:30.619Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:52:45.173Z"
+   "at": "2026-12-31T06:34:30.620Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:52:45.174Z"
+   "at": "2026-12-31T06:34:30.621Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:52:45.175Z"
+   "at": "2026-12-31T06:34:30.622Z"
   }
  },
  "log": [
@@ -241,5 +232,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-31T02:26:07.968Z"
+ "updated": "2026-12-31T06:34:30.622Z"
 }

@@ -8,37 +8,37 @@
  },
  {
   "id": "S2",
-  "kind": "wikipedia",
-  "title": "Chicxulub crater",
-  "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
-  "file": "more-4.txt"
- },
- {
-  "id": "S3",
-  "kind": "wikipedia",
-  "title": "Cretaceous–Paleogene extinction event",
-  "url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event",
-  "file": "more-5.txt"
- },
- {
-  "id": "S4",
-  "kind": "wikipedia",
-  "title": "Reflection seismology",
-  "url": "https://en.wikipedia.org/wiki/Reflection_seismology",
-  "file": "more-7.txt"
- },
- {
-  "id": "S5",
   "kind": "web",
   "title": "The Nadir Crater offshore West Africa: A candidate Cretaceous-Paleogene impact structure",
   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9385158",
   "file": "web-2.md"
  },
  {
-  "id": "S6",
+  "id": "S3",
   "kind": "web",
   "title": "3D anatomy of the Cretaceous–Paleogene age Nadir Crater",
   "url": "https://www.nature.com/articles/s43247-024-01700-4",
   "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "eos.org/articles/impact-crater-off-the-african-coast-may-be-linked-to-chicxulub",
+  "url": "https://eos.org/articles/impact-crater-off-the-african-coast-may-be-linked-to-chicxulub",
+  "file": "more-18.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "edition.cnn.com/2022/08/17/africa/asteroid-crater-west-africa-scn/index.html",
+  "url": "https://edition.cnn.com/2022/08/17/africa/asteroid-crater-west-africa-scn/index.html",
+  "file": "more-20.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "nytimes.com/2022/08/17/science/crater-dinosaurs-africa.html",
+  "url": "https://www.nytimes.com/2022/08/17/science/crater-dinosaurs-africa.html",
+  "file": "more-21.md"
  }
 ]
