@@ -84,16 +84,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T18:38:07.169Z"
+   "at": "2026-12-31T20:41:37.949Z",
+   "started": "2026-12-31T19:16:00.803Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-ichthyotitan/draft-preview.mp4",
+    "realPct": 88,
+    "aiPct": 0,
+    "warnings": 57,
+    "summary": "167 shots · 22.3 min · real 88% · AI 0% · graphics 0% · stock 12% · 12 video clips · 21 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 5136
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2026-12-31T18:38:07.171Z"
+   "at": "2026-12-31T20:41:37.950Z"
   },
   "delivery": {
    "status": "todo",
@@ -196,5 +205,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 167 shots · 22.3 min · real 80% · AI 0% · graphics 0% · stock 20% · 23 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2026-12-31T18:38:07.176Z"
+ "updated": "2026-12-31T20:41:37.950Z"
 }
