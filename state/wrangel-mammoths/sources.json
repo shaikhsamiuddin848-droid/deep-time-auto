@@ -1,0 +1,58 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Wrangel Island",
+  "url": "https://en.wikipedia.org/wiki/Wrangel_Island",
+  "file": "wiki-Wrangel_Island.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Woolly mammoth",
+  "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "file": "wiki-Woolly_mammoth.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Status of Wrangel and Other Arctic Islands",
+  "url": "http://2001-2009.state.gov/p/eur/rls/fs/20922.htm",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Mammoths' extinction not due to inbreeding, study finds",
+  "url": "https://www.bbc.co.uk/news/science-environment-17457561",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Excess of genomic defects in a woolly mammoth on Wrangel island",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333797",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Late Quaternary dynamics of Arctic biota from ancient environmental genomics",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636272",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "BBC NEWS | Science/Nature | Baby mammoth discovery unveiled",
+  "url": "http://news.bbc.co.uk/1/hi/sci/tech/6284214.stm",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Mammoth Genomes Provide Recipe for Creating Arctic Elephants",
+  "url": "http://www.scientificamerican.com/article/mammoth-genomes-provide-recipe-for-creating-arctic-elephants/",
+  "file": "web-8.md"
+ }
+]
