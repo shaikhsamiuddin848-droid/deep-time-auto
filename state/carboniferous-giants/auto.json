@@ -85,16 +85,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:52:45.170Z"
+   "at": "2026-12-31T02:26:07.966Z",
+   "started": "2026-12-31T00:35:28.177Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-carboniferous-giants/draft-preview.mp4",
+    "realPct": 66,
+    "aiPct": 25,
+    "warnings": 60,
+    "summary": "200 shots · 26.0 min · real 66% · AI 25% · graphics 0% · stock 9% · 17 video clips · 29 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 6639
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2026-12-30T23:52:45.171Z"
+   "at": "2026-12-31T02:26:07.968Z"
   },
   "delivery": {
    "status": "todo",
@@ -232,5 +241,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-30T23:52:45.175Z"
+ "updated": "2026-12-31T02:26:07.968Z"
 }
