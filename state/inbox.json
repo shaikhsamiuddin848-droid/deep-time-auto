@@ -347,5 +347,14 @@
   "url": "",
   "at": "2026-12-31T15:45:44.940Z",
   "from": "network-hq"
+ },
+ {
+  "id": "dd84eebb-9fc6-48a0-9238-3821640207ad",
+  "type": "start",
+  "slug": "wrangel-mammoths",
+  "note": "",
+  "url": "",
+  "at": "2026-12-31T16:55:41.553Z",
+  "from": "network-hq"
  }
 ]
