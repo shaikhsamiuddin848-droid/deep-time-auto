@@ -4,28 +4,28 @@
   "kind": "wikipedia",
   "title": "Ice core",
   "url": "https://en.wikipedia.org/wiki/Ice_core",
-  "file": "wiki-Ice_core.txt"
+  "file": "more-10.txt"
  },
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "European Project for Ice Coring in Antarctica",
-  "url": "https://en.wikipedia.org/wiki/European_Project_for_Ice_Coring_in_Antarctica",
+  "title": "Allan Hills",
+  "url": "https://en.wikipedia.org/wiki/Allan_Hills",
   "file": "more-11.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
-  "title": "2025 in Antarctica",
-  "url": "https://en.wikipedia.org/wiki/2025_in_Antarctica",
-  "file": "more-13.txt"
+  "title": "European Project for Ice Coring in Antarctica",
+  "url": "https://en.wikipedia.org/wiki/European_Project_for_Ice_Coring_in_Antarctica",
+  "file": "more-12.txt"
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "How are past temperatures determined from an ice core?",
-  "url": "https://www.scientificamerican.com/article/how-are-past-temperatures/",
-  "file": "web-3.md"
+  "kind": "wikipedia",
+  "title": "2025 in Antarctica",
+  "url": "https://en.wikipedia.org/wiki/2025_in_Antarctica",
+  "file": "more-18.txt"
  },
  {
   "id": "S5",
@@ -44,22 +44,29 @@
  {
   "id": "S7",
   "kind": "web",
-  "title": "cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project",
-  "url": "https://cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project",
-  "file": "more-20.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
   "title": "bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/",
   "url": "https://www.bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/",
   "file": "more-21.md"
  },
  {
+  "id": "S8",
+  "kind": "web",
+  "title": "Beyond EPICA: Beyond EPICA",
+  "url": "https://www.beyondepica.eu/en/",
+  "file": "more-25.md"
+ },
+ {
   "id": "S9",
   "kind": "web",
-  "title": "antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/",
-  "url": "https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/",
-  "file": "more-23.md"
+  "title": "Earth's Oldest Ice - Oldest Ice - Oldest Ice - British Antarctic Survey",
+  "url": "https://www.bas.ac.uk/project/beyond-epica/",
+  "file": "more-26.md"
+ },
+ {
+  "id": "S10",
+  "kind": "web",
+  "title": "Historic drilling project finds ice over 1.2 million years old",
+  "url": "https://www.bas.ac.uk/news/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/",
+  "file": "more-27.md"
  }
 ]

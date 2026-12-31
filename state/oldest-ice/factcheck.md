@@ -1,15 +1,22 @@
-🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
+# Script + fact check: oldest-ice (Claude, 2026-12-31)
 
-# Script + fact check: oldest-ice (free AI, 2026-12-30)
+- S3: Beyond EPICA reached 1.2 million year old ice in Jan 2025.
+- S3/S7: The core is 2,800 meters (approx 9,200 feet) deep.
+- S3: CO2 levels today are 50% higher than at any point in the 800,000-year record.
+- S1: Air bubbles turn into clathrates at approx 1,500 meters (4,900 feet).
+- S3/S6: The Mid-Pleistocene Transition involved a shift from 41,000 to 100,000 year cycles.
+- S7: Transport of cores was at -50°C (-58°F).
+- S7: Transport used HVO (Hydrotreated Vegetable Oil) biofuel.
+- S10: Basal ice (bottom 210m) is deformed and potentially pre-Quaternary (older than 2.58Ma).
+- S6: High resolution record has 13,000 years compressed into one meter at depth.
+- S1: Firn turns to ice at a density of 830 kg/m3, trapping air.
+- S2: ALH 84001 was found in Allan Hills and sparked the 1996 Mars life controversy.
+- S3: Little Dome C is the "Goldilocks" site identified by radar (S7).
+- S6: Analysis of 190m of basal ice was completed in Oct 2025 at BAS.
+- S1: Oxygen-18 and Deuterium ratios are used as temperature proxies.
+- S1: Methane (CH4) correlates with tropical monsoons and orbital cycles.
+- S1: Beryllium-10 and volcanic ash (Laki 1783, Tambora 1815) are used for synchronization.
+- S1: Lead in Greenland ice cores matches Roman Empire mining activities.
+- S3: The interglacial 400,000 years ago lasted 28,000 years and is an analogue for today.
 
-- S1: Ice cores reach depths over 3,400 m (11,200 ft), contain ice up to 800,000 years old. Firn turns to ice at density ~830 kg/m3.
-- S2: EPICA won Descartes Prize in 2008. Concordia Station dome C core goes back 740,000 years, 8 glacial cycles, drilled to 3270.2 m.
-- S3: Robert Mulvaney is a glaciologist with British Antarctic Survey. Direct measurement of gases via mass spectrometers; temperature inferred via isotopes. CO2 was 30% less at last glacial maximum.
-- S4: Dome C in Antarctica reconstructed climate spanning last 3/4 million years, seven ice ages.
-- S6: Beyond EPICA - Oldest Ice project aimed at 1.5 million years. Little Dome C site chosen in 2022. CO2 levels now 50 percent higher than past 800k years.
-- S6/S8: Early 2025 announcement: drilled to 2800m, uppermost 2480m contains climate record going back to 1.2 million years. Julien Westhoff chief scientist in field, postdoc at Copenhagen.
-- S7: Lorma Logistic managed transport from Trieste to Bremerhaven, April 23-25, 2025. 1350 km by road. ISO containers with -50°C C-Store and Clip-On Gensets powered by HVO. Gianluca Bianchi Fasani monitored thermal conditions.
-- S8: BAS team led by Dr Liz Thomas melted 190 meters of ice from bottom of 2800m core in late 2025. Coordinated by CNR-ISP Italy, Carlo Barbante professor at Ca' Foscari University of Venice.
-- S9: Australian Antarctic Program Million Year Ice Core project at Dome C North, traverse team led by Damien Beloin, RAAF C-17A airdrops.
-
-Result: 3955 words (~26 min), 20 scenes, 4 chapters, 24 AI renders. Title: "What They Found Inside the Oldest Ice on Earth"
+Result: 3442 words (~23 min), 20 scenes, 6 chapters, 20 AI renders. Title: "What They Found Inside the Oldest Ice on Earth"

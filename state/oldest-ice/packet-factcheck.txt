@@ -118,137 +118,141 @@ New faceless Earth-discovery channel, set up 2026-12-09 from the niche study in 
 Channel: Deep Time (deep-time) · style: footage · 25–35 min (3,000–5,000 words)
 Rules: channels/deep-time/rules.md
 Title: What They Found Inside the Oldest Ice on Earth
-Alt titles: "When the Ice Remembers a Million Years Ago" · "We Were Wrong About Ancient Carbon Dioxide" · "The 1.2-Million-Year Time Capsule Hidden in Antarctica"
-Format: written + checked by a free AI (not Claude) from the raw sources (Deep Time Auto), see factcheck.md
+Alt titles: "The 1.2-Million-Year Time Capsule" · "When the Earth Changed Its Rhythm" · "The Secret Inside the Allan Hills Blue Ice" · "We Were Wrong About Ancient Carbon Dioxide"
+Format: written + fact-checked by Claude from the raw sources (Deep Time Auto), see factcheck.md
 
-## Scene 1: The Pristine Time Capsule
-**VISUAL:** real: Ice core sample stored in freezer · National Ice Core Laboratory facility · Antarctic ice sheet landscape | AI: ancient-atmosphere-render
+## Scene 1: The Breath of a Million Years
+**VISUAL:** real: ice core bubbles close up · Antarctic ice sheet aerial · glaciologist examining core | AI: ancient-air-bubbles
 
-**VO:** As historical deep drilling campaigns extract cylindrical core samples extending thousands of meters down into polar ice sheets, researchers rely on a diverse range of analytical techniques to decode the multi-layered records trapped within. The proportions of different oxygen and hydrogen isotopes within the ice molecules provide direct information about ancient temperatures, as heavier isotopes are depleted in polar precipitation and cold periods exhibit lower levels of both oxygen-18 and deuterium. Alongside isotopic proxies, investigators examine impurities such as sea salt ions in coastal regions, wind-blown dust layers from cold deserts that correlate with arid glacial epochs, and radioactive elements or widespread volcanic fallout that help synchronize timelines across multiple cores. Because heat flows very slowly through large ice sheets, borehole temperatures serve as an additional indicator of past climate conditions. To measure greenhouse gases directly, scientists isolate tiny ancient air bubbles trapped inside the ice by subliming core samples in a vacuum at low temperatures, avoiding contamination from organic impurities or wind-blown dust. Mass spectrometer analysis of these recovered gas samples reveals historical concentrations of carbon dioxide, methane, and nitrous oxide across successive glacial cycles. Furthermore, the ratio of oxygen to nitrogen molecules in the trapped air preserves an imprint of historical summer insolation intensity, allowing researchers to combine diverse gas proxies into robust chronologies that link polar climate dynamics with global solar forcing and astronomical orbital cycles.
+**VO:** Inside a tiny bubble of air, smaller than a grain of sand, is the actual breath of a world that no longer exists. If you could pop that bubble and inhale, you would be breathing the atmosphere of Earth from over one million years ago. This is not a chemical reconstruction or a computer model; it is a physical piece of the past, frozen in time. For decades, scientists have known that the deep ice of Antarctica holds the secrets of our planet’s history, but they were always hitting a wall. The oldest continuous record they had only went back 800,000 years. Beyond that, the story of our climate went dark, leaving a massive question mark over a period when the Earth’s entire rhythm suddenly changed. Why did the ice ages, which once arrived like clockwork every 41,000 years, suddenly slow down and become much more severe? To find the answer, a team of researchers had to drill nearly two miles into the most remote ice on the planet. In early 2025, they finally reached their goal, pulling up a cylinder of ice that captures 1.2 million years of history. This is the story of how they found it, and what that ancient air is telling us about our future.
 
-## Scene 2: Unlocking the Frozen Strata
-**VISUAL:** real: Ice core cross-section showing layers · glaciologist examining ice core · drill rig in snow | AI: ice-core-cutaway-render
+# THE FROZEN HEARTBEAT
 
-**VO:** Unlike drilled boreholes, blue ice areas such as the Allan Hills form when fierce katabatic winds scour away surface snow while upwelling ice pushes ancient strata toward the exposed surface against mountain barriers. These natural horizontal sequences bring millions-of-years-old ice and trapped air pockets within arm's reach of field researchers, offering a vital complement to traditional deep domes. Analyzing the tiny gas bubbles preserved within both blue ice deposits and multi-thousand-meter cores reveals direct measurements of prehistoric atmospheric chemistry. This paleoatmospheric data demonstrates that ancient carbon dioxide levels during past warm intervals never exceeded pre-industrial baselines. Furthermore, the overlapping records prove that current anthropogenic greenhouse gas concentrations are roughly fifty percent higher than at any point across hundreds of millennia. This critical empirical constraint provides essential context as scientists examine earlier interglacial worlds that evolved under different orbital configurations long before human civilization began altering the atmosphere. As modern global temperatures rise in response to unprecedented atmospheric carbon dioxide increases, these paleoclimate records run diagnostic checks on Earth's operating system, offering vital foresight into how ice sheets and marine ecosystems will react in the centuries ahead and helping researchers understand the tipping points of our planet's climate machinery.
+## Scene 2: The Frozen Heartbeat
+**VISUAL:** real: Milankovitch cycles diagram · marine sediment core sample · polar landscape | AI: prehistoric-antarctic-glacier
 
-## Scene 3: Trapped Breath of Ancient Skies
-**VISUAL:** real: Ice core bubbles under microscope · mass spectrometer laboratory · air extraction apparatus | AI: trapped-air-bubbles-render
+**VO:** To understand why this discovery matters, we have to look at how the Earth used to "breathe." For millions of years, our planet has swung between long, cold ice ages and brief, warm periods like the one we live in today. These cycles are driven by subtle wobbles in the Earth’s orbit, which change how much sunlight hits the poles. But around one million years ago, something strange happened. This era is known as the Mid-Pleistocene Transition. Before this point, the Earth’s climate rhythm followed a 41,000-year cycle. It was a fast, regular heartbeat. But then, without any change in the Earth’s orbit, the rhythm slowed down. The ice ages became longer, lasting 100,000 years, and the glaciers grew much thicker. Scientists have seen this shift in records taken from mud on the ocean floor, but those records are fuzzy. They can tell us that the temperature changed, but they cannot tell us why. They are missing the most important piece of the puzzle: the air. Only ice cores can provide a direct sample of the ancient atmosphere, showing us exactly how much carbon dioxide was present when the world’s climate shifted its gears.
 
-**VO:** By subliming ice core samples in a vacuum at low temperatures, scientists release trapped ancient air without wind-blown dust or organic impurities contaminating the sample, allowing mass spectrometers to provide direct measurements of prehistoric carbon dioxide and methane. Robert Mulvaney, a glaciologist with the British Antarctic Survey, notes that while temperature is inferred indirectly through water isotopes, atmospheric gases are measured completely directly. These analyses demonstrated that atmospheric carbon dioxide levels during the last glacial maximum were roughly thirty percent lower than pre-industrial baselines, uncovering an undeniable, long-term correlation between greenhouse gas concentrations and global temperatures over successive glacial cycles. Furthermore, other trace gases like nitrous oxide are preserved in polar ice cores, and the relative ratio of oxygen and nitrogen molecules retains an imprint of historical summer insolation intensity. Combining these diverse gas proxies enables researchers to construct robust chronologies that link polar climate dynamics with global solar forcing.
+## Scene 3: The Rosetta Stone of Climate
+**VISUAL:** real: snow falling in Antarctica · firn layer cross section · ice core storage facility | AI: snow-to-ice-transition
 
-# THE FROZEN ARCHIVE
+**VO:** An ice core is essentially a vertical timeline of our planet. It forms as snow falls year after year, never melting, but instead being buried by the next season's flurry. As the weight of the new snow builds up, the layers underneath are crushed. At a depth of about 300 feet, the snow turns into a dense material called firn. Eventually, the pressure becomes so great that the air between the snowflakes is pinched off into tiny, isolated bubbles. At this moment, the composition of the atmosphere is sealed away. These bubbles are the "Rosetta Stones" of climate science. By analyzing them, researchers can measure the exact levels of greenhouse gases like carbon dioxide and methane from the moment the ice formed. But the ice also records temperature. By looking at the weight of the water molecules themselves—specifically the ratio of heavy isotopes like Oxygen-18—scientists can calculate exactly how cold it was when that snow first fell. It is a perfect, dual record of cause and effect: the gases in the air and the temperature of the world, locked together in a single cylinder of blue ice.
 
-## Scene 4: The 800,000-Year Milestone
-**VISUAL:** real: Dome C research station Antarctica · Concordia Station exterior · polar field camp aerial view | AI: polar-plateau-drilling-render
+## Scene 4: The 800,000-Year Limit
+**VISUAL:** real: Concordia Station Antarctica · Vostok Station ice core · EPICA drilling rig | AI: deep-ice-drilling-site
 
-**VO:** To construct a longer narration segment that smoothly follows the preceding text while remaining strictly within the permitted word count and factual scope, here is the text for scene 4: This milestone core achieved at Concordia Station on Dome C, situated 3,233 meters above sea level and 560 kilometers from Vostok Station, ultimately reached a depth of 3,270.2 meters, stopping just five meters above the bedrock. Published in Nature on June 10, 2004, the results revealed an unbroken climate record spanning 740,000 years and capturing eight previous glacial cycles. Present-day annual average air temperature at this location is minus 54.5 degrees Celsius with a snow accumulation of 25 millimeters per year. The data showed that interglacial periods prior to 400,000 years ago were noticeably cooler and occupied a larger proportion of each climate cycle compared to more recent epochs. Furthermore, the interglacial period 400,000 years ago lasted 28 years and serves as an approximate analogue to our current interglacial. However, this remarkable core had a definitive limit governed by basal heat fluxes and ice thinning. To look further back into Earth's history, scientists needed to locate a much older, undisturbed ice sheet that had not been melted from below by geothermal heat escaping from the Earth's mantle, prompting an extensive international search for a location where the ice was thick enough for a well-resolved record yet thin enough to prevent basal melting.
+**VO:** For a long time, the best record we had came from an older project at a site called Dome C. A European team drilled deep into the plateau there, stopping just above the bedrock. It was a huge success, showing us many different ice ages, but it only took us back 800,000 years. Right when things were getting interesting, the record suddenly stopped. The scientists were still 200,000 years away from the mysterious climate shift they wanted to study. They couldn't just drill deeper at that spot because of a frustrating problem. The ice sheet there was so thick that it acted like a heavy, insulating blanket. It trapped the natural heat coming up from the inside of the Earth. That warmth was actually melting the oldest ice from below and destroying the very history the team was trying to find. It meant that the most ancient layers had simply turned to water and vanished. To go further back in time, the researchers realized they didn't need the thickest ice on the continent. They needed a "Goldilocks" site—a place where the conditions were just right to keep the oldest ice frozen solid.
+
+# THE GOLDILOCKS SITE
 
 ## Scene 5: The Search for the Goldilocks Site
-**VISUAL:** real: Beyond EPICA field camp Little Dome C · ice core drilling barrel · scientists packing ice core boxes | AI: core-barrel-extraction-render
+**VISUAL:** real: Robert Mulvaney British Antarctic Survey · radar survey equipment snow · Little Dome C camp | AI: radar-pulse-ice
 
-**VO:** Finding ice older than one million years required an exhaustive search across the Antarctic continent for a very specific set of glaciological conditions. Dr. Robert Mulvaney and his colleagues carried out extensive radar surveys to identify ideal drilling locations that possessed a delicate balance of factors. If the ice sheet is too thin, the climate record lacks high-resolution detail; if the ice is too thick, geothermal heat escaping from the Earth's mantle acts as an insulating blanket, melting the lowest and oldest layers at the bedrock. Researchers needed a specific site where the ice was thick enough for a well-resolved climate record at the greatest depth, but not too thick that the oldest ice had already melted away. They targeted a remote site in East Antarctica known as Little Dome C, where the ice was thick enough to preserve ancient layers but thin enough to prevent basal melting. Sustained work at this site involved operating at an altitude of approximately 3,200 meters above sea level with an average summer temperature of minus 35 degrees Celsius. This meticulous site selection paved the way for an ambitious international collaboration designed to push the boundaries of human knowledge beyond previous chronological limits, uniting twelve scientific institutions from ten European nations to unveil a continuous record of Earth's climate and atmospheric past.
+**VO:** Finding that perfect site took years of high-tech detective work. Dr. Robert Mulvaney and his colleagues from the British Antarctic Survey spent years crisscrossing the frozen plateau with ground-penetrating radar. They were looking for a spot where the ice was thick enough to provide a high-resolution record, but thin enough that the bottom hadn't melted. They also needed a place where the ice didn't flow too fast, which would smear the ancient layers like a blurred photograph. Eventually, they found it: a remote patch of white nothingness called Little Dome C, located about 20 miles away from the original station. Here, the ice is about 9,200 feet thick. Radar surveys showed that the layers at the bottom were still intact and, crucially, that the bedrock was cold enough to keep the ice frozen solid. This was the target for the Beyond EPICA project. It was a massive international effort, uniting twelve institutions from ten European nations. They knew that if they could reach the bottom here, they would finally see across the threshold of the Mid-Pleistocene Transition and solve the mystery of Earth's changing rhythm.
 
-## Scene 6: Beyond EPICA and the 1.2-Million-Year Core
-**VISUAL:** real: Italian icebreaker RV Laura Bassi · port of Trieste cargo operations · refrigerated container transport | AI: ship-ocean-crossing-render
+## Scene 6: The 2025 Breakthrough
+**VISUAL:** real: Beyond EPICA drill head · ice core extraction 2025 · Julien Westhoff scientist | AI: core-extraction-moment
 
-**VO:** The Beyond EPICA Oldest Ice project united twelve scientific institutions across ten European countries in a historic quest to retrieve ice dating back 1.5 million years. Coordinated by Italy through the Institute of Polar Sciences of the National Research Council and led by Professor Carlo Barbante, the multinational team endured punishing conditions on the high Antarctic plateau across multiple grueling field seasons. Operating at an altitude of approximately 3,200 meters with average summer temperatures plummeting to minus 35 degrees Celsius, the project achieved a monumental milestone in early January 2025 by successfully drilling a 2,800-meter-long ice core at Little Dome C. Julien Westhoff, chief scientist in the field and a postdoctoral researcher at the University of Copenhagen, confirmed that the uppermost 2,480 meters contained an exceptionally high-resolution climate record stretching back more than 1.2 million years, with up to 13,000 years compressed into a single meter of ice. Supported by funding from the European Commission and national agencies, the endeavor succeeded after more than two hundred days of drilling operations. Researchers from institutions including the British Antarctic Survey played a central role by conducting continuous flow analysis on the deepest sections, revealing an unbroken sequence of climate cycles that helps explain why global rhythms shifted from 41,000-year to 100,000-year cycles.
+**VO:** As the winch hauls the drill barrel to the surface, the atmosphere in the camp shifts from routine to reverent. This is the moment the team has endured the biting, minus-35-degree winds for. When the barrel is opened, the ice doesn't just look like frozen water; it is a physical artifact of a lost world. In the deepest, most stable sections, the ice is as clear as a diamond, devoid of the air bubbles that characterize the shallower layers. Elsewhere, you can see the faint, alternating bands of lighter and darker ice—a visual calendar of snowfall from an era long before our own. Handling these segments is a nerve-wracking exercise in precision. The ice is under immense internal stress, and in the brittle zones, a single bump or a sudden change in temperature could cause a priceless, ancient sample to shatter into thousands of useless shards. The scientists move with a quiet, focused intensity, knowing that they are the first humans to ever touch this material. They treat every cylinder not just as a scientific specimen, but as a fragile, singular witness to the deep past, finally brought into the light.
 
-## Scene 7: Continuous Flow Analysis in Cambridge
-**VISUAL:** real: Alfred Wegener Institute laboratory · continuous flow analysis melting system · ice core storage facility | AI: continuous-flow-render
+## Scene 7: The Mechanics of the Deep
+**VISUAL:** real: wireline ice drill diagram · armored cable winch · ice core barrel | AI: drill-mechanism-underground
 
-**VO:** Following its extraction from the borehole, the precious ice core required an intricate logistics operation to preserve its structural and chemical integrity. In late 2025, a dedicated team of thirty researchers, engineers, and specialists at the British Antarctic Survey in Cambridge completed the intensive melting and analysis of 190 meters of ice recovered from the bottom of the 2,800-meter core. Dr. Liz Thomas, Head of the Ice Cores team at BAS, described the achievement as a historic moment that provides a definitive blueprint of Earth's climate evolution. The BAS team utilized cutting-edge continuous flow analysis, a technique involving the ultra-slow melting of ice sections to simultaneously measure a suite of chemical elements, dust particles, and isotopic data. This rigorous process yielded an unbroken sequence of climate cycles capturing a pivotal turning point in planetary history. As part of this international collaboration funded by the European Commission, the project brought together experts from twelve institutions across ten European nations, including institutions dedicated to analysing greenhouse gases like carbon dioxide and methane. Operating after successful drilling campaigns at Little Dome C in East Antarctica, the team's meticulous laboratory work directly addresses the fundamental mystery of why global climate rhythms shifted around one million years ago. By processing these ancient sections under high pressure and strict protocols, the researchers successfully unlocked the oldest continuous ice core archive ever recovered, providing essential data to improve future climate predictions.
+**VO:** Retrieving a two-mile-long cylinder of ice is a feat of extreme engineering. You can't just use a giant corkscrew. For deep holes like the one at Little Dome C, scientists use cable-suspended electromechanical drills. The entire drill assembly is lowered into the borehole on a long, armored cable that provides power to a motor at the bottom. As the drill head spins, it cuts a ring into the ice, leaving a solid core in the center. To keep the hole from collapsing under the immense weight of the surrounding ice sheet, the borehole is filled with a special drilling fluid. This fluid has to be just the right density to balance the pressure, but it also has to stay liquid at temperatures far below freezing. Once the drill barrel is full—usually after cutting about ten feet of ice—the winch hauls the entire assembly back to the surface. It is a slow, repetitive process that takes hours for every single segment. At the surface, the core is carefully pushed out of the barrel, cleaned of drilling fluid, and logged. Every inch is a precious piece of a 1.2-million-year-old puzzle.
 
-# DRILLING BEYOND EPICA
+# THE BRITTLE ZONE
 
-## Scene 8: The Mid-Pleistocene Transition
-**VISUAL:** real: British Antarctic Survey scientists · ice core laboratory processing · scanning electron microscope | AI: glacial-strata-render
+## Scene 8: The Brittle Zone and Clathrates
+**VISUAL:** real: brittle ice zone fractures · clathrate crystal structure · ice core storage racks | AI: clathrate-lattice
 
-**VO:** The primary scientific motivation behind retrieving a 1.2-million-year ice core involves solving one of the greatest puzzles in recent geological history. Approximately one million years ago, Earth's climate system underwent a mysterious shift known as the Mid-Pleistocene Transition. Before this transition, global ice ages followed a regular 41,000-year cycle dictated by subtle variations in Earth's orbital parameters. Afterwards, the rhythm of the ice ages slowed dramatically, shifting into a dominant 100,000-year cycle of deep glaciation followed by brief interglacial warmth. Scientists previously relied solely on marine sediment cores to study this era, but marine records cannot capture direct samples of ancient air. By extending the continuous ice core record across this transition zone, researchers can finally measure how greenhouse gas concentrations evolved as the planet's fundamental climate rhythm transformed. Because heat flows very slowly through large polar ice sheets, analyzing these deep cores provides an unbroken sequence of climate cycles capturing this pivotal turning point in planetary history. Supported by funding from the European Commission, the international Beyond EPICA project recovered this unique record from Little Dome C to help explain why global rhythms shifted, yielding essential data to improve future climate predictions and understand natural greenhouse gas limits.
+**VO:** As the ice is brought up from the depths, it faces a dangerous transition. Deep in the ice sheet, the air bubbles are under such extreme pressure that the gas molecules are actually forced into the crystal structure of the ice itself, forming clathrates. When this ice is suddenly brought to the surface, the pressure is released, and the gas wants to expand. Handling these core segments requires precise laboratory techniques to ensure that the ancient gas samples trapped within can be extracted for analysis without atmospheric contamination. At even greater depths, the bubbles disappear entirely, and the ice becomes as clear as a diamond. This deep, stable ice is where the best data is found, but successfully unlocking its secrets depends on maintaining rigorous standards of purity and care throughout the extraction process.
 
-## Scene 9: The Journey Out of Antarctica
-**VISUAL:** real: Antarctic blue ice fields · Allan Hills landscape · exposed ancient ice strata | AI: ancient-climate-shift-render
+## Scene 9: Allan Hills and the Blue Ice
+**VISUAL:** real: Allan Hills blue ice · wind-scoured Antarctic ice · blue ice strata | AI: blue-ice-upwelling
 
-**VO:** Transporting ancient ice cores across oceans and continents without letting them melt presents a staggering engineering challenge. In March 2025, the 1.2-million-year-old samples left Antarctica aboard the Italian icebreaker RV Laura Bassi, maintained at a strict storage temperature of minus 50 degrees Celsius. The ship sailed to New Zealand before navigating global shipping routes to the port of Trieste in Italy, after which a specialized intermodal logistics operation managed by Lorma Logistic loaded the ice cores into advanced ISO twenty-foot C-Store containers equipped with clip-on generator units. Gianluca Bianchi Fasani, lead researcher from the ENEA Antarctic Technical Unit, monitored internal thermal conditions in real time as three dedicated transport vehicles departed Trieste on April 23, 2025, for a 1,350-kilometer one-way road journey to Bremerhaven, Germany. To ensure full environmental sustainability for the entire process, the vehicles, generators, and clip-on units were powered exclusively by hydrotreated vegetable oil derived from renewable sources, which significantly reduced carbon dioxide emissions along the route. The convoy successfully completed its journey on April 25, 2025, delivering the ice safely to the Alfred Wegener Institute, where subsequent analyses conducted throughout the year confirmed beyond doubt that the samples preserve an unbroken atmospheric archive.
+**VO:** While the Beyond EPICA team was drilling deep into the plateau, another group of scientists was looking for old ice in a completely different way. In places like the Allan Hills, you don't always have to drill two miles down to find the past. These are known as "blue ice areas." Here, the natural flow of the ice sheet hits a mountain range and is forced upward. At the same time, fierce Antarctic winds scour away the younger snow on the surface, exposing the ancient layers underneath. It is like a giant conveyor belt that brings the deepest, oldest ice right to the surface. In the Allan Hills, researchers have found patches of ice that are even older than the Beyond EPICA core—some samples are estimated to be over two million years old. However, because the ice has been twisted and pushed against the mountains, it isn't a neat, continuous timeline. It is more like a pile of pages torn from a book. You get incredible snapshots of the very distant past, but you lose the "story" of how one year led to the next.
 
-## Scene 10: Sustainable Cold Chain Logistics
-**VISUAL:** real: Ice core isotope mass spectrometry · trapped gas extraction vacuum line · laboratory mass spectrometer | AI: convoy-transport-render
+## Scene 10: The Martian Life Controversy
+**VISUAL:** real: Meteorite ALH 84001 · ANSMET team Antarctica · Mars meteorite microscopic features | AI: martian-meteorite-impact
 
-**VO:** Every technical and logistical detail of the overland transport was managed with absolute precision to safeguard the integrity of the priceless scientific samples collected from the Mario Zucchelli scientific station in Antarctica. These ancient samples, extracted from a depth of up to 2,800 meters, contain crucial information about the Earth's climatic and atmospheric history, providing valuable data dating back over 1.2 million years. Two backup vehicles were prepared alongside the primary transport truck to guard against any mechanical anomalies during the 1,350-kilometer one-way road journey from the port of Trieste, which departed on Wednesday, April 23rd, 2025. To ensure full environmental sustainability for the operation, the transport vehicles, generators, and refrigeration units were powered exclusively by hydrotreated vegetable oil derived from renewable sources, drastically reducing carbon dioxide emissions along the route. For the journey, three vehicles were equipped with ISO 20-foot C-Store containers featuring advanced temperature control systems and clip-on genset units capable of maintaining a constant temperature of minus 50 degrees Celsius throughout, while Gianluca Bianchi Fasani, lead researcher from the ENEA Antarctic Technical Unit, monitored internal thermal conditions in real time. The convoy successfully completed its journey on April 25, 2025, delivering the ice safely to the Alfred Wegener Institute, where subsequent analyses conducted throughout the year confirmed beyond doubt that the extracted ice samples preserve an unbroken atmospheric archive more than 1.2 million years old.
+**VO:** A famous meteorite found in the Allan Hills sparked a huge scientific debate about Martian life before the site became known as a frozen archive for climate history. A small rock recovered there brought intense global attention when researchers suggested it held microscopic fossils of bacteria from Mars. That bold claim even prompted a televised presidential address. But most experts eventually rejected the idea. They showed that natural, non-living processes created those tiny shapes instead. Even so, the fierce controversy made the location famous. Today, researchers look past space life and focus on the ground itself. The massive ice sheet acts as a giant frozen archive. It preserves our solar system and ancient climate side by side. It gives science a rare, clear window into the deep past. The history of our planet's climate sits right there in the ice, waiting for someone to pick it up.
 
-## Scene 11: The Basal Ice Mystery
-**VISUAL:** real: Deep Antarctic ice trench · bedrock core sample · subglacial rock specimens | AI: deep-ice-bedrock-render
+# THE COLD CHAIN
 
-**VO:** Beneath the main climate record, the deepest 210 meters of the Beyond EPICA core resting just above the bedrock presented an entirely different scientific puzzle. This basal ice is heavily deformed, potentially mixed or refrozen, and originates from ancient processes largely unmapped by standard glaciology. Researchers hope that advanced analysis of this lowest segment will test existing theories about the mechanical behavior of subglacial ice and reveal the long-term glaciation history of East Antarctica. The old ice forming this base segment is of unknown origin, and it is hoped that advanced analysis could help test previous theories about the behavior of refrozen ice under the Antarctic ice sheet. There remains even a tantalizing possibility that pre-Quaternary ice, dating back more than 2.58 million years, could be discovered within these twisted basal layers. Dating the underlying rock formations could ultimately reveal precisely when this sector of the Antarctic continent was last free of ice. Furthermore, the 2800-metre ice core samples containing this foundational data must now be transported carefully back to Europe using specialized cold containers maintained under a strict logistics strategy to preserve their invaluable scientific contents.
+## Scene 11: The Cold Chain to Europe
+**VISUAL:** real: RV Laura Bassi icebreaker · Trieste port cargo · refrigerated shipping container | AI: icebreaker-storm
 
-# THE MID-PLEISTOCENE SHIFT
+**VO:** Once the 1.2-million-year-old ice was pulled from the ground at Little Dome C, the next challenge was getting it home. If the ice melted even slightly, the ancient air bubbles would be lost forever. In March 2025, the samples were loaded onto the Italian icebreaker RV Laura Bassi. They were stored in specialized ISO containers maintained at a constant minus 58 degrees Fahrenheit. The ship sailed from Antarctica to New Zealand, and then began a long journey across the globe to the port of Trieste in Italy. This was a high-stakes "cold chain" logistics operation. Every container was equipped with backup generators and real-time thermal monitoring. Even a brief power failure could destroy a decade of work. From Trieste, the ice began a 840-mile road journey to the Alfred Wegener Institute in Germany. To make the project as sustainable as possible, the trucks and generators were powered by renewable biofuel made from vegetable oil. By April 2025, the oldest ice on Earth had safely arrived in the labs of Europe, ready to be unlocked.
 
-## Scene 12: Parallel Frontiers at Dome C North
-**VISUAL:** real: Antarctic tractor traverse · RAAF C-17 cargo airdrop · polar field camp logistics | AI: tractor-traverse-render
+## Scene 12: Continuous Flow Analysis
+**VISUAL:** real: Lorma Logistic truck · Gianluca Bianchi Fasani · HVO biofuel pump | AI: convoy-in-snow
 
-**VO:** During late 2025, the Australian Antarctic Program kicked off a major field season for the Million Year Ice Core project at Dome C North, complementing the Beyond EPICA team's historic core processing. A massive tractor-traverse team led by Damien Beloin departed Casey station on November 1 for a grueling 1,168-kilometer journey across the polar plateau, taking fifteen to eighteen days to reach the drilling site. Using six heavy tractors and twenty sleds, the team hauled nearly 500 tonnes—specifically 493 tonnes—of scientific equipment, fuel, and food to establish a remote drilling camp. Royal Australian Air Force C-17A Globemaster III aircraft supported the mission by airdropping sixty hundred kilograms per drop, totaling twelve tonnes of specialized drilling supplies directly onto the ice at Casey station in preparation for the summer season. This airdrop operation formed part of Operation Southern Discovery 2025–26 and marked a decade of military logistical backing for deep Antarctic science since the Australian Defence Force began its support.
+**VO:** In October 2025, the final phase of the project began at the British Antarctic Survey in Cambridge. A team of thirty experts, led by Dr. Liz Thomas, began the delicate process of melting the ice. They used a technique called Continuous Flow Analysis. A section of the core is placed vertically on a heated plate, which melts the ice at an ultra-slow, controlled rate. As the meltwater flows away, it is channeled into a battery of sensors that measure everything at once: dust particles, sea salts, and chemical impurities. This method allows scientists to see changes in the climate with incredible precision, sometimes down to a single season. While the water is analyzed for chemicals, the air bubbles released during the melting are captured and sent to a mass spectrometer. This machine measures the exact concentration of greenhouse gases. Dr. Thomas described the moment as historic—a definitive blueprint of Earth's climate evolution. For the first time, humans were seeing the chemical signature of the world as it was 1.2 million years ago.
 
-## Scene 13: Clathrates and the Brittle Ice Zone
-**VISUAL:** real: Brittle ice zone core fracture · ice crystal microscope view · stress-relieved ice storage | AI: ice-crystal-lattice-render
+## Scene 13: The Turning Point
+**VISUAL:** real: Liz Thomas British Antarctic Survey · continuous flow analysis lab · ice core melting | AI: melting-ice-analysis
 
-**VO:** To decode the multi-layered records trapped within ice sheets, investigators perform various physical property analyses on the retrieved core samples. These detailed laboratory methods include visual layer counting to examine annual snowfall bands, electrical conductivity tests to identify seasonal changes and major volcanic events, and specific assays for solid particle inclusions such as volcanic ash, cosmic-ray-produced beryllium-10 isotopes, and wind-blown dust layers that correlate with arid glacial epochs. Placing electrodes with a high voltage on the surface of an ice core measures electrical conductivity along its length, revealing periodic variations and non-seasonal events like forest fires and volcanic eruptions. Furthermore, researchers examine impurities such as sea salt ions in coastal regions, alongside radioactive elements that help synchronize timelines across multiple cores. Because heat flows very slowly through large ice sheets, borehole temperatures serve as an additional indicator of past climate conditions. By combining visual inspections, physical property measurements, and impurity assays with isotopic proxies, investigators reconstruct ancient temperature histories and atmospheric dynamics over hundreds of millennia, providing essential empirical constraints on past climate evolution and the future stability of Earth's climate machinery.
+**VO:** The data from the new core is already starting to answer the big question: what happened during the Mid-Pleistocene Transition? Scientists want to know if a drop in carbon dioxide levels was the "trigger" that slowed down the Earth's climate rhythm. Before the transition, the 41,000-year cycles were likely driven by the tilt of the Earth's axis. But after the shift, the 100,000-year cycles became dominated by the shape of the Earth's orbit—its eccentricity. This shift made the ice ages much more extreme. By looking at the Beyond EPICA core, researchers can see if the atmosphere changed first, or if the ice sheets grew so large that they began to drive the climate themselves. This isn't just about satisfying curiosity. Understanding how the Earth naturally shifted its rhythm helps us understand how sensitive the planet is to changes in greenhouse gases today. It allows us to test our climate models against a real-world "tipping point" from the past, giving us a better idea of what might happen as we push the atmosphere into uncharted territory.
 
-## Scene 14: Decoding the Isotopic Thermometer
-**VISUAL:** real: Mass spectrometer isotope analysis · water sample fractionation · deuterium ratio graph | AI: stratigraphic-timeline-render
+# THE TURNING POINT
 
-**VO:** In early 2025, the international Beyond EPICA Oldest Ice project reached a monumental milestone at Little Dome C, successfully drilling a 2,800-meter-long ice core from the Antarctic ice sheet. Chief scientist Julien Westhoff confirmed that the uppermost 2,480 meters contain an exceptionally high-resolution climate record stretching back more than 1.2 million years, with up to 13,000 years compressed into a single meter of ice. Supported by funding from the European Commission, the multinational project united twelve scientific institutions from ten European countries to unveil this continuous archive. Operating on the high Antarctic plateau at an altitude of approximately 3,200 meters with average summer temperatures of minus 35 degrees Celsius, the team endured punishing conditions across more than two hundred days of drilling operations. Meanwhile, natural blue ice regions like the Allan Hills expose horizontal sequences of ancient strata alongside multi-thousand-meter cores. Analyzing the tiny gas bubbles preserved within both of these deposits yields direct measurements of paleoatmospheric chemistry, revealing how greenhouse gas concentrations evolved as the planet's fundamental climate rhythm transformed.
+## Scene 14: The 50 Percent Warning
+**VISUAL:** real: Mid-Pleistocene Transition graph · glacial cycle comparison · prehistoric landscape | AI: glacial-rhythm-shift
 
-## Scene 15: The Methane and Greenhouse Gas Link
-**VISUAL:** real: Methane bubble analysis · ice core gas chromatography · polar atmospheric monitoring | AI: glacial-meltwater-render
+**VO:** One of the most striking findings from the ice core records is the comparison between the past and the present. Coordinator Carlo Barbante noted that the data from the last 800,000 years is very clear: even during the warmest periods of the past, carbon dioxide levels never reached the heights we see today. In fact, current CO2 levels are roughly 50 percent higher than at any point in the nearly one-million-year record. We have effectively moved the planet outside of its natural operating range. By extending the record back to 1.2 million years, scientists can see if this was always the case, or if there were earlier periods where the atmosphere was more like our own. So far, the evidence suggests that our current atmosphere is an anomaly in the deep history of the Pleistocene. The ice shows us that the Earth’s climate system has natural limits and "guardrails." By breaking those limits, we are entering a period of Earth history that has no direct parallel in the ice core record, making the lessons from these ancient bubbles more urgent than ever.
 
-**VO:** In addition to carbon dioxide, ice cores preserve records of other potent atmospheric trace gases, including methane and nitrous oxide. Methane is naturally produced in wetlands and lakes, linking its atmospheric concentration directly to the strength of low-latitude monsoons and tropical summer insolation. Because insolation is governed by predictable astronomical orbital cycles, shifts in ancient methane levels provide an independent dating mechanism to synchronize core depths with established astronomical timescales. Furthermore, nitrous oxide levels are also correlated with glacial cycles, and measurements of gases such as methane can be used to connect the chronology of a Greenland core with an Antarctic core. Similarly, the relative ratio of oxygen and nitrogen molecules trapped in the ice retains an imprint of historical summer insolation intensity, as oxygen is lost more easily than nitrogen when air is gradually trapped by snow turning to firn and then ice. Combining these diverse gas proxies allows researchers to construct robust, multi-parameter chronologies that link polar climate dynamics with global solar forcing, while diffusion processes in the trapped air—determined by measuring the nitrogen-15 to nitrogen-14 ratio alongside neon, krypton, and xenon—help infer firn layer thickness and past mean ocean temperatures.
+## Scene 15: The Basal Ice Mystery
+**VISUAL:** real: Carlo Barbante scientist · CO2 concentration graph · atmospheric gas laboratory | AI: co2-atmosphere-render
 
-# THE ALLAN HILLS SECRET
+**VO:** The bottom layer of the ice sheet above the bedrock is mixed and deformed, making it hard to date but offering a possible glimpse into the ancient past. Right at the very base, the ice is often formed from refrozen water. This lowest zone can be scrambled and twisted. That makes it tricky to build a clear timeline of when things happened. Yet this challenging part holds a rare promise. It might contain tiny pieces of ice from millions of years ago, long before our current climate cycles began. Looking closely at these deepest sections could help scientists figure out when this region was last free of ice. It is a tough puzzle to solve. But unlocking these secrets is the final hurdle to understanding how the great ice sheet was born.
 
-## Scene 16: Allan Hills and the Million-Year Blues
-**VISUAL:** real: Allan Hills blue ice expanse · wind-scoured ice sheet · exposed paleoclimate strata | AI: air-fractionation-render
+## Scene 16: The Isotopic Thermometer
+**VISUAL:** real: Antarctic bedrock core · subglacial rock sample · basal ice deformation | AI: basal-ice-bedrock
 
-**VO:** To retrieve ice core samples extending thousands of meters down into polar ice sheets, researchers utilize specialized mechanical systems such as hand augers for shallow holes, or electromechanical and thermal drills for deeper depths. Below roughly four hundred meters, dry drilling becomes impractical as the weight of overlying ice causes holes to close, requiring the deployment of liquid-filled wet drilling techniques. To maintain borehole stability and balance surrounding pressures, drilling fluids must possess low kinematic viscosity in order to reduce tripping times while also minimizing environmental toxicity and contamination. Historically, these fluid compounds include alcohol solutions, esters like n-butyl acetate, and kerosene-based products mixed with fluorocarbons or foam-expansion agents. While traditional rotary systems require the continuous disconnection and reconnection of long strings of drill pipe, modern wireline and cable-suspended downhole assemblies allow the core barrel to be hoisted directly to the surface on an armored cable. These cable-suspended systems are powered through the cable and utilize anti-torque devices such as leaf-springs against the borehole wall, while storing cuttings in an upper downhole chamber. When thermal drills are used in temperate ice, melted water can refreeze on bits or fracture cores under high stress, making cable-suspended electromechanical designs the most reliable approach for deep coring operations.
+**VO:** While this basal ice offers a tantalizing glimpse into the deep past, interpreting the data within it presents significant scientific hurdles. Scientists rely on isotopic ratios, such as oxygen-18 or deuterium, as proxies for ancient temperatures, but these are not direct measurements. Calibrating these "isotopic thermometers" requires careful cross-referencing with other indicators, like borehole temperature, which can sometimes necessitate significant corrections. Furthermore, as we push into the deepest, oldest sections of the core, the challenges multiply. The ice here is often deformed or mixed with bedrock, scrambling the chronological order that makes the upper layers so reliable. Additionally, there is a persistent dating gap; gases trapped in bubbles diffuse through the firn, meaning the air is often younger than the surrounding ice. At the lowest depths, where the ice is under immense pressure and potentially refrozen, these dating uncertainties can span over a millennium. These limitations mean that while the deepest ice holds the most ancient secrets, extracting a precise, continuous climate history from it remains a complex, ongoing puzzle for researchers.
 
-## Scene 17: Revisiting Prehistoric CO2 Limits
-**VISUAL:** real: Prehistoric CO2 graph · atmospheric gas comparison · greenhouse gas laboratory | AI: ice-dome-landscape-render
+# THE ISOTOPIC THERMOMETER
 
-**VO:** The analysis of ancient air bubbles extracted from both deep cores and blue ice deposits has fundamentally reshaped our understanding of Earth's natural greenhouse gas limits, providing vital context for contemporary climate studies. Data compiled across the overlapping records demonstrate that atmospheric carbon dioxide concentrations during the warmest interglacial periods of the past 800,000 years never exceeded the baseline levels experienced before the dawn of the industrial era. Coordinator Carlo Barbante noted that current anthropogenic carbon dioxide levels are now roughly fifty percent higher than at any point in the past 800,000 years. By pushing the observational window back past 1.2 million years, scientists can now examine earlier interglacial worlds that experienced different orbital configurations, testing climate models against conditions that occurred long before human civilization began altering the atmosphere. These paleoclimate records run diagnostic checks on Earth's operating system, offering critical foresight into how ice sheets and marine ecosystems will react in the centuries ahead while helping researchers understand the fundamental tipping points of our planet's climate machinery as modern global temperatures continue to rise in response to unprecedented atmospheric carbon dioxide increases.
+## Scene 17: Methane and the Tropical Link
+**VISUAL:** real: mass spectrometer laboratory · water isotope analysis · polar field camp | AI: isotopic-thermometer
 
-## Scene 18: Glaciochemistry and Industrial Traces
-**VISUAL:** real: Ice core glaciochemistry · volcanic ash layer in ice · electrical conductivity meter | AI: subglacial-radar-render
+**VO:** While carbon dioxide gets most of the attention, the ice cores also preserve a record of methane. This gas tells a different story. Methane is produced in wetlands and tropical swamps, so its concentration in the atmosphere is a direct reflection of how strong the monsoons were in the tropics. Because these monsoons are also driven by the Earth's orbit, the methane record in the Antarctic ice acts as a bridge. It allows scientists to synchronize what was happening at the South Pole with what was happening at the Equator. This global synchronization is vital for understanding how climate changes spread across the planet. The ice also traps other gases like nitrous oxide and even the ratio of oxygen to nitrogen. This ratio changes based on the intensity of summer sunlight, providing an independent "clock" that helps scientists date the ice with incredible accuracy. It turns the ice core into a multi-channel recording of the entire planet’s health, from the frozen south to the steaming tropics.
 
-**VO:** Over the depth range known as the brittle ice zone, bubbles of air are trapped in the ice under great pressure, which can exert a stress exceeding the tensile strength of the ice and result in cracks and spall when the core is brought to the surface. To address these challenges and mitigate damage, several techniques can be employed during drilling and recovery operations. Liners can be placed inside the drill barrel to enclose the core before it is brought to the surface, though this can make it difficult to clean off the drilling fluid. Another approach involves breaking the cores into one-meter lengths directly in the hole, since cores are most brittle right at the surface, while extruding the core from the drill barrel into a net helps keep it together if it shatters. Furthermore, brittle cores are frequently allowed to rest in storage at the drill site for some time, sometimes up to a full year between drilling seasons, which allows the ice to gradually relax. Keeping the processing facilities at very low temperatures also limits thermal shocks. At greater depths, the air disappears into clathrates and the ice becomes stable again, returning higher quality samples for ongoing scientific analysis across international research projects.
+## Scene 18: The Stakes of Deep Time
+**VISUAL:** real: methane bubbles in ice · tropical monsoon diagram · orbital forcing chart | AI: tropical-monsoon-past
 
-## Scene 19: The Stakes of Deep Time
-**VISUAL:** real: Antarctic ice sheet aerial view · climate tipping point diagram · glaciology research station | AI: climate-transition-graph-render
+**VO:** Getting these samples was a brutal test of human endurance. For five long seasons, a team from all over Europe lived in a truly punishing spot on the plateau. They worked at an altitude of three thousand meters, where the thin air makes every breath a struggle. It was always bitterly cold, and the wind was relentless. Over several years, they spent many months on the ice, slowly pulling up the core piece by piece. The final drilling phase wrapped up in early 2026, marking the finish line for this massive effort. These experts worked under intense pressure to keep the fragile ice from shattering as it left the deep hole. They had to handle every segment like a piece of fine crystal. If they made a single mistake, the history they worked so hard to find could have vanished before it ever reached a lab. But they succeeded, and the long journey home could finally begin.
 
-**VO:** Understanding how Earth's climate responded to natural greenhouse gas fluctuations in deep time is no mere academic exercise. As modern global temperatures rise in response to unprecedented atmospheric carbon dioxide increases, paleoclimate records provide the only empirical constraint on how ice sheets, sea levels, and marine ecosystems will react in the centuries ahead. The transition from 41,000-year glacial cycles to 100,000-year cycles remains one of the critical keys to understanding the tipping points of our planet's climate machinery. By recovering and analyzing ice that formed over a million years ago, researchers are effectively running diagnostic checks on Earth's operating system, gaining vital foresight into where our current trajectory may lead. Because heat flows very slowly through large polar ice sheets, analyzing these deep cores provides an unbroken sequence of climate cycles capturing this pivotal turning point in planetary history. Supported by funding from the European Commission, international research teams recovered these unique records from East Antarctica to help explain why global rhythms shifted, yielding essential data to improve future climate predictions and understand natural greenhouse gas limits.
+## Scene 19: The Archive of the Future
+**VISUAL:** real: West Antarctic Ice Sheet · sea level rise graphic · climate tipping point | AI: ice-shelf-collapse
+
+**VO:** Today, the segments of the Beyond EPICA core are stored in high-tech "libraries" of ice around the world. A significant portion of every core is kept in reserve, archived for future generations of scientists. The researchers know that in twenty or fifty years, new technology will exist that can see things in the ice we can’t even imagine today. Perhaps they will be able to extract ancient DNA from wind-blown pollen or measure trace gases that are currently invisible to us. These frozen cylinders are a legacy, a physical memory of the Earth that we are duty-bound to preserve. As the planet warms, these archives become even more precious. They are the only places left where the pristine air of the prehistoric world still exists. The ice remembers every volcanic eruption, every solar cycle, and every change in the wind. It is a silent witness to the long, slow rhythms of our world, waiting for us to listen.
 
 ## Scene 20: Epilogue in the Ice
-**VISUAL:** real: Deep ice core archive vault · metallic ice core storage racks · refrigerated paleoclimate repository | AI: final-core-sanctuary-render
+**VISUAL:** real: ice core archive vault · metallic core supports · Antarctic sunset | AI: frozen-vault-sanctuary
 
-**VO:** Deep within refrigerated vaults around the world, archived segments of ancient ice rest quietly in metallic supports, waiting for future analytical breakthroughs as a substantial fraction of each core is archived for future tests. These frozen cylinders represent fragile fragments of lost worlds, preserving the silent breath of atmospheres that existed long before humans walked the Earth. As laboratory techniques continue to advance, the microscopic air bubbles locked inside these ice cores will yield even finer details about the rhythms of our dynamic planet, allowing researchers to measure greenhouse gases directly by subliming core samples in a vacuum at low temperatures. The ice remembers every warm summer and every crushing glacial advance, holding the physical evidence of a planetary past that continues to shape our shared future while scientists make samples available for testing and run diagnostic checks on Earth's operating system. Subscribe to Deep Time for more journeys into Earth's lost history.
+**VO:** By reaching the very bottom, we have finally finished reading the Earth’s oldest diary. It reveals a history spanning over a million years, showing a planet that usually follows a very strict pattern. This record shows us the natural limits that kept our world in balance for ages. We can see clearly now that the air we are breathing today has been pushed far beyond those ancient boundaries. The ice has done its job by preserving these warnings from the deep past. Now, the story shifts from the researchers to the rest of us. We finally have the vital knowledge we need to understand our changing atmosphere. It is up to us to decide what happens next.
 
 ## Sources
-- Mulvaney R. et al., Scientific American / British Antarctic Survey (How past temperatures and gas composition are determined from ice cores): https://www.scientificamerican.com/article/how-are-past-temperatures/
-- EPICA community, Nature / Wikipedia (Concordia Station dome C 740,000-year ice core record): https://en.wikipedia.org/wiki/European_Project_for_Ice_Coring_in_Antarctica
-- Beyond EPICA Project, British Antarctic Survey / Live Science (Beyond EPICA 1.2-million-year core and Little Dome C drilling): https://www.bas.ac.uk/media-post/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice-core/
-- Fratelli Cosulich / Lorma Logistic, 2025 (Transport of Beyond EPICA ice cores from Trieste to Bremerhaven at minus 50°C): https://cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project
-- British Antarctic Survey, 2025 (Historic drilling project finds ice over 1.2 million years old at Little Dome C): https://www.bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
-- Australian Antarctic Program, 2025 (Airdrop kick starts Million Year Ice Core drilling season at Dome C North): https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/
-- Wikipedia contributors (Comprehensive ice core physical properties, dating methods, gas isotopes, and glaciochemistry): https://en.wikipedia.org/wiki/Ice_core
-- Wikipedia contributors (2025 in Antarctica events including Beyond EPICA core extraction and transport): https://en.wikipedia.org/wiki/2025_in_Antarctica
+- Barbante et al. 2025, Beyond EPICA (1.2-million-year core recovery): https://www.bas.ac.uk/news/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice-core/
+- Mulvaney R. et al. 2021, British Antarctic Survey (Ice core dating and site selection): https://www.scientificamerican.com/article/how-are-past-temperatures/
+- EPICA Community 2004, Nature (The 800,000-year climate record): https://en.wikipedia.org/wiki/European_Project_for_Ice_Coring_in_Antarctica
+- Westhoff J. et al. 2025, University of Copenhagen (High-resolution record in Beyond EPICA): https://www.bas.ac.uk/news/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
+- Thomas L. et al. 2025, British Antarctic Survey (Continuous flow analysis results): https://www.bas.ac.uk/news/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice-core/
+- Lorma Logistic 2025, ENEA (Cold chain transport of 1.2Ma ice): https://cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project
+- Australian Antarctic Program 2025, (Million Year Ice Core traverse): https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/
 
 ## Research files
 - S1 Ice core: https://en.wikipedia.org/wiki/Ice_core
-- S2 European Project for Ice Coring in Antarctica: https://en.wikipedia.org/wiki/European_Project_for_Ice_Coring_in_Antarctica
-- S3 2025 in Antarctica: https://en.wikipedia.org/wiki/2025_in_Antarctica
-- S4 How are past temperatures determined from an ice core?: https://www.scientificamerican.com/article/how-are-past-temperatures/
+- S2 Allan Hills: https://en.wikipedia.org/wiki/Allan_Hills
+- S3 European Project for Ice Coring in Antarctica: https://en.wikipedia.org/wiki/European_Project_for_Ice_Coring_in_Antarctica
+- S4 2025 in Antarctica: https://en.wikipedia.org/wiki/2025_in_Antarctica
 - S5 The Oldest Ice on Earth May Be Hiding 1.5 Miles Beneath Antarctica: https://www.livescience.com/65188-antarctica-drilling-oldest-ice.html
 - S6 bas.ac.uk/media-post/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice: https://www.bas.ac.uk/media-post/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice-core/
-- S7 cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project: https://cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project
-- S8 bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/: https://www.bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
-- S9 antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/: https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/
+- S7 bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/: https://www.bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
+- S8 Beyond EPICA: Beyond EPICA: https://www.beyondepica.eu/en/
+- S9 Earth's Oldest Ice - Oldest Ice - Oldest Ice - British Antarctic Survey: https://www.bas.ac.uk/project/beyond-epica/
+- S10 Historic drilling project finds ice over 1.2 million years old: https://www.bas.ac.uk/news/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
 
 
 ========== RAW SOURCES ==========
@@ -348,7 +352,238 @@ Greenland cores, during times of climatic transition, may show excess CO2 in air
 Summer snow in Greenland contains some sea salt, blown from the surrounding waters; there is less of it in winter, when much of the sea surface is covered by pack ice.  Similarly, hydrogen peroxide appears only in summer snow because its production in the atmosphere requires sunlight.  These seasonal changes can be detected because they lead to changes in the electrical conductivity of the ice.  Placing two electrodes with a high voltage between them on the surface of the ice core gives a measurement of the conductivity at that point. Dragging them down the length of the core, and recording the conductivity at each point, gives a graph that shows an annual periodicity.  Such graphs also identify chemical changes caused by non-seasonal events such as forest fires and major volcanic eruptions.  When a known volcanic event, such as the eruption of Laki in Iceland in 1783, can be identified in the ice core record, it provides a cross-check on the age determined by layer counting. Material from Laki can be identified in Greenland ice cores, but did not spread as far as Antarctica; the 1815 eruption of Tambora in Indonesia injected material into the stratosphere, and can be identified in both Greenland and Antarctic ice cores.  If the date of the eruption is not known, but it can be identified in multiple cores, then dating the ice can in turn give a date for the eruption, which can then be used as a reference layer. This was done, for example, in an analysis of the climate for the period from 535 to 550 CE, which was thought to be influenced by an otherwise unknown tropical eruption in about 533 CE; but which turned out to be caused by two eruptions, one in 535 or early 536 CE, and a second one in 539 or 540 CE. There are also more ancient reference points, such as the eruption of Toba about 72,000 years ago.
 Many other elements and molecules have been detected in ice cores. In 1969, it was discovered that lead levels in Greenland ice had increased by a factor of over 200 since pre-industrial times, and increases in other elements produced by industrial processes, such as copper, cadmium, and zinc, have also been recorded. Analysis of the elemental composition of ice cores has even been used to determine the activities of ancient societies: the presence of lead in Greenland ice cores, for instance, corresponds to periods of war and resource extraction during the Roman empire. The presence of nitri
 
-### SOURCE S2: European Project for Ice Coring in Antarctica
+### SOURCE S2: Allan Hills
+https://en.wikipedia.org/wiki/Allan_Hills
+
+Allan Hills
+https://en.wikipedia.org/wiki/Allan_Hills
+
+The Allan Hills (76°42′S 159°42′E) are a group of hills, mainly ice free and about 12 nautical miles (22 km; 14 mi) long, lying just north-west of the Coombs Hills near the heads of Mawson Glacier and Mackay Glacier in the Oates Land and Victoria Land regions of Antarctica.
+
+
+== Exploration and naming ==
+The Allan Hills were mapped by the New Zealand party (1957–58) of the Commonwealth Trans-Antarctic Expedition and named for Professor R. S. Allan of the University of Canterbury, New Zealand.
+Allan Hills is referred to as the Allan Nunatak, and mapped north of Carapace Nunatak, in the memoirs of the Scott Base Leader Adrian Hayter.
+Both names are in the USGS listing.
+
+
+== Location ==
+Allan Hills lie to the north of Odell Glacier, facing Coombs Hills to the south of the glacier.
+They are west of the Convoy Range, south of Battlements Nunatak and east of the Antarctic Plateau.
+Allan Hills are in the shape of the letter "Y", with the open end pointing roughly northwards, and encompassing the Shimmering Icefield. 
+The southern end of the Y starts at Ballance Peak and proceeds northward, encompassing the Feistmantel Valley and Mount Watters, before it splits into the northwest Tilman Ridge and the northeast Shipton Ridge.
+
+
+== Meteorites ==
+According to William A. Cassidy, describing the 1976–1977 ANSMET meteorite collecting season, "Looking across the Mackay Glacier at the great sky-blue patches of ice beyond Mount Brooke, we were looking for the first time at ice that had a tremendous upstream collecting area. We were looking at Meteorite Heaven... The closest mapped feature to the ice patch north of the Mackay Glacier was a low-lying, roughly Y-shaped ridge called Allan Hills." During his second collecting season, Cassidy camped at what he called the Allan Hills Main Icefield, "a major concentration of meteorites," and made reconnaissance visits to nearby ice patches, Allan Hills Near Western, Allan Hills Middle Western and Allan Hills Far Western Icefields. They collected their first lunar meteorite, ALHA 81005, during the 1981–82 field season in the Middle Western Icefield. The Martian meteorite ALHA 77005 was collected in 1977 at Allan Hills, while ALH 84001 was collected on the Allan Hills Far Western Icefield during the 1984–85 season.
+ALH 84001, arguably the most famous meteorite from Allan Hills, was found in 1996 to have features in the likeness of microscopic fossils of bacteria which suggested the highly controversial claim that there was once life on Mars, leading to Bill Clinton making a speech about the meteorite and its implications if the hypothesis were confirmed. Later, the microscopic features had been able to be explained via means not requiring life to be present, leading to a majority of the scientific community rejecting this hypothesis.
+
+
+== Geology ==
+The Jurassic Mawson Formation outcrops from Ballance Point until where these two ridges come together, and the Permian Weller Formation outcrops. Along the Shipton Ridge, the Triassic Feather Formation lies next to the Weller, followed by the Triassic Lashley Formation, which continues from Halle Flat and Roscolyn Tor, through Toltec Butte, until the northerly end of the ridge at Lavallee Point. Ferrar Dolerite is exposed at Coxcomb Peak. Along the Tilman Ridge, the Feather and Lashley formations outcrop along the ridge at Ship Cone and Townrow Peak respectively, but the Jurassic Ferrar Dolerite outcrops at Stopes Point, the end of the ridge.
+
+
+== Tilman Ridge features ==
+  
+
+Features of the Tilman Ridge include:
+
+
+=== Tilman Ridge ===
+76°40′S 159°35′E. 
+A ridge forming the northwestern arm of the Allan Hills. 
+Reconnoitered by the NZARP Allan Hills Expedition (1964) who gave the name after W.H. Tilman, a mountaineering associate of Shipton and Odell, after whom the nearby
+Shipton Ridge and Odell Glacier are named.
+
+
+=== Stopes Point ===
+76°36′S 159°35′E. 
+The northernmost point on Tilman Ridge, the northwestern arm of the Allan Hills. 
+Reconnoitered by the NZARP Allan Hills Expedition, 1964, and named after Marie Slopes, authority on Carboniferous palaeobotany, and hence associated with the geology of the area.
+
+
+=== Townrow Peak ===
+76°38′S 159°35′E. 
+A prominent outlier of the Tilman Ridge. 
+Reconnoitered by the NZARP Allan Hills Expedition (1964) and named after J.A. Townrow of the University of Tasmania, palaeobotanist with the expedition.
+
+
+=== Shimmering Icefield ===
+76°39′S 159°44′E. 
+An icefield between the Shipton and Tilman Ridges. 
+Reconnoitered by the NZARP Allan Hills Expedition (1964) who gave the name because of its frequently nacreous luster when viewed against the sun.
+
+
+=== Ship Cone ===
+76°40′S 159°35′E. 
+A conical peak 1 nautical mile (1.9 km; 1.2 mi) south of Townrow Peak on the Tilman Ridge. 
+Reconnoitered by the NZARP Allan Hills Expedition, 1964, who gave the name after a similarly shaped peak in the Hokonui Hills, New Zealand.
+
+
+=== Gadarene Ridge ===
+76°42′S 159°33′E. 
+A ridge extending southward from Ship Cone. 
+Reconnoitered by the NZARP Allan Hills Expedition (1964) who gave the name because of the swine-backed appearance of the feature in profile.
+
+
+== Northern features ==
+Features along the north of Shipton Ridge, from north to south, were reconnoitered and given names by the New Zealand Antarctic Research Programme (NZARP) Allan Hills Expedition, 1964. They include:
+
+
+=== Shipton Ridge ===
+76°40′S 159°51′E. 
+The main ridge forming the northeastern arm of the Allan Hills. 
+The Allan Hills Expedition named it after Eric Shipton, Himalayan mountaineer, because of his association with Professor N.E. Odell, for whom the adjacent Odell Glacier is named.
+
+
+=== Lavallee Point ===
+76°37′S 159°50′E. 
+The northernmost point of Shipton Ridge in the Allan Hills. 
+The Allan Hills Expedition named the point after Lieutenant Lavallee, United States Navy, who assisted in establishing the expedition in the Allan Hills.
+
+
+=== Plumstead Valley ===
+76°37′S 159°49′E. 
+A valley at the northern end of Shipton Ridge, east of Kirkcaldy Spur. 
+The Allan Hills Expedition named it after Doctor Edna P. Plumstead for her work on Glossopteris fossils, especially those from Antarctica.
+
+
+=== Kirkaldy Spur ===
+76°38′S 159°48′E. 
+A rock spur to the north of Coxcomb Peak in northern Shipton Ridge, Allan Hills, Victoria Land. 
+The spur was named by the Allan Hills Expedition after John Francis Kirkaldy (1908–90) Professor of Geology, Queen Mary College, London.
+
+
+=== Coxcomb Peak ===
+76°38′S 159°49′E. 
+A dolerite elevation which overlooks the south end of Plumstead Valley in the Allan Hills. 
+The Allan Hills Expedition gave the name because of the jaunty appearance of the feature in profile.
+
+
+=== Harris Valley ===
+76°38′S 159°52′E. 
+A valley just east of Coxcomb Peak. 
+The Allan Hills Expedition gave the name after Professor Thomas Maxwell Harris who has made outstanding contributions to Mesozoic paleobotany.
+
+
+=== Toltec Butte ===
+76°38′S 159°53′E. 
+A truncated peak east of Harris Valley in the Shipton Ridge. 
+The Allan Hills Expedition named the feature for its resemblance to buildings of the civilization of the same name.
+
+
+=== Maiden Castle ===
+76°39′S 159°50′E. 
+A prominent rock feature east of Halle Flat. 
+The Allan Hills Expedition named it because of the resemblance to a pre-Roman earthwork named Maiden Castle in Dorsetshire, England.
+
+
+=== Halle Flat ===
+76°40′S 159°50′E. 
+A relatively flat area just southward of Coxcomb Peak. 
+The Allan Hills Expedition gave the name after Thore Gustaf Halle, whose pioneering work (1913) on Antarctic fossil plants forms part of the scientific reports on Otto Nordenskjöld's Swedish Antarctic Expedition of 1901-04.
+
+
+=== Warren Peak ===
+76°41′S 159°52′E. 
+A high rock peak southeast of Halle Flat. 
+The Allan Hills Expedition named it after Guyon Warren, from whose initiative the expedition was conceived and organized, but who only participated in the expedition for part of the time because of an accident.
+
+
+=== Dennes Point ===
+76°41′S 159°45′E. 
+A dolerite point projecting into Shimmering Icefield from the western side of Shipton Ridge.
+The Allan Hills Expedition named it after a similar dolerite feature, Dennes Point on Bruny Island, Tasmania.
+
+
+== Southern features ==
+Named features along the south of Shipton Ridge, from north to south, include:
+
+
+=== Punchbowl Cirque ===
+76°42′S 159°47′E. 
+A cirque in the southern part of Shipton Ridge, about 0.5 nautical miles (0.93 km; 0.58 mi) southwest of Roscolyn Tor. 
+The Allan Hills Expedition gave the descriptive name.
+
+
+=== Roscolyn Tor ===
+76°42′S 159°50′E. 
+A high sandstone feature about 1 nautical mile (1.9 km; 1.2 mi) southwest of Warren Peak. 
+The Allan Hills Expedition gave the name after a similar feature in Anglesey, Wales.
+
+
+=== Windwhistle Peak ===
+76°42′S 159°46′E. 
+A square sandstone peak south of Punchbowl Cirque. 
+The Allan Hills Expedition so named the peak because of the peculiar behavior of the wind in its vicinity.
+
+
+=== Brock Gully ===
+77°43′S 159°44′E. 
+A valley 1 nautical mile (1.9 km; 1.2 mi) south of Windwhistle Peak in the Allan Hills. 
+The Allan Hills Expedition named it after the dialect name for a badger because of the resemblance to badger country in parts of England.
+
+
+=== Todd Gully ===
+76°43′S 159°42′E. 
+A valley about 0.7 nautical miles (1.3 km; 0.81 mi) west of Brock Gully. 
+The Allan Hills Expedition named it after the dialect name for a fox because of the resemblance to fox country in parts of England.
+
+
+=== Feistmantel Valley ===
+
+76°43′S 159°35′E. 
+A fossiliferous valley lying south of Shimmering Icefield and west of Mount Walters. 
+The Allan Hills Expedition named it after Professor Otokar Feistmantel, who made pioneering studies of Gondwana flora.
+
+
+=== Mixon Rocks ===
+76°43′S 159°23′E. 
+Rock outcrops about 2.5 nautical miles (4.6 km; 2.9 mi) west of Gadarene Ridge. 
+The Allan Hills Expedition named this feature for Lieutenant William A. Mixon, a United States Navy medical officer at McMurdo Station who treated an injured member of the expedition.
+
+
+=== Trudge Valley ===
+76°43′S 159°45′E. 
+A valley on the southern side of Windwhistle Peak in the Allan Hills. 
+The Allan Hills Expedition named it after the many journeys along its length.
+
+
+=== Scythian Nunatak ===
+76°44′S 159°47′E. 
+An isolated ridge about 1 nautical mile (1.9 km; 1.2 mi) southeast of Trudge Valley. 
+The Allan Hills Expedition found the feature to be continually shrouded in drifting snow and named it after the land of the Scythians which, according to the Romans, had this peculiarity in common.
+
+
+=== Mount Watters ===
+76°44′S 159°38′E. 
+A massive peak westward of Scythian Nunatak. 
+The Allan Hills Expedition named it after W.A. Watters, a geologist with the expedition.
+
+
+=== Ballance Peak ===
+76°46′S 159°29′E. 
+The highest peak at the southern end of the Allan Hills. 
+The Allan Hills Expedition named it for P.P. Ballance, a geologist with the expedition.
+
+
+=== MacDonald Spur ===
+76°47′S 159°33′E. 
+A long, low ridge extending eastward from Ballance Peak. 
+The Allan Hills Expedition named it for Ivan MacDonald, field assistant with the expedition.
+
+
+== Notes ==
+
+
+== References ==
+
+
+== Sources ==
+
+ This article incorporates public domain material from websites or documents of the United States Geological Survey.
+
+### SOURCE S3: European Project for Ice Coring in Antarctica
 https://en.wikipedia.org/wiki/European_Project_for_Ice_Coring_in_Antarctica
 
 European Project for Ice Coring in Antarctica
@@ -395,7 +630,7 @@ Coverage by the BBC
 COMNAP Antarctic Facilities
 COMNAP Antarctic Facilities Map
 
-### SOURCE S3: 2025 in Antarctica
+### SOURCE S4: 2025 in Antarctica
 https://en.wikipedia.org/wiki/2025_in_Antarctica
 
 2025 in Antarctica
@@ -596,68 +831,6 @@ Antarctic ice sheet
 
 
 == References ==
-
-### SOURCE S4: How are past temperatures determined from an ice core?
-https://www.scientificamerican.com/article/how-are-past-temperatures/
-
-How are past temperatures determined from an ice core?
-https://www.scientificamerican.com/article/how-are-past-temperatures/
-
-Title: How are past temperatures determined from an ice core?
-
-URL Source: https://www.scientificamerican.com/article/how-are-past-temperatures/
-
-Published Time: 2004-09-20T00:00:00-04:00
-
-Markdown Content:
-Join Our Community of Science Lovers!
-
-**Robert Mulvaney, a glaciologist with the British Antarctic Survey, explains.**
-
-The cornerstone of the success achieved by ice core scientists reconstructing climate change over many thousands of years is the ability to measure past changes in both atmospheric greenhouse gas concentrations and temperature. The measurement of the gas composition is direct: trapped in deep ice cores are tiny bubbles of ancient air, which we can extract and analyze using mass spectrometers. Temperature, in contrast, is not measured directly, but is instead inferred from the isotopic composition of the water molecules released by melting the ice cores.
-
-Water is made up of molecules comprising two atoms of hydrogen and one atom of oxygen (H 2 O). But it's not that simple, because there are several isotopes (chemically identical atoms with the same number of protons, but differing numbers of neutrons, and therefore mass) of oxygen, and several isotopes of hydrogen. The isotopes of particular interest for climate studies are 16 O (with 8 protons and 8 neutrons that makes up 99.76 percent of the oxygen in water) and 18 O (8 protons and 10 neutrons), together with 1 H (with one proton and no neutrons, which is 99.985 percent of the hydrogen in water) and 2 H (also known as deuterium (D), which has one proton and one neutron). All of these isotopes are termed 'stable' because they do not undergo radioactive decay.
-
-Using sensitive mass spectrometers, researchers are able to measure the ratio of the isotopes of both oxygen and hydrogen in samples taken from ice cores, and compare the result with the isotopic ratio of an average ocean water standard known as SMOW (Standard Mean Ocean Water). The water molecules in ice cores are always depleted in the heavier isotopes (that is, the isotopes with the larger number of neutrons) and the difference compared to the standard is expressed as either 18 O or D. Both of these values tell essentially the same story--namely, that there is less 18 O and D during cold periods than there is in warm. Why is this? Simply put, it takes more energy to evaporate the water molecules containing a heavy isotope from the surface of the ocean, and, as the moist air is transported polewards and cools, the water molecules containing heavier isotopes are preferentially lost in precipitation. Both of these processes, known as fractionation, are temperature dependent.
-
-At a range of sites in the polar regions scientists have measured a near linear relationship between 18 O and D in samples of modern snowfall taken over several years and the mean annual temperature. This relationship can be used to calibrate the isotope ratio thermometer, although the calibration changes a little during ice age climates. Plotting either 18 O or D with depth along the length of an ice core reveals the seasonal oscillations in temperature and researchers can also count annual layers in order to date them. From the very deepest ice cores reaching depths of more than three kilometers in the Antarctic ice sheet, we can clearly see the steady pulsing of the ice ages on a period of about 100,000 years. From a site called Dome C in Antarctica, we have recently reconstructed the climate spanning the last three quarters of a million years, and have shown seven ice ages, each interspersed with a warm interglacial climate such as the one we are living in today.
-
-## Subscribe to Support Independent Journalism
-
-Great science journalism requires human expertise, time, effort and creativity. And it costs money. That’s why I and the journalists here at _Scientific American_ hope you’ll join our community.
-
-When you subscribe, you are supporting staff and freelance journalists who are passionate about telling science stories that are true, important and compelling. Our editors and reporters are often experts in their fields, which means they understand the nuances of big discoveries and can untangle the breakthroughs from the hype. With a subscription, you are also supporting rigorous fact-checking to ensure the words we publish are precise and accurate. And you’re supporting original illustrations, graphics and photos that bring you closer to an advanced laboratory, an ice sheet in Antarctica or a space mission in orbit. You’re helping us craft other types of high-quality journalism as well: Our newsletters are carefully written, edited and curated by staffers you have or will come to know and love. Our _Science Quickly_ podcast is based on original reporting, collaboration with editors and scientists and exacting production.
-
-Subscriptions keep this engine running so we can continue to deliver thoughtful, rigorous and independent science journalism to you. In an era of viral misinformation, this work is crucial. If you value what we do, I hope you’ll consider joining us as a subscriber
-
-[![Image 1: A schematic illustration of a neural network.](https://static.scientificamerican.com/dam/asset/ab90620c-c71b-4ee9-b6a5-da57a1e99398/shutterstock_2427934567.jpg?m=1798561702.958&w=450) Mathematics December 29, 2026 ## Math’s ‘grand unified theory’ may be partly solved thanks to AI](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/)
-An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making a major step toward solving the Langlands program
-
-[![Image 2: A zoomed-in microscope view of a single tiny crustacean, little claws curled at the front and with a long, spiny tail.](https://static.scientificamerican.com/dam/asset/f0a2b02c-a3d1-4374-b6bf-56a02db67ec7/saw0227-Advances-GettyImages-117333409.jpg?m=1797973358.967&w=450) Cognition December 28, 2026 ## Plankton have feelings, evidence suggests](https://www.scientificamerican.com/article/plankton-have-feelings-evidence-suggests/)
-Marine copepods seem to have an internal, subjective experience
-
-Daniel Shailer
-
-[![Image 3: A small chip being held up between tweezers.](https://static.scientificamerican.com/dam/asset/ce8d5d28-7c75-4cb5-a643-64ebd1dc2e61/PRIMA-implant.png?m=1797875114.45&w=450) Vision December 25, 2026 ## A tiny solar panel in the eye can restore sight after vision loss](https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/)
-The PRIMA implant is approved for use in Europe and could soon be available in the U.S.
-
-Claire Maldarelli
-
-[![Image 4: A giant, cylindrical white vessel viewed at an angle from below and surrounded by a cylinder of cameras to collect light.](https://static.scientificamerican.com/dam/asset/34686e0d-0a51-4042-a090-73c26945040f/LZ.jpg?m=1797344658.172&w=450) Dark Matter December 28, 2026 ## Was 2026 the year we finally found dark matter?](https://www.scientificamerican.com/article/was-2026-the-year-we-finally-found-dark-matter/)
-A mysterious lone signal could be the first-ever direct detection of dark matter, but physicists are still searching for the truth
-
-Monisha Ravisetti
-
-[![Image 5: Kids playing with smiling squishies on a bright yellow background](https://static.scientificamerican.com/dam/asset/0d3191c0-bb55-409d-9b3f-2a0658a38613/squishies.jpg?m=1786469713.917&w=450) Health August 13, 2026 ## Squishies are everywhere. But are they safe?](https://www.scientificamerican.com/article/squishies-are-everywhere-but-what-are-they-made-of-are-they-safe/)
-We asked a simple question: What’s in kids’ squishy toys? Finding an answer was surprisingly complicated
-
-Jackie Flynn Mogensen
-
-[![Image 6: A brown cow sits in a meadow holding a stick in her mouth](https://static.scientificamerican.com/dam/m/fbd0324c277b3b53/original/Veronika-resting-while-using-a-stick-Photo-credit-Antonio-J-Osuna-Mascaro.jpg?m=1772742992.189&w=450) Animals December 24, 2026 ## The 9 wildest animal discoveries of 2026](https://www.scientificamerican.com/article/the-9-wildest-animal-discoveries-of-2026/)
-Cartwheeling snakes, eavesdropping dogs, a new cat species, and more
-
-Jackie Flynn Mogensen
-
 
 ### SOURCE S5: The Oldest Ice on Earth May Be Hiding 1.5 Miles Beneath Antarctica
 https://www.livescience.com/65188-antarctica-drilling-oldest-ice.html
@@ -1132,146 +1305,7 @@ Ends
 *   [Share on LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://www.bas.ac.uk/news/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice-core/&title=A%20historic%20moment%3A%20over%201.2%20million%20years%20of%20Earth%26%238217%3Bs%20climate%20history%20captured%20from%20an%20Antarctic%20ice%20core&summary=Ancient%20ice%20from%20Antarctica%2C%20extracted%20as%20part%20of%20the%20Beyond%20EPICA%20%E2%80%93%20Oldest%20Ice%20project%2C%20captures%20a%20unique%20climate%20record%20spanning%20at%20least%20the%20past%201.2%20million%20years.&source=British%Antarctic%Survey)
 *   [Share by Email](mailto:?subject=A%20historic%20moment%3A%20over%201.2%20million%20years%20of%20Earth%26%238217%3Bs%20climate%20history%20captured%20from%20an%20Antarctic%20ice%20core&body=A%20historic%20moment%3A%20over%201.2%20million%20years%20of%20Earth%26%238217%3Bs%20climate%20history%20captured%20from%20an%20Antarctic%20ice%
 
-### SOURCE S7: cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project
-https://cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project
-
-cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project
-https://cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project
-
-Title: Lorma Logistic successfully completed the ice cores transport for the Beyond EPICA Project | Fratelli Cosulich
-
-URL Source: https://cosulich.com/news/lorma-logistic-successfully-completed-the-ice-cores-transport-for-the-beyond-epica-project
-
-Markdown Content:
-[![Image 1: Fc logo blu](https://cosulich.com/images/fc_logo_blu.webp)](https://cosulich.com/)[![Image 2: Fc logo white](https://cosulich.com/images/fc_logo_white.webp)](https://cosulich.com/)
-
-[![Image 3: Fc logo blu](https://cosulich.com/images/fc_logo_blu.webp)](https://cosulich.com/)
-
-[Business units](https://cosulich.com/business-units)
-*   [Liner Agency](https://cosulich.com/business-units/liner-agency)
-*   [Tramp Agency](https://cosulich.com/business-units/tramp-agency)
-*   [Manning and Training](https://cosulich.com/business-units/manning-and-training)
-*   [Catering and Provisioning](https://cosulich.com/business-units/catering-and-provisioning)
-*   [Shipowning](https://cosulich.com/business-units/shipowning)
-*   [Marine Energy](https://cosulich.com/business-units/marine-energy)
-*   [Yachting Agency](https://cosulich.com/business-units/yachting-agency)
-*   [Freight Forwarding](https://cosulich.com/business-units/freight-forwarding)
-*   [Warehousing and Depot](https://cosulich.com/business-units/warehousing-and-depot)
-*   [Trucking and Intermodal](https://cosulich.com/business-units/trucking-and-intermodal)
-*   [Maritime, Building and Industrial Supply](https://cosulich.com/business-units/maritime-building-and-industrial-supply)
-*   [Steel Activities](https://cosulich.com/business-units/steel-activities)
-*   [Business and Leisure Travel](https://cosulich.com/business-units/business-and-leisure-travel)
-*   [IT and Digital](https://cosulich.com/business-units/it-and-digital)
-*   [Insurance Activities](https://cosulich.com/business-units/insurance-activities)
-
-*   [Our companies](https://cosulich.com/our-companies)
-*   [Management](https://cosulich.com/management)
-*   [Cosulich worldwide](https://cosulich.com/cosulich-worldwide)
-*   [Life in the Group](https://cosulich.com/life-in-the-group)
-*   [Identity and values](https://cosulich.com/identity-and-values)
-*   [Finance](https://cosulich.com/finance)
-*   [ESG](https://cosulich.com/esg)
-*   [Memberships](https://cosulich.com/membership)
-*   [Career](https://career.cosulich.com/)
-*   [Media](https://cosulich.com/media)
-*   [170th Anniversary](https://170.cosulich.com/)
-
-INSIGHT
-
-[Transforming horizons: Trasteel's strategic move in acquiring Profilmec](https://cosulich.com/insight/transforming-horizons-trasteels-strategic-move-in-acquiring-profilmec)[At sea, weather is never just a forecast. It is a decision. ![Image 4: 08b222b0e5ac43f78708b1ef34e3de88](https://cosulich.com/storage/cosulich_com.insight/18/hero_image/08b222b0e5ac43f78708b1ef34e3de88.webp)](https://cosulich.com/insight/at-sea-weather-is-never-just-a-forecast-it-is-a-decision)
-
-1.   [Media](https://cosulich.com/media)
-2.   [News](https://cosulich.com/news)
-
-# Lorma Logistic successfully completed the ice cores transport for the Beyond EPICA Project
-
-![Image 5: F52b4f6cca501537351869c2287b8034](https://in.cosulich.com/storage/entity_news/388/hero_image/f52b4f6cca501537351869c2287b8034.jpg)
-
-#### Date
-
-April 28, 2025
-
-#### Business Unit
-
-Trucking and Intermodal Services
-
-[milestone](https://cosulich.com/tag/milestone)[truckingandintermodal](https://cosulich.com/tag/truckingandintermodal)[lormalogistic](https://cosulich.com/tag/lormalogistic)[greatoperations](https://cosulich.com/tag/greatoperations)
-
-With great satisfaction, our colleagues of Lorma had the privilege of managing the transport of the precious ice cores for the Beyond EPICA project from the port of Trieste (IT) to Bremerhaven (DE).
-
-These ancient samples, collected from the Mario Zucchelli scientific station in Antarctica, arrived in Trieste aboard the Italian icebreaker Laura Bassi, after crossing New Zealand, the Atlantic Ocean, and finally reaching the northern shores of the Adriatic.
-
-The ice cores, extracted from a depth of up to 2,800 meters, contain crucial information about the Earth's climatic and atmospheric history. It is estimated that they may provide valuable data dating back over 1.2 million years, marking a significant milestone for polar research and for understanding the dynamics of climate change.
-
-The transport, covering 1,350 km entirely by road in a one-way journey, was organized and managed with the utmost precision, taking care of every technical and logistical detail. The shipment departed from Trieste on Wednesday, April 23rd, and was successfully completed on Friday, April 25th, in Bremerhaven. To ensure the perfect preservation of the samples during the journey, three vehicles were equipped with ISO 20" C-Store containers, featuring advanced temperature control systems. The containers were further equipped with Clip-On Genset units, capable of maintaining a constant temperature of -50°C throughout the entire journey. Two of the three vehicles were prepared as backup, in case of any anomalies with the primary vehicle.
-
-Supporting the convoy, an additional vehicle was deployed with Gianluca Bianchi Fasani, Lead Researcher from ENEA – Antarctic Technical Unit, who monitored the thermal conditions inside the containers in real-time, ensuring the maximum protection of the integrity of the samples.
-
-The Lorma team is pleased to have contributed, albeit in a modest way, to this important project and to have played a small role in scientific research and the advancement of our understanding of climate change. The analysis of the ice cores will provide fundamental data on the evolution of Earth's temperature, the composition of the atmosphere, and the carbon cycle, offering invaluable insight into past climate changes and helping to project future scenarios.
-
-A special thanks goes to Lorma drivers Pagnin Simone, Arenzani Roberto, and Marenzana Fabrizio, whose dedication, availability, and professionalism were essential at every stage of the transport.
-
-To ensure the full environmental sustainability of the entire process, the vehicles, Gensets, and Clip-On units were powered exclusively by HVO (Hydrotreated Vegetable Oil), derived from renewable sources, thus significantly reducing CO₂ emissions.
-
-## Discover all the latest news of our Group
-
-News
-
-[IT Services #### 400,000 hands: Olive's new campaign for Coop Liguria December 23, 2026](https://cosulich.com/news/400-000-hands-olive-s-new-campaign-for-coop-liguria)
-
-[Yachting #### Pesto Sea Group celebrates 60 years in style! December 23, 2026](https://cosulich.com/news/pesto-sea-group-celebrates-60-years-in-style)
-
-[Corporate #### Fratelli Cosulich's first press conference opens the 170th anniversary celebrations December 16, 2026](https://cosulich.com/news/fratelli-cosulich-s-first-press-conference-opens-the-170th-anniversary-celebrations)
-
-[Corporate #### Moving History Forward December 14, 2026](https://cosulich.com/news/moving-history-forward)
-
-Never miss a news about the Fratelli Cosulich Group. Subscribe to our newsletter and keep your maritime knowledge anchored to excellence.
-
-- [x]   I have read and accept the [Privacy Policy](https://cosulich.com/privacy-and-cookie-policy)
-
-![Image 6: Fc logo white](https://cosulich.com/images/fc_logo_white.webp)
-
-**FRATELLI COSULICH S.p.A.**
-
-Via Dante Alighieri, 5 - 34122 Trieste
-
-Reg.Imp.Trieste N.2653 / R.E.A. Trieste N.41190
-
-C.F.-P.I.-VAT Code: IT00051020329 / Cap. Soc. € 2.000.000
-
-[Code of Ethics](https://cosulich.com/docs/240216-fc-group-code-of-ethics.pdf)
-
-[231 Organisational Model](https://cosulich.com/Fratelli_Cosulich_Mod_231.pdf)
-
-[Quality Policy](https://cosulich.com/docs/Quality_Policy.pdf)
-
-[Whistleblowing channel](https://globaleaks.cosulich.com/)
-
-[Gender Equality Policy](https://cosulich.com/docs/fc_group-gender_equality_policy.pdf)
-
-raccomandate@pec.cosulich.net
-
-*   [Business units](https://cosulich.com/business-units)
-*   [Our companies](https://cosulich.com/our-companies)
-*   [Management](https://cosulich.com/management)
-*   [Cosulich worldwide](https://cosulich.com/cosulich-worldwide)
-*   [Life in the Group](https://cosulich.com/life-in-the-group)
-*   [Identity and values](https://cosulich.com/identity-and-values)
-*   [Finance](https://cosulich.com/finance)
-*   [ESG](https://cosulich.com/esg)
-*   [Memberships](https://cosulich.com/membership)
-*   [Career](https://career.cosulich.com/)
-*   [Media](https://cosulich.com/media)
-*   [170th Anniversary](https://170.cosulich.com/)
-
-2023 © Fratelli Cosulich S.p.A. - Design and development by GeneSYS Informatica
-
-[Privacy and Cookie Policy](https://cosulich.com/privacy-and-cookie-policy)
-
-[Follow on ![Image 7: Linkedin](https://cosulich.com/images/linkedin.png)](https://www.linkedin.com/company/fratelli-cosulich/)
-
-
-### SOURCE S8: bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
+### SOURCE S7: bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
 https://www.bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
 
 bas.ac.uk/media-post/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
@@ -1444,174 +1478,483 @@ NERC is part of UK Research and Innovation (UKRI)
 *   [Information for Pilots and Engineers](https://www.bas.ac.uk/polar-capabilities/aircraft/pilots/)
 *   [Accessib
 
-### SOURCE S9: antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/
-https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/
+### SOURCE S8: Beyond EPICA: Beyond EPICA
+https://www.beyondepica.eu/en/
 
-antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/
-https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/
+Beyond EPICA: Beyond EPICA
+https://www.beyondepica.eu/en/
 
-Title: Airdrop kick starts Million Year Ice Core drilling season &ndash; Australian Antarctic Program (News 2025)
+Title: Beyond EPICA: Beyond EPICA
 
-URL Source: https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/
+URL Source: https://www.beyondepica.eu/en/
 
 Markdown Content:
-[Skip to content](https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/#maincontent)
+[![Image 2](https://www.beyondepica.eu/_assets/35bc1917bb4809b13fd1aaa6eed45bc0/Images/EPICA/BannerBEOI.svg)](https://www.beyondepica.eu/en/)
 
-![Image 1](https://www.antarctica.gov.au/site/templates/images/close.svg)
-*   [Home](https://www.antarctica.gov.au/)
-*   About Antarctica
-    *   [Overview](https://www.antarctica.gov.au/about-antarctica/)
-    *   Animals
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/animals/)
-        *   [Penguins](https://www.antarctica.gov.au/about-antarctica/animals/penguins/)
-        *   [Seals & sea lions](https://www.antarctica.gov.au/about-antarctica/animals/seals/)
-        *   [Whales](https://www.antarctica.gov.au/about-antarctica/animals/whales/)
-        *   [Fish](https://www.antarctica.gov.au/about-antarctica/animals/fish/)
-        *   [Flying birds](https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/)
-        *   [Krill](https://www.antarctica.gov.au/about-antarctica/animals/krill/)
-        *   [Land invertebrates](https://www.antarctica.gov.au/about-antarctica/animals/land-invertebrates/)
-        *   [Salps](https://www.antarctica.gov.au/about-antarctica/animals/salps/)
-        *   [Seabed (benthic) communities](https://www.antarctica.gov.au/about-antarctica/animals/seabed-benthic-communities/)
-        *   [Sponges](https://www.antarctica.gov.au/about-antarctica/animals/sponges/)
-        *   [Squid](https://www.antarctica.gov.au/about-antarctica/animals/squid/)
-        *   [Adapting to the cold](https://www.antarctica.gov.au/about-antarctica/animals/adapting-to-the-cold/)
-        *   [Food web](https://www.antarctica.gov.au/about-antarctica/animals/food-web/)
+[Contact](https://www.beyondepica.eu/en/contact/)[Data Protection](https://www.beyondepica.eu/en/data-protection/)[Disclaimer](https://www.beyondepica.eu/en/disclaimer/)[Search](https://www.beyondepica.eu/en/search/)[Sitemap](https://www.beyondepica.eu/en/sitemap/)[English](https://www.beyondepica.eu/en/)
 
-    *   Plants and microbes
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/plants/)
-        *   [Lichens](https://www.antarctica.gov.au/about-antarctica/plants/lichens/)
-        *   [Mosses & liverworts](https://www.antarctica.gov.au/about-antarctica/plants/mosses-and-liverworts/)
-        *   [Algae](https://www.antarctica.gov.au/about-antarctica/plants/algae/)
-        *   [Snow algae](https://www.antarctica.gov.au/about-antarctica/plants/snow-algae/)
-        *   [Kelp](https://www.antarctica.gov.au/about-antarctica/plants/kelp/)
-        *   [Casey: the Daintree of Antarctica](https://www.antarctica.gov.au/about-antarctica/plants/casey-the-daintree-of-antarctica/)
-        *   [Microscopic organisms](https://www.antarctica.gov.au/about-antarctica/plants/microscopic-organisms/)
+Menu
+*   [Home](https://www.beyondepica.eu/en/)
+*   [About](https://www.beyondepica.eu/en/about/) 
+    *   [Objectives](https://www.beyondepica.eu/en/about/objectives/) 
+    *   [Participants](https://www.beyondepica.eu/en/about/participants/) 
+    *   [Liaison and Advisory Group](https://www.beyondepica.eu/en/about/liaison-and-advisory-group/) 
+    *   [Management Support Team](https://www.beyondepica.eu/en/about/management-support-team/) 
+    *   [Work Packages - WPs](https://www.beyondepica.eu/en/about/work-packages-wps/) 
+        *   [WP1](https://www.beyondepica.eu/en/about/work-packages-wps/wp1/) 
+        *   [WP2](https://www.beyondepica.eu/en/about/work-packages-wps/wp2/) 
+        *   [WP3](https://www.beyondepica.eu/en/about/work-packages-wps/wp3/) 
+        *   [WP4](https://www.beyondepica.eu/en/about/work-packages-wps/wp4/) 
+        *   [WP5](https://www.beyondepica.eu/en/about/work-packages-wps/wp5/) 
+        *   [WP6](https://www.beyondepica.eu/en/about/work-packages-wps/wp6/) 
+        *   [WP7](https://www.beyondepica.eu/en/about/work-packages-wps/wp7/) 
+        *   [WP8](https://www.beyondepica.eu/en/about/work-packages-wps/wp8/) 
 
-    *   Environmental management
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/environment/)
-        *   [Human impacts in Antarctica](https://www.antarctica.gov.au/about-antarctica/environment/human-impacts-in-antarctica/)
-        *   [Environment policy & management](https://www.antarctica.gov.au/about-antarctica/environment/environment-policy-and-management/)
-        *   [Environmental approval requirements](https://www.antarctica.gov.au/about-antarctica/environment/environmental-impact-assessment-approvals-and-permits/)
-        *   [Minimising operational impacts](https://www.antarctica.gov.au/about-antarctica/environment/environmental-impact-assessments-australian-antarctic-operations/)
-        *   [Pollution & waste](https://www.antarctica.gov.au/about-antarctica/environment/pollution-and-waste/)
-        *   [Plants & animals](https://www.antarctica.gov.au/about-antarctica/environment/plants-and-animals/)
-        *   [Protecting & managing special areas](https://www.antarctica.gov.au/about-antarctica/environment/protecting-and-managing-special-areas/)
+    *   [Science Consortia - SC](https://www.beyondepica.eu/en/about/science-consortia-sc/) 
+        *   [Water isotopes](https://www.beyondepica.eu/en/about/science-consortia-sc/water-isotopes/) 
+        *   [Gases](https://www.beyondepica.eu/en/about/science-consortia-sc/gases/) 
+        *   [Impurities](https://www.beyondepica.eu/en/about/science-consortia-sc/impurities/) 
+        *   [Physical properties](https://www.beyondepica.eu/en/about/science-consortia-sc/physical-properties/) 
+        *   [Basal properties and Geology](https://www.beyondepica.eu/en/about/science-consortia-sc/basal-properties-and-geology/) 
+        *   [Logging](https://www.beyondepica.eu/en/about/science-consortia-sc/logging/) 
+        *   [Signal preservation](https://www.beyondepica.eu/en/about/science-consortia-sc/signal-preservation/) 
+        *   [Dating](https://www.beyondepica.eu/en/about/science-consortia-sc/dating/) 
+        *   [Ice dynamics](https://www.beyondepica.eu/en/about/science-consortia-sc/ice-dynamics/) 
+        *   [Geophysics](https://www.beyondepica.eu/en/about/science-consortia-sc/geophysics/) 
+        *   [New methods](https://www.beyondepica.eu/en/about/science-consortia-sc/new-methods/) 
+        *   [Climate and carbon cycle](https://www.beyondepica.eu/en/about/science-consortia-sc/climate-and-carbon-cycle/) 
+        *   [Drilling](https://www.beyondepica.eu/en/about/science-consortia-sc/drilling/) 
+        *   [Logistics](https://www.beyondepica.eu/en/about/science-consortia-sc/logistics/) 
 
-    *   Antarctic Treaty
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/law-and-treaty/)
-        *   [Australia and the Antarctic Treaty System](https://www.antarctica.gov.au/about-antarctica/law-and-treaty/australia-and-antarctic-treaty-system/)
-        *   [History of the Antarctic Treaty](https://www.antarctica.gov.au/about-antarctica/law-and-treaty/history/)
-        *   [The Madrid Protocol](https://www.antarctica.gov.au/about-antarctica/law-and-treaty/the-madrid-protocol/)
-        *   [Convention on the Conservation of Antarctic Marine Living Resources](https://www.antarctica.gov.au/about-antarctica/law-and-treaty/ccamlr/)
+    *   [Related project](https://www.beyondepica.eu/en/about/related-project/) 
+    *   [Support](https://www.beyondepica.eu/en/about/support/) 
 
-    *   Ice and atmosphere
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/ice-and-atmosphere/)
-        *   [Atmosphere](https://www.antarctica.gov.au/about-antarctica/ice-and-atmosphere/atmosphere/)
-        *   [Sea ice](https://www.antarctica.gov.au/about-antarctica/ice-and-atmosphere/sea-ice/)
-        *   [Ice sheets](https://www.antarctica.gov.au/about-antarctica/ice-and-atmosphere/ice-sheet/)
+*   [Campaigns](https://www.beyondepica.eu/en/field-campaigns/) 
+    *   [Field Campaigns](https://www.beyondepica.eu/en/campaigns/field-campaigns/) 
+        *   [The field teams](https://www.beyondepica.eu/en/campaigns/field-campaigns/the-field-teams/) 
+        *   [Field diaries 2025/26](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-2025/26/) 
+            *   [January 2026](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-2025/26/january-2026/) 
+            *   [December 2025](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-2025/26/december-2025/) 
+            *   [November 2025](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-2025/26/november-2025/) 
 
-    *   Weather and climate
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/weather-and-climate/)
-        *   [Weather](https://www.antarctica.gov.au/about-antarctica/weather-and-climate/weather/)
-        *   [Climate change](https://www.antarctica.gov.au/about-antarctica/weather-and-climate/climate-change/)
+        *   [Field diaries 2024/25](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-202425/) 
+            *   [January 2025](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-202425/january-2025/) 
+            *   [December 2024](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-202425/december-2024/) 
+            *   [November 2024](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-202425/november-2024/) 
 
-    *   Geography and geology
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/geography-and-geology/)
-        *   [Geography](https://www.antarctica.gov.au/about-antarctica/geography-and-geology/geography/)
-        *   [Geology](https://www.antarctica.gov.au/about-antarctica/geography-and-geology/geology/)
+        *   [Field diaries 2023/24](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202324/) 
+            *   [January 2024](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202324/january-2024/) 
+            *   [December 2023](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202324/december-2023/) 
+            *   [November 2023](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202324/november-2023/) 
 
-    *   Education resources
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/education-resources/)
-        *   [Books for older readers](https://www.antarctica.gov.au/about-antarctica/education-resources/books-for-older-readers/)
-        *   [Books for younger readers](https://www.antarctica.gov.au/about-antarctica/education-resources/books-for-younger-readers/)
+        *   [Field diaries 2022/23](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202223/) 
+            *   [January 2023](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202223/january-2023/) 
+            *   [December 2022](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202223/december-2022/) 
 
-    *   Australia in Antarctica
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/australia-in-antarctica/)
-        *   [Australian Antarctic Territory](https://www.antarctica.gov.au/about-antarctica/australia-in-antarctica/australian-antarctic-territory/)
-        *   [The territory of Heard Island and McDonald Islands](https://www.antarctica.gov.au/about-antarctica/australia-in-antarctica/the-territory-of-heard-island-and-mcdonald-islands/)
-        *   [Australian Antarctic Medal](https://www.antarctica.gov.au/about-antarctica/australia-in-antarctica/australian-antarctic-medal/)
-        *   [Antarctic place names](https://www.antarctica.gov.au/about-antarctica/australia-in-antarctica/antarctic-place-names/)
+        *   [Field diaries 2021/22](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202122/) 
+            *   [January 2022](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202122/january-2022/) 
+            *   [December 2021](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202122/december-2021/) 
+            *   [November 2021](https://www.beyondepica.eu/en/field-campaigns/field-diaries-202122/november-2021/) 
 
-    *   History
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/history/)
-        *   [Exploration and expeditions](https://www.antarctica.gov.au/about-antarctica/history/exploration-and-expeditions/)
-        *   [Pioneers in Antarctica](https://www.antarctica.gov.au/about-antarctica/history/people/)
-        *   [History of Australian Antarctic stations](https://www.antarctica.gov.au/about-antarctica/history/stations/)
-        *   [Antarctica’s cultural heritage](https://www.antarctica.gov.au/about-antarctica/history/cultural-heritage/)
-        *   [Transportation](https://www.antarctica.gov.au/about-antarctica/history/transportation/)
-        *   [Communications](https://www.antarctica.gov.au/about-antarctica/history/communications/)
+        *   [Field diaries 2020/21](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-202021/) 
+            *   [December 2020](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-202021/december-2020/) 
 
-    *   People in Antarctica
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/)
-        *   [Who owns Antarctica?](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/who-owns-antarctica/)
-        *   [Why live in Antarctica?](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/why-live-in-antarctica/)
-        *   [How many people?](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/how-many/)
-        *   [Clothing](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/clothing/)
-        *   [Food](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/food/)
-        *   [Water](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/water/)
-        *   [Recreation](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/fun/)
-        *   [Health](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/health/)
-        *   [Cold](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/how-cold-is-it/)
-        *   [Igloos](https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/igloos/)
+        *   [Field diaries 2019/20](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-201920/) 
+            *   [January 2020](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-201920/january-2020/) 
+            *   [December 2019](https://www.beyondepica.eu/en/campaigns/field-campaigns/field-diaries-201920/december-2019/) 
+            *   [November 2019](https://www.beyondepica.eu/en/field-campaigns/field-diaries-201920/november-2019/) 
 
-    *   Tourism
-        *   [Overview](https://www.antarctica.gov.au/about-antarctica/tourism/)
-        *   [Frequently asked questions](https://www.antarctica.gov.au/about-antarctica/tourism/frequently-asked-questions/)
-        *   [Visitor guidelines](https://www.antarctica.gov.au/about-antarctica/tourism/visitor-guidelines/)
-        *   [Site use guidelines](https://www.antarctica.gov.au/about-antarctica/tourism/site-use-guidelines/)
-        *   [Australian policy](https://www.antarctica.gov.au/about-antarctica/tourism/australian-policy/)
+    *   [Processing Campaigns](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/) 
+        *   [Sitreps 2026](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2026/) 
+            *   [Week 1+2](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2026/week-1-2-1/) 
+            *   [Week 3+4](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2026/week-1-2-1-1/) 
 
-*   Scientific research
-    *   [Overview](https://www.antarctica.gov.au/science/)
-    *   [Meet our scientists](https://www.antarctica.gov.au/science/meet-our-scientists/)
-    *   Antarctic climate
-        *   [Overview](https://www.antarctica.gov.au/science/climate-processes-and-change/)
-        *   [Past climate](https://www.antarctica.gov.au/science/climate-processes-and-change/antarctic-palaeoclimate/)
-        *   [Atmosphere](https://www.antarctica.gov.au/science/climate-processes-and-change/atmospheric-processes-and-change/)
-        *   [Sea ice and oceans](https://www.antarctica.gov.au/science/climate-processes-and-change/oceans-and-marine-ice-in-the-southern-hemisphere/)
-        *   [Ice sheets and sea level rise](https://www.antarctica.gov.au/science/climate-processes-and-change/the-antarctic-ice-sheet/)
-        *   [East Antarctic Monitoring Program](https://www.antarctica.gov.au/science/climate-processes-and-change/east-antarctic-monitoring-program/)
+        *   [Sitreps 2025](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2025/) 
+            *   [Week 1+2](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2025/week-1-2/) 
+            *   [Week 3+4](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2025/week-3-4/) 
+            *   [Week 5+6](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2025/week-5-6/) 
+            *   [Week 7+8](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2025/week-5-6-1/) 
 
-    *   Environmental protection
-        *   [Overview](https://www.antarctica.gov.au/science/environmental-protection/)
-        *   [Environmental remediation & restoration](https://www.antarctica.gov.au/science/environmental-protection/human-impacts/)
-        *   [Biodiversity conservation](https://www.antarctica.gov.au/science/environmental-protection/terrestrial-and-coastal-ecosystems/)
+        *   [Sitreps 2024](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2024/) 
+            *   [Week 1](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2024/week-1/) 
+            *   [Week 2](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2024/week-2/) 
+            *   [Week 3](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2024/week-3/) 
+            *   [Week 4](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2024/week-4/) 
+            *   [Week 5](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2024/week-5/) 
+            *   [Week 6](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2024/week-6/) 
+            *   [Week 7](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2024/week-7/) 
+            *   [Week 8](https://www.beyondepica.eu/en/field-campaigns/processing-campaigns/sitreps-2024/week-8/) 
 
-    *   Marine conservation & management
-        *   [Overview](https://www.antarctica.gov.au/science/conservation-and-management-research/)
-        *   [Southern Ocean fisheries](https://www.antarctica.gov.au/science/conservation-and-management-research/southern-ocean-fisheries/)
-        *   [Wildlife management](https://www.antarctica.gov.au/science/conservation-and-management-research/wildlife-conservation/)
-        *   [Southern Ocean ecosystems](https://www.antarctica.gov.au/science/conservation-and-management-research/marine-ecosystem-change/)
+    *   [CFA Campaign](https://www.beyondepica.eu/en/field-campaigns/cfa-campaign/) 
+        *   [Week 1](https://www.beyondepica.eu/en/field-campaigns/cfa-campaign/week-1/) 
+        *   [Week 2](https://www.beyondepica.eu/en/field-campaigns/cfa-campaign/week-2/) 
+        *   [Week 3](https://www.beyondepica.eu/en/field-campaigns/cfa-campaign/week-3/) 
+        *   [Week 4](https://www.beyondepica.eu/en/field-campaigns/cfa-campaign/week-4/) 
+        *   [Week 5](https://www.beyondepica.eu/en/field-campaigns/cfa-campaign/week-5/) 
 
-    *   Technology
-        *   [Overview](https://www.antarctica.gov.au/science/technology/)
-        *   [Scientific observatories](https://www.antarctica.gov.au/science/technology/antarctic-observatories/)
-        *   [Human biology and medicine](https://www.antarctica.gov.au/science/technology/human-biology-and-medicine/)
-        *   [Scientific equipment](https://www.antarctica.gov.au/science/technology/scientific-equipment/)
-        *   [Antarctic ground control](https://www.antarctica.gov.au/science/technology/antarctic-ground-control/)
+*   [Gallery](https://www.beyondepica.eu/en/gallery/) 
+    *   [Field seasons](https://www.beyondepica.eu/en/gallery/field-seasons/) 
+        *   [2026/27](https://www.beyondepica.eu/en/gallery/field-seasons/2026/27/) 
+        *   [2025/26](https://www.beyondepica.eu/en/gallery/field-seasons/2025/26/) 
+            *   [Photo](https://www.beyondepica.eu/en/gallery/field-seasons/2025/26/photo/) 
+            *   [Video](https://www.beyondepica.eu/en/gallery/field-seasons/2025/26/video/) 
 
-    *   Science facilities
-        *   [Overview](https://www.antarctica.gov.au/science/laboratory-facilities/)
-        *   [Kingston laboratories](https://www.antarctica.gov.au/science/laboratory-facilities/kingston-laboratories/)
-        *   [Casey laboratories](https://www.antarctica.gov.au/science/laboratory-facilities/casey-lab-facilities/)
-        *   [Davis laboratories](https://www.antarctica.gov.au/science/laboratory-facilities/davis-lab-facilities/)
-        *   [Mawson laboratories](https://www.antarctica.gov.au/science/laboratory-facilities/mawson-lab-facilities/)
-        *   [Macquarie Island laboratories](https://www.antarctica.gov.au/science/laboratory-facilities/macquarie-island-lab-facilities/)
-        *   [Southern Ocean Research Aquarium](https://www.antarctica.gov.au/science/laboratory-facilities/southern-ocean-research-aquarium/)
+        *   [2024/25](https://www.beyondepica.eu/en/gallery/field-seasons/202425/) 
+            *   [Photo](https://www.beyondepica.eu/en/gallery/field-seasons/202425/photo/) 
+            *   [Video](https://www.beyondepica.eu/en/gallery/field-seasons/202425/video/) 
 
-    *   Information for scientists
-        *   [Overview](https://www.antarctica.gov.au/science/information-for-scientists/)
-        *   [Australian Antarctic Science Council](https://www.antarctica.gov.au/science/information-for-scientists/australian-antarctic-science-council/)
-        *   [Current and previous projects](https://www.antarctica.gov.au/science/information-for-scientists/current-and-previous-projects/)
-        *   [Research guidelines](https://www.antarctica.gov.au/science/information-for-scientists/research-guidelines/)
-        *   [Request to use samples](https://www.antarctica.gov.au/science/information-for-scientists/request-to-use-samples/)
-        *   [Frequently asked questions for scientists](https://www.antarctica.gov.au/science/information-for-scientists/frequently-asked-questions-for-scientists/)
+        *   [2023/24](https://www.beyondepica.eu/en/gallery/field-seasons/202324/) 
+            *   [Photo](https://www.beyondepica.eu/en/gallery/field-seasons/202324/photo/) 
+            *   [Video](https://www.beyondepica.eu/en/gallery/field-seasons/202324/video/) 
 
-    *   2022 Australian Antarctic Division Science Symposium
-        *   [Overview](https://www.antarctica.gov.au/science/australian-antarctic-science-symposium/)
-        *   [2022 Science Symposium](https://www.antarctica.gov.au/science/australian-antarctic-science-symposium/2022/)
+        *   [2022/23](https://www.beyondepica.eu/en/gallery/field-seasons/202223/) 
+            *   [Photo](https://www.beyondepica.eu/en/gallery/field-seasons/202223/photo/) 
 
-    *   [H5 avian influenza (bird flu)](https://www.antarctica.gov.au/science/h5-avian-influenza-bird-flu/)
+        *   [2021/22](https://www.beyondepica.eu/en/gallery/field-seasons/202122/) 
+            *   [Photo](https://www.beyondepica.eu/en/gallery/field-seasons/202122/photo/) 
+            *   [Video](https://www.beyondepica.eu/en/gallery/field-seasons/202122/video/) 
 
-*   Antarctic operations
-    *   [Overview](https://www.antar
+        *   [2020/21](https://www.beyondepica.eu/en/gallery/field-seasons/202021/) 
+            *   [Photo](https://www.beyondepica.eu/en/gallery/field-seasons/202021/photo/) 
+
+        *   [2019/20](https://www.beyondepica.eu/en/gallery/field-seasons/201920/) 
+            *   [Photo](https://www.beyondepica.eu/en/gallery/field-seasons/201920/photo/) 
+            *   [Video](https://www.beyondepica.eu/en/gallery/field-seasons/201920/video/) 
+
+    *   [Processing](https://www.beyondepica.eu/en/gallery/processing/) 
+        *   [2026](https://www.beyondepica.eu/en/gallery/processing/2026/) 
+        *   [2025](https://www.beyondepica.eu/en/gallery/processing/2025/) 
+        *   [2024](https://www.beyondepica.eu/en/gallery/processing/2024/) 
+
+    *   [Meetings and events](https://www.beyondepica.eu/en/gallery/meetings-and-events/) 
+        *   [Copenhagen 2026](https://www.beyondepica.eu/en/gallery/meetings-and-events/copenhagen-2026/) 
+        *   [Turin 2025 - SalTo25](https://www.beyondepica.eu/en/gallery/meetings-and-events/salto25-salone-internazionale-del-libro-torino/turin-international-book-fair/) 
+        *   [Venice 2025](https://www.beyondepica.eu/en/gallery/meetings-and-events/venice-2025b/) 
+        *   [Venice 2024](https://www.beyondepica.eu/en/gallery/meetings-and-events/venice-2024/) 
+        *   [Venice 2023](https://www.beyondepica.eu/en/gallery/meetings-and-events/venice-2023/) 
+        *   [Crans Montana](https://www.beyondepica.eu/en/gallery/meetings-and-events/crans-montana/) 
+        *   [Gif-sur-Yvette](https://www.beyondepica.eu/en/gallery/meetings-and-events/gif-sur-yvette/) 
+
+*   [History](https://www.beyondepica.eu/en/history/) 
+    *   [BE-OIC 2019-2027](https://www.beyondepica.eu/en/history/httpswwwbeyondepicaeuenabout/) 
+    *   [BE-OI 2016-2019](https://www.beyondepica.eu/en/history/be-oi-2016-2019/) 
+    *   [EPICA 1996-2008](https://www.beyondepica.eu/en/history/epica-1996-2008/) 
+        *   [EPICA-MIS (2004-2008)](https://www.beyondepica.eu/en/history/epica-1996-2008/epica-mis-2004-2008/) 
+        *   [EPICA 2001-2004](https://www.beyondepica.eu/en/history/epica-1996-2008/epica-2001-2004/) 
+        *   [EPICA 1996-2001](https://www.beyondepica.eu/en/history/epica-1996-2008/epica-1996-2001/) 
+
+*   [News & Events](https://www.beyondepica.eu/en/news-events/) 
+    *   [Press releases](https://www.beyondepica.eu/en/news-events/press-releases/) 
+    *   [Social Media](https://www.beyondepica.eu/en/news-events/social-media/) 
+    *   [Meetings](https://www.beyondepica.eu/en/news-events/meetings/) 
+        *   [EXCOM](https://www.beyondepica.eu/en/news-events/meetings/excom/) 
+        *   [SSC&LAG](https://www.beyondepica.eu/en/news-events/meetings/ssclag/) 
+        *   [Science consortia](https://www.beyondepica.eu/en/news-events/meetings/science-consortia/) 
+        *   [WP6 International workshops](https://www.beyondepica.eu/en/news-events/meetings/wp6-international-workshops/) 
+        *   [Other events](https://www.beyondepica.eu/en/news-events/meetings/other-events/) 
+        *   [BE-OI (CSA) - 2016-2019](https://www.beyondepica.eu/en/news-events/meetings/be-oi-csa-2016-2019/) 
+
+    *   [News archive](https://www.beyondepica.eu/en/news-events/news-archive/) 
+    *   [Li
+
+### SOURCE S9: Earth's Oldest Ice - Oldest Ice - Oldest Ice - British Antarctic Survey
+https://www.bas.ac.uk/project/beyond-epica/
+
+Earth's Oldest Ice - Oldest Ice - Oldest Ice - British Antarctic Survey
+https://www.bas.ac.uk/project/beyond-epica/
+
+Title: Earth's Oldest Ice - Oldest Ice - British Antarctic Survey
+
+URL Source: https://www.bas.ac.uk/project/beyond-epica/
+
+Markdown Content:
+[Skip to main content](https://www.bas.ac.uk/project/beyond-epica/#main-content)
+
+[![Image 1: British Antarctic Survey](https://www.bas.ac.uk/wp-content/uploads/2025/06/bas-logo-23.png)](https://www.bas.ac.uk/)
+
+ Menu 
+
+*   [About](https://www.bas.ac.uk/about/)About
+    *   [British Antarctic Survey](https://www.bas.ac.uk/about/)
+    *   [Who we are](https://www.bas.ac.uk/about/who-we-are/)
+    *   [Where we work](https://www.bas.ac.uk/about/where-we-work/)
+    *   [Services](https://www.bas.ac.uk/about/services/)
+    *   [Innovation](https://www.bas.ac.uk/about/innovation-through-partnership/)
+    *   [Education](https://www.bas.ac.uk/about/education-and-schools/)
+    *   [History](https://www.bas.ac.uk/about/history/)
+
+*   [Science](https://www.bas.ac.uk/science/)Science
+    *   [Polar science](https://www.bas.ac.uk/science/)
+    *   [Long-term monitoring](https://www.bas.ac.uk/science/long-term-monitoring/)
+    *   [Teams](https://www.bas.ac.uk/science/science-teams/)
+    *   [Strategy](https://www.bas.ac.uk/science/science-strategy/)
+    *   [Research projects](https://www.bas.ac.uk/science/research-projects/)
+    *   [Collaborations](https://www.bas.ac.uk/science/collaborations/)
+    *   [Impact](https://www.bas.ac.uk/impact/)
+
+*   [Data](https://www.bas.ac.uk/data/)Data
+    *   [UK Polar Data Centre](https://www.bas.ac.uk/data/polar-data-centre/)
+    *   [Find data](https://data.bas.ac.uk/)
+    *   [Data services](https://www.bas.ac.uk/data/our-data/)
+    *   [Physical collections](https://www.bas.ac.uk/data/our-data/physical-collections/)
+    *   [Deposit data](https://www.bas.ac.uk/data/polar-data-centre/data-deposit/)
+    *   [Publications](https://www.bas.ac.uk/data/our-data/our-publications/)
+
+*   [Polar capabilities](https://www.bas.ac.uk/polar-capabilities/)Polar capabilities
+    *   [What we do](https://www.bas.ac.uk/polar-capabilities/)
+    *   [Research stations](https://www.bas.ac.uk/polar-capabilities/research-stations/)
+    *   [RRS Sir David Attenborough](https://www.bas.ac.uk/polar-capabilities/rrs-sir-david-attenborough/)
+    *   [Aircraft](https://www.bas.ac.uk/polar-capabilities/aircraft/)
+    *   [Field work](https://www.bas.ac.uk/polar-capabilities/field-work/)
+    *   [Maps & geospatial data](https://www.bas.ac.uk/polar-capabilities/mapping/)
+    *   [Modernisation](https://www.bas.ac.uk/polar-capabilities/antarctic-infrastructure-modernisation-programme/)
+
+*   [Jobs](https://www.bas.ac.uk/jobs/)Jobs
+    *   [Current Vacancies](https://www.bas.ac.uk/jobs/vacancies/)
+    *   [Jobs in Antarctica](https://www.bas.ac.uk/jobs/jobs-in-antarctica/)
+    *   [Register for job alerts](https://fa-evzn-saasfaukgovprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UKRI-Careers/join-talent-community)
+    *   [Working for us](https://www.bas.ac.uk/jobs/working-for-bas/)
+    *   [Going South](https://www.bas.ac.uk/jobs/working-for-bas/working-at-british-antarctic-survey/going-south/)
+
+*   [News](https://www.bas.ac.uk/media/)News
+    *   [Latest news](https://www.bas.ac.uk/news/)
+    *   [Stories](https://www.bas.ac.uk/media/)
+    *   [Events](https://www.bas.ac.uk/events/)
+
+*   [Contact](https://www.bas.ac.uk/contact/)Contact
+    *   [Contact us](https://www.bas.ac.uk/contact/)
+    *   [Our people](https://www.bas.ac.uk/people/)
+    *   [Media centre](https://www.bas.ac.uk/contact/media-resources/)
+    *   [Freedom of Information](https://www.bas.ac.uk/contact/freedom-of-information/)
+    *   [Family and friends support](https://www.bas.ac.uk/contact/family-and-friends-support/)
+
+Search
+
+Search the site: 
+
+Search
+
+# Earth’s Oldest Ice
+
+![Image 2](https://www.bas.ac.uk/wp-content/uploads/2015/06/DomeC_Sun_2008-Large.jpg)
+
+1.   [Home](https://www.bas.ac.uk/)
+2.   [Science](https://www.bas.ac.uk/science/)
+3.   [Research projects](https://www.bas.ac.uk/science/research-projects/)
+
+## Beyond Epica-Oldest Ice
+
+Start date: 1 October, 2016
+
+End date: 30 September, 2026
+
+About Aims People Blogs News Facilities
+
+## **What Beyond EPICA is doing**
+
+Beyond EPICA – oldest ice is a project funded by the European Union involving 12 scientific institutions across 10 European countries. Its goal is to drill the oldest ice that can be reached in Antarctica.
+
+It builds on the earlier EPICA project. EPICA drilled at Dome C and revealed 800,000 years of climate history. Beyond EPICA looks for even older ice – up to 1.5 million years. This ice can show how greenhouse gases and climate cycles worked long ago.
+
+Drilling commenced in 2021. Scientists used computer models to find good drilling sites. They then checked these sites in the field. They measured how thick the ice was, how old it was at different depths, and whether the base of the ice was melting.
+
+![Image 3](https://www.bas.ac.uk/wp-content/uploads/2016/11/CreditPNRA_IPEV_aerial-view-of-LDC-camp-736x551.jpeg)
+
+Aerial view of the Beyond EPICA drilling camp (Credit: PNRA_IPEV)
+
+At sites near Dome C, BAS scientists used a rapid access isotope drill (RAID) to collect ice cores whilst preserving their chemical fingerprints. Radar systems called [ApRES](https://www.bas.ac.uk/polar-operations/sites-and-facilities/facility/phase-sensitive-radar-apres) and DELORES were also used. These helped to map how the ice was moving and guide where to drill.
+
+The project has had much success. By the start of 2026, 2.8 kilometers of continuous ice core had been sampled. This provided climate data going back 1.2 million years, possibly even further.
+
+The last ice core samples from the Dome C sites arrived in Europe in April 2026. Scientists continue working together in labs across 10 European countries to analyse the climate data locked within the ice.
+
+### Why this matters
+
+Earth’s climate cycles changed in the past. Ice ages once came every 41,000 years,but later switched to every 100,000 years.
+
+By studying older ice, scientists can learn why this change happened. They can also see how greenhouse gases influenced the start and end of ice ages.
+
+This new record has already helped improve climate models. It will help predict future climate change. And it will explain how ice age cycles shifted over millions of years.
+
+[Video 1](https://www.youtube.com/watch?v=MOYB7LdUUQI)
+
+### How the project worked
+
+*   Rapid access ice drilling: RAID collected shallow cores. These showed the age of the ice and past temperatures.
+*   Radar surveys: ApRES and DELORES measured ice movement, the base of the ice sheet, and layers inside the ice.
+*   Site selection: Field checks confirmed which sites are best. Only then did scientists drill for the oldest ice.
+*   Four seasons of ice core drilling to reach the bedrock at 2,800m depth and participated in the deep drilling to bedrock.
+*   Analysis of the ice core at laboratories across Europe.
+
+### Science objectives
+
+The project aimed to:
+
+*   Extend the ice core record to 1.5 million years
+*   Study past greenhouse gas levels and climate changes
+*   Understand the shift from 41,000-year to 100,000-year ice age cycles
+*   Improve climate models and forecasts
+
+### Who was involved
+
+The project was run by a European team and funded by the European Union. It was a big collaboration, and involved 12 scientific institutions, including BAS. As experts in polar operations and ice core analysis, BAS provided skills in fieldwork, drilling, radar, and gas analysis of the ice cores.
+
+BAS ice core experts, including [Robert Mulvaney](https://www.bas.ac.uk/profile/rmu/), lead site surveys and drilling with RAID.
+
+![Image 4](https://www.bas.ac.uk/wp-content/uploads/2016/11/Rob-Mulvaney-and-IceCore-copy-736x342.jpg)
+
+## BE-OI Objectives
+
+To better constrain the response of Earth’s climate system to continuing emissions, it is essential to turn to the past.
+
+A key advance would be to understand the transition in Earth’s climate response to changes in orbital forcing during the ‘mid-Pleistocene transition’ (900 to 1200 thousand years ago) and in particular the role of greenhouse gases.
+
+Unravelling such key linkages between the carbon cycle, ice sheets, atmosphere and ocean behaviour is vital for society to better design effective mitigation and adaptation strategies.
+
+Only ice cores contain the unique and quantitative information about past climate forcing and atmospheric responses. But the ice providing essential evidence about past mechanisms of climate change more than 1 Ma ago required for our understanding of these changes (termed the “Oldest Ice” core), has not been found to date.
+
+The consortium Beyond EPICA – Oldest Ice (BE-OI), formed by 14 European institutions, takes on this challenge to prepare the ground for obtaining 1.5 million year old ice from [East Antarctica](http://www.beyondepica.eu/fileadmin/user_upload/www.beyondepica.eu/user_upload/Map_4436_Beyond_EPICA_map_V2_BAS.jpg "Opens internal link in current window").
+
+BE-OI had the objectives to:
+
+*   support the site selection through acquisition and synthesis of all necessary information on Antarctic sites through specific geophysical surveys and the use of fast drilling tools to qualify sites and validate the age of their ice;
+*   select and evaluate the optimum drill site for the future “Oldest Ice” core project and establish a science and management plan for a future drilling;
+*   coordinate the technical and scientific planning to ensure the availability of the technical means to implement suitable drill systems and analytical methodologies for a future ice-core drilling, and of well-trained personnel to operate them successfully;
+*   establish the budget and the financial background for a future deep-drilling campaign;
+*   embed the scientific aims of an “Oldest Ice” core project within the wider paleoclimate data and modelling communities through international and cross-disciplinary cooperation.
+
+1.   [![Image 5: A man wearing sunglasses and a hat](https://www.bas.ac.uk/wp-content/uploads/2021/09/Robert-Mulvaney-1-scaled-300x300.jpg)](https://www.bas.ac.uk/profile/rmu/)
+[Robert Mulvaney](https://www.bas.ac.uk/profile/rmu/)
+
+Science Programme Coordinator
+
+[Ice Dynamics and Palaeoclimate team](https://www.bas.ac.uk/team/science-teams/ice-and-past-climate/)
+
+2.   [![Image 6: A man looking at the camera.](https://www.bas.ac.uk/wp-content/uploads/2015/03/1c6ca53dce8ca62cf9b2c9ebf07e1021_1427130737-300x300.jpg)](https://www.bas.ac.uk/profile/cama/)
+[Carlos Martin Garcia](https://www.bas.ac.uk/profile/cama/)
+
+Ice Stream Modelling
+
+[Ice Dynamics and Palaeoclimate team](https://www.bas.ac.uk/team/science-teams/ice-and-past-climate/)
+
+3.   [![Image 7: Avatar photo](https://www.bas.ac.uk/wp-content/uploads/2015/07/me.jpg)](https://www.bas.ac.uk/profile/shalle/)
+[Shaun Miller](https://www.bas.ac.uk/profile/shalle/)
+
+Ice Chemistry Lab Technician
+
+[Ice Dynamics and Palaeoclimate team](https://www.bas.ac.uk/team/science-teams/ice-and-past-climate/)
+
+4.   [![Image 8: A person smiling for the camera.](https://www.bas.ac.uk/wp-content/uploads/2015/03/b052f2c619064060d1474e1a3c466d28_1427131437-300x300.jpg)](https://www.bas.ac.uk/profile/lith/)
+[Liz Thomas](https://www.bas.ac.uk/profile/lith/)
+
+Palaeoclimatolgist IMP3
+
+[Ice Dynamics and Palaeoclimate team](https://www.bas.ac.uk/team/science-teams/ice-and-past-climate/)
+
+1.   ## [The core of the matter: the scientists using Antarctic ice to understand our climate](https://www.bas.ac.uk/blogpost/the-core-of-the-matter/)
+
+Whether it’s bubbles of ancient air, microscopic creatures, or the rumble of an ice quake – the secrets of Earth’s history and future are hidden in the Antarctica’s ice. [Read more of: The core of the matter: the scientists using Antarctic ice to understand our climate](https://www.bas.ac.uk/blogpost/the-core-of-the-matter/) [![Image 9: Scientists smiling holding an ice core](https://www.bas.ac.uk/wp-content/uploads/2025/02/ice-cores-360x203.jpg)](https://www.bas.ac.uk/blogpost/the-core-of-the-matter/) 
+2.   ## [SCIENCE ON THE ICE – Part 2: Setting up camp at Little Dome C](https://www.bas.ac.uk/blogpost/science-on-the-ice-part-2-setting-up-camp-at-little-dome-c/)
+
+This Antarctic season BAS scientist Dr Robert Mulvaney is taking part in the ongoing hunt for the oldest ice record Beyond Epica. Using a variety of different techniques, he and \[…\] [Read more of: SCIENCE ON THE ICE – Part 2: Setting up camp at Little Dome C](https://www.bas.ac.uk/blogpost/science-on-the-ice-part-2-setting-up-camp-at-little-dome-c/) [![Image 10: A large orange truck in a parking lot.](https://www.bas.ac.uk/wp-content/uploads/2017/12/Mulvaney-4326-360x239.jpg)](https://www.bas.ac.uk/blogpost/science-on-the-ice-part-2-setting-up-camp-at-little-dome-c/) 
+3.   ## [SCIENCE ON THE ICE – Part 1: The search for the oldest ice continues](https://www.bas.ac.uk/blogpost/blog-the-search-for-the-oldest-ice-continues/)
+
+BAS glaciologist Dr Robert Mulvaney journeys deep into Antarctica where he and the team continue their search for the oldest ice record of atmosphere and climate – hopefully stretching back 1.5 million years. [Read more of: SCIENCE ON THE ICE – Part 1: The search for the oldest ice continues](https://www.bas.ac.uk/blogpost/blog-the-search-for-the-oldest-ice-continues/) [![Image 11: A group of people posing for the camera.](https://www.bas.ac.uk/wp-content/uploads/2017/11/Mulvaney-1947-selfie-in-Basla-360x270.jpg)](https://www.bas.ac.uk/blogpost/blog-the-search-for-the-oldest-ice-continues/) 
+
+1.   ## [Beyond EPICA wins prestigious science award](https://www.bas.ac.uk/news/beyond-epica-wins-prestigious-science-award/)
+
+Beyond EPICA – Oldest Ice, an ambitious collaboration between research institutions from across 10 European countries, including British Antarctic Survey (BAS), has been awarded the prestigious Into Change Awa
+
+### SOURCE S10: Historic drilling project finds ice over 1.2 million years old
+https://www.bas.ac.uk/news/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
+
+Historic drilling project finds ice over 1.2 million years old
+https://www.bas.ac.uk/news/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
+
+Title: Historic drilling project finds ice over 1.2 million years old - British Antarctic Survey
+
+URL Source: https://www.bas.ac.uk/news/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/
+
+Markdown Content:
+[Skip to main content](https://www.bas.ac.uk/news/historic-drilling-campaign-reaches-ice-more-than-1-2-million-years-old/#main-content)
+
+[![Image 1: British Antarctic Survey](https://www.bas.ac.uk/wp-content/uploads/2025/06/bas-logo-23.png)](https://www.bas.ac.uk/)
+
+ Menu 
+
+*   [About](https://www.bas.ac.uk/about/)About
+    *   [British Antarctic Survey](https://www.bas.ac.uk/about/)
+    *   [Who we are](https://www.bas.ac.uk/about/who-we-are/)
+    *   [Where we work](https://www.bas.ac.uk/about/where-we-work/)
+    *   [Services](https://www.bas.ac.uk/about/services/)
+    *   [Innovation](https://www.bas.ac.uk/about/innovation-through-partnership/)
+    *   [Education](https://www.bas.ac.uk/about/education-and-schools/)
+    *   [History](https://www.bas.ac.uk/about/history/)
+
+*   [Science](https://www.bas.ac.uk/science/)Science
+    *   [Polar science](https://www.bas.ac.uk/science/)
+    *   [Long-term monitoring](https://www.bas.ac.uk/science/long-term-monitoring/)
+    *   [Teams](https://www.bas.ac.uk/science/science-teams/)
+    *   [Strategy](https://www.bas.ac.uk/science/science-strategy/)
+    *   [Research projects](https://www.bas.ac.uk/science/research-projects/)
+    *   [Collaborations](https://www.bas.ac.uk/science/collaborations/)
+    *   [Impact](https://www.bas.ac.uk/impact/)
+
+*   [Data](https://www.bas.ac.uk/data/)Data
+    *   [UK Polar Data Centre](https://www.bas.ac.uk/data/polar-data-centre/)
+    *   [Find data](https://data.bas.ac.uk/)
+    *   [Data services](https://www.bas.ac.uk/data/our-data/)
+    *   [Physical collections](https://www.bas.ac.uk/data/our-data/physical-collections/)
+    *   [Deposit data](https://www.bas.ac.uk/data/polar-data-centre/data-deposit/)
+    *   [Publications](https://www.bas.ac.uk/data/our-data/our-publications/)
+
+*   [Polar capabilities](https://www.bas.ac.uk/polar-capabilities/)Polar capabilities
+    *   [What we do](https://www.bas.ac.uk/polar-capabilities/)
+    *   [Research stations](https://www.bas.ac.uk/polar-capabilities/research-stations/)
+    *   [RRS Sir David Attenborough](https://www.bas.ac.uk/polar-capabilities/rrs-sir-david-attenborough/)
+    *   [Aircraft](https://www.bas.ac.uk/polar-capabilities/aircraft/)
+    *   [Field work](https://www.bas.ac.uk/polar-capabilities/field-work/)
+    *   [Maps & geospatial data](https://www.bas.ac.uk/polar-capabilities/mapping/)
+    *   [Modernisation](https://www.bas.ac.uk/polar-capabilities/antarctic-infrastructure-modernisation-programme/)
+
+*   [Jobs](https://www.bas.ac.uk/jobs/)Jobs
+    *   [Current Vacancies](https://www.bas.ac.uk/jobs/vacancies/)
+    *   [Jobs in Antarctica](https://www.bas.ac.uk/jobs/jobs-in-antarctica/)
+    *   [Register for job alerts](https://fa-evzn-saasfaukgovprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UKRI-Careers/join-talent-community)
+    *   [Working for us](https://www.bas.ac.uk/jobs/working-for-bas/)
+    *   [Going South](https://www.bas.ac.uk/jobs/working-for-bas/working-at-british-antarctic-survey/going-south/)
+
+*   [News](https://www.bas.ac.uk/media/)News
+    *   [Latest news](https://www.bas.ac.uk/news/)
+    *   [Stories](https://www.bas.ac.uk/media/)
+    *   [Events](https://www.bas.ac.uk/events/)
+
+*   [Contact](https://www.bas.ac.uk/contact/)Contact
+    *   [Contact us](https://www.bas.ac.uk/contact/)
+    *   [Our people](https://www.bas.ac.uk/people/)
+    *   [Media centre](https://www.bas.ac.uk/contact/media-resources/)
+    *   [Freedom of Information](https://www.bas.ac.uk/contact/freedom-of-information/)
+    *   [Family and friends support](https://www.bas.ac.uk/contact/family-and-friends-support/)
+
+Search
+
+Search the site: 
+
+Search
+
+# Historic drilling project finds ice over 1.2 million years old
+
+![Image 2: Drone photo of research camp Little Dome C on Antarctic ice, featuring small buildings and equipment surrounded by vehicle tracks](https://www.bas.ac.uk/wp-content/uploads/2025/01/CreditPNRA_IPEV_Aerial-View-of-the-Little-Dome-C-camp-scaled.jpg)
+
+1.   [Home](https://www.bas.ac.uk/)
+2.   [News](https://www.bas.ac.uk/news/)
+
+Published on 9 January, 2025
+
+ in News stories
+
+The fourth Antarctic campaign of the **Beyond EPICA-Oldest Ice** project has achieved a historic milestone this week, by successfully drilling a 2800-metre-long ice core, consisting of ice from the Antarctic ice sheet which is more than 1.2 million years old.
+
+Funded by the European Commission and coordinated by the Institute of Polar Sciences of the CNR (National Research Council of Italy), the drilling campaign was conducted at the remote ‘Little Dome C’ site by an international team of researchers. With scientists representing twelve scientific institutions from ten European nations, the project is collecting these ice samples in the hope of unveiling, for the first time, a continuous record of Earth’s climate and atmospheric past stretching back 1.2 million years, and potentially beyond.
+
+The extracted ice core harbours data such as historical atmospheric temperatures, as well as incredibly preserved samples of air – and the greenhouse gases within it – spanning thousands of years. Both, along with other information 
