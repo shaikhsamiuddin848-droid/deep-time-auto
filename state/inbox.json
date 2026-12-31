@@ -356,5 +356,15 @@
   "url": "",
   "at": "2026-12-31T16:55:41.553Z",
   "from": "network-hq"
+ },
+ {
+  "id": "4cbdafe4-52c9-414c-9a03-7c79176a291b",
+  "type": "approve",
+  "slug": "nadir-crater",
+  "gate": "approve_draft",
+  "note": "automatic approval",
+  "url": "",
+  "at": "2026-12-31T23:25:41.371Z",
+  "from": "network-hq"
  }
 ]
