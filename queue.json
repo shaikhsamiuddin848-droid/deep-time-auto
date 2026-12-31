@@ -80,8 +80,10 @@
     "Snowball Earth",
     "Cryogenian"
    ],
-   "status": "done",
-   "doneAt": "2026-12-30"
+   "status": "uploaded",
+   "doneAt": "2026-12-30",
+   "uploadedAt": "2026-12-31",
+   "youtube": "https://youtu.be/d2XO3bK6oXk"
   },
   {
    "slug": "carboniferous-giants",
