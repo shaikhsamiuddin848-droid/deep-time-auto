@@ -49,7 +49,7 @@ jobs:
         run: |
           s="${{ inputs.slug }}"; d="projects/deep-time/$s/work/${{ inputs.quality }}"
           gh release download "dt-$s" -p bundle.tgz -p 'scene-*.mp4' -R "${{ github.repository }}"
-          tar xzf bundle.tgz && rm bundle.tgz && mkdir -p "$d" out && mv scene-*.mp4 "$d/"
+          tar xzf bundle.tgz && rm bundle.tgz && mkdir -p "$d" out && for f in scene-*.mp4; do [ -f "graphics/compositions/$s/${f%.mp4}.html" ] || { echo "old scene left out: $f"; rm "$f"; }; done && mv scene-*.mp4 "$d/"
           (cd "$d" && for f in scene-*.mp4; do echo "file '$f'"; done > list.txt && ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy joined.mp4)
           node scripts/mix-explainer.mjs "deep-time/$s" "$d" --no-watermark --music "projects/deep-time/$s/work/music-bed.mp3" --out "out/$s.mp4"
           # GitHub takes files up to 2 GB: a bigger film is compressed just enough to fit
