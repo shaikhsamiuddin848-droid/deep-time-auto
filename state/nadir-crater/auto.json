@@ -16,7 +16,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-30T11:37:10.019Z",
-   "at": "2026-12-30T11:58:39.910Z",
+   "at": "2026-12-31T08:49:50.440Z",
    "result": {
     "byClaude": true
    },
@@ -24,15 +24,15 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "waiting",
-   "at": "2026-12-31T00:51:28.092Z",
-   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 3183 words · ⚠ 5 unconfirmed points, see the fact check",
-   "request": "Scenes 1-10 are good, keep their story. Scenes 11, 12, 13, 14, 17 and 19 say the same thing again (3D scans, archives, no samples): replace them with new story, e.g. how the wave formed minute by minute, who died and survived in the sea, how drilling would work. Say timing is uncertain by a million years from the start; never 'exact same time'. Plain spoken words.",
+   "status": "done",
+   "at": "2026-12-31T08:50:15.904Z",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 3071 words · ⚠ 1 unconfirmed points, see the fact check",
+   "request": null,
    "error": null
   },
   "approve_script": {
-   "status": "rejected",
-   "at": "2026-12-31T00:51:28.052Z",
+   "status": "waiting",
+   "at": "2026-12-31T08:50:15.906Z",
    "note": "Scenes 1-10 are good, keep their story. Scenes 11, 12, 13, 14, 17 and 19 say the same thing again (3D scans, archives, no samples): replace them with new story, e.g. how the wave formed minute by minute, who died and survived in the sea, how drilling would work. Say timing is uncertain by a million years from the start; never 'exact same time'. Plain spoken words."
   },
   "voice": {
@@ -113,7 +113,62 @@
    "at": "2026-12-31T00:51:28.052Z",
    "stage": "approve_script",
    "note": "Scenes 1-10 are good, keep their story. Scenes 11, 12, 13, 14, 17 and 19 say the same thing again (3D scans, archives, no samples): replace them with new story, e.g. how the wave formed minute by minute, who died and survived in the sea, how drilling would work. Say timing is uncertain by a million years from the start; never 'exact same time'. Plain spoken words."
+  },
+  {
+   "at": "2026-12-31T08:44:06.534Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T08:44:06.535Z",
+   "stage": "factcheck",
+   "note": "Claude: 3150 words, 20 scenes"
+  },
+  {
+   "at": "2026-12-31T08:44:36.084Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T08:44:36.086Z",
+   "stage": "factcheck",
+   "note": "Claude: 3145 words, 20 scenes"
+  },
+  {
+   "at": "2026-12-31T08:46:30.910Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T08:46:30.912Z",
+   "stage": "factcheck",
+   "note": "Claude: 3080 words, 20 scenes"
+  },
+  {
+   "at": "2026-12-31T08:49:05.844Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T08:49:05.845Z",
+   "stage": "factcheck",
+   "note": "Claude: 3068 words, 20 scenes"
+  },
+  {
+   "at": "2026-12-31T08:49:50.440Z",
+   "stage": "script",
+   "note": "written by Claude from the sources"
+  },
+  {
+   "at": "2026-12-31T08:49:50.441Z",
+   "stage": "factcheck",
+   "note": "Claude: 3071 words, 20 scenes"
+  },
+  {
+   "at": "2026-12-31T08:50:15.904Z",
+   "stage": "factcheck",
+   "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 3071 words · ⚠ 1 unconfirmed points, see the fact check"
   }
  ],
- "updated": "2026-12-31T00:51:28.092Z"
+ "updated": "2026-12-31T08:50:15.906Z"
 }

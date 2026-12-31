@@ -11,21 +11,21 @@
   "kind": "wikipedia",
   "title": "Chicxulub crater",
   "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
-  "file": "more-4.txt"
+  "file": "more-7.txt"
  },
  {
   "id": "S3",
   "kind": "wikipedia",
   "title": "Cretaceous–Paleogene extinction event",
   "url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event",
-  "file": "more-5.txt"
+  "file": "more-8.txt"
  },
  {
   "id": "S4",
   "kind": "wikipedia",
   "title": "Reflection seismology",
   "url": "https://en.wikipedia.org/wiki/Reflection_seismology",
-  "file": "more-7.txt"
+  "file": "more-10.txt"
  },
  {
   "id": "S5",
@@ -40,5 +40,27 @@
   "title": "3D anatomy of the Cretaceous–Paleogene age Nadir Crater",
   "url": "https://www.nature.com/articles/s43247-024-01700-4",
   "file": "web-3.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Nadir crater formed at same time as dinosaur-killing impact | BBC Sky ...",
+  "url": "https://www.skyatnightmagazine.com/space-science/nadir-crater",
+  "file": "more-17.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Mystery 'Nadir' crater was potentially caused by a relative of the ...",
+  "url": "https://www.abc.net.au/news/2022-08-18/nadir-mystery-crater-potentially-caused-of-dinosaur-asteroid/101345766",
+  "file": "more-18.md"
+ },
+ {
+  "id": "S9",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Binary asteroid",
+  "url": "https://en.wikipedia.org/wiki/Binary_asteroid",
+  "file": "answer-9.txt"
  }
 ]
