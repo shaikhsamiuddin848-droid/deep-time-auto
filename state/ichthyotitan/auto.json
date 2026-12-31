@@ -60,14 +60,21 @@
    "seconds": 1709
   },
   "renders": {
-   "status": "failed",
-   "error": "node scripts/kaggle.mjs get deep-time/ichthyotitan failed: I4Q0JDLUhTMjU2In0..PndTK2CHHqg1rGVsUZXUqQ.69yXG_4d6_3DBNAmWQluj7SUd6j5gOLXsPyJODXQ3wMy09gkbRu_Aia6kC0B83MM8tRPGE8vJUPtbclSnXrNl3pQxS_Jm5vKhP3sOwKPdpgZPq2ziGLqskpx4AzyZDyJtBMxPBaBZaP6PVrQmNS5IW24N39XJ_4Edf_OQolILrnU8hD2lgolTsdopqWCeCET2wvTwSPxgeFt1DxmnjObIeuDdY56UedmJqUunk2VDG3wWvRJy--zZIEnG21MrW3rbrZkntCzFxUyU1Ds7lw-ulS6wl8sd1F3WQs8UTm809qks7Swe06rZuGboOPwV5g-Yn3YrjbcXaxxNGVr1jL0yOmGxBkW3WN7ldrWL_sXhQCIDd4VcNrIU_qYYvlbQ6NEMumZOxUIsvdwkDLrPTrGqXn6MBtX2B0N4UpLEqnf_KMpenk0kNzX1oyZ5ed_uPMg_mb2b4QjiJenpIaAHl94wJVrYhR99POrVchqexxKob7S2GhmM8o0fBQ0e2Tr6plwP7hFupmnStWZEKk0CTqwx-3t_hsuUM82jc7zzEp7e5Hw6LNcAl3sRpXtfi6yj9sRes-fsQNs2k0D4ajaj0YHAVcBHnrlNqR9LLcMBpId_oTwS0Ksfz3zrQonP1Dg6LmlyuZkbrmGmEhxk3ITFNQRJQ.jMIQQP0H9BOqve60ydv96A/deep-tissue-core.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kaggleusercontent.com', port=443) at 0x20e7f00f250>, 'Connection to www.kaggleusercontent.com timed out. (connect timeout=300)'))\r\nfile:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113\r\n      code === 0 ? resolve() : reject(new Error(`${path.basename(cmd)} exited with code ${code}\\n${err.slice(-3000)}`)),\r\n                                      ^\r\n\r\nError: python exited with code 1\r\n\r\n    at ChildProcess.<anonymous> (file:///C:/Users/USER/Downloads/AI%20Video/scripts/lib.mjs:113:39)\r\n    at ChildProcess.emit (node:events:514:20)\r\n    at maybeClose (node:internal/child_process:1156:16)\r\n    at ChildProcess._handle.onexit (node:internal/child_process:334:5)\r\n\r\nNode.js v26.13.0\r\n",
-   "started": "2026-12-31T09:55:05.046Z",
-   "at": "2026-12-31T11:28:37.508Z",
-   "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-31T13:07:47.980Z",
+   "at": "2026-12-31T13:11:13.841Z",
+   "result": {
+    "ai": 0,
+    "real": 141,
+    "sheets": 8,
+    "skipped": "no free GPU for 3 h, 42 AI stills left out"
+   },
+   "seconds": 204
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-31T13:11:13.842Z"
   },
   "draft": {
    "status": "todo"
@@ -140,12 +147,7 @@
    "at": "2026-12-31T08:55:31.864Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
-  },
-  {
-   "at": "2026-12-31T09:55:04.970Z",
-   "stage": "renders",
-   "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)"
   }
  ],
- "updated": "2026-12-31T11:28:37.509Z"
+ "updated": "2026-12-31T13:11:13.842Z"
 }
