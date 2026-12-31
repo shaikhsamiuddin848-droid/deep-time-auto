@@ -1,4 +1,6 @@
-# Script + fact check: oldest-ice (Claude, 2026-12-31)
+🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude
+
+# Script + fact check: oldest-ice (free AI, 2026-12-31)
 
 - S3: Beyond EPICA reached 1.2 million year old ice in Jan 2025.
 - S3/S7: The core is 2,800 meters (approx 9,200 feet) deep.
@@ -19,4 +21,4 @@
 - S1: Lead in Greenland ice cores matches Roman Empire mining activities.
 - S3: The interglacial 400,000 years ago lasted 28,000 years and is an analogue for today.
 
-Result: 3442 words (~23 min), 20 scenes, 6 chapters, 20 AI renders. Title: "What They Found Inside the Oldest Ice on Earth"
+Result: 3375 words (~23 min), 20 scenes, 6 chapters, 20 AI renders. Title: "What They Found Inside the Oldest Ice on Earth"
