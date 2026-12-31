@@ -93,7 +93,8 @@
     "Meganeura",
     "Arthropleura"
    ],
-   "status": "active"
+   "status": "done",
+   "doneAt": "2026-12-31"
   },
   {
    "slug": "oldest-ice",

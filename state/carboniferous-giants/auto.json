@@ -97,22 +97,40 @@
    "at": "2026-12-31T06:34:30.619Z"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T06:34:30.620Z"
+   "at": "2026-12-31T07:43:30.236Z",
+   "started": "2026-12-31T07:22:00.180Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/52923010632"
+   },
+   "seconds": 1289
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T06:34:30.621Z"
+   "at": "2026-12-31T07:43:30.236Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/carboniferous-giants.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T06:34:30.622Z"
+   "at": "2026-12-31T07:43:43.509Z",
+   "started": "2026-12-31T07:43:30.237Z",
+   "result": {
+    "descriptionChars": 3469,
+    "chapters": 5,
+    "pinnedComments": 1,
+    "thumbs": 3
+   },
+   "seconds": 12
   }
  },
  "log": [
@@ -230,7 +248,12 @@
    "at": "2026-12-30T22:52:05.315Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-31T07:43:30.236Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T06:34:30.622Z"
+ "updated": "2026-12-31T07:43:43.509Z"
 }
