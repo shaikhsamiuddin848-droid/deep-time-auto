@@ -20,7 +20,7 @@
 //   video.json         optional: { "voOffsets": { "01": 3.4 } } when a scene's voice must start later than 0.3 s
 //   work/<quality>/    renders (safe to delete)
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, copyFileSync, rmSync, statSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, copyFileSync, rmSync, statSync, renameSync } from "node:fs";
 import { ensureIntro, describe, thumbnail, initThumbnail } from "./publish-kit.mjs";
 import path from "node:path";
 
@@ -156,6 +156,10 @@ async function voice(c, only) {
   process.on("exit", () => rmSync(lock, { force: true }));
   const planFile = path.join(voDir, "plan.json");
   const plan = existsSync(planFile) ? JSON.parse(readFileSync(planFile, "utf8")) : {};
+  // a corrected script can have fewer scenes than the old one: put the old extra scenes away, or they end up at the end of the video
+  for (const f of readdirSync(voDir)) { const m = f.match(/^s(\d+)\.(txt|mp3|srt|done)$/); if (m && +m[1] > paras.length) { mkdirSync(path.join(voDir, "old-scenes"), { recursive: true }); renameSync(path.join(voDir, f), path.join(voDir, "old-scenes", f)); console.log(`  · ${f}: not in the script any more, put away`); } }
+  for (const n of Object.keys(plan)) if (+n > paras.length) delete plan[n];
+  if (existsSync(c.comps)) for (const f of readdirSync(c.comps)) { const m = f.match(/^scene-(\d+)\.html$/); if (m && +m[1] > paras.length) { mkdirSync(path.join(voDir, "old-scenes"), { recursive: true }); renameSync(path.join(c.comps, f), path.join(voDir, "old-scenes", f)); } }
   const offsets = readVideoJson(c).voOffsets || {};
   if (paid) {
     // paid voice through ai33.pro (profile.voice = { engine: "ai33", id, speed }); 4 scenes at a time
