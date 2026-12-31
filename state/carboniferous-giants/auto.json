@@ -25,45 +25,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-30T00:59:34.868Z",
+   "at": "2026-12-30T23:52:45.159Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 3546 words",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-30T14:19:40.745Z",
+   "at": "2026-12-30T23:52:45.162Z",
    "note": "approved online: automatic approval",
-   "error": null
+   "error": null,
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T14:24:40.938Z",
-   "at": "2026-12-30T14:34:55.255Z",
+   "at": "2026-12-30T23:52:45.163Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 26
    },
-   "seconds": 614
+   "seconds": 614,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T14:37:03.279Z",
-   "at": "2026-12-30T15:15:14.784Z",
+   "at": "2026-12-30T23:52:45.165Z",
    "result": {
     "photos": 140,
     "searched": 58
    },
-   "seconds": 2290
+   "seconds": 2290,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2026-12-30T15:24:11.417Z",
-   "at": "2026-12-30T16:47:30.922Z",
+   "at": "2026-12-30T23:52:45.167Z",
    "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)",
    "result": {
     "ai": 43,
@@ -71,41 +74,45 @@
     "sheets": 10,
     "skipped": null
    },
-   "seconds": 5000
+   "seconds": 5000,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T17:25:49.884Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 175 shots · 26.0 min · real 78% · AI 4% · graphics 0% · stock 18% · 33 video clips (real ≥ 33% required)",
+   "at": "2026-12-30T23:52:45.168Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: ",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2026-12-30T18:11:05.340Z",
-   "at": "2026-12-30T19:31:52.714Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-carboniferous-giants/draft-preview.mp4",
-    "realPct": 78,
-    "aiPct": 4,
-    "warnings": 81,
-    "summary": "175 shots · 26.0 min · real 78% · AI 4% · graphics 0% · stock 18% · 33 video clips · 26 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 4846
+   "request": null,
+   "at": "2026-12-30T23:52:45.170Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T19:31:52.716Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T23:52:45.171Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T23:52:45.173Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T23:52:45.174Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2026-12-30T23:52:45.175Z"
   }
  },
  "log": [
@@ -163,7 +170,67 @@
    "at": "2026-12-30T17:25:49.884Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: 175 shots · 26.0 min · real 78% · AI 4% · graphics 0% · stock 18% · 33 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-30T22:39:57.587Z",
+   "stage": "plan",
+   "note": "Claude: 175 shots · 26.0 min · real 74% · AI 13% · graphics 0% · stock 13% · 22 video clips · 20 mood shots (real ≥ 33% required) · 78 warnings"
+  },
+  {
+   "at": "2026-12-30T22:40:18.965Z",
+   "stage": "plan",
+   "note": "Claude: 175 shots · 26.0 min · real 71% · AI 17% · graphics 0% · stock 12% · 20 video clips · 17 mood shots (real ≥ 33% required) · 76 warnings"
+  },
+  {
+   "at": "2026-12-30T22:40:23.602Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:43:47.337Z",
+   "stage": "plan",
+   "note": "Claude: 175 shots · 26.0 min · real 69% · AI 20% · graphics 0% · stock 11% · 17 video clips · 22 mood shots (real ≥ 33% required) · 77 warnings"
+  },
+  {
+   "at": "2026-12-30T22:43:59.275Z",
+   "stage": "plan",
+   "note": "Claude: 175 shots · 26.0 min · real 69% · AI 20% · graphics 0% · stock 11% · 17 video clips · 22 mood shots (real ≥ 33% required) · 77 warnings"
+  },
+  {
+   "at": "2026-12-30T22:44:07.378Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:48:30.483Z",
+   "stage": "plan",
+   "note": "Claude: 178 shots · 26.0 min · real 70% · AI 20% · graphics 0% · stock 10% · 16 video clips · 35 mood shots (real ≥ 33% required) · 78 warnings"
+  },
+  {
+   "at": "2026-12-30T22:48:43.282Z",
+   "stage": "plan",
+   "note": "Claude: 178 shots · 26.0 min · real 70% · AI 20% · graphics 0% · stock 10% · 16 video clips · 31 mood shots (real ≥ 33% required) · 79 warnings"
+  },
+  {
+   "at": "2026-12-30T22:48:45.187Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
+  },
+  {
+   "at": "2026-12-30T22:51:39.658Z",
+   "stage": "plan",
+   "note": "Claude: 200 shots · 26.0 min · real 67% · AI 24% · graphics 0% · stock 9% · 17 video clips · 30 mood shots (real ≥ 33% required) · 62 warnings"
+  },
+  {
+   "at": "2026-12-30T22:52:00.676Z",
+   "stage": "plan",
+   "note": "Claude: 200 shots · 26.0 min · real 66% · AI 25% · graphics 0% · stock 9% · 17 video clips · 28 mood shots (real ≥ 33% required) · 60 warnings"
+  },
+  {
+   "at": "2026-12-30T22:52:05.315Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.1-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-30T19:31:52.716Z"
+ "updated": "2026-12-30T23:52:45.175Z"
 }

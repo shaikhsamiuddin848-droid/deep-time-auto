@@ -75,28 +75,16 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-30T20:46:12.911Z",
-   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 127 shots · 28.6 min · real 49% · AI 40% · graphics 2% · stock 9% · 3 video clips (real ≥ 33% required)",
+   "at": "2026-12-30T22:58:46.054Z",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: ",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
-   "error": null,
-   "started": "2026-12-30T21:16:18.956Z",
-   "at": "2026-12-30T22:30:57.524Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-oldest-ice/draft-preview.mp4",
-    "realPct": 49,
-    "aiPct": 40,
-    "warnings": 117,
-    "summary": "127 shots · 28.6 min · real 49% · AI 40% · graphics 2% · stock 9% · 3 video clips · 22 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 4477
+   "status": "todo"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2026-12-30T22:30:57.525Z"
+   "status": "todo"
   },
   "delivery": {
    "status": "todo"
@@ -163,7 +151,22 @@
    "at": "2026-12-30T20:46:12.911Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 127 shots · 28.6 min · real 49% · AI 40% · graphics 2% · stock 9% · 3 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2026-12-30T22:56:21.059Z",
+   "stage": "plan",
+   "note": "Claude: 196 shots · 28.6 min · real 65% · AI 26% · graphics 1% · stock 8% · 11 video clips · 19 mood shots (real ≥ 33% required) · 80 warnings"
+  },
+  {
+   "at": "2026-12-30T22:58:43.534Z",
+   "stage": "plan",
+   "note": "Claude: 196 shots · 28.6 min · real 69% · AI 26% · graphics 1% · stock 4% · 6 video clips · 16 mood shots (real ≥ 33% required) · 82 warnings"
+  },
+  {
+   "at": "2026-12-30T22:58:46.054Z",
+   "stage": "plan",
+   "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: "
   }
  ],
- "updated": "2026-12-30T22:30:57.525Z"
+ "updated": "2026-12-30T22:58:46.054Z"
 }
