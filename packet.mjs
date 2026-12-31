@@ -13,7 +13,7 @@ const RULES = () => readFileSync(path.join(ROOT, "channels", CH, "rules.md"), "u
 export const MUSIC = () => readdirSync(path.join(ROOT, "music", CH)).filter((f) => /\.mp3$/.test(f) && f !== "main.mp3").map((f) => f.replace(/\.mp3$/, ""));
 const BANNED = /welcome to deep time|in this video|smash (that|the) like|nasa confirmed|mind-?blowing|\binsane\b|\[S\d+\]|narrator:/i;
 const BANNED_TITLE = /nasa confirmed|shocking|breaking|unreal|watch now|terrif|[!?]{2}|[A-Z]{5,}.*[A-Z]{5,}/;
-const SCENES = [16, 26], WORDS = [3000, 5200];
+const SCENES = [9, 14], WORDS = [1300, 1700]; // every video under 12 minutes (user, 31 Dec 2026)
 
 // ---------------------------------------------------------------- gate 1: script + fact check
 function sourcesText(slug, max = 150000) {
@@ -35,15 +35,15 @@ function factcheckPacket(slug) {
 TOPIC: ${t.topic}${t.angle ? "\nANGLE: " + t.angle : ""}${t.title ? "\nWORKING TITLE: " + t.title : ""}
 Below: the channel rules, ${draft ? "a DRAFT (" + (existsSync(old) && readFileSync(old, "utf8").trim() ? "the current script" : "written by a free AI model: it often invents dates, numbers and quotes") + "), " : ""}and the RAW SOURCES (Wikipedia + the papers, agencies and museum pages they cite).
 
-YOUR JOB: ${draft ? "rewrite the draft into" : "write"} the full narration of a 25–30 minute documentary, using ONLY facts in the RAW SOURCES.
-- ${SCENES[0]}–${SCENES[1] - 2} scenes (aim 20). Each scene = ONE paragraph of spoken narration, ~180–230 words; the last scene ~90 words. TOTAL 3,600–4,600 words (George reads ~150 words a minute: 4,000 words ≈ 27 min). Never pad: if the story runs out, add a second discovery thread from the sources.
+YOUR JOB: ${draft ? "rewrite the draft into" : "write"} the full narration of a 9–11 minute documentary, using ONLY facts in the RAW SOURCES.
+- ${SCENES[0]}–${SCENES[1] - 2} scenes (aim 11). Each scene = ONE paragraph of spoken narration, ~120–160 words; the last scene ~70 words. TOTAL 1,380–1,640 words (the voice reads ~150 words a minute; the video must stay UNDER 12 minutes). One strong story, no filler.
 - Structure: cold open (first 30 s: drop into the past world + ONE impossible true fact + the question; no greeting) → the world as it was (second person allowed: "If you stood here 90 million years ago…") → how we found out (first clue → the people/expedition → the core/fossil/scan → the paper, real scientists named) → what it changed ("we were wrong about…": old idea vs new evidence; where scientists still argue, give both sides) → today's stake → a quiet memorable last line (at most one short subscribe line).
-- A fresh question or reveal every 2–3 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
+- A fresh question or reveal every 1–2 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
 - American spelling; miles/feet/°F first with metric after; "million years ago" spelled out; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
 - Title: ≤ 60 characters, honest curiosity ("When ___ Was ___", "We Were Wrong About ___", "What They Found Inside ___", "The ___ That Shouldn't Exist"); never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS / emoji.
-- CHAPTERS: 5–8 chapter cards ("LAYER I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- CHAPTERS: 4–6 chapter cards ("LAYER I…"), each starting at a scene (not scene 1), with a 1–4 word name.
 - PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (fossils, cores, ships, sites, museum specimens, maps, the real scientists' institutions; never a different site posing as this one).
-- RENDERS: 35–60 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: past landscapes, extinct animals, deep sea, cut-aways, ice-sheet interiors, the moment of an event. NEVER a real or named person (no scientists, explorers, crews' faces); anonymous prehistoric people only as silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
+- RENDERS: 16–28 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: past landscapes, extinct animals, deep sea, cut-aways, ice-sheet interiors, the moment of an event. NEVER a real or named person (no scientists, explorers, crews' faces); anonymous prehistoric people only as silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
 - SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.${request ? `\n- THE CHANNEL OWNER ASKED FOR THESE CHANGES: ${request}` : ""}
 
 ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
@@ -66,7 +66,7 @@ two sentences for the description (no clickbait)
 <<<RENDERS>>>
 1 | short-name | prompt
 1 | other-name | prompt
-(scene number | name | prompt; 35–60 lines)
+(scene number | name | prompt; 16–28 lines)
 <<<SOURCES>>>
 - Author et al. YEAR, Journal (what it showed): https://…
 <<<SCENE 1: short scene title>>>
@@ -104,7 +104,7 @@ function applyFactcheck(slug, ans) {
   if (scenes.length < SCENES[0] || scenes.length > SCENES[1]) errs.push(`${scenes.length} scenes (needs ${SCENES[0]}–${SCENES[1] - 2})`);
   scenes.forEach((s, i) => { if (s.n !== i + 1) errs.push(`scene numbers out of order at ${s.n}`); if (words(s.vo) < 60) errs.push(`scene ${s.n} is almost empty`); if (words(s.vo) > 420) errs.push(`scene ${s.n} is ${words(s.vo)} words (split it: max ~260)`); });
   const total = scenes.reduce((a, s) => a + words(s.vo), 0);
-  if (total < WORDS[0] || total > WORDS[1]) errs.push(`${total} words (needs ${WORDS[0]}–5,000, aim ~4,000 for 25+ min)`);
+  if (total < WORDS[0] || total > WORDS[1]) errs.push(`${total} words (needs ${WORDS[0]}–${WORDS[1]})`);
   const all = scenes.map((s) => s.vo).join(" ");
   const ban = all.match(BANNED); if (ban) errs.push(`narration has a banned phrase / tag: "${ban[0]}"`);
   const chapters = Object.fromEntries(sec("CHAPTERS").split("\n").map((l) => l.match(/^\s*(\d+)\s*[|:]\s*(.+)$/)).filter(Boolean).map((m) => [String(+m[1]).padStart(2, "0"), m[2].trim().toUpperCase().slice(0, 40)]));
@@ -114,7 +114,7 @@ function applyFactcheck(slug, ans) {
   if (Object.keys(photos).length < scenes.length * 0.6) errs.push(`photo searches for only ${Object.keys(photos).length} of ${scenes.length} scenes`);
   const renders = sec("RENDERS").split("\n").map((l) => l.split("|").map((x) => x.trim())).filter((p) => p.length >= 3 && /^\d+$/.test(p[0]))
     .map(([n, name, ...p]) => ({ scene: +n, name: name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40), prompt: p.join(" | ") }));
-  if (renders.length < 20) errs.push(`only ${renders.length} AI renders (needs 35–60)`);
+  if (renders.length < 12) errs.push(`only ${renders.length} AI renders (needs 16–28)`);
   const dup = renders.map((r) => r.name).filter((n, i, a) => a.indexOf(n) !== i); if (dup.length) errs.push(`render names used twice: ${[...new Set(dup)].join(", ")}`);
   const people = peopleIn(all);
   for (const r of renders) {
@@ -130,7 +130,7 @@ function applyFactcheck(slug, ans) {
   if (title.length > 60) warn.push(`title is ${title.length} characters`);
   // files
   const t0 = topicOf(slug) || {}, raw = readJson(path.join(d, "research/sources.json"), []);
-  writeFileSync(path.join(d, "script.md"), `# ${slug}\n\nChannel: Deep Time (deep-time) · style: footage · 25–35 min (3,000–5,000 words)\nRules: channels/deep-time/rules.md\nTitle: ${title}\nAlt titles: ${sec("ALT TITLES").split("\n").filter(Boolean).map((a) => `"${a.trim()}"`).join(" · ")}\nFormat: written + fact-checked by Claude from the raw sources (Deep Time Auto), see factcheck.md\n\n`
+  writeFileSync(path.join(d, "script.md"), `# ${slug}\n\nChannel: Deep Time (deep-time) · style: footage · 9–11 min (1,300–1,700 words)\nRules: channels/deep-time/rules.md\nTitle: ${title}\nAlt titles: ${sec("ALT TITLES").split("\n").filter(Boolean).map((a) => `"${a.trim()}"`).join(" · ")}\nFormat: written + fact-checked by Claude from the raw sources (Deep Time Auto), see factcheck.md\n\n`
     + scenes.map((s) => { const n = String(s.n).padStart(2, "0"); return `${chapters[n] ? `# ${chapters[n]}\n\n` : ""}## Scene ${s.n}: ${s.title}\n**VISUAL:** real: ${(photos[s.n] || []).join(" · ")} | AI: ${renders.filter((r) => r.scene === s.n).map((r) => r.name).join(", ")}\n\n**VO:** ${s.vo}\n`; }).join("\n")
     + `\n## Sources\n${sources.map((s) => `- ${s}`).join("\n")}\n\n## Research files\n${raw.map((s) => `- ${s.id} ${s.title}: ${s.url}`).join("\n")}\n`);
   writeFileSync(path.join(d, "voiceover-ai.txt"), scenes.map((s) => s.vo).join("\n\n") + "\n");
