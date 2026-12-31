@@ -310,5 +310,15 @@
   "url": "",
   "at": "2026-12-30T22:40:44.337Z",
   "from": "network-hq"
+ },
+ {
+  "id": "f3dd68e0-d865-4a6b-b009-11007a3e9937",
+  "type": "reject",
+  "slug": "nadir-crater",
+  "gate": "approve_script",
+  "note": "Scenes 1-10 are good, keep their story. Scenes 11, 12, 13, 14, 17 and 19 say the same thing again (3D scans, archives, no samples): replace them with new story, e.g. how the wave formed minute by minute, who died and survived in the sea, how drilling would work. Say timing is uncertain by a million years from the start; never 'exact same time'. Plain spoken words.",
+  "url": "",
+  "at": "2026-12-31T00:50:15.238Z",
+  "from": "network-hq"
  }
 ]
