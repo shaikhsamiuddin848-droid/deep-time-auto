@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T11:43:29.273Z",
+   "at": "2027-01-01T12:16:33.381Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-wrangel-mammoths/draft-preview.mp4",
+    "realPct": 73,
+    "aiPct": 20,
+    "warnings": 27,
+    "summary": "106 shots · 8.4 min · real 73% · AI 20% · graphics 2% · stock 5% · 8 video clips · 16 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 1983
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T12:16:33.382Z"
   },
   "delivery": {
    "status": "todo"
@@ -183,5 +195,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 105 shots · 8.4 min · real 63% · AI 22% · graphics 4% · stock 11% · 14 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T10:42:25.907Z"
+ "updated": "2027-01-01T12:16:33.382Z"
 }
