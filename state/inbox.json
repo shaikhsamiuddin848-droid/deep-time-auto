@@ -422,5 +422,15 @@
   "url": "",
   "at": "2027-01-01T13:25:41.419Z",
   "from": "network-hq"
+ },
+ {
+  "id": "8182a195-84fc-4d1b-91e6-1807568d60bd",
+  "type": "approve",
+  "slug": "wrangel-mammoths",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T14:06:26.264Z",
+  "from": "network-hq"
  }
 ]
