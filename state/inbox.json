@@ -366,5 +366,14 @@
   "url": "",
   "at": "2026-12-31T23:25:41.371Z",
   "from": "network-hq"
+ },
+ {
+  "id": "b18d98ae-c84a-49b0-82d1-0e0ebef68381",
+  "type": "start",
+  "slug": "white-sands-footprints",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T00:25:41.946Z",
+  "from": "network-hq"
  }
 ]
