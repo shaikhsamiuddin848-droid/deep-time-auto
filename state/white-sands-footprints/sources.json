@@ -2,43 +2,63 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "White Sands footprints",
+  "title": "White Sands footprints, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/White_Sands_footprints",
   "file": "more-116.txt"
  },
  {
   "id": "S2",
   "kind": "web",
-  "title": "Fossilized Footprints - White Sands National Park (U.S. National Park ...",
-  "url": "https://www.nps.gov/whsa/learn/nature/fossilized-footprints.htm",
-  "file": "more-127.md"
+  "title": "Evidence of humans in North America during the Last Glacial Maximum, Science, 2021",
+  "url": "https://doi.org/10.1126/science.abg7586",
+  "file": "web-80.md"
  },
  {
   "id": "S3",
   "kind": "web",
-  "title": "The \"Ghost Tracks\" of White Sands: 23,000-Year-Old Footprints Rewrite ...",
-  "url": "https://discoverwildscience.com/the-ghost-tracks-of-white-sands-23000-year-old-footprints-rewrite-human-history-4-340561/",
-  "file": "more-128.md"
- },
- {
-  "id": "S4",
-  "kind": "web",
-  "title": "Study confirms age of oldest fossil human footprints in North America",
+  "title": "Study confirms age of oldest fossil human footprints in North America, USGS, 2023",
   "url": "https://www.usgs.gov/news/national-news-release/study-confirms-age-oldest-fossil-human-footprints-north-america",
   "file": "more-129.md"
  },
  {
-  "id": "S5",
+  "id": "S4",
   "kind": "web",
-  "title": "The discovery of ancient human footprints in White Sands National Park ...",
+  "title": "The discovery of ancient human footprints in White Sands National Park, USGS",
   "url": "https://www.usgs.gov/programs/climate-research-and-development-program/news/discovery-ancient-human-footprints-white",
   "file": "more-130.md"
  },
  {
+  "id": "S5",
+  "kind": "web",
+  "title": "Paleolake geochronology supports an ice age date for the tracks, Science Advances, 2025",
+  "url": "https://doi.org/10.1126/sciadv.adv4951",
+  "file": "web-82.md"
+ },
+ {
   "id": "S6",
+  "kind": "web",
+  "title": "Abrupt environmental changes at White Sands, Science Advances, 2026",
+  "url": "https://doi.org/10.1126/sciadv.aeh0707",
+  "file": "web-81.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Linear traces and human footprints: evidence of transport technology?, 2025",
+  "url": "https://doi.org/10.1016/j.qsa.2025.100274",
+  "file": "web-83.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Human-sloth interactions in North America, Science Advances, 2018",
+  "url": "https://doi.org/10.1126/sciadv.aar7621",
+  "file": "web-84.md"
+ },
+ {
+  "id": "S9",
   "kind": "wikipedia",
-  "lang": "en",
-  "title": "Peopling of the Americas",
+  "title": "Peopling of the Americas, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Peopling_of_the_Americas",
   "file": "answer-6.txt"
  }
