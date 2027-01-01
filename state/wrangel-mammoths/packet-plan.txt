@@ -1,0 +1,345 @@
+You are the picture editor for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs). Video: "The Mammoths That Outlived the Pyramid Builders".
+I am attaching 9 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least ONE THIRD of the running time must be REAL material (cNNN photos: fossils, cores, sites, ships, museum specimens, maps). AI renders (aNN) show what no camera could: the past, extinct animals, the deep, cut-aways. Never show a real photo of a DIFFERENT site/fossil while the narration names this one; mark wrong-place, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds (never under 3.5 s, never over 9 s); every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; vary render / real photo / graphic; reuse a picture at most 3 times in the whole video.
+- VIDEO CLIPS (vNN) bring the film to life: use EVERY good clip once or twice, spread over the whole video, one in the first 20 seconds. A clip only plays in a shot at least 0.5 s shorter than its length (see the list); no "scan" on it. A STOCK clip is a general picture (sea, storm, street, machine): only where the sentence is general, never where the narration names a certain place, person, animal, object or event it does not show.
+- Scene 01 = the strongest pictures for the cold open.
+- Big numbers on 4–8 key facts the narration says: on a picture beat add "num": {"big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "short line", "to": 6.5 (optional count-up, plain number)}.
+- Era strip when the story jumps in time: {"t": …, "s": "g:era", "era": {"label": "66 MILLION YEARS AGO", "pos": 0.0-1.0 (where on the strip; 1 = today), "left": "OLDEST POINT", "right": "TODAY", "title": "SHORT TITLE"}}.
+- Timeline for a sequence of dated discoveries: {"s": "g:timeline", "timeline": [["1909", "the giant jaw"], ["2022", "3D model"]], "hi": index of the item to light}.
+- A short quote the narration reads from a paper/interview: {"s": "g:quote", "quote": {"text": "…", "by": "WHO · PAPER YEAR"}}.
+- "note": "SHORT TRUE CAPTION" on real photos where it adds information (what, where, year); not on every shot. "pos": "50% 20%" to keep the top of a portrait photo.
+- music: 4–7 sections [track, first scene] from: dark-fog, deep-haze, dreams-become-real, ossuary-1, the-descent (slow ambient / wonder / low tension; switch at chapters).
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "era": "66 MILLION YEARS AGO" (optional), "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words total that do NOT repeat the title, one big focal subject, no real people.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{
+ "kinds": { "c001": "real", "c002": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "MEGALODON TOOTH · FLORIDA", "num": { "big": "6.5 IN", "unit": "THE BIGGEST TEETH", "note": "three times a great white's" } }, { "t": 11.9, "s": "g:era", "era": { "label": "23 MILLION YEARS AGO", "pos": 0.6, "left": "66 MYA", "right": "TODAY", "title": "THE MIOCENE" } } ],
+  "02": [ { "t": 0, "s": "c019" } ]
+ },
+ "music": [["deep-haze", "01"], ["the-descent", "05"]],
+ "thumbs": [ { "img": "a03", "l1": "NOT A", "hl": "GREAT WHITE", "side": "left", "era": "23–3.6 MILLION YEARS AGO", "pos": "90% 10%", "zoom": "118%", "size": "96" } ]
+}
+```
+"kinds": give "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Lepsius-Expedition-Cheops-Pyramide (full).jpg | The participants of the Prussian Egypt expedition on the top of the Great Pyramid, watercolor by Johann Jakob Frey, 1842 | scene 1
+c002 | real | MammothTooth5.png | Side of mammoth tooth fossil. | 2026-03-28 | scene 2
+c003 | real | 2010-10-07 19-27-34 Wrangel Boris.jpg | Wrangel Island coast | Taken on 7 | scene 3
+c004 | real | Овцебыки - самые грозные млекопитающие Таймыра.jpg | Muskox on Bolshoy Begichev Island in Laptev Sea. Natural monument Terpey-Tumus, Sakha (Yakutia) Republic, Russia | Taken on 2 | scene 3
+c005 | real | Danmark O, Fohn Fjord, Renodde.70°N 26°W (76566707).jpg | Iceberg in the Northeast Greenland National Park | 2005-09-10 | scene 3
+c006 | real | MammothCaveRotundaRegisGignoux.jpg | Mammoth Cave Entrance and Rotunda | 1843 | scene 5
+c007 | real | Killing fur seals, St Paul Island.jpg | Men killing fur seals on St Paul Island, Alaska, 1890s. | circa 1895 | scene 6
+c008 | real | Picturesque Burlington - a handbook of Burlington, Vermont, and Lake Champlain ( | List of illustrations (3/4 pages, book page xiii) | scene 6
+c009 | real | Aerial photo- altitude 6000 ft.. St. George village, Pribilof Island, Alaska. -  |  | 15 July 19 | scene 6
+c010 | real | Obłazowa Cave Mammoth Tusk Boomerang.jpg | In July 1985, during the first season of excavation works in the Obłazowa Cave in the Białki Gorge Nature Reserve near K | 2020-02-04 | scene 7
+c011 | real | Lövblandskog - Grönkulla Naturreservat.jpg | Lövblandskog på våren med björkar, hassel och inslag av gran i i dalen i Grönkulla naturreservats östra del. | 2021-05-16 | scene 8
+c012 | real | Chironectes minimus - Swedish Museum of Natural History - Stockholm, Sweden - DS | Exhibit in the Swedish Museum of Natural History - Stockholm, Sweden. Photography was permitted in the museum without re | 2014-09-14 | scene 8
+c013 | real | Steppe mammoth skull, Azov Museum (1).jpg | Steppe mammoth (Mammuthus trogonterii) skull fragment in the Azov History, Archaeology and Paleontology Museum-Reserve. | 2017-06-15 | scene 8
+c014 | real | Next Gen Sequencer (NIH BioArt 386).png | Next Generation Sequencing machine | 2024-08-29 | scene 8
+c015 | real | 02023 Single-barb harpoon, deer bone, Gniewino around 9600 BC — 4100 BC.jpg | The harpoon was made from the metatarsal bone of an unknown species of deer. The first production stage was to cut out a | 2023-10-30 | scene 9
+c016 | real | Snow Goose Telemetry (8871584336).jpg | Many of the breeding Wrangel Island (located in northern Russia) snow geese winter in Washington State. During their fal | Taken on 2 | scene 9
+c017 | real | Adventureofwrang00stef 0233.jpg | Crawford and Maurer cutting up a walrus | c. 1922 | scene 9
+c018 | real | 2018 Arctic Sea Ice Ties for Sixth Lowest Extent On Record (NESDIS 2018-10-01).p | Arctic sea ice has likely reached its annual minimum for 2018, according to the National Snow and Ice Data Center (NSIDC | 1 October  | scene 10
+c019 | real | The adventure of Wrangel Island p 316.jpg | The adventure of Wrangel Island p 316 | 1925 | scene 10
+c020 | real | Californian Condor 50 MC.jpg | A Californian Condor in flight, photographed from the Navajo Bridge at Marble Canyon. | Taken on 1 | scene 11
+c021 | real | The Great Sphinx, Pyramids of Gizeh-1839) by David Roberts, RA.jpg | 19th century painting of Sphinx of Giza, partly under sand, with two pyramids in the background. | 1838date Q | scene 1
+c022 | real | Coast Guard Cutter Healy supports Geotraces mission to the Arctic (2203815).jpg | A sun dog, an optical phenomenon caused by light interacting with light crystals in the atmosphere, occurs off Coast Gua | Taken on 1 | scene 1
+c023 | real | MammothTooth2.png | Side of mammoth tooth fossil. | 2026-03-28 | scene 2
+c024 | real | 2010-10-07 21-20-34 Wrangel Boris.jpg | Wrangel Island coast | 2010-10-07 | scene 3
+c025 | real | Muskox at Dahkit Cove, Nunivak Island (5284102600).jpg | Muskox were reintrocuced to Alaska at Nunivak Island in 1935 by the United States Fish and Wildlife Service, USFWS. They | Taken on 1 | scene 3
+c026 | real | Kalaallit Nunaat Arctic Steppe Ecoregion.png | Kalaallit Nunaat Arctic Steppe Ecoregion | 2025-10-17 | scene 3
+c027 | real | Geodispersal at Bering Land Bridge.png | The figure shows two maps viewed from the North Pole at early and mid-Late Cretaceous, which illustrates the formation o | 2019-11-07 | scene 4
+c028 | real | Ice age fauna of northern Spain - Mauricio Antón.jpg | Woolly mammoths were driven to extinction by climate change and human impacts. The image depicts a late Pleistocene land | circa 2004 | scene 5
+c029 | real | St Paul Island, Alaska 05s Ak331.JPG | Saint Paul Island, Alaska, foreground, fur seals on rookery and in water. Saint Paul Village in distance | 20 Februar | scene 6
+c030 | real | 2016. Lake sediment core. Forlorn Lakes. Gifford Pinchot National Forest, Washin | Lake sediment core. Forlorn Lakes. Gifford Pinchot National Forest, Washington. Photo by: Molly McKnight Date: July 23,  | 2016-07-23 | scene 6
+c031 | real | Mammoth ivory hg.jpg | Section through the ivory tooth of a mammoth from Siberia | 2006-07-04 | scene 7
+c032 | real | Utsikt över Huallagafloden mot cecropia-pilgräs-växtlighet - NRM - DM5 55.png | Cecropia-formation. Rio Huallaga?, Peru. 1925. | 1925date Q | scene 8
+c033 | real | Steppe mammoth skull, Azov Museum (2).jpg | Steppe mammoth (Mammuthus trogonterii) skull in the Azov History, Archaeology and Paleontology Museum-Reserve. | 2017-06-15 | scene 8
+c034 | real | Snow Goose Telemetry (8870971151).jpg | Many of the breeding Wrangel Island (located in northern Russia) snow geese winter in Washington State. During their fal | Taken on 2 | scene 9
+c035 | real | Snow Thunder Storm. February 15, 2021. Houston, TX.jpg | The great cold front, arctic blast, has reached its tentacles all the way down to Houston’s energy corridor. Look, we ha | Taken on 1 | scene 10
+c036 | real | California condor -594 (51126170669).jpg | Female California condor #594 seen through a monocular. The 2021 Condor Cam features California condor chick #1075 and i | Taken on 2 | scene 11
+c037 | real | A herd of Arabian Oryx in Dubai Desert Conservation Reserve Picture 05.jpg | Witnessing the graceful movement of Arabian Oryx as they journey through the desert. | 2024-05-15 | scene 11
+c038 | real | Mammoth model I.JPG | A lifesize model of a Woolly Mammoth in the Brno museum Anthropos. Since the museum's reconstruction there is also a mod | 2011-04-08 | scene 12
+c039 | real | Spelterini Pyramids.jpg | Pyramids of Gizah, Egypt. From left to right: Menkaure, Kephren, Cheops. Photographed from a balloon from about 600 metr | Created: N | scene 1
+c040 | real | Coast Guard Cutter Healy supports Geotraces mission to the Arctic (2137952).jpg | An icebow, an optical phenomenon caused by sunight interacting with suspended ice crystals in the atmosphere, forms off  | Taken on 2 | scene 1
+c041 | real | MammothTooth4.png | Bottom of mammoth tooth fossil. | 2026-03-28 | scene 2
+c042 | real | Muskoxen on Arctic National Wildlife Refuge (5284129822).jpg | Muskox were reintroduced to Alaska at Nunivak Island in 1935 by the United States Fish and Wildlife Service, USFWS. They | Taken on 1 | scene 3
+c043 | real | Kalaallit Nunaat Arctic Steppe Ecoregion - Relief Map.png | This map depicts the boundaries of the Kalaallit Nunaat Arctic Steppe Ecoregion (magenta outline). The relief map was so | 2026-10-11 | scene 3
+c044 | real | Sunrise Over the Bering Sea Elim (9511322983).jpg | Elim sits further down Norton Sound than Nome. Staff from the Preserve occasionally get to visit to deliver programs and | 2009-12-11 | scene 4
+c045 | real | Siberian Boreal Forests & Mountain Tundra Bioregion.png | Siberian Boreal Forests &amp; Mountain Tundra Bioregion | 2025-10-22 | scene 5
+c046 | real | Sts Peter and Paul Church Saint Paul Island, Alaska.jpg | Sts Peter and Paul Russian Orthodox Church, St. Paul Island, Alaska, on Nov. 6, 2010. About 500 people live on the islan | 2011-04-17 | scene 6
+c047 | real | 2016. Cindy Froyd, Matt Watkins, and Iain Robertson obtaining a lake sediment co | Cindy Froyd, Matt Watkins, and Iain Robertson obtaining a lake sediment core. Mt. Hood National Forest, Oregon. Photo by | 2016-07-30 | scene 6
+c048 | real | Cross sections of African elephant and woolly mammoth tusks.png | Cross sections of the tusk samples with positions of samples for XRD and positions of measurement (red dots) marked. (a, | 2019 | scene 7
+c049 | real | Urskog med ett högt och stort träd - NRM - DM5 57.png | Urskog, Rio Huallaga?, Peru. 1925. | 1925date Q | scene 8
+c050 | real | Traditional Tools.jpg | Stone tools, beads, projectile points and bone harpoons from late Stone age and Iron Age settings | 2025-07-17 | scene 9
+c051 | real | Snow Goose Telemetry (8870972541).jpg | Many of the breeding Wrangel Island (located in northern Russia) snow geese winter in Washington State. During their fal | Taken on 2 | scene 9
+c052 | real | California condor -374 (51126175174).jpg | Male California condor #374 stands in the grass. The 2021 Condor Cam features California condor chick #1075 and its pare | Taken on 2 | scene 11
+c053 | real | Oryx in the shade.jpg | Addax herd in a conservation enclosure at Al Ain Zoo, Abu Dhabi, United Arab Emirates. | 2021-08-12 | scene 11
+c054 | real | Northern White Rhinoceros Angalifu.jpg | Angalifu, male Northern White Rhinoceros at San Diego Wild Animal Park. Angalifu died from old age on December 14, 2014. | 2007-06-24 | scene 11
+c055 | real | Black-footed ferrets playing at the National Black-footed Ferret Conservation Ce | Four black-footed ferrets bounce around and play inside their enclosure at the National Black-footed Ferret Conservation | Taken on 4 | scene 11
+c056 | real | Great Sphinx of Giza (أبو الهول).jpg | This is a photo of a natural heritage site in Egypt identified by the ID: | 2023-05-08 | scene 1
+c057 | real | MammothTooth3.png | Bottom of mammoth tooth fossil. | 2026-03-28 | scene 2
+c058 | real | Muskoxen (5283889050).jpg | Muskox were reintrocuced to Alaska at Nunivak Island in 1935 by the United States Fish and Wildlife Service, USFWS. They | Taken on 1 | scene 3
+c059 | real | Kalaallit Nunaat Arctic Steppe Ecoregion - Relief Map Zoom.png | This close-up map depicts the boundaries of the Kalaallit Nunaat Arctic Steppe Ecoregion (magenta outline). The relief m | 2026-10-11 | scene 3
+c060 | real | Caribou and tors (9922980155).jpg | caribou and tors | 2011-09-20 | scene 4
+c061 | real | St Paul Island (35059736360).jpg | USFWS Alaska Regional Director, Greg Siekaniec, presents a plaque to Amos Philemonoff, Sr., Tribal Council President of  | Taken on 1 | scene 6
+c062 | real | 2016. Cindy Froyd, Iain Robertson, and Matt Watkins prepare to process a lake se | Cindy Froyd, Iain Robertson, and Matt Watkins prepare to process a lake sediment core. Mt. Hood National Forest, Oregon. | 2016-07-30 | scene 6
+c063 | real | Elephant ivory tusk cross-section 3 (27614856152).jpg | Elephant ivory (public display, Warther Museum, Dover, Ohio, USA) Ivory is a type of biogenic gem. It is composed of hyd | 2016-05-09 | scene 7
+c064 | real | Vadvetjåkka.jpg | Vantage point from Vadvevaras over the valley in the south of Vadvetjåkka National Park. Parts of the marshland and delt | 2018-08-07 | scene 8
+c065 | real | Utsikt över Huallagafloden mot cecropia-pilgräs-växtlighet - NRM - DM1 71.png | "Matorral-artad strandformation med pilgräs-formation och cecropia. Rio Huallaga, Peru. 1925." | 1925date Q | scene 8
+c066 | real | WA1215 54 Natural History Mammoth exhibit 4519.jpg | Mammoth skull and exhibit (genus Mammuthus) at Natural History Museum, Vienna, Austria. | 2024-12-15 | scene 8
+c067 | real | Snow Goose Telemetry (8870974761).jpg | Many of the breeding Wrangel Island (located in northern Russia) snow geese winter in Washington State. During their fal | Taken on 2 | scene 9
+c068 | real | California condor -594 (51126172169).jpg | Female California condor #594 as a young bird, perched on a rock. The 2021 Condor Cam features California condor chick # | Taken on 3 | scene 11
+c069 | real | Scimitar oryx grazing, Al Ain Zoo.jpg | A herd of Scimitar Oryx (Oryx dammah) grazing within the semi-natural habitat enclosures at Al Ain Zoo, Abu Dhabi, Unite | 2021-08-12 | scene 11
+c070 | real | Northern White Rhino Chromosomes.jpg | Chromosome set of a female Northern White Rhino. Fibroblast derived iPS cells. G-banding and giemsa staining. | 2015-09-23 | scene 11
+c071 | real | Black-footed Ferret (52715768025).jpg | Near the end of the late 1950s, black-footed ferrets were presumed extinct throughout their range as a result of landsca | 2023-02-27 | scene 11
+c072 | real | Mammoth model.JPG | A lifesize model of a Woolly Mammoth in the Brno museum Anthropos. Since the museum's reconstruction there is also a mod | 2009-05-22 | scene 12
+c073 | real | Great Pyramid of Giza edge.jpg | Great Pyramid of Giza Image taken by User:Mgiganteus1 | 12 October | scene 1
+c074 | real | MammothTooth1.png | Side of mammoth tooth fossil. | 2026-03-28 | scene 2
+c075 | real | Gynaephora groenlandica 5917592.jpg | Arctic Woolly Bear Moth (Gynaephora groenlandica) | 2014-07-26 | scene 3
+c076 | real | Kalmia procumbens (7497592758).jpg | Alpine Azalea | 2011-06-07 | scene 4
+c077 | real | 2025-08-15 Saint Paul Island Alaska 25.jpg | Sign on the way to the Northern fur seal (Callorhinus ursinus) observation blind on Saint Paul Island, Pribilof Islands, | 2025-08-15 | scene 6
+c078 | real | Okpara Lake Benin 05-05-2019.jpg | This photo has been taken on the lake of Opkara nearest Parakou city during sediment core extraction. The lake is one of | 2019-05-05 | scene 6
+c079 | real | Elephant ivory tusk cross-section 2 (27681655386).jpg | Elephant ivory (public display, Warther Museum, Dover, Ohio, USA) Ivory is a type of biogenic gem. It is composed of hyd | 2016-05-09 | scene 7
+c080 | real | Tucano-män i olika åldrar på rad framför ett hus - NRM - DM6 07.png | "Indian, Rio Uaupés. 1924, Brasilien. (Ingenjör Vilars skymtar med hatt)." | 1924date Q | scene 8
+c081 | real | Cast of Ilford steppe mammoth skull, Redbridge Central Library.jpg | Cast of Ilford steppe mammoth skull, Redbridge Central Library | 2026-09-05 | scene 8
+c082 | real | Snow Goose Telemetry (8870976069).jpg | Many of the breeding Wrangel Island (located in northern Russia) snow geese winter in Washington State. During their fal | Taken on 2 | scene 9
+c083 | real | California condor -374 (51126416681).jpg | Male California condor #374 is seen flying overhead. The 2021 Condor Cam features California condor chick #1075 and its  | Taken on 2 | scene 11
+c084 | real | A herd of Arabian Oryx and an Arabian Gazelle in harmony in Dubai Desert Conserv | Arabian Oryx, a united force traversing the arid expanse. | 2024-05-16 | scene 11
+c085 | real | At Nairobi National Museum 2025 060.jpg | Sudan. Last male northern white rhino. | 2025-08-03 | scene 11
+c086 | real | Black Footed Ferret (49701817623).jpg | Black Footed Ferret kit named noodle in a pre-conditioning pen at FE Warren AFB where the ferret learns necessary behavi | Taken on 1 | scene 11
+c087 | real | Mammoth model 01.JPG | A lifesize model of a Woolly Mammoth in the Brno museum Anthropos. Since the museum's reconstruction there is also a mod | 2009-05-22 | scene 12
+c088 | real | View of Giza Pyramid site.jpg | View of Giza Pyramid site from terrace of Mamlouk Pyramids Hotel | 2025-03-25 | scene 1
+c089 | real | US Coast Guard, US Navy, Royal Canadian and Royal Danish navy vessels transit Ha | Royal Danish navy vessel HMDS Lauge Koch (P 572), left, and Coast Guard Cutter Northland (WMEC 904), align for an exerci | Taken on 1 | scene 1
+c090 | real | Arctic Poppy imported from iNaturalist photo 41380722 on 1 January 2024.jpg | Photo of Arctic Poppy uploaded from iNaturalist. | 2019-04-30 | scene 3
+c091 | real | Imuruk Lake Land & Water- 1106edit (16271911231).jpg | Imuruk Lake Land &amp; Water- 1106edit | 2013-06-21 | scene 4
+c092 | real | Noril’sk, Northeast Siberia (6506).jpg | The Russian city of Noril’sk lies in Siberia at the western edge of the Putorana Plateau roughly 300 kilometers (180 mil | Taken on 9 | scene 5
+c093 | real | St Paul Island (35316343211).jpg | Residents of St. Paul Island were in the middle of a baseball game on June 14th, 1942, when they were given one hour's n | Taken on 1 | scene 6
+c094 | real | Sediment core.jpg | Lake sediment core in a Kajak probe. Lake Zawadzkie, Poland. Water - pelogen - peat/organic gyttja - calcareous gyttja | 2008-10-13 | scene 6
+c095 | real | WA1215 68 Natural History Mammoth exhibit Vienna 3D.jpg | 3D view of Mammoth skull and exhibit (genus Mammuthus) at Natural History Museum, Vienna, Austria. Parallel view images  | 2024-12 | scene 8
+c096 | real | Arabian Oryx (13958070025).jpg | (Oryx leucoryx)- REGION-AFRICA,The Arabian Oryx is an antelope that is highly specialized for the harsh desert environme | 2014-04-18 | scene 11
+c097 | real | At Nairobi National Museum 2025 059.jpg | Sudan. Last male northern white rhino. | 2025-08-03 | scene 11
+c098 | real | Black Footed Ferret (49702664362).jpg | Black Footed Ferret kit named noodle in a pre-conditioning pen at FE Warren AFB where the ferret learns necessary behavi | Taken on 1 | scene 11
+c099 | real | Mammoth House (Replica).JPG | "Mammoth House" as shown at the "Frozon Woolly Mammoth Yuka Exhibit" in Yokoyama, Japan in Summer 2013. This replica was | 2013-09-12 | scene 12
+c100 | real | Desert road leading to Khafre's Pyramid at Giza.png | שביל ליד הפירמידה הגדולה של גיזה. | 2021-05-19 | scene 1
+c101 | real | Mammoth Cave Troglocladodus Tooth (NPS Photo).jpg | The holotype tooth, or the specimen that defines a species, of Troglocladodus trimblei that was found by Mammoth Cave Na | 2019-11-04 | scene 2
+c102 | real | Arctic Hare imported from iNaturalist photo 303967387 on 1 January 2024.jpg | Photo of Arctic Hare uploaded from iNaturalist. | 2023-06-24 | scene 3
+c103 | real | Cottonwood Cabin (16374520662).jpg | Cottonwood Cabin im Bering Land Bridge National Preserve am Cottonwood River, kurz vor dessen Einmündung in den Goodhope | 2015-01-26 | scene 4
+c104 | real | Noril’sk, Northeast Siberia (6506).tiff | The Russian city of Noril’sk lies in Siberia at the western edge of the Putorana Plateau roughly 300 kilometers (180 mil | Taken on 9 | scene 5
+c105 | real | Horned puffin (50442668847).jpg | A horned puffin perches on the cliffs of St. Paul Island, Alaska Maritime National Wildlife Refuge. Credit: Lisa Hupp/US | Taken on 1 | scene 6
+c106 | real | Utsikt över flod mot skog - NRM - DM7 38.png | "Taracuá, Brasilien 1924 ….-indianer." | 1924date Q | scene 8
+c107 | real | Mammoth skull replica.jpg |  | scene 8
+c108 | real | California condor nest with a view (47055117794).jpg | The view of Pole Canyon as seen from the wild California condor nest featured in the 2019 live streaming Condor Cam. The | Taken on 1 | scene 11
+c109 | real | A herd of Arabian Oryx in Dubai Desert Conservation Reserve Picture 07.jpg | A gathering of Arabian Oryx, a testament to their collective resilience. | 2024-05-15 | scene 11
+c110 | real | At Nairobi National Museum 2025 058.jpg | Sudan. Last male northern white rhino. | 2025-08-03 | scene 11
+c111 | real | Black Footed Ferret (49702663902).jpg | Black Footed Ferret kit named noodle in a pre-conditioning pen at FE Warren AFB where the ferret learns necessary behavi | Taken on 1 | scene 11
+c112 | real | Great Pyramid of Giza and Egyptian sky.jpg | Great Pyramid of Giza and Egyptian sky | 2019-05-10 | scene 1
+c113 | real | Arctic wintergreen imported from iNaturalist photo 303966037 on 1 January 2024.j | Photo of Arctic wintergreen uploaded from iNaturalist. | 2023-06-24 | scene 3
+c114 | real | Horned puffin (50441795433).jpg | A horned puffin perches on the cliffs of St. Paul Island, Alaska Maritime National Wildlife Refuge. Credit: Lisa Hupp/US | Taken on 1 | scene 6
+c115 | real | Elephant ivory tusk cross-section 1 (27105228293).jpg | Elephant ivory (public display, Warther Museum, Dover, Ohio, USA) Ivory is a type of biogenic gem. It is composed of hyd | 2016-05-09 | scene 7
+c116 | real | Tre män med vapen och håvar i Taracuá-skog - NRM - DM6 107.png | "Dr. Roman, ingenjör Vilars och João. Taracuá, Brasilien 1924." | 1924date Q | scene 8
+c117 | real | Mammoth skull at the Akmola Regional Museum of History and Local Lore, July 2026 | Mammoth skeleton at the Akmola Regional Museum of History and Local Lore, Kokshetau, Kazakhstan, July 2026 | 2026-07-26 | scene 8
+c118 | real | California condor with egg (51125854017).png | Male California condor #374 inside its nesting cavity with the egg of condor #1075 before it hatched on April 10. The 20 | Taken on 1 | scene 11
+c119 | real | A herd of Arabian Oryx in Dubai Desert Conservation Reserve Picture 06.jpg | Arabian Oryx, finding strength in their numbers. | 2024-05-15 | scene 11
+c120 | real | Northern White Rhino.jpg | This is Nola, a female northern white rhinoceros at the San Diego Zoo Safari Park in San Diego, California. She is one o | 2015-04-24 | scene 11
+c121 | real | Giza pyramid complex 2010.jpg | Giza pyramid complex with the Great Sphinx in the foreground, the Great Pyramid to the right, Khafre's Pyramid in the ce | 2010-02-06 | scene 1
+c122 | real | Arctic Poppy imported from iNaturalist photo 41380710 on 1 January 2024.jpg | Photo of Arctic Poppy uploaded from iNaturalist. | 2019-04-30 | scene 3
+c123 | real | The Kigluaik Mountains (9511339521).jpg | Blick nach Osten über die Kigluaik Mountains | 2010-06-08 | scene 4
+c124 | real | Parakeet auklet (50442491591).jpg | A parakeet auklet at the edge of a cliff, St. Paul Island, Alaska Maritime National Wildlife Refuge. Credit: Lisa Hupp/U | Taken on 1 | scene 6
+c125 | real | Tre män med vapen och håvar i Taracuá-skog - NRM - DM6 108.png | "Dr. Roman, ingenjör Vilars och João. Taracuá, Brasilien 1924." | 1924date Q | scene 8
+c126 | real | Mammoth skeleton in NYC Museum of Natural History.jpg | Head of the skeleton of a mammoth, American Museum of Natural History, New York City | 2010-09-21 | scene 8
+c127 | real | Four people observe California condor release pens (54030625257).jpg | Four people observe California condor release pens from camp chairs during the 28th annual California condor release eve | Taken on 2 | scene 11
+c128 | real | A herd of Arabian Oryx in Dubai Desert Conservation Reserve Picture 01.jpg | A mesmerizing sight of Arabian Oryx roaming together. | 2024-05-16 | scene 11
+c129 | real | The Northern White Rhino.jpg | The last two of its species are found in Ol Pejeta Conservancy though scientists are working the clock to restore this c | 2020-12-26 | scene 11
+c130 | real | The Great Pyramid of Giza.jpg | The largest standing pyramid in Giza | 2018-04-17 | scene 1
+c131 | real | U.S. Coast Guard Petty Officer 1st Class Sean Carrillo, Marine science technicia | ARCTIC OCEAN – U.S. Coast Guard Petty Officer 1st Class Sean Carrillo,poses for a photograph Sunday, Oct. 7, 2018, appro | 10.07.2018 | scene 1
+c132 | real | Mammoth fossil tooth - Pleistocene, USA - 23202566565.jpg | Mammuthus sp. - fossil mammoth tooth from the Pleistocene of America. This is the occlusal surface (= chewing surface) o | 2015-09-05 | scene 2
+c133 | real | Arctic willow imported from iNaturalist photo 41374092 on 1 January 2024.jpg | Photo of arctic willow uploaded from iNaturalist. | 2019-04-29 | scene 3
+c134 | real | Spring Sea Ice (4604729649).jpg | As the days get much, much longer the days get warmer too and the sea ice begins to melt. The shorefast ice near Bering  | 2010-05-12 | scene 4
+c135 | real | Red-legged kittiwake (50442494096).jpg | A red-legged kittiwake on the cliffs of St. Paul Island, Alaska Maritime National Wildlife Refuge. Credit: Lisa Hupp/USF | Taken on 1 | scene 6
+c136 | real | Swedish Natural History Museum, interieor 20210930.jpg | Swedish Natural History Museum, interieor 20210930 | 2021-09-30 | scene 8
+c137 | real | Mammoth Skeleton Denver Museum of Nature and Science.JPG | Gomphotherium skeleton at the Denver Museum of Nature and Science, Denver, Colorado. | 2007-07-28 | scene 8
+c138 | real | A wild California condor chick emerges from its egg (47844662521).jpg | California condor #980 emerges from its egg with its watchful mother, condor #563 nearby. The chick and its parents, who | Taken on 1 | scene 11
+c139 | real | A herd of Arabian Oryx in Dubai Desert Conservation Reserve Picture 02.jpg | A group of Arabian Oryx, protectors of their desert home. | 2024-05-16 | scene 11
+c140 | real | Ol Pejeta Rhino Cemetery & Memorial, Remembering Sudan (the last male northern w | The Memorial honours the lives of all the Ol Pejeta rhinos that have been killed in the poaching epidemic. A total of si | 2018-07-01 | scene 11
+v01 | VIDEO CLIP 10s, real | VIDEO CLIP: Les Pyramides, 1897.webm | Film by Alexandre Promio, created in March-April 1897, showing the Sphinx and the Great Pyramid of Giza, Egypt. Screened | scene 1
+v02 | VIDEO CLIP 10s, real | VIDEO CLIP: Monumental U S Storm Brings Severe Winter Weather Coast to Coast (NE | A massive winter storm recently made its way across the U.S. Parts of Texas, Oklahoma and Kansas were blasted by severe  | scene 10
+v03 | VIDEO CLIP 8.7s, real | VIDEO CLIP: Monumental U S Storm Brings Severe Winter Weather Coast to Coast (NE | A massive winter storm recently made its way across the U.S. Parts of Texas, Oklahoma and Kansas were blasted by severe  | scene 10
+v04 | VIDEO CLIP 10s, real | VIDEO CLIP: Last Wild Condor (BROLL) (23638145220).webm | This video was taken in 1987 of the capture of the last California condor in the wild. The last remaining California con | scene 11
+v05 | VIDEO CLIP 10s, real | VIDEO CLIP: An endangered California condor fledges from its nest (23686261538). | (October 3, 2015) - An endangered California condor fledges from its nest. Video clip taken from live streaming nest cam | scene 11
+v06 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Mammoth skeleton light projection Video | Colorful light projection of a mammoth skeleton walking against a black background. mammoth, skeleton, fossil, prehistor | scene 2
+v08 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Sunset over Kodiak Islands Video | Sunset colors island-dotted water and mountain silhouettes in Kodiak, Alaska. Alaska, Kodiak, sunset, ocean, water, isla | scene 6
+v07 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Brooklyn Bridge and Manhattan at night Video | Brooklyn Bridge and the Manhattan skyline at night, with visitors along the waterfront. new york city, night, brooklyn b | scene 4
+v10 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Historic Liverpool Waterfront Video | Liverpool's historic waterfront with a dock basin, brick chimney and passing pedestrians. museum, liverpool, mersey, eng | scene 8
+v11 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Polar bear walking through rocky habitat Video | A polar bear emerges and walks through a rocky zoo habitat. polar bear, bear, mammal, predator, zoo, wildlife, rock, roc | scene 3
+v09 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Waves on a rocky shore at sunrise Video | Waves wash over a rocky shore at golden sunrise in slow motion. sea, waves, beach, sunset, ocean, sunrise, sunlight, sea | scene 12
+v13 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Geese on snowy ground Video | Geese walk and preen on snowy, icy ground in winter. goose, greylag goose, domestic goose, waterfowl, bird, winter, snow | scene 9
+v14 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Slicing fresh zucchini in the kitchen Video | A hand slices fresh green zucchini on a wooden cutting board in a kitchen. zucchini, knife, cutting, slicing, vegetable, | scene 7
+v12 | VIDEO CLIP 10s, STOCK | VIDEO CLIP: Autumn forest and fields from above Video | Aerial view of an autumn forest and golden fields in a peaceful rural landscape. forest, road, nature, landscape, view,  | scene 5
+a01 | AI RENDER | mammoth-dawn-valley | a lone woolly mammoth grazing in a snowy arctic valley at dawn, breath visible in the cold air, cinematic nature documen | scene 1
+a02 | AI RENDER | mammoth-calf | a woolly mammoth and her calf walking through tall grass and patches of snow, cinematic nature documentary still, photor | scene 1
+a03 | AI RENDER | tooth-in-gravel | a large ridged mammoth molar lying in river gravel on arctic tundra, low sun, cinematic nature documentary still, photor | scene 2
+a04 | AI RENDER | sheltered-steppe-valley | a sheltered arctic valley with dry golden grass and small flowers between low dark mountains, cinematic nature documenta | scene 3
+a05 | AI RENDER | mammoths-on-slope | a small herd of woolly mammoths on a grassy slope below dark low mountains, distant view, cinematic nature documentary s | scene 3
+a06 | AI RENDER | ice-age-plain | an immense dry grass plain in the ice age with distant hills and a herd of mammoths far away, cinematic nature documenta | scene 4
+a07 | AI RENDER | sea-over-plain | shallow grey sea water slowly flooding a wide grassy plain, hills in the distance, cinematic nature documentary still, p | scene 4
+a08 | AI RENDER | mammoth-at-new-shore | a woolly mammoth standing on a pebble shore looking out over cold open sea, cinematic nature documentary still, photorea | scene 4
+a09 | AI RENDER | last-mainland-mammoth | a single old mammoth at the edge of a dark spruce forest and wet moss, mist, cinematic nature documentary still, photore | scene 5
+a10 | AI RENDER | bones-in-moss | large old bones half covered by moss on wet tundra, cinematic nature documentary still, photorealistic, natural colour,  | scene 5
+a11 | AI RENDER | shrinking-lake | woolly mammoths crowding around a small muddy lake on a treeless windy island, cinematic nature documentary still, photo | scene 6
+a12 | AI RENDER | trampled-shore | deep round animal footprints in the mud of a drying lake shore, cinematic nature documentary still, photorealistic, natu | scene 6
+a13 | AI RENDER | satin-coat | close view of the long glossy brown hair on the side of a woolly mammoth, wind moving it, cinematic nature documentary s | scene 7
+a14 | AI RENDER | mammoth-trunk-grass | a mammoth trunk reaching into frozen grass, close view, cinematic nature documentary still, photorealistic, natural colo | scene 7
+a15 | AI RENDER | herd-growing | a healthy herd of woolly mammoths with several calves crossing a shallow arctic river, cinematic nature documentary stil | scene 8
+a16 | AI RENDER | empty-beach-camp | a small abandoned hunting camp of stones and driftwood on an arctic beach, no people, cinematic nature documentary still | scene 9
+a17 | AI RENDER | snow-geese-beach | snow geese flying over a cold grey arctic beach, cinematic nature documentary still, photorealistic, natural colour, hig | scene 9
+a18 | AI RENDER | ice-crust-grass | arctic grass sealed under a hard layer of clear ice, close view, cinematic nature documentary still, photorealistic, nat | scene 10
+a19 | AI RENDER | mammoths-in-blizzard | dark shapes of woolly mammoths standing together in a blizzard, cinematic nature documentary still, photorealistic, natu | scene 10
+a20 | AI RENDER | two-valleys | one green valley surrounded by endless grey sea ice, aerial view, cinematic nature documentary still, photorealistic, na | scene 11
+a21 | AI RENDER | last-mammoth-far | one woolly mammoth seen from far behind, walking alone through a wide empty valley at dusk, cinematic nature documentary | scene 12
+a22 | AI RENDER | tusk-riverbank | a curved mammoth tusk sticking out of an eroding river bank at sunset, cinematic nature documentary still, photorealisti | scene 12
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 41.2s)
+  0.40  Picture two places on the same morning, about forty-five hundred years ago.
+  5.53  In Egypt, the last stones of the Great Pyramid are up, and the sun's already hot.
+  11.16  And far to the north, on an island in the Arctic Ocean, something large is pulling grass out of the snow.
+  17.53  It has long brown hair, small ears and curved tusks.
+  21.87  It's a mammoth.
+  23.57  Not a memory of one.
+  25.80  A living animal, with warm breath, and maybe a calf beside it.
+  30.30  We were all taught that mammoths belong to the Ice Age.
+  34.04  But the Ice Age had been over for thousands of years.
+  37.80  So what was it still doing there?
+SCENE 02 (chapter card: LAYER I: THE TEETH) (length 44.1s)
+  0.40  For most of the twentieth century, this was settled.
+  4.09  Mammoths were gone, everywhere, by about ninety-five hundred years ago.
+  9.05  Then, in the early nineties, Russian scientists were working on an island that hardly anybody visits.
+  15.23  It's called Wrangel, and they kept finding teeth.
+  18.88  A mammoth's tooth isn't something you miss.
+  21.98  It's the size of a brick, with ridges like the sole of a boot.
+  26.07  They had them dated, and the answer made no sense.
+  29.82  Seven thousand years old.
+  32.40  Five thousand.
+  34.35  Four thousand.
+  36.26  In 1993 they published it, and the end of the mammoths moved forward by more than five thousand years.
+SCENE 03 (length 40s)
+  0.40  Look at where they were.
+  2.48  Wrangel lies about ninety miles off the coast of Siberia.
+  6.78  It's bigger than you'd think, around the size of Crete.
+  10.59  Polar bears come here to have their cubs, more of them to the mile than anywhere else on Earth.
+  16.23  In winter the wind can reach ninety miles an hour.
+  20.03  But there are mountains in the middle, and in the sheltered valleys it's a little warmer and drier.
+  25.47  Grasses grow there, and small flowers, a leftover piece of a world that once stretched from Europe to Canada.
+  32.41  Scientists call that lost world the mammoth steppe.
+  36.08  And on Wrangel, some of it never left.
+SCENE 04 (chapter card: LAYER II: THE DOOR CLOSES) (length 40.8s)
+  0.40  They didn't swim.
+  2.19  During the Ice Age, so much water was locked up in ice that the sea stood much lower, and Wrangel wasn't an island at all.
+  9.65  It was a range of hills on a huge plain.
+  12.92  The mammoths simply walked there, and for thousands of years, nothing about it was special.
+  18.60  Then the ice melted.
+  20.67  The sea came in over the plain, slowly, one low valley at a time.
+  25.61  No animal would have noticed it in its own life.
+  29.08  But one year, the way back to Siberia was gone.
+  33.03  Behind the water, on the mainland, the grass was turning to wet moss and forest, and there were people with spears.
+SCENE 05 (length 36.4s)
+  0.40  By about ten thousand years ago, the mammoths of the mainland were dead.
+  5.22  We still argue about how much of it was the climate, and how much was us.
+  10.07  Probably both.
+  12.00  But it means something strange for the herd on Wrangel.
+  15.70  They'd been cut off by chance, on a cold lump of rock, and the sea that trapped them was now protecting them.
+  22.10  Out of millions of years of mammoths, in Africa, in Europe, in Asia, in America, it came down to this.
+  29.25  A few hundred animals, on one island.
+  32.53  And nobody in the world knew they were there.
+SCENE 06 (chapter card: LAYER III: THE OTHER ISLAND) (length 48.5s)
+  0.40  Well, almost one island.
+  2.96  There was a second.
+  4.89  St. Paul is a small place in the Bering Sea, off Alaska, and mammoths had been stranded there too.
+  11.35  We know how that story ended, because scientists drilled into the mud at the bottom of its lake, and the mud had kept a diary.
+  18.94  The sea kept rising.
+  21.19  The island kept shrinking.
+  23.60  The weather grew dry.
+  25.90  And there was hardly any fresh water, except that lake.
+  29.90  The mammoths crowded around it, and the more they trampled the shore, the worse the water got.
+  35.49  Fifty-six hundred years ago, they were gone.
+  38.92  No hunters.
+  40.71  Nobody set foot on that island before 1787.
+  44.95  They most likely died of thirst.
+SCENE 07 (chapter card: LAYER IV: THE BLOOD) (length 44.4s)
+  0.40  So was it the same on Wrangel?
+  2.91  There, the water wasn't the problem.
+  5.76  The island has hundreds of lakes.
+  8.54  So people looked at the animals themselves.
+  11.78  A few hundred mammoths, with no new blood for six thousand years.
+  16.48  In the end, everyone's a cousin.
+  19.24  In 2017, a team read the full DNA of one of the last of them, from about forty-three hundred years ago, and compared it with one from Siberia, from the days when there were many.
+  30.18  The island mammoth was full of broken genes.
+  33.64  It may have lost much of its sense of smell.
+  36.79  Its coat may have turned oddly shiny, like satin.
+  40.59  The team called it a genomic meltdown.
+SCENE 08 (length 48.1s)
+  0.40  It's a sad, neat ending, and for a while it was the one everybody told.
+  5.42  The last mammoths, slowly falling apart.
+  8.93  But it's only one animal.
+  11.30  A Swedish group led by Love Dalén had already looked at dozens of bones from the island, and seen something else: after the first drop, the numbers held.
+  20.87  And in 2024 he and his colleagues came back with twenty-one mammoth genomes.
+  26.64  Yes, the herd had nearly died out at the very start.
+  30.62  But then it grew back, fast, and stayed steady for six thousand years.
+  35.86  The worst of the broken genes had actually been weeded out.
+  40.01  Small harm was building up, a little in every generation.
+  44.22  But this was not a herd on its way out.
+SCENE 09 (chapter card: LAYER V: THE LAST WINTER) (length 41s)
+  0.40  So who did it?
+  2.17  There's an obvious suspect.
+  4.45  People did reach Wrangel.
+  6.80  At a place on the south coast they left a hunting camp, with stone tools, and the bones of what they'd eaten.
+  13.48  Thirty-two snow geese.
+  15.93  Two seals.
+  17.69  A walrus.
+  19.41  A polar bear.
+  21.23  And not one mammoth.
+  23.35  That camp is about thirty-six hundred years old, and the last mammoth we know of is a few hundred years older.
+  29.97  So as far as anyone can tell, by the time the first people stepped onto that beach, it was already quiet.
+  36.93  They may never have known what they'd just missed.
+SCENE 10 (length 44.4s)
+  0.40  What's left is the uncomfortable kind of answer.
+  3.78  Something happened, and it happened fast.
+  6.89  Maybe one winter, rain fell on the snow and froze hard, and for weeks nobody could reach the grass.
+  13.52  Maybe it was a disease, carried in by birds.
+  17.32  Maybe a fire, or a string of bad summers.
+  21.00  Those are only guesses.
+  23.19  Nobody has found the proof.
+  25.79  But the pattern is clear enough.
+  28.36  A healthy herd can live through one bad year, if there's another herd over the hill.
+  33.46  On Wrangel there was no other herd, and no other hill.
+  37.45  They'd been lucky for six thousand years.
+  40.68  They only had to be unlucky once.
+SCENE 11 (chapter card: LAYER VI: THE LESSON) (length 37.8s)
+  0.40  It matters, because we keep making new Wrangels.
+  4.26  Every time we save a species from a last handful of animals, and put them in one park with a fence around it, we repeat the experiment.
+  12.57  The mammoths tell us it can work.
+  15.25  They came back from almost nothing.
+  18.01  But they also carried the damage for hundreds of generations, and it never quite healed.
+  23.54  So counting heads isn't enough.
+  26.26  You have to ask how different those animals are from one another, and whether there's a second place for them to live.
+  32.63  One island is a shelter.
+  34.98  It isn't a future.
+SCENE 12 (length 38.2s)
+  0.40  At some point, around four thousand years ago, there was one left.
+  5.21  We'll never know if it was old or young.
+  8.25  It walked through those valleys and called, and for the first time in several million years, no mammoth anywhere answered.
+  15.65  In Egypt, the pyramids were already old.
+  19.05  There were cities, and kings, and people writing letters.
+  23.11  We could have met them.
+  25.06  We were that close.
+  27.10  Today the rivers on Wrangel still wash tusks out of the banks, and the grass is still there, in the same warm valleys.
+  34.20  It's only waiting for somebody who isn't coming.
