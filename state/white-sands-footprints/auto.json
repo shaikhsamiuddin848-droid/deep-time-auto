@@ -100,28 +100,47 @@
    "seconds": 1645
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T16:50:45.873Z"
+   "at": "2027-01-01T16:56:02.667Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T15:40:04.275Z"
+   "at": "2027-01-01T17:13:11.344Z",
+   "started": "2027-01-01T16:56:02.707Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/53169400033"
+   },
+   "seconds": 1027
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T15:40:04.280Z"
+   "at": "2027-01-01T17:13:11.344Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/white-sands-footprints.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T15:40:04.291Z"
+   "at": "2027-01-01T17:13:23.349Z",
+   "started": "2027-01-01T17:13:11.345Z",
+   "result": {
+    "descriptionChars": 2615,
+    "chapters": 8,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 11
   }
  },
  "log": [
@@ -229,7 +248,17 @@
    "at": "2027-01-01T11:56:23.387Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 118 shots · 8.9 min · real 56% · AI 20% · graphics 8% · stock 16% · 22 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T16:56:02.667Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T17:13:11.344Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T16:50:45.873Z"
+ "updated": "2027-01-01T17:13:23.350Z"
 }

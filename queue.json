@@ -158,7 +158,8 @@
     "White Sands National Park",
     "Settlement of the Americas"
    ],
-   "status": "active"
+   "status": "done",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "hippos-in-london",
