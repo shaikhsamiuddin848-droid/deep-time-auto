@@ -311,7 +311,20 @@ export async function waitRender(slug, { maxHours = 5 } = {}) {
 }
 
 // ---------------------------------------------------------------- GitHub Actions job (pipeline.yml): one video, PC off
+// small update from the PC (LIGHT=1, tools/send.mjs … light): only text files and files newer than the cloud's project.tgz; pipeline.yml unpacks patch.tgz over the project.
+// Use it when pictures already in the cloud only change places. It cannot delete files: dropped scenes need the full upload.
+function packPatch(slug) {
+  const rel = release(slug), base = (gh(`/releases/${rel.id}/assets?per_page=100`) || []).find((a) => a.name === "project.tgz");
+  if (!base) return false;
+  const since = Date.parse(base.updated_at) - 3600e3, skip = /(^|\/)work\/(draft\/[^/]*\.mp4$|delivery|uploading|bundle|kaggle-|photos\/t(\/|$))|\.tgz$/, list = [];
+  const walk = (r) => { for (const e of readdirSync(path.join(ROOT, r), { withFileTypes: true })) { const q = r + "/" + e.name; if (skip.test(q)) continue; if (e.isDirectory()) { walk(q); continue; } const st = statSync(path.join(ROOT, q)); if (st.mtimeMs > since || (st.size < 400e3 && /\.(json|html|md|txt|srt|js|css)$/i.test(q))) list.push(q); } };
+  for (const r of [`projects/${CH}/${slug}`, `graphics/compositions/${slug}`, `graphics/assets/${slug}`]) if (existsSync(path.join(ROOT, r))) walk(r);
+  const tgz = path.join(ROOT, `project-${slug}-patch.tgz`), names = path.join(ROOT, `project-${slug}-patch.txt`);
+  try { writeFileSync(names, list.join("\n") + "\n"); execFileSync("tar", ["-czf", path.basename(tgz), "-T", path.basename(names)], { cwd: ROOT, stdio: "inherit" }); console.log(`small update: ${list.length} files`); uploadAsset(rel, tgz, "patch.tgz"); } finally { rmSync(tgz, { force: true }); rmSync(names, { force: true }); }
+  return true;
+}
 function packProject(slug) {
+  if (!process.env.GITHUB_ACTIONS && process.env.LIGHT === "1" && packPatch(slug)) return;
   const parts = [`projects/${CH}/${slug}`, `graphics/compositions/${slug}`, `graphics/assets/${slug}`].filter((p) => existsSync(path.join(ROOT, p)));
   if (!parts.length) return;
   const tgz = path.join(ROOT, `project-${slug}.tgz`);
