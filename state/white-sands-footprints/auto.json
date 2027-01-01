@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T12:39:10.152Z",
+   "at": "2027-01-01T13:12:43.216Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-white-sands-footprints/draft-preview.mp4",
+    "realPct": 73,
+    "aiPct": 18,
+    "warnings": 35,
+    "summary": "118 shots · 8.9 min · real 73% · AI 18% · graphics 7% · stock 2% · 3 video clips · 12 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2011
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T13:12:43.221Z"
   },
   "delivery": {
    "status": "todo"
@@ -203,5 +215,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 118 shots · 8.9 min · real 56% · AI 20% · graphics 8% · stock 16% · 22 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T11:56:23.387Z"
+ "updated": "2027-01-01T13:12:43.221Z"
 }
