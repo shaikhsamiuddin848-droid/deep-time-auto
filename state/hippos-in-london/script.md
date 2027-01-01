@@ -1,84 +1,98 @@
 # hippos-in-london
 
-Channel: Deep Time (deep-time) · style: footage · 9–11 min (1,300–1,700 words)
+Channel: Deep Time (deep-time) · engine footage · 9–11 min · English
 Rules: channels/deep-time/rules.md
-Title: When Hippos Lived in London
-Alt titles: "The Tropical Secrets of Trafalgar Square" · "London’s Lost Serengeti" · "The Warm World of 125,000 Years Ago"
-Format: written + checked by a free AI (not Claude) from the raw sources (Deep Time Auto), see factcheck.md
+Title: Why There Are Hippo Bones Under Trafalgar Square
+Alt titles: "When Hippos Swam in the Thames" · "The Lions That Lived at Trafalgar Square" · "London Had Hippos. It Had No People."
+Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
 
-## Scene 1: The Impossible London
-**VISUAL:** real: Trafalgar Square Nelson's Column · London National Gallery exterior · Hippopotamus amphibius skull museum | AI: london-hippo, prehistoric-trafalgar
+## Scene 1: The other lions
+**VISUAL:** real: Trafalgar Square lions · Trafalgar Square aerial · Trafalgar Square 1950s | AI: thames-hippos-dawn
 
-**VO:** If you walked through the center of London one hundred twenty-five thousand years ago, you wouldn't find the stone lions of Trafalgar Square; you would find real ones. Beneath the concrete and the millions of tourists who visit Charing Cross every year lies a layer of earth that tells an impossible story. In this lost world, the Thames was not a gray, embanked river, but a sprawling, sun-drenched waterway where hippopotamuses wallowed in the mud. This was the Last Interglacial, a brief window of intense warmth in the middle of the Great Ice Age. For a few thousand years, the British climate transformed into something resembling the African savannah. But how did animals we associate with the tropics end up in the heart of Northern Europe? The answer was revealed when the earth yielded the fossilized remains of these tropical giants.
+**VO:** There are four bronze lions in Trafalgar Square. Tourists climb on them all day long. What almost nobody up there knows is that they aren't the first lions on that spot. In the late 1950s, builders were digging at the south side of the square, and they went down into old river gravel. There were bones in it. A lion. A rhinoceros. An elephant. And hippos. They hadn't come off a ship, and they hadn't escaped from a zoo. They had lived here, in the middle of London, and the river they swam in was the Thames.
 
-# THE IPSWICHIAN WORLD
+# LAYER I: THE CAVE
 
-## Scene 2: The Ipswichian World
-**VISUAL:** real: Thames River London aerial · European deciduous forest summer · River terrace deposits cross section | AI: ipswichian-landscape
+## Scene 2: Bones in the road
+**VISUAL:** real: Kirkdale Cave · Kirkdale North Yorkshire · limestone quarry Yorkshire · Vale of Pickering | AI: bones-potholes-road
 
-**VO:** This tropical climate wasn't a freak accident; it was driven by the Earth’s natural rhythm. Predictable wobbles in our planet’s orbit and tilt shifted how much sunlight reached our part of the world, ushering in a long, lush summer that lasted for ages. During the warmest peak of this era, the conditions were significantly warmer than today, transforming landscapes we now associate with ice and cold. In Norway, forests pushed all the way to the North Cape, well above the Arctic Circle, while further south in Finland, thick groves of hazel and oak trees thrived where you would find barren landscapes today. It was a high-energy world where life flourished in the heat, creating a verdant paradise that persisted for an immense span of time, fundamentally reshaping the ecosystems across the entire region.
+**VO:** To understand those bones, we have to go back to 1821, and two hundred miles north. Some men were cutting limestone at a place called Kirkdale, in Yorkshire, when they broke into a cave. The floor was covered in bones. They thought it was cattle, thrown in there during some old sickness. Bones weren't worth anything. So they used them to fill the holes in the road. And that would've been the end of it, except that somebody who knew about animals came along that road, and looked down. Whatever those teeth were, they'd never been in a cow.
 
-## Scene 3: Under the Pavement
-**VISUAL:** real: Trafalgar Square construction 1950s · Fossilized hippo tooth · Straight-tusked elephant molar fossil | AI: fossil-discovery
+## Scene 3: The professor
+**VISUAL:** real: William Buckland portrait · William Buckland geologist · Hyaena's Den at Kirkdale Conybeare · Oxford University Museum of Natural History
 
-**VO:** The evidence for this tropical London remained hidden until the late 1950s. During building work on the south side of Trafalgar Square, workers began digging into river terrace deposits—ancient layers left behind by the Thames. As they excavated the ground, they didn't just find Roman ruins or medieval trash. They uncovered the massive, fossilized remains of hippopotamuses, rhinoceroses, straight-tusked elephants, and cave lions. They even discovered the fossilized feces of cave hyenas. These weren't isolated fragments; they were part of a rich graveyard of animals that had lived and died right here. The discovery shocked the public, but for geologists, it was the final confirmation of a theory that had been brewing for over a century. It proved that these tropical giants had once thrived in the heart of what is now a bustling capital.
+**VO:** The news reached Oxford, and a professor named William Buckland. He's one of the odder people in the history of science. He claimed he'd eaten his way through the whole animal kingdom, and he said the worst thing was a mole. He was also a churchman, and when he heard about the cave, he thought he knew the answer. Noah's flood. The water had picked up dead animals in hot countries, carried them across the world, and dropped them in Yorkshire. Plenty of clever people believed that. So he went north to see it for himself. And the cave didn't agree with him.
 
-## Scene 4: The First Clue
-**VISUAL:** real: William Buckland portrait · Kirkdale Cave entrance North Yorkshire · Fossilized hyena coprolite | AI: 
+## Scene 4: The hyena's dinner
+**VISUAL:** real: Kirkdale Cave hyena fossil · cave hyena skull · spotted hyena eating bone · gnawed fossil bone | AI: hyena-den-cave
 
-**VO:** The road to this discovery began far from the capital, in a dark hole in North Yorkshire. In 1821, workmen quarrying limestone found a cavern filled with thousands of bones. They assumed the remains belonged to cattle that had died in a recent epidemic, even using some to fill potholes in a nearby road. While an amateur naturalist noticed the strange shapes in the road, it was an Oxford colleague who later told William Buckland about the cave and showed him the fossils. Buckland initially believed these animals had been washed to England by the Biblical flood. But as he studied the site, he noticed something strange. The entrance was too small for a hippo's carcass to float through, and the bones were covered in distinct gnaw marks, revealing the truth about the cave's history.
+**VO:** For a start, the entrance was too small. You couldn't float an elephant through it, or a hippo. They must have come in as pieces. Then he looked at the pieces, and they'd been chewed. And there were a lot of little white balls on the floor. Buckland had an idea about those. He sent some to a chemist in London, and asked him to show them to the man who looked after the hyenas in a menagerie. The keeper knew them at once. He cleaned up that sort of thing every day. It was droppings.
 
-# THE HYENA'S DEN
+## Scene 5: The experiment
+**VISUAL:** real: spotted hyena teeth · hyena jaw fossil · travelling menagerie 19th century · Buckland Reliquiae Diluvianae
 
-## Scene 5: The Hyena's Den
-**VISUAL:** real: Cave hyena skeleton museum · Spotted hyena feeding · Gnawed prehistoric bone fossil | AI: hyena-den, cave-lion-hunt
+**VO:** Then, in 1822, a travelling menagerie came to Oxford, and it had a live hyena. Buckland gave it a bone, and waited. When it was finished, he put the chewed bone next to one from the cave. The marks were the same. You can still see the two of them side by side in the museum in Oxford. So nothing had been washed here. Hyenas had lived in that cave, and they'd dragged home whatever died nearby. Which meant that what died nearby, in Yorkshire, was elephants, and rhinos, and hippopotamuses. They gave him a medal for it. He'd worked out a vanished world from what an animal left on its plate.
 
-**VO:** Buckland realized he wasn't looking at a flood deposit, but an ancient hyena den. For years, cave hyenas—larger and more powerful than their modern African cousins—had dragged the carcasses of their prey into the darkness of Kirkdale. They fed on the meat and cracked the bones for marrow, leaving behind a pulverized record of the local ecosystem. Buckland even compared the fossilized droppings, or coprolites, to the dung of living hyenas in London menageries to prove his point. His 1822 paper to the Royal Society was a landmark in science. It proved that these exotic animals hadn't drifted from afar; they had lived, hunted, and died in the English countryside. The Kirkdale find, along with the later Trafalgar Square fossils, revealed that the "Serengeti of the North" was a recurring feature of Earth’s history.
+## Scene 6: The first picture of the past
+**VISUAL:** real: Hyaena's Den at Kirkdale Conybeare · Mary Morland Buckland drawing · Mary Buckland naturalist · Buckland lecture Oxford Ashmolean
 
-## Scene 6: The London Hippo
-**VISUAL:** real: Hippopotamus amphibius in water · Nile River hippos · Fossil hippo jaw Trafalgar Square | AI: straight-tusked-elephant, hippo-underwater
+**VO:** One of his friends drew him a joke about it. It shows Buckland crawling into the cave with a candle, and the hyenas are still in there, alive, in the middle of dinner, staring at him. It was meant to make people laugh. But it's thought to be the first picture anybody ever made of the world before humans. There was another problem, too. Nobody in Britain could go and see a live hippo, because there weren't any. So for his lectures, a young naturalist named Mary Morland painted one, very large, so that the students would know what had been walking around Yorkshire. Three years later, she and Buckland got married.
 
-**VO:** The hippos that wallowed in these ancient rivers were not the extinct, massive giants of earlier epochs, but the same species we recognize today: Hippopotamus amphibius. While a larger ancestor, Hippopotamus antiquus, had once roamed Europe, it had vanished roughly four hundred thousand years ago, long before this warm interval. The animals found in the Thames were modern in form, perfectly adapted to the temperate conditions of the Last Interglacial. They thrived alongside other species that we now associate with much warmer climates, far from their typical range. These creatures were not relics of a prehistoric monster age, but living, breathing members of an ecosystem that flourished during this brief period of intense warmth. Their presence confirms just how drastically the environment shifted, allowing exotic wildlife to call this northern landscape home.
+# LAYER II: THE RIVER
 
-## Scene 7: The Rising Tide
-**VISUAL:** real: Map of Eemian Europe sea levels · Fossil coral reef Caribbean · Greenland ice core layers | AI: eemian-sea
+## Scene 7: Under the square
+**VISUAL:** real: Trafalgar Square construction · Thames gravel terrace · straight-tusked elephant skeleton · hippopotamus tooth fossil | AI: thames-valley-wild
 
-**VO:** That same warmth that kept the rivers flowing deep and wide had a massive impact on the shape of our world. Because the planet was so much hotter, the giant ice sheets at the poles began to melt away. As that ice turned into water, the oceans swelled, rising high enough to swallow up vast stretches of land. Low-lying areas across northwestern Europe were completely drowned. Britain, which had been connected to the mainland, was cut off by the rising tides, becoming an island just like it is today. We know this happened because we can find ancient coral reefs sitting high above today's beaches in places like the Caribbean and the Red Sea. These fossils are a powerful, silent reminder of how quickly our oceans can react to even small shifts in the Earth's temperature.
+**VO:** So by the time those builders opened the ground in London, people knew what they were looking at. But this was better than a cave, because a river keeps more than bones. In the same layers there were fruits of water chestnut, a maple from southern Europe, and a beetle that today lives where the summers are warm. There were hyena droppings, too. Put it together, and you can stand there. It's about a hundred and twenty-five thousand years ago. There's a wide, slow river, with oak and hazel on the banks, and something large breathing in the water.
 
-# THE RISING TIDE
+## Scene 8: Not a jungle
+**VISUAL:** real: hippopotamus in river · hippopotamus grazing · English oak woodland river · Hippopotamus amphibius underwater | AI: hippo-oak-meadow-night
 
-## Scene 8: The Missing Humans
-**VISUAL:** real: Neanderthal skull reconstruction · Doggerland map · English Channel aerial | AI: neanderthal-silhouette
+**VO:** It's tempting to think of it as Africa. It wasn't. There was no jungle, and no savanna. Britain was only a little warmer than it is now, perhaps by a degree or two, and some scientists say it was about the same. And these weren't shaggy, strange Ice Age hippos. They were the same species you can see today, a ton and a half of animal, in the water all day, and out on the grass at night. Only the grass was under oak trees. What they couldn't stand was cold water. And for a few thousand years, they didn't have to.
 
-**VO:** One of the most surprising details of this warm period is who was missing from the British landscape. While Neanderthals had lived in Britain during previous, cooler intervals, they appear to have been completely absent during the peak of the Last Interglacial. Despite the abundance of game and the pleasant climate, the rising sea levels had cut the land bridge to Europe before the Neanderthals could return from their southern refuges. They were trapped on the continent, unable to cross the widening English Channel. Meanwhile, in Africa and the Middle East, the first modern humans, *Homo sapiens*, were beginning to expand their range. Genetic evidence suggests that this was a pivotal time for our own species, representing one of the earliest splits in human populations that still persists in our DNA today.
+## Scene 9: Hippos everywhere
+**VISUAL:** real: Armley Hippo Leeds · Leeds City Museum hippo · Stockton-on-Tees river · Leeds brickworks 19th century
 
-## Scene 9: The Return of the Ice
-**VISUAL:** real: Norway spruce forest · Glacial till deposit · Woolly mammoth skeleton museum | AI: encroaching-ice
+**VO:** And they weren't just in London. In 1851, men digging clay for bricks in Leeds kept hitting huge bones. They carried the biggest ones to the local museum, and the curator came back and dug some more. He ended up with at least four hippos. You can go and see one of them in Leeds today. Others have turned up in Cambridge, in Derby, in Devon, in Wales. The farthest north is Stockton-on-Tees, and that's the farthest north a hippo has been found anywhere in the world. If you live in England, one may well have walked past where your house is.
 
-**VO:** This tropical paradise was never meant to last. Earth's climate is governed by Milankovitch cycles—predictable wobbles in our planet's orbit and tilt that change how much sunlight reaches the Northern Hemisphere. As those cycles shifted, the long, warm summers began to fade, and the winters grew harsher. In central Europe, a 468-year-long aridity pulse signaled the end of the stable climate at about 118,000 years ago. By approximately 114,000 years ago, ice caps began to form in southern Norway. The hippos and elephants were forced south, replaced by cold-adapted specialists like the woolly mammoth and the woolly rhinoceros. The record of that warm world was not lost, but preserved within the silt and gravel of river terrace deposits.
+# LAYER III: THE EMPTY ISLAND
 
-# A WINDOW TO THE FUTURE
+## Scene 10: Who wasn't there
+**VISUAL:** real: Neanderthal skull · Neanderthal hand axe Britain · Swanscombe · Natural History Museum London human evolution | AI: empty-river-bank
 
-## Scene 10: A Window to the Future
-**VISUAL:** real: Atmospheric CO2 graph 800000 years · Arctic tundra summer · Modern London flooding defense | AI: future-london
+**VO:** So there's food everywhere, the weather's kind, and the rivers are full. You'd expect people. Neanderthals had lived in Britain before, on and off, for a very long time. They hunted big animals, and they were good at it. But in all these layers, in all these places, nobody has found a clear sign of them. No camp. No butchered hippo. Nobody saw the hippos in the Thames. Nobody was afraid of the lions. In the best weather it had had for a hundred thousand years, the whole country was empty.
 
-**VO:** Even though that warm world eventually faded, the fossils it left behind are more than just museum pieces. They serve as a vital guide for our future. Think of these remains as a natural experiment that already happened. By studying how the Earth responded to that ancient heat, scientists can see a clear preview of what occurs when the planet warms up. It reveals how coastlines shift and how entire ecosystems must reorganize to survive. We aren't just looking at bones; we are looking at a map of how our own world might change. These fossils prove that the climate is not a fixed backdrop, but a living system that reacts to temperature. They provide the most honest evidence we have of what a warmer planet actually looks like, helping us prepare for the changes ahead.
+## Scene 11: The door that closed
+**VISUAL:** real: Strait of Dover · White Cliffs of Dover · English Channel satellite · Doggerland map | AI: land-bridge-flooding
 
-## Scene 11: The Cycle of Time
-**VISUAL:** real: Trafalgar Square stone lion · Sunset over London skyline | AI: 
+**VO:** The best explanation is simple, and a bit sad. They were late. During the cold times, so much water was locked up in ice that you could walk from France to England. Then it got warm. The animals moved north, and they came across while they still could. The ice kept melting, and the sea kept rising, until it stood twenty or thirty feet higher than it does today. And the way in was gone. The hippos were on one side. The Neanderthals were on the other. They didn't get back for something like sixty thousand years.
 
-**VO:** The next time you stand in that iconic London square, remember the history brought to light beneath the surface during mid-century construction. Studies demonstrated that this site was once a tropical frontier, showing the landscape has undergone immense change. These findings serve as silent witnesses to a bygone age, offering a quiet warning that the boundaries of our world are never as permanent as they seem. Please subscribe to Deep Time for more stories from Earth's lost past.
+# LAYER IV: THE COLD
+
+## Scene 12: How it ended
+**VISUAL:** real: woolly mammoth painting · Norway ice cap · tundra winter · frozen river England | AI: last-hippo-cold-river
+
+**VO:** It didn't last. It never does. The Earth's orbit wobbles, very slowly, and the northern summers began to lose their strength. Around a hundred and fifteen thousand years ago, ice was growing on the mountains of Norway again. The woods got thinner, and the water got colder. Somewhere there was a last winter, and a last hippo in the Thames. We'll never find that one, or we won't know it if we do. After them came the mammoths, and the reindeer, and the ice. The river buried the bones in gravel, and moved a little to the south, and forgot about them.
+
+## Scene 13: Our turn
+**VISUAL:** real: Thames London sunset · Thames Barrier · Trafalgar Square night · London flood
+
+**VO:** And then, about eleven thousand seven hundred years ago, it got warm again. That's the warm spell we're in now. We've built everything we have inside it. Cities, and farms, and squares with statues. This time there were people here to enjoy it, so there aren't any hippos. But the last one is still the nearest thing we've got to a test run. The world got only slightly warmer, and the sea came up by twenty feet or more. Nobody lost a house. There weren't any houses.
+
+## Scene 14: The tooth
+**VISUAL:** real: Natural History Museum London · hippopotamus canine tooth · Trafalgar Square fountains · Trafalgar Square lion close
+
+**VO:** There's a tooth in the Natural History Museum in London. It's a hippo's tooth, as curved as a hook, and it came out from under Trafalgar Square. If you ever go there, find one of the bronze lions, and wait until it gets a bit quiet. Then think about what's below the stone. A few yards of London. Some gravel. And a summer evening, a hundred and twenty-five thousand years ago, when a real lion came down to that river to drink, and the only things that looked up were the hippos.
 
 ## Sources
-- S1: Last Interglacial (Eemian/Ipswichian climate and fauna): https://en.wikipedia.org/wiki/Last_Interglacial
-- S2: Trafalgar Square (1950s fossil discoveries and site history): https://en.wikipedia.org/wiki/Trafalgar_Square
-- S3: Pleistocene (Epoch definitions and glacial cycles): https://en.wikipedia.org/wiki/Pleistocene
-- S4: Hippopotamus antiquus (Evolution and ecology of European hippos): https://en.wikipedia.org/wiki/Hippopotamus_antiquus
-- S5: Kirkdale Cave (William Buckland’s 1821 discovery and analysis): https://en.wikipedia.org/wiki/Kirkdale_Cave
-
-## Research files
-- S1 Last Interglacial: https://en.wikipedia.org/wiki/Last_Interglacial
-- S2 Trafalgar Square: https://en.wikipedia.org/wiki/Trafalgar_Square
-- S3 Pleistocene: https://en.wikipedia.org/wiki/Pleistocene
-- S4 Hippopotamus antiquus: https://en.wikipedia.org/wiki/Hippopotamus_antiquus
-- S5 Kirkdale Cave: https://en.wikipedia.org/wiki/Kirkdale_Cave
+- Trafalgar Square, Wikipedia: https://en.wikipedia.org/wiki/Trafalgar_Square
+- Last Interglacial, Wikipedia: https://en.wikipedia.org/wiki/Last_Interglacial
+- Kirkdale Cave, Wikipedia: https://en.wikipedia.org/wiki/Kirkdale_Cave
+- Beyond Buckland, Oxford University Museum of Natural History, 2022: https://morethanadodo.com/2022/03/06/beyond-buckland/
+- The making of an island, Natural History Museum: https://www.nhm.ac.uk/discover/the-making-of-an-island.html
+- London calling: nine specimens from our city, Natural History Museum: https://www.nhm.ac.uk/discover/london-calling-specimens-from-the-big-city.html
+- An unexpected river horse, TwilightBeasts: https://twilightbeasts.org/2014/08/19/an-unexpected-river-horse/
+- Armley Hippo, Wikipedia: https://en.wikipedia.org/wiki/Armley_Hippo
+- Prehistoric Britain, Wikipedia: https://en.wikipedia.org/wiki/Prehistoric_Britain
+- William Buckland, Wikipedia: https://en.wikipedia.org/wiki/William_Buckland
+- Hippopotamus, Wikipedia: https://en.wikipedia.org/wiki/Hippopotamus

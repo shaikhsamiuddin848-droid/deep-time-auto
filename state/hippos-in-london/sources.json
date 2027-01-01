@@ -2,36 +2,78 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "Last Interglacial",
-  "url": "https://en.wikipedia.org/wiki/Last_Interglacial",
-  "file": "wiki-Last_Interglacial.txt"
- },
- {
-  "id": "S2",
-  "kind": "wikipedia",
-  "title": "Trafalgar Square",
+  "title": "Trafalgar Square, Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Trafalgar_Square",
   "file": "more-10.txt"
  },
  {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Last Interglacial, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Last_Interglacial",
+  "file": "wiki-Last_Interglacial.txt"
+ },
+ {
   "id": "S3",
   "kind": "wikipedia",
-  "title": "Pleistocene",
-  "url": "https://en.wikipedia.org/wiki/Pleistocene",
-  "file": "more-11.txt"
+  "title": "Kirkdale Cave, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kirkdale_Cave",
+  "file": "more-19.txt"
  },
  {
   "id": "S4",
-  "kind": "wikipedia",
-  "title": "Hippopotamus antiquus",
-  "url": "https://en.wikipedia.org/wiki/Hippopotamus_antiquus",
-  "file": "more-13.txt"
+  "kind": "web",
+  "title": "Beyond Buckland, Oxford University Museum of Natural History, 2022",
+  "url": "https://morethanadodo.com/2022/03/06/beyond-buckland/",
+  "file": "web-26.md"
  },
  {
   "id": "S5",
+  "kind": "web",
+  "title": "The making of an island, Natural History Museum",
+  "url": "https://www.nhm.ac.uk/discover/the-making-of-an-island.html",
+  "file": "web-22.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "London calling: nine specimens from our city, Natural History Museum",
+  "url": "https://www.nhm.ac.uk/discover/london-calling-specimens-from-the-big-city.html",
+  "file": "web-20.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "An unexpected river horse, TwilightBeasts",
+  "url": "https://twilightbeasts.org/2014/08/19/an-unexpected-river-horse/",
+  "file": "web-24.md"
+ },
+ {
+  "id": "S8",
   "kind": "wikipedia",
-  "title": "Kirkdale Cave",
-  "url": "https://en.wikipedia.org/wiki/Kirkdale_Cave",
-  "file": "more-19.txt"
+  "title": "Armley Hippo, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Armley_Hippo",
+  "file": "web-23.md"
+ },
+ {
+  "id": "S9",
+  "kind": "wikipedia",
+  "title": "Prehistoric Britain, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Prehistoric_Britain",
+  "file": "more-18.txt"
+ },
+ {
+  "id": "S10",
+  "kind": "wikipedia",
+  "title": "William Buckland, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/William_Buckland",
+  "file": "web-30.md"
+ },
+ {
+  "id": "S11",
+  "kind": "wikipedia",
+  "title": "Hippopotamus, Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+  "file": "more-9.txt"
  }
 ]
