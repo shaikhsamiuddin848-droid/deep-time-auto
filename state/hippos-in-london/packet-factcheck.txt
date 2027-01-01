@@ -1,0 +1,1065 @@
+You are the writer and fact checker for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs): voiceover-only films about Earth's lost past and the discoveries that revealed it.
+TOPIC: Hippos in London (last interglacial)
+ANGLE: Trafalgar Square fossils from the warm interglacial ~125,000 years ago and what a slightly warmer world looked like
+WORKING TITLE: When Hippos Lived in London
+Below: the channel rules, and the RAW SOURCES (Wikipedia + the papers, agencies and museum pages they cite).
+
+YOUR JOB: write the full narration of a 9–11 minute documentary, using ONLY facts in the RAW SOURCES.
+- 9–12 scenes (aim 11). Each scene = ONE paragraph of spoken narration, ~120–160 words; the last scene ~70 words. TOTAL 1,380–1,640 words (the voice reads ~150 words a minute; the video must stay UNDER 12 minutes). One strong story, no filler.
+- Structure: cold open (first 30 s: drop into the past world + ONE impossible true fact + the question; no greeting) → the world as it was (second person allowed: "If you stood here 90 million years ago…") → how we found out (first clue → the people/expedition → the core/fossil/scan → the paper, real scientists named) → what it changed ("we were wrong about…": old idea vs new evidence; where scientists still argue, give both sides) → today's stake → a quiet memorable last line (at most one short subscribe line).
+- A fresh question or reveal every 1–2 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
+- American spelling; miles/feet/°F first with metric after; "million years ago" spelled out; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
+- Title: ≤ 60 characters, honest curiosity ("When ___ Was ___", "We Were Wrong About ___", "What They Found Inside ___", "The ___ That Shouldn't Exist"); never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS / emoji.
+- CHAPTERS: 4–6 chapter cards ("LAYER I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (fossils, cores, ships, sites, museum specimens, maps, the real scientists' institutions; never a different site posing as this one).
+- RENDERS: 16–28 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: past landscapes, extinct animals, deep sea, cut-aways, ice-sheet interiors, the moment of an event. NEVER a real or named person (no scientists, explorers, crews' faces); anonymous prehistoric people only as silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
+- SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+2: …
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+1 | other-name | prompt
+(scene number | name | prompt; 16–28 lines)
+<<<SOURCES>>>
+- Author et al. YEAR, Journal (what it showed): https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: 5.96–5.33 million years ago"), what you changed from the draft and why, and what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Deep Time: channel rules
+
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
+New faceless Earth-discovery channel, set up 2026-12-09 from the niche study in `channels/_research/discovery-niche.md` (New Nature, Astrum Earth, Mr. Science: ~1M+ median views with honest curiosity titles and cinematic visuals). Read `profile.json` first.
+
+## Lane (vs. Strange Earth)
+- **Deep Time = Earth's lost past and the discoveries that revealed it**: past worlds, ancient climates, giant animals, impacts, ice ages, oldest rocks/ice/water, lost land, mass extinctions, early humans' world (never real named people).
+- **Strange Earth = strange real places as they are today.** If a topic sits on both topic lists, it is made on one channel only (check both `topics.md` before starting).
+
+## Format (fixed)
+- **Voiceover only.** No AI avatar, no presenter, no talking head, no split-screen host (user decision 2026-12-09).
+- **25–35 min**, script **3,000–5,000 words** (aim ~4,000). Never pad: if the story runs out at 22 min, add a second discovery thread, not filler.
+- 1920×1080, calm British narrator (ai33 **George**, see profile), slow premium pace, a cut every **5–7 s**.
+- One video a week at most; quality over quantity.
+
+## Script structure
+1. **Cold open (0:00–0:30)**: drop straight into the place/past world + one "impossible" true fact + the question. No "Welcome to Deep Time", no channel intro, no "in this video".
+2. **The world as it was** (immersive, second person allowed: "If you stood here 90 million years ago…").
+3. **How we found out**: the discovery story in order (first clue → the people/expedition → the drill core / fossil / scan → the paper). Real scientists are named and quoted from their papers/interviews; they are never AI-drawn.
+4. **What it changed** ("We were wrong about…"): the old idea vs the new evidence. Where scientists still argue, say so and give both sides.
+5. **Today's stake**: why it matters now (climate, sea level, a new expedition, a race, a risk). End on a quiet, memorable line, then a one-line subscribe ask at most.
+- 5–8 chapters, each with a chapter card. Every 2–3 min a fresh question or reveal to keep retention.
+- **Every claim true and sourced** (paper, agency, museum). Numbers checked twice. Use "scientists think / the evidence suggests" where it isn't settled. No made-up quotes, no invented "NASA said".
+- AI text via OmniRoute (`npm run llm`) is a draft only; Claude checks every fact and every line against these rules.
+
+## Titles
+- Honest curiosity, short (≤ ~60 chars). Winning formats:
+  - "When Antarctica Was a Jungle" / "When the Mediterranean Dried Up"
+  - "We Were Wrong About Megalodon"
+  - "What They Found Inside the Oldest Ice on Earth"
+  - "The Crater That Shouldn't Exist"
+- **Never**: NASA CONFIRMED, SHOCKING, BREAKING, UNREAL, WATCH NOW, "scientists are terrified", all caps, emoji, fake urgency, claims the video doesn't prove.
+- "(4K)" or "(No AI narration)" are not used: the visuals include AI renders and we say so.
+
+## Thumbnails
+- One big cinematic visual (a photoreal past-world render or a striking real photo), dark obsidian edges.
+- **2–4 words** in wide-spaced **Cinzel**, limestone white, one word in lichen green; optional tiny Plex Mono era tag ("66 MILLION YEARS AGO").
+- No arrows, red circles, news bars, logos (NASA/CNN/etc.), shocked faces, real people. Premium and quiet beats loud.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Visuals
+- **At least a third real material**: expedition/ship footage, fossils, cores, dig sites, NASA/NOAA/USGS/NSF imagery, museum photos, maps (`npm run archive`, agency media libraries; credits in `projects/deep-time/<video>/footage/credits.json`).
+- **AI renders** (`npm run kaggle`) for the past and the unseeable: ancient landscapes, extinct animals, cut-aways, deep sea, ice-sheet interiors. Photoreal, nature-documentary framing. Tag **AI RECONSTRUCTION** small in a corner when a render could pass for a photo.
+- **Never AI-generate real people** (scientists, explorers, any named person). Anonymous prehistoric humans only from behind/silhouette, never presented as a specific individual.
+- Stock (`npm run footage`) only when it honestly matches what is said (generic ocean/ice/rock is fine with general narration; never stock of a different site posing as the real one).
+- No fake news bars, LIVE tags, channel logos of real broadcasters or agencies over footage.
+- Vary shot types: render, real photo, map/globe, core-sample cut-away, era strip, big number, real footage — never two of the same in a row for long.
+
+## Look (must stay distinct, see `channels/STYLES.md`)
+- Colours: obsidian black, basalt grey, limestone white, **lichen green** accent, iron-oxide red only for danger/extinction moments.
+- Fonts: Cinzel (titles, wide-spaced), IBM Plex Sans (text), IBM Plex Mono (eras, numbers, data).
+- Signature graphics: **era strip** (geologic-time ribbon with sliding marker), **core sample** cut-away, **then/now globe**, **LAYER I** chapter cards with a strata wipe, Plex Mono count-ups.
+- Never reuse another channel's cards: no DOC cards, no Strange Earth pin tags/parchment, no Last Light CHAPTER cards, no Impact Desk paper.
+
+## Audio
+- Voice: ai33 George (`elevenlabs_JBFqnCBsd6RMkjVDRZzb`), speed 1.0. Check credits before voicing a 4,000-word script.
+- Music: own set in `music/deep-time/` (ambient wonder / slow cinematic / low tension), −20 dB under voice, switch per chapter with 4 s crossfades. Licensed only (Epidemic Sound or CC BY with credit).
+- Light SFX only (wind, water, distant rumble) under renders; no whooshes on every cut.
+- Final loudness −14 LUFS; captions `.srt` delivered with the video.
+
+## Publishing
+- Description: 2-line hook (no clickbait), chapters, **sources** (papers with year, agencies, museums), footage/photo credits, music credit, AI disclosure line + footer from profile.json.
+- Tick YouTube's "altered or synthetic content" box when AI renders are realistic.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Last Interglacial
+https://en.wikipedia.org/wiki/Last_Interglacial
+
+Last Interglacial
+https://en.wikipedia.org/wiki/Last_Interglacial
+
+The Last Interglacial was the interglacial period that began about 130,000 years ago at the end of the Penultimate Glacial Period, and ended about 115,000 years ago at the beginning of the Last Glacial Period. It corresponds to Marine Isotope Stage 5e. It was the second-to-latest interglacial of the current Ice Age, the most recent being the Holocene which extends to the present day (having followed the Last Glacial Period). During the Last Interglacial, the proportion of CO2 in the atmosphere was about 280 parts per million. The Last Interglacial was one of the warmest periods of the last 800,000 years, with temperatures comparable to and at times warmer (by up to on average 2 degrees Celsius) than the contemporary Holocene interglacial, with the maximum sea level being up to 6 to 9 metres higher than at present, with global ice volume likely also being smaller than the Holocene interglacial.
+The Last Interglacial is known as the Eemian in northern Europe (sometimes used to describe the global interglacial), Ipswichian in Britain, the Mikulino (also spelled Milukin) interglacial in Russia, the Kaydaky in Ukraine, the Valdivia interglacial in Chile, and the Riss-Würm interglacial in the Alps. Depending on how a specific publication defines the Sangamonian of North America, the Last Interglacial is equivalent to either all or part of it.
+The period falls into the Middle Paleolithic and is of some interest for the evolution of early modern humans, who were present in West Asia (the Skhul and Qafzeh hominins) as well as in Southern Africa by this time, representing the earliest split of modern human populations that persists to the present time (associated with mitochondrial haplogroup L0). As the most recent point in time with a climate comparable to the Holocene, the Last Interglacial is also of relevance as a point of reference (baseline) for nature conservation.
+
+
+== Definition ==
+ The Last Interglacial was first recognized from boreholes in the area of the city of Amersfoort, Netherlands, by Pieter Harting (1875). He named the beds "Système Eémien", after the river Eem on which Amersfoort is located. Harting noticed the marine molluscan assemblages to be very different from the modern fauna of the North Sea. Many species from the Last Interglacial layers nowadays show a much more southern distribution, ranging from South of the Strait of Dover to Portugal (Lusitanian faunal province) and even into the Mediterranean (Mediterranean faunal province). More information on the molluscan assemblages is given by Lorié (1887), and Spaink (1958). Since their discovery, Last Interglacial beds in the Netherlands have mainly been recognized by their marine molluscan content combined with their stratigraphical position and other palaeontology. The marine beds there are often underlain by tills that are considered to date from the Saale glaciation and overlain by local fresh water or wind-blown deposits from the Weichselian glaciation. In contrast to, for example, deposits in Denmark, the Last Interglacial deposits in the type area have never been found overlain by tills, nor in ice-pushed positions.
+Van Voorthuysen (1958) described the foraminifera from the type site, whereas Zagwijn (1961) published the palynology, providing a subdivision of this stage into pollen stages. At the end of the 20th century, the type site was re-investigated using old and new data in a multi-disciplinary approach (Cleveringa et al., 2000). At the same time, a parastratotype was selected in the Amsterdam glacial basin in the Amsterdam-Terminal borehole and was the subject of a multidisciplinary investigation (Van Leeuwen et al., 2000). These authors also published a U/Th age for late Last Interglacial deposits from this borehole of 118,200 ± 6,300 years ago. A historical review of Dutch Last Interglacial research is provided by Bosch, Cleveringa and Meijer, 2000.
+
+
+== Climate ==
+
+
+=== Global temperatures ===
+The Last Interglacial climate is believed to have been warmer than the current Holocene. The temperature of the Last Interglacial peaked during the early part of the period, around 128,000 to 123,000 years Before Present, before declining during the latter half of the period. Changes in the Earth's orbital parameters from today (greater obliquity and eccentricity, and perihelion), known as Milankovitch cycles, probably led to greater seasonal temperature variations in the Northern Hemisphere. As the Last Interglacial cooled, pCO2 remained stable.
+During the northern summer, temperatures in the Arctic region were about 2–4 °C higher than in 2011. The Arctic Last Interglacial climate was highly unstable, with pronounced temperature swings revealed by δ18O fluctuations in Greenlandic ice cores, though some of the instability inferred from Greenland ice core project records may be a result of mixing of Last Interglacial ice with ice from the preceding or succeeding glacial intervals.
+The warmest peak of the Last Interglacial was around 125,000 years ago, when forests reached as far north as North Cape, Norway (which is now tundra) well above the Arctic Circle at 71°10′21″N 25°47′40″E. Hardwood trees such as hazel and oak grew as far north as Oulu, Finland. At the peak of the Last Interglacial, the Northern Hemisphere winters were generally warmer and wetter than now, though some areas were actually slightly cooler than today.  A cooling event similar to but not exactly mirroring the 8.2-kiloyear event is recorded from Beckentin during the E5 phase of the Eemian, some 6,290 years after the start of interglacial afforestation. A 2018 study based on soil samples from Sokli in northern Finland identified abrupt cold spells ca. 120,000 years ago caused by shifts in the North Atlantic Current, lasting hundreds of years and causing temperature drops of a few degrees and vegetation changes in these regions. In Northern Europe, winter temperatures rose over the course of the Last Interglacial while summer temperatures fell. During an insolation maximum from 133,000 to 130,000 BP, meltwater from the Dnieper and Volga caused the Black and Caspian Seas to connect. During the middle of the Last Interglacial, a weakened Atlantic Meridional Overturning Circulation (AMOC) began to cool the eastern Mediterranean region. The period closed as temperatures steadily fell to conditions cooler and drier than the present, with a 468-year-long aridity pulse in central Europe at about 116,000 BC, and by 112,000 BC, ice caps began to form in southern Norway, marking the start of a new glacial period. The Eemian lasted about 1,500 to 3,000 years longer in Southern Europe than in Northern Europe. Kaspar et al. (GRL, 2005) performed a comparison of a coupled general circulation model (GCM) with reconstructed Last Interglacial temperatures for Europe. Central Europe (north of the Alps) was found to be 1–2 °C (1.8–3.6 °F) warmer than present; south of the Alps, conditions were 1–2 °C cooler than today. The model (generated using observed greenhouse gas concentrations and Last Interglacial orbital parameters) generally reproduces these observations, leading them to conclude that these factors are enough to explain the Last Interglacial temperatures. δ18OCO3 measurements from equid teeth at Neumark-Nord 2 in Germany suggest that European summers were about 5 °C warmer than present.
+Meltwater pulse 2B, approximately 133,000 BP, substantially weakened the Indian Summer Monsoon (ISM).
+Trees grew as far north as southern Baffin Island in the Canadian Arctic Archipelago: currently, the northern limit is further south at Kuujjuaq in northern Quebec. Coastal Alaska was warm enough during the summer due to reduced sea ice in the Arctic Ocean to allow Saint Lawrence Island (now tundra) to have boreal forest, although inadequate precipitation caused a reduction in the forest cover in interior Alaska and Yukon Territory despite warmer conditions. The prairie-forest boundary in the Great Plains of the United States lay further west near Lubbock, Texas, whereas the current boundary is near Dallas.
+
+Interglacial conditions ended on Antarctica while the Northern Hemisphere was still experiencing warmth.
+
+
+== Sea level ==
+
+Sea level at peak was probably 6 to 9 metres (20 to 30 feet) higher than today, with Greenland contributing 0.6 to 3.5 m (2.0 to 11.5 ft), thermal expansion and mountain glaciers contributing up to 1 m (3.3 ft), and an uncertain contribution from Antarctica. A 2007 study found evidence that the Greenland ice core site Dye 3 was glaciated during the Last Interglacial, which implies that Greenland could have contributed at most 2 m (6.6 ft) to sea level rise. Recent research on marine sediment cores offshore of the West Antarctic Ice Sheet suggest that the sheet melted during the Last Interglacial, and that ocean waters rose as fast as 2.5 meters per century. Global mean sea surface temperatures are thought to have been higher than in the Holocene, but not by enough to explain the rise in sea level through thermal expansion alone, and so melting of polar ice caps must also have occurred.
+Because of the sea level drop since the Last Interglacial, exposed fossil coral reefs are common in the tropics, especially in the Caribbean and along the Red Sea coastlines. These reefs often contain internal erosion surfaces showing significant sea level instability during the Last Interglacial.
+
+Along the Central Mediterranean Spanish coast, sea levels were comparable to those of the present. Due to high sea levels, Fennoscandia formed an island during the Last Interglacial because of a seaway passage existing between the Gulf of Finland of the Baltic Sea and the White Sea of Russia, resulting in the Baltic Sea (sometimes referred to as the Eemian Sea during this time period) having a much higher salinity (salt content) than today, with the coastline of the Baltic Sea also being considerably further inland relative to today's coastlines, with Jutland also forming an island. Vast areas of northwestern Europe and the West Siberian Plain were also inundated.
+
+
+== Fauna ==
+
+The warmness of the interval allowed temperate-adapted taxa to extend their range considerably northward, with the range of the hippopotamus (Hippopotamus amphibius) notably extending as far north as Stockton-on-Tees in northern England, though their range outside of southern Europe did not extend much further east than the Rhine. The temperate landscapes of Europe were inhabited by large now extinct megafauna including the straight-tusked elephant (Palaeoloxodon antiquus), the narrow-nosed rhinoceros (Stephanorhinus hemitoechus), Merck's rhinoceros (Stephanorhinus kirchbergensis), Irish elk (Megaloceros giganteus) and aurochs (Bos primigenius), alongside still-living species like red deer (Cervus elaphus), fallow deer (Dama dama), roe deer (Capreolus capreolus) and wild boar (Sus scrofa), with predators including lions (the extinct Panthera spelaea) and cave hyenas (Crocuta (Crocuta) spelaea), brown bears (Ursus arctos) and wolves (Canis lupus). The Last Interglacial ecosystems of Europe, which existed prior to the global wave of megafauna extinctions that occurred during the following Last Glacial Period, has been suggested as a "baseline" reference point for the analysis and restoration of modern European ecosystems.
+Due to having higher water temperatures than today, the Mediterranean Sea was colonised during the Last Interglacial by now exotic species of marine invertebrates of the "Senegalese Fauna", such as the conch Thetystrombus latus, the cone snail Conus ermineus and the sea snail Linatella caudata, currently only found much further south in the tropical waters of the Atlantic, including off the coast of West Africa.
+Following the melting of the Laurentide Ice Sheet, a number of North American megafauna species migrated northwards to inhabit northern Canada and Alaska during the Last Interglacial, including the American camel Camelops hesternus, mastodons (genus Mammut) the large ground sloth Megalonyx jeffersonii, and the bear sized giant beaver Castoroides, with the lower latitudes of Canada being inhabited (in addition to the aforementioned taxa) by species like Columbian mammoth (Mammuthus columbi), stag-moose (Cervalces), and the llama Hemiauchenia. The steppe bison (Bison priscus) migrated into the heartlands of North America from Alaska at the beginning of the Last Interglacial, giving rise to the giant long-horned bison Bison latifrons (which is first known from the Snowmass site in Colorado, dating to around 120,000 years ago) and ultimately all North American bison species, and marking the beginning of the Rancholabrean faunal age in North America. Also during this time period the American lion (Panthera atrox) appeared and become widespread across North America, having descended from populations of the Eurasian cave lion (Panthera spelaea) that had migrated into Alaska during the preceding Penultimate Glacial Period.
+The range of cold-adapted taxa like the woolly mammoth (Mammuthus primigenius) contracted towards refugia, in the case of the woolly mammoth likely the far north of Siberia. Genetic analysis indicates that the population of woolly rhinoceros substantially declined during this period, though suitable habitat remained in the Altai and Russian Far East, and there is some evidence woolly rhinoceroses inhabited habitats considerably warmer than they are typically associated with during the Last Interglacial, such as at the Neumark-Nord locality in central Germany, where it occurs alongside temperate-adapted fauna.
+
+
+== Paleoanthropology ==
+Neanderthals managed to colonise the higher latitudes of Europe during this time interval, after having retreated from the region due to unfavourable conditions during the Penultimate Glacial Period. However, unlike previous interglacials, they were absent from Britain, likely due to Britain being an island during this time. During the Last Interglacial, Neanderthals engaged in a variety of food-gathering activities, including fishing, as well as big-game hunting, including the largest animals living in Europe at the time, straight-tusked elephants. Modern humans were present outside Africa in Arabia during this interval, as far east as the Persian Gulf.
+
+
+
+### SOURCE S2: Hippopotamus antiquus
+https://en.wikipedia.org/wiki/Hippopotamus_antiquus
+
+Hippopotamus antiquus
+https://en.wikipedia.org/wiki/Hippopotamus_antiquus
+
+Hippopotamus antiquus is an extinct species of the genus Hippopotamus that ranged across Europe and parts of West Asia during the Early and Middle Pleistocene (from around 2.1 million to 400,000 years ago). It was considerably larger than the living hippopotamus (Hippopotamus amphibius), which replaced H. antiquus in Europe following its extinction.
+
+
+== Taxonomy ==
+Hippopotamus antiquus was erected in 1822 by French paleontologist Anselme Gaëtan Desmarest, based on remains collected from the Upper Valdarno region of Tuscany in northern Italy. The lectotype specimen is IGF 1043, a largely complete skeleton collected from the Upper Valdarno, which is on display at the Natural History Museum of the University of Florence and first described in 1820 by Italian paleontologist Filippo Nesti, who served as the museum's curator and had collected the specimen some time prior, though it is unclear whether the skeleton is of a single animal or a composite of multiple individuals. The taxonomy of European Pleistocene hippopotamuses was historically confused, with several named species now being generally recognised as synonyms of H. antiquus, including H. major, erected by Georges Cuvier in 1824 for relatively large Early-Middle Pleistocene hippopotamuses, and Hippopotamus tibernius, named by P. Mazza in 1991 for relatively small Middle Pleistocene specimens.
+
+
+== Evolution ==
+H. antiquus is suggested to be closely related to the African species Hippopotamus gorgops, and may be a descendant of that species. H. gorgops is indeed so morphologically similar to H. antiquus that some scholars suggest that they should be considered the same species. The oldest records of H. antiquus date to the Early Pleistocene, around 2.1-2 million years ago, which are found in Italy and Greece. The earliest specimens in the Iberian Peninsula date to around 1.7 million years ago. H. antiquus first became widespread north of the Alps around 1.1 to 1 million years ago, as evidenced from specimens found dating to this time in France, Germany, the Netherlands and southern Britain. The youngest remains of the species are from Condeixa in Portugal, suggested to date to approximately 400,000 years ago, and Malagrotta in central Italy, dating to 450-380,000 years ago. Later records of the genus Hippopotamus in Europe are believed to belong to the modern hippopotamus (Hippopotamus amphibius). The earliest generally accepted record of H. amphibius in Europe is around 500,000 years old, and it is therefore possible that H. antiquus and H. amphibius coexisted in Europe from 500-400,000 years ago, though this is uncertain.
+The Cretan dwarf hippopotamus (H. creutzburgi) is believed to have evolved from H. antiquus through the process of insular dwarfism on the island of Crete. The extinct Cyprus dwarf hippopotamus (H. minor) may also derive from H. antiquus, but this is uncertain.
+
+
+== Description ==
+
+H. antiquus was the largest species within the genus Hippopotamus. Regression analyses based on bone dimensions have variously suggested body mass ranges for H. antiquus individuals spanning from around 1,600 to 4,700 kilograms (3,500 to 10,400 lb), however, the accuracy of these estimates have been questioned, with it possible for regression estimates to seriously both under and overestimate body mass. Volumetric estimates  based on creating 3D models from mounted skeletons, which are thought to be more accurate, suggests a body mass of around 3,174 kilograms (6,997 lb) for the lectotype IGF 1043 skeleton of H. antiquus on display at the Natural History Museum of the University of Florence, around double the weight of the average specimen of the living common hippopotamus (H. amphibius). The species exhibited size variability, with individuals from the late Early Pleistocene and Middle Pleistocene (from around 1.2-1 million years ago onwards) being smaller on average than those from earlier in the Early Pleistocene, and more comparable in size with H. amphibius. The size of H. antiquus likely varied to due factors such as climate (including temperature and precipitation) and food availability. There is also variation due to sexual dimorphism, including in the shape of the lower jaw and the size of the canines.
+In comparison to modern Hippopotamus amphibius, the skull is more slender and elongate, but with a shorter neurocranium. The zygomatic arches also expand less laterally outwards to the side of the skull than in H. amphibius, and there is a natural gap (diastema) between the second and third premolars. The skull also has more elevated eyesockets and the feet have shorter metapodial bones than H. amphibius.
+
+
+== Distribution and habitat ==
+H. antiquus ranged across Western Europe and parts of central Europe, from the Iberian Peninsula and Italian Peninsula in the south, as far north as France, England, the Netherlands, Germany and Hungary. In southeastern Europe, the record of H. antiquus is primarily confined to Greece. Some records are also known from West Asia, including several from western Anatolia in modern Turkey, and at the Akhalkalaki site in Georgia in the southern Caucasus, the latter representing the easternmost record of the species, which were originally assigned to the separate species H. georgicus. Remains possibly attributable to the species are also known from the Ubeidiya site in Israel, though other authors assign these remains to the species H. behemoth. Their distribution was strongly controlled by temperature, with the species only extending to the northern parts of Europe during warmer interglacial intervals.
+
+
+== Palaeoecology ==
+
+The morphology of Hippopotamus antiquus suggests that it spent even more time in the water and it may have been less suited to terrestrial locomotion than the living H. amphibius. An analysis of nitrogen isotopes suggests that H. antiquus preferred aquatic plants, in contrast to modern H. amphibius, which prefers terrestrial grasses. Late H. antiquus may have consumed a greater proportion of herbaceous plants than earlier H. antiquus populations. Due to its large body size and amphibious ecology, adults were largely immune from predation, though juveniles may have occasionally been targeted by predators, such as the sabertooth cat Homotherium. Other large animals that lived alongside Hippopotamus antiquus Early-Middle Pleistocene Europe include rhinoceroses belonging to the genus Stephanorhinus, as well as the mammoth Mammuthus meridionalis, which was replaced at the beginning of the Middle Pleistocene by the straight-tusked elephant (Palaeoloxodon antiquus).
+
+
+== Relationship with humans ==
+Remains of the species with cut marks suggestive of butchery by archaic humans have been reported from several sites in Spain, dating to the late Early Pleistocene, including Barranco León (~1.4 Ma), Fuente Nueva 3 (~1.3 Ma), and Vallparadís (~1.0 Ma). At the Marathousa 2 site in Greece, thought to date to the Middle Pleistocene around 500-400,000 years ago, remains of a juvenile Hippopotamus antiquus individual with cut marks were found associated with a lithic artefact. It is unclear whether the remains at these sites were hunted or scavenged. It is unlikely that archaic humans regularly hunted healthy adult hippopotamuses due to their dangerousness.
+
+
+
+### SOURCE S3: A late Eemian aridity pulse in central Europe during the last glacial inception - PubMed
+https://pubmed.ncbi.nlm.nih.gov/16094365
+
+A late Eemian aridity pulse in central Europe during the last glacial inception - PubMed
+https://pubmed.ncbi.nlm.nih.gov/16094365
+
+Title: A late Eemian aridity pulse in central Europe during the last glacial inception - PubMed
+
+URL Source: https://pubmed.ncbi.nlm.nih.gov/16094365
+
+Final URL: https://pubmed.ncbi.nlm.nih.gov/16094365/
+
+Markdown Content:
+Clipboard, Search History, and several other advanced features are temporarily unavailable. 
+
+[Skip to main page content](https://pubmed.ncbi.nlm.nih.gov/16094365/#article-details)
+
+![Image 1: U.S. flag](https://cdn.ncbi.nlm.nih.gov/coreutils/uswds/img/favicons/favicon-57.png)
+An official website of the United States government
+
+Here's how you know
+
+![Image 2: Dot gov](https://cdn.ncbi.nlm.nih.gov/coreutils/uswds/img/icon-dot-gov.svg)
+
+**The .gov means it’s official.**  
+ Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site.
+
+![Image 3: Https](https://cdn.ncbi.nlm.nih.gov/coreutils/uswds/img/icon-https.svg)
+
+**The site is secure.**  
+ The **https://** ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+
+[![Image 4: NIH NLM Logo](https://cdn.ncbi.nlm.nih.gov/coreutils/nwds/img/logos/AgencyLogo.svg)](https://www.ncbi.nlm.nih.gov/)
+
+[Log in](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F16094365%2F)Show account info
+
+Close
+#### Account
+
+ Logged in as:  
+**username**
+
+*   [Dashboard](https://www.ncbi.nlm.nih.gov/myncbi/)
+*   [Publications](https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/)
+*   [Account settings](https://www.ncbi.nlm.nih.gov/account/settings/)
+*   [Log out](https://www.ncbi.nlm.nih.gov/account/signout/?back_url=https%3A//pubmed.ncbi.nlm.nih.gov/16094365/)
+
+[Access keys](https://www.ncbi.nlm.nih.gov/guide/browsers/#ncbi_accesskeys)[NCBI Homepage](https://www.ncbi.nlm.nih.gov/)[MyNCBI Homepage](https://pubmed.ncbi.nlm.nih.gov/myncbi/)[Main Content](https://pubmed.ncbi.nlm.nih.gov/16094365/#maincontent)[Main Navigation](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+
+[](https://pubmed.ncbi.nlm.nih.gov/16094365/)
+
+[![Image 5: pubmed logo](https://cdn.ncbi.nlm.nih.gov/pubmed/047b11dc-fc31-4b28-9911-a6fdfdb0c36e/core/images/pubmed-logo-blue.svg)](https://pubmed.ncbi.nlm.nih.gov/)[](https://pubmed.ncbi.nlm.nih.gov/16094365/# "Show search bar")
+
+ Search:  [](https://pubmed.ncbi.nlm.nih.gov/16094365/# "Clear search input")Search
+
+[Advanced](https://pubmed.ncbi.nlm.nih.gov/advanced/)[Clipboard](https://pubmed.ncbi.nlm.nih.gov/clipboard/)
+
+[User Guide](https://pubmed.ncbi.nlm.nih.gov/help/)
+
+ Save  Email 
+
+Send to
+
+*   [Clipboard](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+*   [My Bibliography](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F16094365%2F%23open-bibliography-panel)
+*   [Collections](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F16094365%2F%23open-collections-panel)
+*   [Citation manager](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+
+Display options
+
+ Display options 
+
+ Format 
+
+## Save citation to file
+
+ Format:  
+
+ Create file  Cancel 
+
+## Email citation
+
+ Email address has not been verified. Go to [My NCBI account settings](https://account.ncbi.nlm.nih.gov/settings/) to confirm your email and then refresh this page. 
+
+ To: 
+
+ Subject:  
+
+ Body:  
+
+ Format:  
+
+- [x]  MeSH and other data  
+
+ Send email  Cancel 
+
+### Add to Collections
+
+*   Create a new collection 
+*   Add to an existing collection 
+
+ Name your collection:  
+
+ Name must be less than 100 characters 
+
+ Choose a collection:  
+
+ Unable to load your collection due to an error  
+[Please try again](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+
+ Add  Cancel 
+
+### Add to My Bibliography
+
+*   My Bibliography 
+
+ Unable to load your delegates due to an error  
+[Please try again](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+
+ Add  Cancel 
+
+## Your saved search
+
+ Name of saved search:  
+
+ Search terms:  
+
+[Test search terms](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+
+ Would you like email updates of new search results? Saved Search Alert Radio Buttons
+*   Yes 
+*   No 
+
+ Email:   ([change](https://www.ncbi.nlm.nih.gov/account/settings/))
+
+ Frequency:  
+
+ Which day?  
+
+ Which day?  
+
+ Report format:  
+
+ Send at most:  
+
+- [x]  Send even when there aren't any new results  
+
+ Optional text in email:  
+
+ Save  Cancel 
+
+## Create a file for external citation management software
+
+ Create file  Cancel 
+
+## Your RSS Feed
+
+ Name of RSS Feed:  
+
+ Number of items displayed:  
+
+ Create RSS  Cancel 
+
+RSS Link  Copy 
+
+### Full text links
+
+[![Image 6: Nature Publishing Group full text link](https://cdn.ncbi.nlm.nih.gov/corehtml/query/egifs/https:--www.nature.com-static-images-logos-nature-portfolio-120.png) Nature Publishing Group](https://doi.org/10.1038/nature03905 "See full text options at Nature Publishing Group")
+
+[Full text links](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+
+### Actions
+
+Cite
+
+Collections
+
+Add to Collections
+
+*   Create a new collection 
+*   Add to an existing collection 
+
+ Name your collection:  
+
+ Name must be less than 100 characters 
+
+ Choose a collection:  
+
+ Unable to load your collection due to an error  
+[Please try again](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+
+ Add  Cancel 
+
+Permalink
+
+Permalink
+
+Copy
+
+Display options
+
+ Display options 
+
+ Format 
+
+### Experimental Resource
+
+Linked Discoveries
+
+### Page navigation
+
+*   [Title & authors](https://pubmed.ncbi.nlm.nih.gov/16094365/#heading)
+*   [Abstract](https://pubmed.ncbi.nlm.nih.gov/16094365/#abstract)
+*   [Similar articles](https://pubmed.ncbi.nlm.nih.gov/16094365/#similar)
+*   [Cited by](https://pubmed.ncbi.nlm.nih.gov/16094365/#citedby)
+*   [Publication types](https://pubmed.ncbi.nlm.nih.gov/16094365/#publication-types)
+*   [MeSH terms](https://pubmed.ncbi.nlm.nih.gov/16094365/#mesh-terms)
+*   [Substances](https://pubmed.ncbi.nlm.nih.gov/16094365/#substances)
+*   [LinkOut - more resources](https://pubmed.ncbi.nlm.nih.gov/16094365/#linkout)
+
+ Nature 
+
+Actions
+
+*   [Search in PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=%22Nature%22%5Bjour%5D&sort=date&sort_order=desc)
+*   [Search in NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=%22Nature%22%5BTitle+Abbreviation%5D)
+*   [Add to Search](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+
+. 2005 Aug 11;436(7052):833-6.
+
+ doi: 10.1038/nature03905. 
+
+# A late Eemian aridity pulse in central Europe during the last glacial inception
+
+[F Sirocko](https://pubmed.ncbi.nlm.nih.gov/?term=Sirocko+F&cauthor_id=16094365)[1](https://pubmed.ncbi.nlm.nih.gov/16094365/#full-view-affiliation-1 "Institute of Geoscience, Johannes Gutenberg-University, 55099 Mainz, Germany. sirocko@uni-mainz.de"),[K Seelos](https://pubmed.ncbi.nlm.nih.gov/?term=Seelos+K&cauthor_id=16094365),[K Schaber](https://pubmed.ncbi.nlm.nih.gov/?term=Schaber+K&cauthor_id=16094365),[B Rein](https://pubmed.ncbi.nlm.nih.gov/?term=Rein+B&cauthor_id=16094365),[F Dreher](https://pubmed.ncbi.nlm.nih.gov/?term=Dreher+F&cauthor_id=16094365),[M Diehl](https://pubmed.ncbi.nlm.nih.gov/?term=Diehl+M&cauthor_id=16094365),[R Lehne](https://pubmed.ncbi.nlm.nih.gov/?term=Lehne+R&cauthor_id=16094365),[K Jäger](https://pubmed.ncbi.nlm.nih.gov/?term=J%C3%A4ger+K&cauthor_id=16094365),[M Krbetschek](https://pubmed.ncbi.nlm.nih.gov/?term=Krbetschek+M&cauthor_id=16094365),[D Degering](https://pubmed.ncbi.nlm.nih.gov/?term=Degering+D&cauthor_id=16094365)
+
+ Affiliations  Expand 
+
+### Affiliation
+
+*   1 Institute of Geoscience, Johannes Gutenberg-University, 55099 Mainz, Germany. sirocko@uni-mainz.de
+
+*    PMID: **16094365**
+*    DOI: [10.1038/nature03905](https://doi.org/10.1038/nature03905)
+
+ Item in Clipboard 
+
+# A late Eemian aridity pulse in central Europe during the last glacial inception
+
+F Sirocko et al. Nature.2005.
+
+Show details
+
+Display options
+
+ Display options 
+
+ Format 
+
+ Nature 
+
+Actions
+
+*   [Search in PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=%22Nature%22%5Bjour%5D&sort=date&sort_order=desc)
+*   [Search in NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=%22Nature%22%5BTitle+Abbreviation%5D)
+*   [Add to Search](https://pubmed.ncbi.nlm.nih.gov/16094365/#)
+
+. 2005 Aug 11;436(7052):833-6.
+
+ doi: 10.1038/nature03905. 
+
+### Authors
+
+[F Sirocko](https://pubmed.ncbi.nlm.nih.gov/?term=Sirocko+F&cauthor_id=16094365)[1](https://pubmed.ncbi.nlm.nih.gov/16094365/#short-view-affiliation-1 "Institute of Geoscience, Johannes Gutenberg-University, 55099 Mainz, Germany. sirocko@uni-mainz.de"),[K Seelos](https://pubmed.ncbi.nlm.nih.gov/?term=Seelos+K&cauthor_id=16094365),[K Schaber](https://pubmed.ncbi.nlm.nih.gov/?term=Schaber+K&cauthor_id=16094365),[B Rein](https://pubmed.ncbi.nlm.nih.gov/?term=Rein+B&cauthor_id=16094365),[F Dreher](https://pubmed.ncbi.nlm.nih.gov/?term=Dreher+F&cauthor_id=16094365),[M Diehl](https://pubmed.ncbi.nlm.nih.gov/?term=Diehl+M&cauthor_id=16094365),[R Lehne](https://pubmed.ncbi.nlm.nih.gov/?term=Lehne+R&cauthor_id=16094365),[K Jäger](https://pubmed.ncbi.nlm.nih.gov/?term=J%C3%A4ger+K&cauthor_id=16094365),[M Krbetschek](https://pubmed.ncbi.nlm.nih.gov/?term=Krbetschek+M&cauthor_id=16094365),[D Degering](https://pubmed.ncbi.nlm.nih.gov/?term=Degering+D&cauthor_id=16094365)
+
+### Affiliation
+
+*   1 Institute of Geoscience, Johannes Gutenberg-University, 55099 Mainz, Germany. sirocko@uni-mainz.de
+
+*    PMID: **16094365**
+*    DOI: [10.1038/nature03905](https://doi.org/10.1038/nature03905)
+
+ Item in Clipboard 
+
+ Full text links Cite
+
+Display options
+
+ Display options 
+
+ Format 
+
+Linked Discoveries
+
+## Abstract
+
+Investigating the processes that led to the end of the last interglacial period is relevant for understanding how our ongoing interglacial will end, which has been a matter of much debate (see, for example, refs 1, 2). A recent ice core from Greenland demonstrates climate cooling from 122,000 years ago driven by orbitally controlled insolation, with glacial inception at 118,000 years ago. Here we present an annually resolved, layer-counted record of varve thickness, quartz grain size and pollen assemblages from a maar lake in the Eifel (Germany), which documents a late Eemian aridity pulse lasting 468 years with dust storms, aridity, bushfire and a decline of thermophilous trees at the time of glacial inception. We interpret the decrease in both precipitation and temperature as an indication of a close link of this extreme climate event to a sudden southward shift of the position of the North Atlantic drift, the ocean current that brings warm surface waters to the northern European region. The late Eemian aridity pulse occurred at a 65 degrees N July insolation of 416 W m(-2), close to today's value of 428 W m(-2) (ref. 9), and may therefore be relevant for the interpretation of present-day climate variability.
+
+[PubMed Disclaimer](https://pubmed.ncbi.nlm.nih.gov/disclaimer/)
+
+## Similar articles
+
+*   [Late Pliocene Greenland glaciation controlled by a decline in atmospheric CO2 levels.](https://pubmed.ncbi.nlm.nih.gov/18756254/)Lunt DJ, Foster GL, Haywood AM, Stone EJ.Lunt DJ, et al.Nature. 2008 Aug 28;454(7208):1102-5. doi: 10.1038/nature07223.Nature. 2008.PMID: 18756254  
+*   [Increased seasonality in Middle East temperatures during the last interglacial period.](https://pubmed.ncbi.nlm.nih.gov/15141207/)Felis T, Lohmann G, Kuhnert H, Lorenz SJ, Scholz D, Pätzold J, Al-Rousan SA, Al-Moghrabi SM.Felis T, et al.Nature. 2004 May 13;429(6988):164-8. doi: 10.1038/nature02546.Nature. 2004.PMID: 15141207  
+*   [Strong and deep Atlantic meridional overturning circulation during the last glacial cycle.](https://pubmed.ncbi.nlm.nih.gov/25517093/)Böhm E, Lippold J, Gutjahr M, Frank M, Blaser P, Antz B, Fohlmeister J, Frank N, Andersen MB, Deininger M.Böhm E, et al.Nature. 2015 Jan 1;517(7532):73-6. doi: 10.1038/nature14059. Epub 2014 Dec 15.Nature. 2015.PMID: 25517093  
+*   [Ocean circulation and climate during the past 120,000 years.](https://pubmed.ncbi.nlm.nih.gov/12226675/)Rahmstorf S.Rahmstorf S.Nature. 2002 Sep 12;419(6903):207-14. doi: 10.1038/nature01090.Nature. 2002.PMID: 12226675 Review.  
+*   [The evolution of climate over the last millennium.](https://pubmed.ncbi.nlm.nih.gov/11326088/)Jones PD, Osborn TJ, Briffa KR.Jones PD, et al.Science. 2001 Apr 27;292(5517):662-7. doi: 10.1126/science.1059126.Science. 2001.PMID: 11326088 Review.  
+
+[See all similar articles](https://pubmed.ncbi.nlm.nih.gov/?linkname=pubmed_pubmed&from_uid=16094365)
+
+## Cited by
+
+*   [From Late Miocene to Holocene: processes of differentiation within the Telestes genus (Actinopterygii: Cyprinidae).](https://pubmed.ncbi.nlm.nih.gov/22479629/)Dubut V, Fouquet A, Voisin A, Costedoat C, Chappaz R, Gilles A.Dubut V, et al.PLoS One. 2012;7(3):e34423. doi: 10.1371/journal.pone.0034423. Epub 2012 Mar 29.PLoS One. 2012.PMID: 22479629 Free PMC article.  
+*   [Evidence for last interglacial chronology and environmental change from Southern Europe.](https://pubmed.ncbi.nlm.nih.gov/17202271/)Brauer A, Allen JR, Mingram J, Dulski P, Wulf S, Huntley B.Brauer A, et al.Proc Natl Acad Sci U S A. 2007 Jan 9;104(2):450-5. doi: 10.1073/pnas.0603321104. Epub 2007 Jan 3.Proc Natl Acad Sci U S A. 2007.PMID: 17202271 Free PMC article.  
+*   [Abrupt high-latitude climate events and decoupled seasonal trends during the Eemian.](https://pubmed.ncbi.nlm.nih.gov/30030443/)Salonen JS, Helmens KF, Brendryen J, Kuosmanen N, Väliranta M, Goring S, Korpela M, Kylander M, Philip A, Plikk A, Renssen H, Luoto M.Salonen JS, et al.Nat Commun. 2018 Jul 20;9(1):2851. doi: 10.1038/s41467-018-05314-1.Nat Commun. 2018.PMID: 30030443 Free PMC article.  
+*   [Substantial light woodland and open vegetation characterized the temperate forest biome before _Homo sapiens_.](https://pubmed.ncbi.nlm.nih.gov/37948521/)Pearce EA, Mazier F, Normand S, Fyfe R, Andrieu V, Bakels C, Balwierz Z, Bińka K, Boreham S, Borisova OK, Br
+
+### SOURCE S4: Quantification of the Greenland ice sheet contribution to Last Interglacial sea level rise
+https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.html
+
+Quantification of the Greenland ice sheet contribution to Last Interglacial sea level rise
+https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.html
+
+Title: Quantification of the Greenland ice sheet contribution to Last Interglacial sea level rise
+
+URL Source: https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.html
+
+Markdown Content:
+![Image 3](https://www.climate-of-the-past.net/graphic_egu_claim_logo_blue.png)
+
+[![Image 4](https://www.climate-of-the-past.net/graphic_egu_claim_logo_blue.png)](https://www.egu.eu/)
+
+[Climate of the Past](https://www.climate-of-the-past.net/)
+
+[Climate of the Past](https://www.climate-of-the-past.net/)
+
+[CP](https://www.climate-of-the-past.net/)
+
+*   [](https://www.climate-of-the-past.net/home.html)
+*   [Articles & preprints](https://cp.copernicus.org/#)Browse [Recent](https://cp.copernicus.org/) [By topics](https://cp.copernicus.org/by_topics.html) [Preprints](https://cp.copernicus.org/preprints/preprints.html) [Journal volumes](https://cp.copernicus.org/articles/volumes.html) Highlights [Editor's choice](https://cp.copernicus.org/editors_choice.html) Articles [Research articles](https://cp.copernicus.org/research_article.html) [Review articles](https://cp.copernicus.org/review_article.html) [Technical notes](https://cp.copernicus.org/technical_note.html)  Special issues [Published SIs](https://cp.copernicus.org/special_issues.html) [Scheduled SIs](https://www.climate-of-the-past.net/articles_and_preprints/scheduled_sis.html) [How to apply for an SI](https://www.climate-of-the-past.net/articles_and_preprints/how_to_apply_for_an_si.html) Collections [How to add an article to a collection](https://www.climate-of-the-past.net/articles_and_preprints/how_to_add_an_article_to_a_collection.html) EGU Compilations [Encyclopedia of Geosciences](https://encyclopedia-of-geosciences.net/) [EGUsphere](https://egusphere.net/)  Popular [Most downloaded](https://cp.copernicus.org/most_downloaded.html) [Most commented](https://cp.copernicus.org/most_commented.html) Alerts [Subscribe to alerts](https://www.climate-of-the-past.net/articles_and_preprints/subscribe_to_alerts.html)     
+*   [Medallist papers](https://www.clim-past.net/special_issue24.html)
+*   [Submission](https://www.climate-of-the-past.net/submission.html)
+*   [Policies](https://cp.copernicus.org/#)[Licence & copyright](https://www.climate-of-the-past.net/policies/licence_and_copyright.html) [General terms](https://www.climate-of-the-past.net/policies/general_terms.html) [Publication policy](https://www.climate-of-the-past.net/policies/publication_policy.html) [AI policy](https://www.climate-of-the-past.net/policies/ai_policy.html) [Data policy](https://www.climate-of-the-past.net/policies/data_policy.html) [Publication ethics](https://www.climate-of-the-past.net/policies/publication_ethics.html) [Inclusivity in global research](https://www.climate-of-the-past.net/policies/inclusivity_in_global_research.html) [Competing interests policy](https://www.climate-of-the-past.net/policies/competing_interests_policy.html) [Appeals & complaints](https://www.climate-of-the-past.net/policies/appeals_and_complaints.html) [Proofreading guidelines](https://www.climate-of-the-past.net/policies/proofreading_guidelines.html) [Obligations for authors](https://www.climate-of-the-past.net/policies/obligations_for_authors.html) [Obligations for editors](https://www.climate-of-the-past.net/policies/obligations_for_editors.html) [Obligations for referees](https://www.climate-of-the-past.net/policies/obligations_for_referees.html) [Inclusive author name-change policy](https://www.climate-of-the-past.net/policies/author_name_change.html)     
+*   [Peer review](https://cp.copernicus.org/#)[Interactive review process](https://www.climate-of-the-past.net/peer_review/interactive_review_process.html) [Finding an editor](https://www.climate-of-the-past.net/peer_review/finding_an_editor.html) [Review criteria](https://www.climate-of-the-past.net/peer_review/review_criteria.html) [Manuscript tracking](https://editor.copernicus.org/CP/my_manuscript_overview) [Reviewer recognition](https://www.climate-of-the-past.net/peer_review/reviewer_recognition.html)     
+*   [Editorial board](https://www.climate-of-the-past.net/editorial_board.html)
+*   [About](https://cp.copernicus.org/#)[Aims & scope](https://www.climate-of-the-past.net/about/aims_and_scope.html) [Subject areas](https://www.climate-of-the-past.net/about/subject_areas.html) [Manuscript types](https://www.climate-of-the-past.net/about/manuscript_types.html) [Article processing charges](https://www.climate-of-the-past.net/about/article_processing_charges.html) [Financial support](https://www.climate-of-the-past.net/about/financial_support.html) [News & press](https://www.climate-of-the-past.net/about/news_and_press.html)[Snapshots of mean ocean temperature over the last 700 000 years using noble gases in the EPICA Dome C ice core](https://www.climate-of-the-past.net/about/news_and_press/2021-04-14_snapshots-of-mean-ocean-temperature-over-the-last-700000-years-using-noble-gases-in-the-epica-dome-c-ice-core.html) [A smooth change among the co-editors-in-chief](https://www.climate-of-the-past.net/about/news_and_press/2020-10-08_a-smooth-change-among-the-co-editors-in-chief.html)      [EGU resources](https://www.climate-of-the-past.net/about/egu_resources.html) [Promote your work](https://www.climate-of-the-past.net/about/promote_your_work.html) [Journal statistics](https://www.climate-of-the-past.net/about/journal_statistics.html) [Journal metrics](https://www.climate-of-the-past.net/about/journal_metrics.html) [Abstracted & indexed](https://www.climate-of-the-past.net/about/abstracted_and_indexed.html) [Article level metrics](https://www.climate-of-the-past.net/about/article_level_metrics.html) [FAQs](https://www.climate-of-the-past.net/about/faqs.html) [Contact](https://www.climate-of-the-past.net/about/contact.html) [XML harvesting & OAI-PMH](https://www.climate-of-the-past.net/about/xml_harvesting_and_oai-pmh.html)     
+*   [CP webinars](https://www.climate-of-the-past.net/about/egu_resources.html)
+*   [EGU publications](https://www.climate-of-the-past.net/egu_publications.html)
+*   [](https://editor.copernicus.org/CP/)
+
+# Article
+
+1.   [Articles](https://cp.copernicus.org/)
+2.   [Volume 9, issue 2](https://cp.copernicus.org/articles/9/issue2.html)
+3.   CP, 9, 621–639, 2013
+
+[](https://cp.copernicus.org/)
+
+Multiple terms: term1 term2  
+_red apples_  
+ returns results with all terms like:  
+_Fructose levels in **red** and **green** apples_
+
+Precise match in quotes: "term1 term2"  
+_"red apples"_  
+ returns results matching exactly like:  
+_Anthocyanin biosynthesis in **red apples**_
+
+Exclude a term with -: term1 -term2  
+_apples -red_  
+ returns results containing _**apples**_ but not _**red**_:  
+_Malic acid in green **apples**_
+
+# hit s for
+
+[](javascript:void%280%29)
+
+Close
+
+Refine your search Hide refinement
+
+There are no results for your search term.
+
+# Network problems
+
+We are sorry, but your search could not be completed due to network problems. Please try again later.
+
+# Server timeout
+
+We are sorry, but your search could not be completed due to server timeouts. Please try again later.
+
+# Empty search term
+
+You have applied the search with an empty search term. Please revisit and try again.
+
+# Too many requests
+
+We are sorry, but we have received too many parallel search requests. Please try again later.
+
+Searching
+
+[Articles](https://cp.copernicus.org/) | [Volume 9, issue 2](https://cp.copernicus.org/articles/9/issue2.html)
+
+*   [Article](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.html)
+*   [Peer review](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013-discussion.html)
+*   [Metrics](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013-metrics.html)
+*   [Related articles](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013-relations.html)
+
+[Articles](https://cp.copernicus.org/) | [Volume 9, issue 2](https://cp.copernicus.org/articles/9/issue2.html)
+
+https://doi.org/10.5194/cp-9-621-2013
+
+© Author(s) 2013. This work is distributed under   
+the Creative Commons Attribution 3.0 License.
+
+https://doi.org/10.5194/cp-9-621-2013
+
+© Author(s) 2013. This work is distributed under   
+the Creative Commons Attribution 3.0 License.
+
+[Articles](https://cp.copernicus.org/) | [Volume 9, issue 2](https://cp.copernicus.org/articles/9/issue2.html)
+
+*   [Article](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.html)
+*   [Peer review](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013-discussion.html)
+*   [Metrics](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013-metrics.html)
+*   [Related articles](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013-relations.html)
+
+ Research article 
+
+|[![Image 5](https://contentmanager.copernicus.org/2175966/12/ssl)](https://creativecommons.org/licenses/by/3.0/)
+
+11 Mar 2013
+
+ Research article | [![Image 6](https://contentmanager.copernicus.org/2175966/12/ssl)](https://creativecommons.org/licenses/by/3.0/)|11 Mar 2013
+
+# Quantification of the Greenland ice sheet contribution to Last Interglacial sea level rise
+
+E. J. Stone,D. J. Lunt,J. D. Annan,and J. C. Hargreaves
+
+### E. J. Stone
+
+×
+
+ BRIDGE, School of Geographical Sciences, University of Bristol, Bristol BS8 1SS, UK 
+
+### D. J. Lunt
+
+[https://orcid.org/0000-0003-3585-6928](https://orcid.org/0000-0003-3585-6928)
+
+×
+
+ BRIDGE, School of Geographical Sciences, University of Bristol, Bristol BS8 1SS, UK 
+
+### J. D. Annan
+
+×
+
+ Research Institute for Global Change, JAMSTEC, Yokohama, Japan 
+
+### J. C. Hargreaves
+
+×
+
+ Research Institute for Global Change, JAMSTEC, Yokohama, Japan 
+
+**Abstract.** During the Last Interglacial period (~ 130–115 thousand years ago) the Arctic climate was warmer than today, and global mean sea level was probably more than 6.6 m higher. However, there are large discrepancies in the estimated contributions to this sea level change from various sources (the Greenland and Antarctic ice sheets and smaller ice caps). Here, we determine probabilistically the likely contribution of Greenland ice sheet melt to Last Interglacial sea level rise, taking into account ice sheet model parametric uncertainty. We perform an ensemble of 500 Glimmer ice sheet model simulations forced with climatologies from the climate model HadCM3, and constrain the results with palaeodata from Greenland ice cores. Our results suggest a 90% probability that Greenland ice melt contributed at least 0.6 m, but less than 10% probability that it exceeded 3.5 m, a value which is lower than several recent estimates. Many of these previous estimates, however, did not include a full general circulation climate model that can capture atmospheric circulation and precipitation changes in response to changes in insolation forcing and orographic height. Our combined modelling and palaeodata approach suggests that the Greenland ice sheet is less sensitive to orbital forcing than previously thought, and it implicates Antarctic melt as providing a substantial contribution to Last Interglacial sea level rise. Future work should assess additional uncertainty due to inclusion of basal sliding and the direct effect of insolation on surface melt. In addition, the effect of uncertainty arising from climate model structural design should be taken into account by performing a multi-climate-model comparison.
+
+Download & links
+
+*   [Article (PDF, 2233 KB)](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.pdf "PDF Version (2233 KB)")
+
+*   [Supplement](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013-supplement.pdf)(831 KB)
+
+Download & links
+
+*   [Article](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.pdf "PDF Version (2233 KB)")(2233 KB)
+*   [Metadata XML](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.xml "XML Version")
+*   [Supplement](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013-supplement.pdf)(831 KB)
+*   [BibTeX](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.bib)
+*   [EndNote](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.ris)
+
+Share
+
+[![Image 7: Mendeley](https://www.climate-of-the-past.net/mendeley.png)](https://www.mendeley.com/import/?url=https%3A%2F%2Fcp.copernicus.org%2Farticles%2F9%2F621%2F2013%2F "Mendeley")
+
+[![Image 8: Reddit](https://www.climate-of-the-past.net/reddit.png)](https://www.reddit.com/submit?url=https%3A%2F%2Fcp.copernicus.org%2Farticles%2F9%2F621%2F2013%2F "Reddit")
+
+[![Image 9: Twitter](https://www.climate-of-the-past.net/twitter.png)](https://twitter.com/intent/tweet?text=Quantification+of+the+Greenland+ice+sheet+contribution+to+Last+Interglacial+sea+level+rise%20https%3A%2F%2Fcp.copernicus.org%2Farticles%2F9%2F621%2F2013%2F "Twitter")
+
+[![Image 10: Facebook](https://www.climate-of-the-past.net/facebook.png)](https://www.facebook.com/share.php?u=https%3A%2F%2Fcp.copernicus.org%2Farticles%2F9%2F621%2F2013%2F&t=Quantification+of+the+Greenland+ice+sheet+contribution+to+Last+Interglacial+sea+level+rise "Facebook")
+
+[![Image 11: LinkedIn](https://www.climate-of-the-past.net/linkedin.png)](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fcp.copernicus.org%2Farticles%2F9%2F621%2F2013%2F&title=Quantification+of+the+Greenland+ice+sheet+contribution+to+Last+Interglacial+sea+level+rise "LinkedIn")
+
+[](https://cp.copernicus.org/#)
+
+**How to cite.** Stone, E. J., Lunt, D. J., Annan, J. D., and Hargreaves, J. C.: Quantification of the Greenland ice sheet contribution to Last Interglacial sea level rise, Clim. Past, 9, 621–639, https://doi.org/10.5194/cp-9-621-2013, 2013. 
+
+Received: 02 Jul 2012 – Discussion started: 20 Jul 2012 – Revised: 11 Feb 2013 – Accepted: 18 Feb 2013 – Published: 11 Mar 2013
+
+Download
+
+*   [Article](https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.pdf "PDF Version (2233 KB)")(2233 KB)
+*   [Metadata XML](https://cp.copernicus.org/articles/9/
+
+### SOURCE S5: Weakened AMOC related to cooling and atmospheric circulation shifts in the last interglacial Eastern Mediterranean
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873
+
+Weakened AMOC related to cooling and atmospheric circulation shifts in the last interglacial Eastern Mediterranean
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873
+
+Title: Weakened AMOC related to cooling and atmospheric circulation shifts in the last interglacial Eastern Mediterranean
+
+URL Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873
+
+Markdown Content:
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873)Abstract
+
+There is limited understanding of temperature and atmospheric circulation changes that accompany an Atlantic Meridional Overturning Circulation (AMOC) slowdown beyond the North Atlantic realm. A Peqi’in Cave (Israel) speleothem dated to the last interglacial period (LIG), 129–116 thousand years ago (ka), together with a large modern rainfall monitoring dataset, serve as the base for investigating past AMOC slowdown effects on the Eastern Mediterranean. Here, we reconstruct LIG temperatures and rainfall source using organic proxies (TEX 86) and fluid inclusion water _d-excess_. The TEX 86 data show a stepwise cooling from 19.8 ± 0.2° (_ca_. 128–126 ka) to 16.5 ± 0.6 °C (_ca_. 124–123 ka), while _d-excess_ values decrease abruptly (_ca_. 126 ka). The _d-excess_ shift suggests that rainfall was derived from more zonal Mediterranean air flow during the weakened AMOC interval. Decreasing rainfall _d-excess_ trends over the last 25 years raise the question whether similar atmospheric circulation changes are also occurring today.
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873)Abstract
+
+The warm last interglacial serves as a period to investigate climate change associated with a weakened AMOC. Here the authors report evidence of Eastern Mediterranean cooling and accompanied atmospheric circulation shifts affecting rainfall.
+
+**Subject terms:**Palaeoclimate, Atmospheric chemistry, Atmospheric dynamics
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873)Introduction
+
+Though no absolute consensus has been achieved amongst all data[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR1),[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR2), mounting evidence suggests that the AMOC has been weakening in recent years[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR3)–[5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR5) and/or will weaken in the future[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR1). Climate model simulations indicate that a weakened AMOC is associated with shifting atmospheric circulation patterns, together with overall northern hemispheric cooling and changes in rainfall regimes[6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR6),[7](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR7). Globally as warm and/or warmer than today[8](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR8), the LIG provides an ideal period to study climate dynamics in response to weakened AMOC. The early-LIG at _ca_. 127 ka was marked by an event of decreased oxygenation of deep water by Antarctic Bottom Water (AABW) that coincided with increased North Atlantic Deep Water (NADW) formation[9](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR9), followed by abrupt episodes of severely reduced NADW formation suggesting a weakened AMOC[10](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR10),[11](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR11). Alongside these oceanic disruptions, terrestrial climate change and cooling has been reported in a number of proxy records from central and southern Europe[12](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR12)–[19](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR19). Four rapid centennial-to-millennial scale North Atlantic LIG cold events (labelled C27, C27’, C27a and C27b) were detected from high resolution paleo-climate records[13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR13). The North Atlantic C27 cold event was suggested to have followed freshwater discharge from ice sheets and/or outburst flooding from the collapse of the Laurentide ice sheet[13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR13). Climate model freshwater discharge simulations show AMOC slowdowns in the North Atlantic, at 126.6–126.4 ka and 123.8–123.6 ka, and reveal strong SST cooling, a deepening of the low-pressure system at mid-to-high latitudes, reduction in rainfall, and strengthened westerlies in the North Atlantic at 40°N-50°N[13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR13). However, while LIG climate models suggest hemispheric-wide climate changes associated with a weakened AMOC, so far, there is little evidence for teleconnection patterns linking AMOC slowdown with Mediterranean cooling.
+
+Israel, situated in the Eastern Mediterranean and Western Asia while influenced by North Atlantic atmospheric conditions, provides an excellent location for investigating climate change resulting from a weakened AMOC[20](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR20)–[24](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR24). It is segmented by Mediterranean,semi-arid, andarid climate regions from north to south. It is also a hot spot for modern climate research as it has been experiencing a reduction in the total rainfall amounts in recent years[25](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR25). Furthermore, the stable H isotope (δ 2 H),O isotope(δ 18 O) and the associated _d-excess_ (δ 2 H −8·δ 18 O) of rainfall is sensitive to moisture source and atmospheric circulation changes in this region[26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR26)–[29](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR29). Paleo-climate records of rainfall for the LIG exist at Peqi’in and Soreq caves (separated by a distance of ~150 km) in the form of speleothems (stalactites, stalagmites and flowstones)[26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR26) (Fig.[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#Fig1)). These speleothems formed following percolation of rainfall through soil and carbonate host-rock into the caves (as cave drip water), CO 2 degassing and subsequent CaCO 3 mineralization. The calcite crystals forming the speleothems reveal millennial-scale stable oxygen isotope (δ 18 O calcite) trends that allowed for the reconstruction of the isotopic evolution of rainfall back in time over the last 250 ka. Fluid inclusions are microscopic-sized pockets of encapsulated cave drip water and provide direct measurements of both δ 2 H and δ 18 O values of accumulated paleo-rainfall[27](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR27)–[29](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR29). Here, we use the δ 2 H and δ 18 O of fluid inclusion water, and corresponding _d-excess_ values, from a speleothem at Peqi’in Cave to reconstruct Eastern Mediterranean paleo-rainfall changes[29](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR29). Using a large rainfall monitoring dataset sampled during the last 25 years, together with backward trajectory reconstruction and clustering, we investigate the controlling factors of _d-excess_ in modern accumulated rainfall and then use these findings to explain the LIG speleothem derived fluid inclusion _d-excess_ record. Additionally, we reconstruct Peqi’in Cave temperatures obtained using the TEX 86 paleothermometer, which is based on the relative abundance of Glycerol Dialkyl Glycerol Tetraethers (GDGTs) found in LIG speleothem calcite[30](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR30)–[32](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR32). We use the temperature reconstruction to determine whether the Eastern Mediterranean had undergone cooling, and if yes to what degree, and using the fluid inclusion _d-excess_ values we identify associated near surface moisture uptake conditions and shifts in regional rainfall moisture source in the Eastern Mediterranean[29](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR29),[33](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR33),[34](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR34).Fig. 1Study region.**A** Locations discussed in the study (Black, red, white and blue points). SCH= Schrattenkarst, COR= Corchia, TR= Trentino, BAR= Baradla and GIB= Gibraltar. **B** Median sea surface temperatures (SST; °C) calculated for October to April from 2000 to 2022 (blue to red gradient). For comparison the annual averaged global SST is 16.1 °C (years: 1901–2000). The arrow illustrates a deep Cyprus Low (CL) mid-latitude cyclone trajectory after ref. [22](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR22). **C** Relief map with mean annual rainfall isohyets after ref. [34](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR34),[46](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR46). (mm/year; alternating purple regular lines and dashed lines at 100 mm increment’s). Locations of Soreq and Peqi’in, and rainfall sampling sites. Disks coloured according to the multiannual accumulated rainfall _d-excess_ after ref. [34](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR34),[46](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR46).
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873)Results and discussion
+
+### Mid-LIG cooling in the Eastern Mediterranean
+
+The TEX 86 temperatures at Peqi’in Cave during the early-LIG (_ca_. 128–126 ka) averaged 19.8 ± 0.2 °C (1σ), which is estimated as ~3–4 °C warmer than today (Supplementary Data[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#MOESM4)). This warm interval was followed by stepwise cooling to 18.6 ± 0.4 °C at _ca_. 126–125 ka and to 16.5 ± 0.6 °C at _ca_. 124–123 ka. From then until _ca_. 119 ka temperatures increased to &gt;20 °C.
+
+Major LIG temperature changes have also been identified in Europe during the early and mid LIG. The early LIG (early Eemian) was marked by a thermal optimum[35](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR35). For example, pollen derived temperature reconstructions from Sokli (Finland) are 2–3 °C warmer than present during the early-LIG (July temperatures; Fig.[2A](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#Fig2))[12](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR12),[19](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR19). This was followed by a terrestrial cooling event (the Tunturi event), which reduced temperatures by 2.3–3.5 °C, and then a subsequent return to the pre-cooling temperatures. The LIG cooling was associated with the marine C27 event, which likely resulted from an outburst flood via the Hudson Strait[36](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR36) and a weakened NADW[10](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR10) (Fig.[2B](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#Fig2)). North Atlantic Sea surface water cooling during this period was also evident in the _Neogloboquadrina pachyderma_ (s) coiling ratio[37](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR37),[38](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR38) (Fig.[2B](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#Fig2)). LIG temperatures derived from fluid inclusion δ 2 H at Schrattenkarst Cave’s (Switzerland) were up to 4.0 °C warmer compared to the present, but cooling events were reported at 125.5 ± 0.5 ka and at 124.7 ± 0.9 ka[14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR14) (Fig.[2C](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#Fig2)). Temperatures from fluid inclusion δ 2 H, δ 13 C, and fabric derived-SI CC calibrations at Cesare Battisti Cave (Trentino, Italy)[17](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR17) reveal 7.3 ± 1.9 °C, 7.1 ± 1.3 °C and 7.1 ± 1.4 °C at 126–124 ka, respectively, whereas at 124–122 ka, they decreased to 3.0 ± 1.5 °C, 5.5 ± 1.3 °C and 6.8 ± 1.2 °C (Fig.[2D](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#Fig2)). Similarly, the Grotta della Bigonda Cave in Trentino reveals anomalous (wet/cold) events at 124.1 ± 1.8 ka, correlative with the C27 event[18](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR18). δ 2 H of fluid inclusions from speleothems at Baradla Cave (Hungary), together with the δ 2 H/T relationship of modern rainfall, were used to reconstruct LIG air temperatures[15](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR15). Mid-LIG cooling of up to 5 °C centered at _ca_. 124 ka was first reported; however, following a reevaluation of the δ 2 H/T calibration, the degree of cooling was reduced[16](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR16) (Fig.[2E](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#Fig2)—blue and red markers). The Baradla LIG temperature record notably shows similar trends to the Peqi’in TEX 86 temperature record throughout the LIG (Fig.[2F](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#Fig2)), revealing a cooling event and then a return to temperatures as high as the early-LIG. In the Eastern Mediterranean, the &gt;3 °C mid-LIG temperature drop at Peqi’in is in good agreement with the clumped isotope temperature (Δ 47) variations at the nearby Soreq Cave (Fig.[2F](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#Fig2))[29](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR29).Fig. 2Last interglacial temperature and marine records.**A** Pollen reconstructed July temperatures (T) (Sokli, Finland) after ref. [12](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR12),[19](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR19). **B** δ 13 C(_Cibicidoides weullerstorfi_) (red line) with 3 pt. moving median curve (black line)[10](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873#CR10) and _Neogloboquadrina Pachyderma_ (s) coiling ratio (blue line) after ref. [37](https://www.nc
+
+### SOURCE S6: Abrupt high-latitude climate events and decoupled seasonal trends during the Eemian
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633
+
+Abrupt high-latitude climate events and decoupled seasonal trends during the Eemian
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633
+
+Title: Abrupt high-latitude climate events and decoupled seasonal trends during the Eemian
+
+URL Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633
+
+Markdown Content:
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633)Abstract
+
+The Eemian (the Last Interglacial; ca. 129–116 thousand years ago) presents a testbed for assessing environmental responses and climate feedbacks under warmer-than-present boundary conditions. However, climate syntheses for the Eemian remain hampered by lack of data from the high-latitude land areas, masking the climate response and feedbacks in the Arctic. Here we present a high-resolution (sub-centennial) record of Eemian palaeoclimate from northern Finland, with multi-model reconstructions for July and January air temperature. In contrast with the mid-latitudes of Europe, our data show decoupled seasonal trends with falling July and rising January temperatures over the Eemian, due to orbital and oceanic forcings. This leads to an oceanic Late-Eemian climate, consistent with an earlier hypothesis of glacial inception in Europe. The interglacial is further intersected by two strong cooling and drying events. These abrupt events parallel shifts in marine proxy data, linked to disturbances in the North Atlantic oceanic circulation regime.
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633)Abstract
+
+The Eemian period (120 ka) is considered a past analogue for future climatic warming, yet data from the high latitudes remains sparse. Here, the authors show that in Northern Europe, the Eemian saw dramatic climatic shifts, linked to changes in Earth’s orbit and North Atlantic oceanic circulation.
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633)Introduction
+
+The Eemian (also Last Interglacial, Marine Isotope Stage (MIS) 5e; ca. 129–116 thousand years (ka) ago) is of special interest as the most recent case of widespread climatic warming in the geological record. Marine sediment records suggest that the Eemian was characterised by an average global annual sea surface temperature of +0.5 ± 0.3 °C above preindustrial levels[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR1) and by summer surface warming of up to 4–5 °C above Arctic lands[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR2). Also, the Eemian global sea level was an estimated 6–9 m above present, associated with reduced ice sheets in Greenland and possibly in western Antarctica[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR3). The Eemian is an imperfect analogue for anthropogenic global warming as the climate forcing was different, with only minor changes in total greenhouse-gas forcing compared to preindustrial[4](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR4) but some of the strongest anomalies in orbital forcing in the past 1 million years[5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR5). However, despite the different forcing, the resultant latitudinal temperature distribution of the Eemian appears to have been similar to projected warming under an optimistic scenario for greenhouse gas emissions[6](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR6). The Eemian thus provides a valuable opportunity to explore the response of the global environment (e.g., biosphere, cryosphere, sea level) to climate warming relative to preindustrial[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR3),[7](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR7) and to constrain the role of individual feedbacks[4](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR4),[8](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR8).
+
+Despite decades of work on the Eemian, existing climate syntheses continue to be hampered by fragmented data. This is especially true for land areas where the available temperature proxy data are strongly concentrated in the Northern Hemisphere mid-latitudes (ca. 30–60 °N)[9](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR9)–[12](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR12). In the Northern Hemisphere high latitudes (60–90 °N), the lack of data is due to widespread glacial erosion during the last Ice Age, compounded by poor dating control on the highly fragmented sedimentary record[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR2),[11](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR11),[13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR13). Data from the northern high latitudes are especially important, as observations and modelling of modern climate change, as well as data on past warm climate stages, suggest that the Arctic can take a highly distinct trajectory during climatic warming. Typically, the modelled and observed Arctic warming is strongly amplified compared to the Northern Hemisphere average, due to a suite of high-latitude feedbacks involving the cryosphere, vegetation, surface hydrology, and oceanic circulation[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR2),[14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR14). Moreover, recent studies on proxy datasets from the North Atlantic Ocean and the North-European continent have revealed surprising complexities in the evolution of Eemian climate and environment. These new findings include abrupt shifts in climate and oceanic circulation[7](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR7),[15](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR15)–[20](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR20) and asynchronous hemispheric surface temperature changes[7](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR7),[8](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR8). However, due to paucity of high-resolution datasets, the geographic expression and causes of these events remain elusive[15](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR15),[16](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR16).
+
+Here we present a high-resolution (sub-centennial) palaeoclimate reconstruction for the Eemian from northern Finland utilising a pollen and plant macrofossil record. At the Sokli site, a local bedrock anomaly has allowed the preservation of a long and continuous sedimentary sequence spanning the last glacial cycle[11](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR11),[21](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR21),[22](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR22) and the entire Eemian[16](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR16), despite the location in the central part of northern European continental glaciations (Fig.[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#Fig1)), providing a benchmark record of Eemian climatic evolution in the high-latitude land areas. The Eemian sequence at Sokli has earlier been the focus of multi-proxy studies (including pollen, diatoms, and chironomids) on a Mid-Eemian cooling event[16](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR16), as well as limnology and geochemistry[23](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR23),[24](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR24). Here we present quantitative reconstructions of July, as well as January mean air temperature (_T_ jul, _T_ jan) in the Eemian, using an ensemble of pollen–climate calibration models including classical and machine-learning approaches. The chronological constraints are improved by new northern European speleothem datings. Our aim is to resolve the long-term seasonal evolution, as well as possible abrupt changes of Eemian climate in the European high latitudes. Our climate reconstructions provide a robust record of repeated Eemian abrupt events, and reveal a complex interplay of insolation and marine forcings and ice-sheet dynamics.Fig. 1Location of Sokli and key sites referenced in the study. Maximum extent of glaciation during the Saalian ice age (Marine Isotope Stage 6)[13](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR13) is shown
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633)Results
+
+### Fossil record and vegetation changes
+
+The key fossil proxy data from the Sokli Eemian sequence, including pollen and spores, stomata, non-pollen palynomorphs, and plant macrofossils, are summarised in Fig.[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#Fig2). The fossil sequence is divided into seven local pollen zones using a multivariate regression tree (Supplementary Fig.[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#MOESM1)).Fig. 2Fossil data (pollen, spores, stomata, non-pollen palynomorphs, and plant macrofossils) from the Eemian sequence at Sokli. The end of the Eemian is recorded in a parallel core, shown on top. The parallel core is shown with 3× exaggeration of the depth scale. Abrupt climate events are indicated with coloured bars (yellow = Tunturi event, pink = Värriö event). Lithology is from ref.[16](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR16). Selected taxa are shown. The full pollen and macrofossil data and the multivariate regression tree defining the pollen zonation are shown in Supplementary Figs.[1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#MOESM1)–[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#MOESM1)
+
+In Zones I (28.41–25.17 m) and II (25.17–24.65 m), pollen percentage values of _Betula_ up to 80% (including _B. pubescens/pendula_ (downy birch/silver birch; deciduous tree) and _B. nana_ (dwarf birch; deciduous shrub)) indicate the presence of pioneering birch vegetation. Abundant pollen of _Juniperus_ and the presence of a variety of light-demanding herbs (_Artemisia_, Chenopodiaceae, _Polygonum bistorta_ type, and _Saxifraga oppositifolia_ type) suggest the forest remained relatively open. The sandy/silty sediments of Zone I and early Zone II are interpreted to represent a deglacial ice-lake stage. Zone III (24.65–23.40 m) saw dynamic forest development, from open pine forest (_Pinus_ pollen up to 75%) to mixed boreal forest with spruce (_Picea abies_) and then back to relatively open larch (_Larix_ sp.) and pine dominated forest.
+
+Zone IV (23.40–22.51 m) corresponds with the Tunturi cooling event defined in ref.[16](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR16). In the pollen record, the event is manifested by a sudden increase of _B. pubsescens/pendula_ pollen from 20 to 50%, and increased _Juniperus_ and lycopods, indicating the replacement of boreal forest by sub-arctic, open birch–pine forest.
+
+The onset of Zone V (22.51–17.98 m) represents the abrupt return of mixed boreal forest with spruce and larch. _Corylus_ becomes near continuously recorded, with relative pollen abundances (ca. 1%) only seen in Finnish surface-lake sediments samples within the modern occurrence limits of hazel[25](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR25), suggesting local presence. The sparse pollen of _Quercus_ and _Ulmus_ were most probably long-distance transported. _Pinus_ pollen reaches maximum values (ca. 75%) about halfway through the zone, followed by a gradual decline at the expense of spruce. In Zone VI (17.98–15.98 m and 20.60–20.47 m in parallel core) the forest composition remains generally similar, however with gradual increases in Poaceae and Cyperaceae pollen, and overall increased values for _B. pubsescens/pendula_, indicating the start of the Late-Eemian climatic cooling. Noteworthy about Zone VI are the numerous finds of both pollen and stomata of _Larix_ indicating its local presence. Larch is absent from modern-day Finland, with nearest natural occurrences of _L. sibirica_ found at the shores of the White Sea in NW Russia[26](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#CR26). In Zone VII (20.47–20.38 m in parallel core), the boreal forest is replaced by birch forest in response to continued cooling.
+
+Between depths 17.40–17.05 m, i.e., within Zone VI, shifts are recorded in the examined proxies. This abrupt cooling and drying event is here defined the Värriö event. This event has a relatively muted signal in the terrestrial pollen record, however the initial peak (two samples at 17.37–17.39 m) is seen as a sharp minimum in total tree pollen, with the ratio of arboreal to non-arboreal pollen (mean = 2.9) below the lowest value reached during the Tunturi event (4.8) indicating the opening of tree cover, while a maximum in _Sphagnum_ suggests the extension of the wetland zone. A more distinct and longer lasting signal for the Värriö event is found in the aquatic proxy record (see Discussion).
+
+### Palaeoclimate reconstruction
+
+The pollen-based reconstructions for _T_ jul and _T_ jan are presented in Fig.[3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#Fig3). After a noisy interval during the pioneer vegetation of Zones I–II, the _T_ jul curves (Fig.[3a](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633#Fig3)) show two distinct warm stages. The individual reconstructions peak at ca. 2–3 °C above present during Zones III and V, with highest _T_ jul recorded during the early part of Zone V. The Tunturi event (Zone IV) is clearly seen, with an extremely rapid onset and gradual, stepwise recovery. The peak cooling of the Tunturi event (mean _T_ jul during the largest dip at 23.33–23.37 m vs. mean _T_ jul during preceding warm interval (Zone III)) varies between methods at 2.3–3.5 °C, with a mean magnitude of 2.7 °C. During Zone VI a gradual decrease starts in _T_ jul. This temperature decline is further interrupted by the Värriö event, where the abrupt onset represents a distinct fall in the median _T_ jul reconstruction during the otherwise stable warm interval following the Tunturi event. During the initial sharp cooling peak (17.37–17.39 m) the individual reconstructions show a temperature fall of 0.
+
+### SOURCE S7: Global ocean heat content in the Last Interglacial
+https://www.nature.com/articles/s41561-019-0498-0
+
+Global ocean heat content in the Last Interglacial
+https://www.nature.com/articles/s41561-019-0498-0
+
+Title: Global ocean heat content in the Last Interglacial
+
+URL Source: https://www.nature.com/articles/s41561-019-0498-0
+
+Markdown Content:
+## References
+
+1.   IPCC _Climate Change 2013: The Physical Science Basis_ (eds Stocker, T. F. et al.) (Cambridge Univ. Press, 2013).
+
+2.   Pritchard, H. D. et al. Antarctic ice-sheet loss driven by basal melting of ice shelves. _Nature_**484**, 502–505 (2012).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Antarctic%20ice-sheet%20loss%20driven%20by%20basal%20melting%20of%20ice%20shelves&journal=Nature&volume=484&pages=502-505&publication_year=2012&author=Pritchard%2CHD)
+
+3.   Snyder, C. W. Evolution of global temperature over the past two million years. _Nature_**538**, 226–228 (2016).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Evolution%20of%20global%20temperature%20over%20the%20past%20two%20million%20years&journal=Nature&volume=538&pages=226-228&publication_year=2016&author=Snyder%2CCW)
+
+4.   Hoffman, J. S., Parnell, A. C. & He, F. Regional and global sea-surface temperatures during the last interglaciation. _Science_**279**, 276–279 (2017).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Regional%20and%20global%20sea-surface%20temperatures%20during%20the%20last%20interglaciation&journal=Science&volume=279&pages=276-279&publication_year=2017&author=Hoffman%2CJS&author=Parnell%2CAC&author=He%2CF)
+
+5.   Otto-Bliesner, B. L. et al. How warm was the Last Interglacial? New model—data comparisons. _Philos. Trans. R. Soc. A_**371**, 20130097 (2013).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=How%20warm%20was%20the%20Last%20Interglacial%3F%20New%20model%E2%80%94data%20comparisons&journal=Philos.%20Trans.%20R.%20Soc.%20A&volume=371&publication_year=2013&author=Otto-Bliesner%2CBL)
+
+6.   Kopp, R. E., Simons, F. J., Mitrovica, J. X., Maloof, A. C. & Oppenheimer, M. Probabilistic assessment of sea level during the Last Interglacial stage. _Nature_**462**, 863–867 (2009).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Probabilistic%20assessment%20of%20sea%20level%20during%20the%20Last%20Interglacial%20stage&journal=Nature&volume=462&pages=863-867&publication_year=2009&author=Kopp%2CRE&author=Simons%2CFJ&author=Mitrovica%2CJX&author=Maloof%2CAC&author=Oppenheimer%2CM)
+
+7.   Masson-Delmotte, V. et al. Sensitivity of interglacial Greenland temperature and δ 18 O: ice core data, orbital and increased CO 2 climate simulations. _Clim. Past_**7**, 1041–1059 (2011).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Sensitivity%20of%20interglacial%20Greenland%20temperature%20and%20%CE%B418O%3A%20ice%20core%20data%2C%20orbital%20and%20increased%20CO2%20climate%20simulations&journal=Clim.%20Past&volume=7&pages=1041-1059&publication_year=2011&author=Masson-Delmotte%2CV)
+
+8.   Fischer, H. et al. Palaeoclimate constraints on the impact of 2 °C anthropogenic warming and beyond. _Nat. Geosci._**11**, 475–485 (2018).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Palaeoclimate%20constraints%20on%20the%20impact%20of%202%E2%80%89%C2%B0C%20anthropogenic%20warming%20and%20beyond&journal=Nat.%20Geosci.&volume=11&pages=475-485&publication_year=2018&author=Fischer%2CH)
+
+9.   Capron, E. et al. Temporal and spatial structure of multi-millennial temperature changes at high latitudes during the Last Interglacial. _Quat. Sci. Rev._**103**, 116–133 (2014).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Temporal%20and%20spatial%20structure%20of%20multi-millennial%20temperature%20changes%20at%20high%20latitudes%20during%20the%20Last%20Interglacial&journal=Quat.%20Sci.%20Rev.&volume=103&pages=116-133&publication_year=2014&author=Capron%2CE)
+
+10.   Deaney, E., Barker, S. & van de Flierdt, T. Timing and nature of AMOC recovery across Termination 2 and magnitude of deglacial CO 2 change. _Nat. Commun._**8**, 14595 (2017).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Timing%20and%20nature%20of%20AMOC%20recovery%20across%20Termination%202%20and%20magnitude%20of%20deglacial%20CO2%20change&journal=Nat.%20Commun.&volume=8&publication_year=2017&author=Deaney%2CE&author=Barker%2CS&author=van%20de%20Flierdt%2CT)
+
+11.   Shakun, J. D., Lea, D. W., Lisiecki, L. E. & Raymo, M. E. An 800-kyr record of global surface ocean δ 18 O and implications for ice volume-temperature coupling. _Earth Planet. Sci. Lett._**426**, 58–68 (2015).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=An%20800-kyr%20record%20of%20global%20surface%20ocean%20%CE%B418O%20and%20implications%20for%20ice%20volume-temperature%20coupling&journal=Earth%20Planet.%20Sci.%20Lett.&volume=426&pages=58-68&publication_year=2015&author=Shakun%2CJD&author=Lea%2CDW&author=Lisiecki%2CLE&author=Raymo%2CME)
+
+12.   Bereiter, B., Shackleton, S., Baggenstos, D., Kawamura, K. & Severinghaus, J. Mean global ocean temperatures during the last glacial transition. _Nature_**553**, 39–44 (2018).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Mean%20global%20ocean%20temperatures%20during%20the%20last%20glacial%20transition&journal=Nature&volume=553&pages=39-44&publication_year=2018&author=Bereiter%2CB&author=Shackleton%2CS&author=Baggenstos%2CD&author=Kawamura%2CK&author=Severinghaus%2CJ)
+
+13.   Headly, M. A. & Severinghaus, J. P. A method to measure Kr/N 2 ratios in air bubbles trapped in ice cores and its application in reconstructing past mean ocean temperature. _J. Geophys. Res._**112**, D19105 (2007).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20method%20to%20measure%20Kr%2FN2%20ratios%20in%20air%20bubbles%20trapped%20in%20ice%20cores%20and%20its%20application%20in%20reconstructing%20past%20mean%20ocean%20temperature&journal=J.%20Geophys.%20Res.&volume=112&publication_year=2007&author=Headly%2CMA&author=Severinghaus%2CJP)
+
+14.   Ritz, S. P., Stocker, T. F. & Severinghaus, J. P. Noble gases as proxies of mean ocean temperature: sensitivity studies using a climate model of reduced complexity. _Quat. Sci. Rev._**30**, 3728–3741 (2011).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Noble%20gases%20as%20proxies%20of%20mean%20ocean%20temperature%3A%20sensitivity%20studies%20using%20a%20climate%20model%20of%20reduced%20complexity&journal=Quat.%20Sci.%20Rev.&volume=30&pages=3728-3741&publication_year=2011&author=Ritz%2CSP&author=Stocker%2CTF&author=Severinghaus%2CJP)
+
+15.   Baggenstos, D. et al. The Earth’s radiative imbalance from the Last Glacial Maximum to the present. _Proc. Natl Acad. Sci. USA_**116**, 14881–14886 (2019).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20Earth%E2%80%99s%20radiative%20imbalance%20from%20the%20Last%20Glacial%20Maximum%20to%20the%20present&journal=Proc.%20Natl%20Acad.%20Sci.%20USA&volume=116&pages=14881-14886&publication_year=2019&author=Baggenstos%2CD)
+
+16.   Gebbie, G. & Huybers, P. The Little Ice Age and 20th-century deep Pacific cooling. _Science_**363**, 70–74 (2019).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20Little%20Ice%20Age%20and%2020th-century%20deep%20Pacific%20cooling&journal=Science&volume=363&pages=70-74&publication_year=2019&author=Gebbie%2CG&author=Huybers%2CP)
+
+17.   Bazin, L. et al. An optimized multi-proxy, multi-site Antarctic ice and gas orbital chronology (AICC2012): 120–800 ka. _Clim. Past_**9**, 1715–1731 (2013).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=An%20optimized%20multi-proxy%2C%20multi-site%20Antarctic%20ice%20and%20gas%20orbital%20chronology%20%28AICC2012%29%3A%20120%E2%80%93800%E2%80%89ka&journal=Clim.%20Past&volume=9&pages=1715-1731&publication_year=2013&author=Bazin%2CL)
+
+18.   Barker, S. et al. 800,000 years of abrupt climate variability. _Science_**334**, 347–352 (2011).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=800%2C000%20years%20of%20abrupt%20climate%20variability&journal=Science&volume=334&pages=347-352&publication_year=2011&author=Barker%2CS)
+
+19.   Capron, E., Govin, A., Feng, R., Otto-Bliesner, B. L. & Wolff, E. W. Critical evaluation of climate syntheses to benchmark CMIP6/PMIP4 127 ka Last Interglacial simulations in the high-latitude regions. _Quat. Sci. Rev._**168**, 137–150 (2017).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Critical%20evaluation%20of%20climate%20syntheses%20to%20benchmark%20CMIP6%2FPMIP4%20127%E2%80%89ka%20Last%20Interglacial%20simulations%20in%20the%20high-latitude%20regions&journal=Quat.%20Sci.%20Rev.&volume=168&pages=137-150&publication_year=2017&author=Capron%2CE&author=Govin%2CA&author=Feng%2CR&author=Otto-Bliesner%2CBL&author=Wolff%2CEW)
+
+20.   Gebbie, G. & Huybers, P. How is the ocean filled? _Geophys. Res. Lett._**38**, L06604 (2011).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=How%20is%20the%20ocean%20filled%3F&journal=Geophys.%20Res.%20Lett.&volume=38&publication_year=2011&author=Gebbie%2CG&author=Huybers%2CP)
+
+21.   Jouzel, J. et al. Orbital and millennial Antarctic climate variability over the past 800,000 years. _Science_**317**, 793–796 (2007).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Orbital%20and%20millennial%20Antarctic%20climate%20variability%20over%20the%20past%20800%2C000%20years&journal=Science&volume=317&pages=793-796&publication_year=2007&author=Jouzel%2CJ)
+
+22.   Parrenin, F. et al. On the gas–ice depth difference (∆ depth) along the EPICA Dome C ice core. _Clim. Past_**8**, 1239–1255 (2012).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=On%20the%20gas%E2%80%93ice%20depth%20difference%20%28%E2%88%86%20depth%29%20along%20the%20EPICA%20Dome%20C%20ice%20core&journal=Clim.%20Past&volume=8&pages=1239-1255&publication_year=2012&author=Parrenin%2CF)
+
+23.   Marino, G. et al. Bipolar seesaw control on Last Interglacial sea level. _Nature_**522**, 197–201 (2015).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Bipolar%20seesaw%20control%20on%20Last%20Interglacial%20sea%20level&journal=Nature&volume=522&pages=197-201&publication_year=2015&author=Marino%2CG)
+
+24.   Cheng, H. et al. Ice Age terminations. _Science_**326**, 248–252 (2009).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Ice%20Age%20terminations&journal=Science&volume=326&pages=248-252&publication_year=2009&author=Cheng%2CH)
+
+25.   Pedro, J. B. et al. Beyond the bipolar seesaw: toward a process understanding of interhemispheric coupling. _Quat. Sci. Rev._**192**, 27–46 (2018).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Beyond%20the%20bipolar%20seesaw%3A%20toward%20a%20process%20understanding%20of%20interhemispheric%20coupling&journal=Quat.%20Sci.%20Rev.&volume=192&pages=27-46&publication_year=2018&author=Pedro%2CJB)
+
+26.   Menviel, L. et al. The penultimate deglaciation: protocol for Paleoclimate Modelling Intercomparison Project (PMIP) phase 4 transient numerical simulations between 140 and 127 ka, version 1.0. _Geosci. Model Dev. Discuss._**10**, 3649–3685 (2019).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20penultimate%20deglaciation%3A%20protocol%20for%20Paleoclimate%20Modelling%20Intercomparison%20Project%20%28PMIP%29%20phase%204%20transient%20numerical%20simulations%20between%20140%20and%20127%20ka%2C%20version%201.0&journal=Geosci.%20Model%20Dev.%20Discuss.&volume=10&pages=3649-3685&publication_year=2019&author=Menviel%2CL)
+
+27.   Masson-Delmotte, V. et al. Abrupt change of Antarctic moisture origin at the end of Termination II. _Proc. Natl Acad. Sci. USA_**107**, 10–13 (2010).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Abrupt%20change%20of%20Antarctic%20moisture%20origin%20at%20the%20end%20of%20Termination%20II&journal=Proc.%20Natl%20Acad.%20Sci.%20USA&volume=107&pages=10-13&publication_year=2010&author=Masson-Delmotte%2CV)
+
+28.   Loulergue, L. et al. Orbital and millennial-scale features of atmospheric CH 4 over the past 800,000 years. _Nature_**453**, 383–386 (2008).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Orbital%20and%20millennial-scale%20features%20of%20atmospheric%20CH4%20over%20the%20past%20800%2C000%20years&journal=Nature&volume=453&pages=383-386&publication_year=2008&author=Loulergue%2CL)
+
+29.   Galbraith, E. D., Merlis, T. M. & Palter, J. B. Destabilization of glacial climate by the radiative impact of Atlantic meridional overturning circulation disruptions. _Geophys. Res. Lett._**43**, 8214–8221 (2016).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Destabilization%20of%20glacial%20climate%20by%20the%20radiative%20impact%20of%20Atlantic%20meridional%20overturning%20circulation%20disruptions&journal=Geophys.%20Res.%20Lett.&volume=43&pages=8214-8221&publication_year=2016&author=Galbraith%2CED&author=Merlis%2CTM&author=Palter%2CJB)
+
+30.   Barker, S. et al. Early interglacial legacy of deglacial climate instability. _Paleoceanogr. Paleoclimatol._**34**, 1455–1475 (2019).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Early%20interglacial%20legacy%20of%20deglacial%20climate%20instability&journal=Paleoceanogr.%20Paleoclimatol.&volume=34&pages=1455-1475&publication_year=2019&author=Barker%2CS)
+
+31.   Carlson, A. E. Why there was not a Younger Dryas-like event during the penultimate deglaciation. _Quat. Sci. Rev._**27**, 882–887 (2008).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Why%20there%20was%20not%20a%20Younger%20Dryas-like%20event%20during%20the%20penultimate%20deglaciation&journal=Quat.%20Sci.%20Rev.&volume=27&pages=882-887&publication_year=2008&author=Carlson%2CAE)
+
+32.   Shackleton, S. et al. Is the noble gas-based rate of ocean warming during the younger dryas overestimated? _Geophys. Res. Lett._**46**, 5928–5936 (2019).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&ti
+
+### SOURCE S8: Lack of evidence for a substantial sea-level fluctuation within the Last Interglacial
+https://www.nature.com/articles/s41561-018-0195-4
+
+Lack of evidence for a substantial sea-level fluctuation within the Last Interglacial
+https://www.nature.com/articles/s41561-018-0195-4
+
+Title: Lack of evidence for a substantial sea-level fluctuation within the Last Interglacial
+
+URL Source: https://www.nature.com/articles/s41561-018-0195-4
+
+Markdown Content:
+## References
+
+1.   Dutton, A. et al. Sea-level rise due to polar ice-sheet mass loss during past warm periods. _Science_**349**, aaa4019 (2015).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Sea-level%20rise%20due%20to%20polar%20ice-sheet%20mass%20loss%20during%20past%20warm%20periods&journal=Science&volume=349&publication_year=2015&author=Dutton%2CA)
+
+2.   Long, A. J. et al. Near-field sea-level variability in northwest Europe and ice sheet stability during the last interglacial. _Quat. Sci. Rev._**126**, 26–40 (2015).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Near-field%20sea-level%20variability%20in%20northwest%20Europe%20and%20ice%20sheet%20stability%20during%20the%20last%20interglacial&journal=Quat.%20Sci.%20Rev.&volume=126&pages=26-40&publication_year=2015&author=Long%2CAJ)
+
+3.   Lambeck, K., Purcell, A. & Dutton, A. The anatomy of interglacial sea levels: the relationship between sea levels and ice volumes during the Last Interglacial. _Earth Planet. Sci. Lett._**315**, 4–11 (2012).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20anatomy%20of%20interglacial%20sea%20levels%3A%20the%20relationship%20between%20sea%20levels%20and%20ice%20volumes%20during%20the%20Last%20Interglacial&journal=Earth%20Planet.%20Sci.%20Lett.&volume=315&pages=4-11&publication_year=2012&author=Lambeck%2CK&author=Purcell%2CA&author=Dutton%2CA)
+
+4.   Kopp, R. E., Simons, F. J., Mitrovica, J. X., Maloof, A. C. & Oppenheimer, M. Probabilistic assessment of sea level during the last interglacial stage. _Nature_**462**, 863–867 (2009).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Probabilistic%20assessment%20of%20sea%20level%20during%20the%20last%20interglacial%20stage&journal=Nature&volume=462&pages=863-867&publication_year=2009&author=Kopp%2CRE&author=Simons%2CFJ&author=Mitrovica%2CJX&author=Maloof%2CAC&author=Oppenheimer%2CM)
+
+5.   Kopp, R. E., Simons, F. J., Mitrovica, J. X., Maloof, A. C. & Oppenheimer, M. A probabilistic assessment of sea level variations within the last interglacial stage. _Geophys. J. Int._**193**, 711–716 (2013).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20probabilistic%20assessment%20of%20sea%20level%20variations%20within%20the%20last%20interglacial%20stage&journal=Geophys.%20J.%20Int.&volume=193&pages=711-716&publication_year=2013&author=Kopp%2CRE&author=Simons%2CFJ&author=Mitrovica%2CJX&author=Maloof%2CAC&author=Oppenheimer%2CM)
+
+6.   Lambeck, K., Rouby, H., Purcell, A., Sun, Y. & Sambridge, M. Sea level and global ice volumes from the Last Glacial Maximum to the Holocene. _Proc. Natl. Acad. Sci. USA_**111**, 15296–15303 (2014).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Sea%20level%20and%20global%20ice%20volumes%20from%20the%20Last%20Glacial%20Maximum%20to%20the%20Holocene&journal=Proc.%20Natl.%20Acad.%20Sci.%20USA&volume=111&pages=15296-15303&publication_year=2014&author=Lambeck%2CK&author=Rouby%2CH&author=Purcell%2CA&author=Sun%2CY&author=Sambridge%2CM)
+
+7.   IPCC _Climate Change 2013: The Physical Science Basis_ (eds Stocker, T. F. et al.) (Cambridge Univ. Press, Cambridge, 2013).
+
+8.   Rohlin, E. J. et al. High rates of sea-level rise during the last interglacial period. _Nat. Geosci._**1**, 38–42 (2008).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=High%20rates%20of%20sea-level%20rise%20during%20the%20last%20interglacial%20period&journal=Nat.%20Geosci.&volume=1&pages=38-42&publication_year=2008&author=Rohlin%2CEJ)
+
+9.   Lowe, J. A. et al. _UK Climate Projections Science Report: Marine and Coastal Projections_ (UK Climate Projections, 2009).
+
+10.   Dutton, A. & Lambeck, K. Ice volume and sea level during the Last Interglacial. _Science_**337**, 216–219 (2012).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Ice%20volume%20and%20sea%20level%20during%20the%20Last%20Interglacial&journal=Science&volume=337&pages=216-219&publication_year=2012&author=Dutton%2CA&author=Lambeck%2CK)
+
+11.   Düsterhus, A., Tamisiea, M. E. & Jevrejeva, S. Estimating the sea level highstand during the Last Interglacial: a probabilistic massive ensemble approach. _Geophys. J. Int._**206**, 900–920 (2016).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Estimating%20the%20sea%20level%20highstand%20during%20the%20Last%20Interglacial%3A%20a%20probabilistic%20massive%20ensemble%20approach&journal=Geophys.%20J.%20Int.&volume=206&pages=900-920&publication_year=2016&author=D%C3%BCsterhus%2CA&author=Tamisiea%2CME&author=Jevrejeva%2CS)
+
+12.   Mitrovica, J. X. & Peltier, W. R. On postglacial geoid subsidence over the equatorial oceans. _J. Geophys. Res._**96**, 20053–20071 (1991).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=On%20postglacial%20geoid%20subsidence%20over%20the%20equatorial%20oceans&journal=J.%20Geophys.%20Res.&volume=96&pages=20053-20071&publication_year=1991&author=Mitrovica%2CJX&author=Peltier%2CWR)
+
+13.   O’Leary, M. J. et al. Ice sheet collapse following a prolonged period of stable sea level during the last interglacial. _Nat. Geosci._**6**, 796–800 (2013).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Ice%20sheet%20collapse%20following%20a%20prolonged%20period%20of%20stable%20sea%20level%20during%20the%20last%20interglacial&journal=Nat.%20Geosci.&volume=6&pages=796-800&publication_year=2013&author=O%E2%80%99Leary%2CMJ)
+
+14.   Lisiecki, L. E. & Raymo, M. E. A Pliocene-Pleistocene stack of 57 globally distributed benthic δ1 8O records. _Paleoceanography_**20**, PA1003 (2005).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20Pliocene-Pleistocene%20stack%20of%2057%20globally%20distributed%20benthic%20%CE%B418O%20records&journal=Paleoceanography&volume=20&publication_year=2005&author=Lisiecki%2CLE&author=Raymo%2CME)
+
+15.   Shackleton, N. J. Oxygen isotopes, ice volume and sea level. _Quat. Sci. Rev._**6**, 183–190 (1987).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Oxygen%20isotopes%2C%20ice%20volume%20and%20sea%20level&journal=Quat.%20Sci.%20Rev.&volume=6&pages=183-190&publication_year=1987&author=Shackleton%2CNJ)
+
+16.   Dendy, S., Austermann, J., Creveling, J. R. & Mitrovica, J. X. Sensitivity of Last Interglacial sea-level high stands to ice sheet configuration during Marine Isotope Stage 6. _Quat. Sci. Rev._**171**, 234–244 (2017).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Sensitivity%20of%20Last%20Interglacial%20sea-level%20high%20stands%20to%20ice%20sheet%20configuration%20during%20Marine%20Isotope%20Stage%206&journal=Quat.%20Sci.%20Rev.&volume=171&pages=234-244&publication_year=2017&author=Dendy%2CS&author=Austermann%2CJ&author=Creveling%2CJR&author=Mitrovica%2CJX)
+
+17.   Rohling, E. J. Differences between the last two glacial maxima and implications for ice-sheet, δ 18 O, and sea-level reconstructions. _Quat. Sci. Rev._**176**, 1–28 (2017).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Differences%20between%20the%20last%20two%20glacial%20maxima%20and%20implications%20for%20ice-sheet%2C%20%CE%B418O%2C%20and%20sea-level%20reconstructions&journal=Quat.%20Sci.%20Rev.&volume=176&pages=1-28&publication_year=2017&author=Rohling%2CEJ)
+
+18.   Austermann, J., Mitrovica, J. X., Huybers, P. & Rovere, A. Detection of a dynamic topography signal in last interglacial sea-level records. _Sci. Adv_. **3**, e1700457.
+
+19.   Moucha, R. et al. Dynamic topography and long-term sea-level variations: there is no such thing as a stable continental platform. _Earth Planet. Sci. Lett._**271**, 101–108 (2008).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Dynamic%20topography%20and%20long-term%20sea-level%20variations%3A%20there%20is%20no%20such%20thing%20as%20a%20stable%20continental%20platform&journal=Earth%20Planet.%20Sci.%20Lett.&volume=271&pages=101-108&publication_year=2008&author=Moucha%2CR)
+
+20.   Past Interglacials Working Group of PAGES. Interglacials of the last 800,000 years. _Rev. Geophys._**54**, 162–219 (2016).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Interglacials%20of%20the%20last%20800%2C000%E2%80%89years&journal=Rev.%20Geophys.&volume=54&pages=162-219&publication_year=2016)
+
+21.   Flint, R. F. Growth of North American ice sheet during the Wisconsin age. _Geol. Soc. Am. Bull._**54**, 325–362 (1943).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Growth%20of%20North%20American%20ice%20sheet%20during%20the%20Wisconsin%20age&journal=Geol.%20Soc.%20Am.%20Bull.&volume=54&pages=325-362&publication_year=1943&author=Flint%2CRF)
+
+22.   Payne, A. & Sugden, D. Topography and ice sheet growth. _Earth Surf. Process. Landf._**15**, 625–639 (1990).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Topography%20and%20ice%20sheet%20growth&journal=Earth%20Surf.%20Process.%20Landf.&volume=15&pages=625-639&publication_year=1990&author=Payne%2CA&author=Sugden%2CD)
+
+23.   Williams, L. D. Ice-sheet initiation and climatic influences of expanded snow cover in Arctic Canada. _Quat. Res._**10**, 141–149 (1978).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Ice-sheet%20initiation%20and%20climatic%20influences%20of%20expanded%20snow%20cover%20in%20Arctic%20Canada&journal=Quat.%20Res.&volume=10&pages=141-149&publication_year=1978&author=Williams%2CLD)
+
+24.   Williams, L. D. An energy balance model of potential glacierization of northern Canada. _Arct. Antarct. Alp. Res._**11**, 443–456 (1979).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=An%20energy%20balance%20model%20of%20potential%20glacierization%20of%20northern%20Canada&journal=Arct.%20Antarct.%20Alp.%20Res.&volume=11&pages=443-456&publication_year=1979&author=Williams%2CLD)
+
+25.   Bromwich, D. H., Toracinta, E. R. & Wang, S.-H. Meteorological perspective on the initiation of the Laurentide Ice Sheet. _Quat. Int._**95**, 113–124 (2002).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Meteorological%20perspective%20on%20the%20initiation%20of%20the%20Laurentide%20Ice%20Sheet&journal=Quat.%20Int.&volume=95&pages=113-124&publication_year=2002&author=Bromwich%2CDH&author=Toracinta%2CER&author=Wang%2CSH)
+
+26.   Hughes, T. J. The marine ice transgression hypothesis. _Geografiska Annaler A_**69**, 237–250 (1987).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20marine%20ice%20transgression%20hypothesis&journal=Geografiska%20Annaler%20A&volume=69&pages=237-250&publication_year=1987&author=Hughes%2CTJ)
+
+27.   Gomez, N., Mitrovica, J. X., Huybers, P. & Clark, P. U. Sea level as a stabilizing factor for marine-ice-sheet grounding lines. _Nat. Geosci._**3**, 850–853 (2010).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Sea%20level%20as%20a%20stabilizing%20factor%20for%20marine-ice-sheet%20grounding%20lines&journal=Nat.%20Geosci.&volume=3&pages=850-853&publication_year=2010&author=Gomez%2CN&author=Mitrovica%2CJX&author=Huybers%2CP&author=Clark%2CPU)
+
+28.   van der Wal, W., Whitehouse, P. L. & Schrama, E. J. Effect of GIA models with 3D composite mantle viscosity on GRACE mass balance estimates for Antarctica. _Earth Planet. Sci. Lett._**414**, 134–143 (2015).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Effect%20of%20GIA%20models%20with%203D%20composite%20mantle%20viscosity%20on%20GRACE%20mass%20balance%20estimates%20for%20Antarctica&journal=Earth%20Planet.%20Sci.%20Lett.&volume=414&pages=134-143&publication_year=2015&author=Wal%2CW&author=Whitehouse%2CPL&author=Schrama%2CEJ)
+
+29.   Matsuoka, K. et al. Antarctic ice rises and rumples: their properties and significance for ice-sheet dynamics and evolution. _Earth Sci. Rev._**150**, 724–745 (2015).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Antarctic%20ice%20rises%20and%20rumples%3A%20their%20properties%20and%20significance%20for%20ice-sheet%20dynamics%20and%20evolution&journal=Earth%20Sci.%20Rev.&volume=150&pages=724-745&publication_year=2015&author=Matsuoka%2CK)
+
+30.   Favier, L. & Pattyn, F. Antarctic ice rise formation, evolution, and stability. _Geophys. Res. Lett._**42**, 4456–4463 (2015).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Antarctic%20ice%20rise%20formation%2C%20evolution%2C%20and%20stability&journal=Geophys.%20Res.%20Lett.&volume=42&pages=4456-4463&publication_year=2015&author=Favier%2CL&author=Pattyn%2CF)
+
+31.   Kingslake, J. et al. Extensive retreat and re-advance of the West Antarctic Ice Sheet during the Holocene. _Nature_**558**, 430–434 (2018).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Extensive%20retreat%20and%20re-advance%20of%20the%20West%20Antarctic%20Ice%20Sheet%20during%20the%20Holocene&journal=Nature&volume=558&pages=430-434&publication_year=2018&author=Kingslake%2CJ)
+
+32.   Funder, S., Kjeldsen, K. K., Kjær, K. H. & Cofaigh, C. The Greenland Ice Sheet during the past 300,000 years: a review. _Dev. Quat. Sci._**15**, 699–713 (2011).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20Greenland%20Ice%20Sheet%20during%20the%20past%20300%2C000%20years%3A%20a%20review&journal=Dev.%20Quat.%20Sci.&volume=15&pages=699-713&publication_year=2011&author=Funder%2CS&author=Kjeldsen%2CKK&author=Kj%C3%A6r%2CKH&author=Cofaigh%2CC)
+
+33.   Calov, R., Robinson, A., Perrette, M. & Ganopolski, A. Simulating the Greenland ice sheet under present-day and palaeo constraints including a new discharge parameterization. _Cryosphere_**9**, 179–196 (2015).
+
+[Google Scholar](http://scholar.google.com/scholar_lookup?&title=Simulating%20the%20Greenland%20ice%20sheet%20under%20pr

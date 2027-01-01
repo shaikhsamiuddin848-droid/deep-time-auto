@@ -1,0 +1,58 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Last Interglacial",
+  "url": "https://en.wikipedia.org/wiki/Last_Interglacial",
+  "file": "wiki-Last_Interglacial.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Hippopotamus antiquus",
+  "url": "https://en.wikipedia.org/wiki/Hippopotamus_antiquus",
+  "file": "wiki-Hippopotamus_antiquus.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "A late Eemian aridity pulse in central Europe during the last glacial inception - PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16094365",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Quantification of the Greenland ice sheet contribution to Last Interglacial sea level rise",
+  "url": "https://cp.copernicus.org/articles/9/621/2013/cp-9-621-2013.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Weakened AMOC related to cooling and atmospheric circulation shifts in the last interglacial Eastern Mediterranean",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10449873",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Abrupt high-latitude climate events and decoupled seasonal trends during the Eemian",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054633",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Global ocean heat content in the Last Interglacial",
+  "url": "https://www.nature.com/articles/s41561-019-0498-0",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Lack of evidence for a substantial sea-level fluctuation within the Last Interglacial",
+  "url": "https://www.nature.com/articles/s41561-018-0195-4",
+  "file": "web-8.md"
+ }
+]
