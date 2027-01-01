@@ -100,28 +100,47 @@
    "seconds": 1382
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T13:58:59.164Z"
+   "at": "2027-01-01T14:07:02.440Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:54:06.035Z"
+   "at": "2027-01-01T14:15:48.841Z",
+   "started": "2027-01-01T14:07:02.482Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/53149460223"
+   },
+   "seconds": 525
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:54:06.036Z"
+   "at": "2027-01-01T14:15:48.840Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/wrangel-mammoths.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T12:54:06.038Z"
+   "at": "2027-01-01T14:15:52.906Z",
+   "started": "2027-01-01T14:15:48.841Z",
+   "result": {
+    "descriptionChars": 2273,
+    "chapters": 7,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -209,7 +228,17 @@
    "at": "2027-01-01T10:42:25.907Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 105 shots · 8.4 min · real 63% · AI 22% · graphics 4% · stock 11% · 14 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T14:07:02.440Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T14:15:48.840Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T13:58:59.164Z"
+ "updated": "2027-01-01T14:15:52.906Z"
 }

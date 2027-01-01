@@ -146,7 +146,8 @@
     "Wrangel Island",
     "Woolly mammoth"
    ],
-   "status": "active"
+   "status": "done",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "white-sands-footprints",
