@@ -25,14 +25,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T20:59:21.217Z",
+   "at": "2027-01-01T22:27:53.590Z",
    "note": "written from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T20:59:21.220Z",
+   "at": "2027-01-01T22:27:53.592Z",
    "error": null,
    "note": "read and approved",
    "request": null
@@ -41,7 +41,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T14:24:03.083Z",
-   "at": "2027-01-01T20:59:21.221Z",
+   "at": "2027-01-01T22:27:53.594Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T14:39:23.490Z",
-   "at": "2027-01-01T20:59:21.223Z",
+   "at": "2027-01-01T22:27:53.596Z",
    "result": {
     "photos": 140,
     "searched": 55
@@ -66,7 +66,7 @@
    "status": "done",
    "error": null,
    "started": "2027-01-01T15:24:33.234Z",
-   "at": "2027-01-01T20:59:21.225Z",
+   "at": "2027-01-01T22:27:53.597Z",
    "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)",
    "result": {
     "ai": 8,
@@ -79,49 +79,40 @@
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T20:59:21.226Z",
+   "at": "2027-01-01T22:27:53.598Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 111 shots · 8.8 min · real 62% · AI 9% · graphics 2% · stock 27% · 24 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T22:16:28.466Z",
-   "started": "2027-01-01T21:38:58.578Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-hippos-in-london/draft-preview.mp4",
-    "realPct": 69,
-    "aiPct": 11,
-    "warnings": 23,
-    "summary": "112 shots · 8.8 min · real 69% · AI 11% · graphics 3% · stock 17% · 16 video clips · 16 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2248
+   "at": "2027-01-01T22:27:53.600Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T22:16:28.467Z"
+   "at": "2027-01-01T22:27:53.601Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:59:21.231Z"
+   "at": "2027-01-01T22:27:53.603Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:59:21.232Z"
+   "at": "2027-01-01T22:27:53.604Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-01T20:59:21.233Z"
+   "at": "2027-01-01T22:27:53.606Z"
   }
  },
  "log": [
@@ -226,5 +217,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 111 shots · 8.8 min · real 62% · AI 9% · graphics 2% · stock 27% · 24 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T22:16:28.467Z"
+ "updated": "2027-01-01T22:27:53.606Z"
 }
