@@ -1,5 +1,8 @@
 {
  "draftPreview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-oldest-ice/draft-preview.mp4",
  "repo": "shaikhsamiuddin848-droid/deep-time-auto",
- "tag": "dt-oldest-ice"
+ "tag": "dt-oldest-ice",
+ "renderStarted": "2027-01-01T06:53:42.057Z",
+ "quality": "delivery",
+ "final": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-oldest-ice/oldest-ice.mp4"
 }

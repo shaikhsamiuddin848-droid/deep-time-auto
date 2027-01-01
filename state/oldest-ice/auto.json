@@ -102,32 +102,49 @@
    "seconds": 4546
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2026-12-31T20:05:33.235Z"
+   "note": "approved online",
+   "at": "2027-01-01T06:52:39.207Z"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-31T17:53:48.683Z"
+   "at": "2027-01-01T07:32:04.773Z",
+   "started": "2027-01-01T06:52:39.255Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/53103371431"
+   },
+   "seconds": 2364
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2026-12-31T17:53:48.685Z"
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "at": "2027-01-01T07:32:04.772Z",
+   "result": {
+    "file": "output/deep-time/oldest-ice.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-31T17:53:48.686Z"
+   "at": "2027-01-01T07:32:16.227Z",
+   "started": "2027-01-01T07:32:04.774Z",
+   "result": {
+    "descriptionChars": 2942,
+    "chapters": 7,
+    "pinnedComments": 1,
+    "thumbs": 1
+   },
+   "seconds": 10
   }
  },
  "log": [
@@ -275,7 +292,17 @@
    "at": "2026-12-31T13:36:12.508Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 165 shots · 21.1 min · real 46% · AI 24% · graphics 1% · stock 29% · 28 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T06:52:39.207Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T07:32:04.772Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T20:05:33.235Z"
+ "updated": "2027-01-01T07:32:16.227Z"
 }

@@ -108,7 +108,8 @@
     "Beyond EPICA",
     "Allan Hills"
    ],
-   "status": "active"
+   "status": "done",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "nadir-crater",
