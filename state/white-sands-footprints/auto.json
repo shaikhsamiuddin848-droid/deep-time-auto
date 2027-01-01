@@ -1,0 +1,62 @@
+{
+ "slug": "white-sands-footprints",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T00:26:16.228Z",
+   "at": "2027-01-01T00:26:48.327Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 31
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T00:26:48.327Z",
+   "at": "2027-01-01T00:26:49.526Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-01T00:26:49.527Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-01T00:26:49.527Z"
+}

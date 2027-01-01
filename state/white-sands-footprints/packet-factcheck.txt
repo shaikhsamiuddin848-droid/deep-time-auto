@@ -1,0 +1,1812 @@
+You are the writer and fact checker for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs): voiceover-only films about Earth's lost past and the discoveries that revealed it.
+TOPIC: White Sands footprints
+ANGLE: 21,000–23,000-year-old footprints beside giant sloth and mammoth tracks (2021, re-dated 2023); people only as footprints/silhouettes
+WORKING TITLE: We Were Wrong About When Humans Reached America
+Below: the channel rules, and the RAW SOURCES (Wikipedia + the papers, agencies and museum pages they cite).
+
+YOUR JOB: write the full narration of a 9–11 minute documentary, using ONLY facts in the RAW SOURCES.
+- 9–12 scenes (aim 11). Each scene = ONE paragraph of spoken narration, ~120–160 words; the last scene ~70 words. TOTAL 1,380–1,640 words (the voice reads ~150 words a minute; the video must stay UNDER 12 minutes). One strong story, no filler.
+- Structure: cold open (first 30 s: drop into the past world + ONE impossible true fact + the question; no greeting) → the world as it was (second person allowed: "If you stood here 90 million years ago…") → how we found out (first clue → the people/expedition → the core/fossil/scan → the paper, real scientists named) → what it changed ("we were wrong about…": old idea vs new evidence; where scientists still argue, give both sides) → today's stake → a quiet memorable last line (at most one short subscribe line).
+- A fresh question or reveal every 1–2 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
+- American spelling; miles/feet/°F first with metric after; "million years ago" spelled out; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
+- Title: ≤ 60 characters, honest curiosity ("When ___ Was ___", "We Were Wrong About ___", "What They Found Inside ___", "The ___ That Shouldn't Exist"); never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS / emoji.
+- CHAPTERS: 4–6 chapter cards ("LAYER I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (fossils, cores, ships, sites, museum specimens, maps, the real scientists' institutions; never a different site posing as this one).
+- RENDERS: 16–28 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: past landscapes, extinct animals, deep sea, cut-aways, ice-sheet interiors, the moment of an event. NEVER a real or named person (no scientists, explorers, crews' faces); anonymous prehistoric people only as silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
+- SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+2: …
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+1 | other-name | prompt
+(scene number | name | prompt; 16–28 lines)
+<<<SOURCES>>>
+- Author et al. YEAR, Journal (what it showed): https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: 5.96–5.33 million years ago"), what you changed from the draft and why, and what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Deep Time: channel rules
+
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
+New faceless Earth-discovery channel, set up 2026-12-09 from the niche study in `channels/_research/discovery-niche.md` (New Nature, Astrum Earth, Mr. Science: ~1M+ median views with honest curiosity titles and cinematic visuals). Read `profile.json` first.
+
+## Lane (vs. Strange Earth)
+- **Deep Time = Earth's lost past and the discoveries that revealed it**: past worlds, ancient climates, giant animals, impacts, ice ages, oldest rocks/ice/water, lost land, mass extinctions, early humans' world (never real named people).
+- **Strange Earth = strange real places as they are today.** If a topic sits on both topic lists, it is made on one channel only (check both `topics.md` before starting).
+
+## Format (fixed)
+- **Voiceover only.** No AI avatar, no presenter, no talking head, no split-screen host (user decision 2026-12-09).
+- **25–35 min**, script **3,000–5,000 words** (aim ~4,000). Never pad: if the story runs out at 22 min, add a second discovery thread, not filler.
+- 1920×1080, calm British narrator (ai33 **George**, see profile), slow premium pace, a cut every **5–7 s**.
+- One video a week at most; quality over quantity.
+
+## Script structure
+1. **Cold open (0:00–0:30)**: drop straight into the place/past world + one "impossible" true fact + the question. No "Welcome to Deep Time", no channel intro, no "in this video".
+2. **The world as it was** (immersive, second person allowed: "If you stood here 90 million years ago…").
+3. **How we found out**: the discovery story in order (first clue → the people/expedition → the drill core / fossil / scan → the paper). Real scientists are named and quoted from their papers/interviews; they are never AI-drawn.
+4. **What it changed** ("We were wrong about…"): the old idea vs the new evidence. Where scientists still argue, say so and give both sides.
+5. **Today's stake**: why it matters now (climate, sea level, a new expedition, a race, a risk). End on a quiet, memorable line, then a one-line subscribe ask at most.
+- 5–8 chapters, each with a chapter card. Every 2–3 min a fresh question or reveal to keep retention.
+- **Every claim true and sourced** (paper, agency, museum). Numbers checked twice. Use "scientists think / the evidence suggests" where it isn't settled. No made-up quotes, no invented "NASA said".
+- AI text via OmniRoute (`npm run llm`) is a draft only; Claude checks every fact and every line against these rules.
+
+## Titles
+- Honest curiosity, short (≤ ~60 chars). Winning formats:
+  - "When Antarctica Was a Jungle" / "When the Mediterranean Dried Up"
+  - "We Were Wrong About Megalodon"
+  - "What They Found Inside the Oldest Ice on Earth"
+  - "The Crater That Shouldn't Exist"
+- **Never**: NASA CONFIRMED, SHOCKING, BREAKING, UNREAL, WATCH NOW, "scientists are terrified", all caps, emoji, fake urgency, claims the video doesn't prove.
+- "(4K)" or "(No AI narration)" are not used: the visuals include AI renders and we say so.
+
+## Thumbnails
+- One big cinematic visual (a photoreal past-world render or a striking real photo), dark obsidian edges.
+- **2–4 words** in wide-spaced **Cinzel**, limestone white, one word in lichen green; optional tiny Plex Mono era tag ("66 MILLION YEARS AGO").
+- No arrows, red circles, news bars, logos (NASA/CNN/etc.), shocked faces, real people. Premium and quiet beats loud.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Visuals
+- **At least a third real material**: expedition/ship footage, fossils, cores, dig sites, NASA/NOAA/USGS/NSF imagery, museum photos, maps (`npm run archive`, agency media libraries; credits in `projects/deep-time/<video>/footage/credits.json`).
+- **AI renders** (`npm run kaggle`) for the past and the unseeable: ancient landscapes, extinct animals, cut-aways, deep sea, ice-sheet interiors. Photoreal, nature-documentary framing. Tag **AI RECONSTRUCTION** small in a corner when a render could pass for a photo.
+- **Never AI-generate real people** (scientists, explorers, any named person). Anonymous prehistoric humans only from behind/silhouette, never presented as a specific individual.
+- Stock (`npm run footage`) only when it honestly matches what is said (generic ocean/ice/rock is fine with general narration; never stock of a different site posing as the real one).
+- No fake news bars, LIVE tags, channel logos of real broadcasters or agencies over footage.
+- Vary shot types: render, real photo, map/globe, core-sample cut-away, era strip, big number, real footage — never two of the same in a row for long.
+
+## Look (must stay distinct, see `channels/STYLES.md`)
+- Colours: obsidian black, basalt grey, limestone white, **lichen green** accent, iron-oxide red only for danger/extinction moments.
+- Fonts: Cinzel (titles, wide-spaced), IBM Plex Sans (text), IBM Plex Mono (eras, numbers, data).
+- Signature graphics: **era strip** (geologic-time ribbon with sliding marker), **core sample** cut-away, **then/now globe**, **LAYER I** chapter cards with a strata wipe, Plex Mono count-ups.
+- Never reuse another channel's cards: no DOC cards, no Strange Earth pin tags/parchment, no Last Light CHAPTER cards, no Impact Desk paper.
+
+## Audio
+- Voice: ai33 George (`elevenlabs_JBFqnCBsd6RMkjVDRZzb`), speed 1.0. Check credits before voicing a 4,000-word script.
+- Music: own set in `music/deep-time/` (ambient wonder / slow cinematic / low tension), −20 dB under voice, switch per chapter with 4 s crossfades. Licensed only (Epidemic Sound or CC BY with credit).
+- Light SFX only (wind, water, distant rumble) under renders; no whooshes on every cut.
+- Final loudness −14 LUFS; captions `.srt` delivered with the video.
+
+## Publishing
+- Description: 2-line hook (no clickbait), chapters, **sources** (papers with year, agencies, museums), footage/photo credits, music credit, AI disclosure line + footer from profile.json.
+- Tick YouTube's "altered or synthetic content" box when AI renders are realistic.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: White Sands National Park
+https://en.wikipedia.org/wiki/White_Sands_National_Park
+
+White Sands National Park
+https://en.wikipedia.org/wiki/White_Sands_National_Park
+
+White Sands National Park is a national park of the United States located in New Mexico and completely surrounded by White Sands Missile Range. The park covers 145,762 acres (227.8 sq mi; 589.9 km2) in the Tularosa Basin, including the southern 41% of a 275 mi2 (710 km2) field of white sand dunes composed of gypsum crystals. This gypsum dunefield is the largest of its kind on Earth, with a depth of about 30 feet (9.1 m), dunes as tall as 60 feet (18 m), and about 4.5 billion short tons (4.1 billion metric tons) of gypsum sand.
+Approximately 12,000 years ago, the land within the Tularosa Basin featured large lakes, streams, grasslands, and Ice Age mammals. As the climate warmed, rain and snowmelt dissolved gypsum from the surrounding mountains and carried it into the basin. Further warming and drying caused the lakes to evaporate and form selenite crystals. Strong winds then broke up crystals and transported them eastward. A similar process continues to produce gypsum sand today.
+Thousands of species of animals inhabit the park, a large portion of which are invertebrates. Several animal species feature a white or off-white coloration. At least 45 species are endemic, living only in this park. The Tularosa Basin has also seen a number of human inhabitants, from Paleo-Indians tens of millennia ago to modern farmers, ranchers, and miners.
+White Sands National Park was originally designated White Sands National Monument on January 18, 1933, by President Herbert Hoover. Since 1941, the park has been surrounded by the military installations of White Sands Missile Range and Holloman Air Force Base. It was redesignated as a national park by Congress and signed into law by President Donald Trump on December 20, 2019. It is the most visited National Park Service site in New Mexico, with about 600,000 visitors each year. The park features a drive from the visitor center to the heart of the dunes, picnic areas, backcountry campground in the dunefield, marked hiking trails, and sledding on the dunes. Ranger-guided orientation and nature walks occur at various times and months throughout the year.
+
+
+== History ==
+
+
+=== Native people ===
+The potentially oldest known human footprints in North America were found at White Sands by researchers who identified approximately 60 fossilized footprints buried in layers of gypsum soil on a large playa in the Tularosa Basin. Multiple human footprints are stratigraphically constrained and bracketed by layers containing seeds of Ruppia cirrhosa that yield calibrated radiocarbon ages between 21,000 and 23,000 years ago, according to the U.S. Geological Survey. The present consensus for human arrival into North America is placed at 13–16,000 years ago. Initially, these estimates were questioned by other authors, who suggested that the dating could potentially be erroneus, due to the fact that Ruppia cirrhosa intakes carbon from the water in which it grows rather than the air, which may introduce systematic error making the seeds seem older than they actually are. However, the date was later supported by a variety of methods, including radiocarbon dating of pollen and optically stimulated luminescence dating of quartz grains within the footprint layers. Other tracks are known for extinct megafauna, including ground sloths (likely either Nothrotheriops or Paramylodon) and Columbian mammoths, which appear to be contemporaneous to human footprints.
+
+Paleo-Indians inhabited the shoreline of Lake Otero, a large lake that covered much of the Tularosa Basin. They used stone from the mountains to create projectile points, known as Folsom and Plano points, and attached them to spears for hunting mammoths, camels, ground sloths, and bison. Projectile points and stone tools have been found in the basin associated with ancient shorelines, streams, and hills. As the large ice sheet that capped the North American continent receded, Lake Otero began to evaporate, leaving behind Alkali Flat and Lake Lucero. The grassland died, and the basin became increasingly arid, slowly changing into desert scrubland. The megafauna disappeared from the basin, leaving behind fossil footprints.
+The Archaic people improved upon the hand-thrown spear used by Paleo-Indians with the invention of the atlatl. After Lake Otero dried out, wind carried large quantities of gypsum sand up from the basin floor, which accumulated into a large dunefield. Archaic people entered the Tularosa Basin about 4,000 years ago, after the dunes had stabilized, possibly attracted by a cereal grass called Indian ricegrass. The first evidence of agriculture is found in the Archaic period. Archaic peoples would tend to wild plants so they would produce in a more reliable manner and in larger quantities than they did naturally. Archaic people started living in small villages throughout the year to tend their fields. Hearth mounds are found within the dunes, which are the remains of prehistoric fires containing charcoal and ash. When gypsum is heated to 300 °F (149 °C) it becomes a plaster that hardens when moisture is added and subsequently evaporates. The plaster cements these hearths in place, preserving them for thousands of years.
+The Jornada Mogollon people made pottery, lived in permanent houses, and farmed the Tularosa Basin. Evidence of their prehistoric presence dates back to about 200 CE. The Jornada Mogollon inhabited the basin until about 1350 CE when they moved away, leaving behind puddled adobe structures and pottery sherds.
+
+Over 700 years ago, bands of Apaches followed herds of bison from the Great Plains to the Tularosa Basin. The Apaches were nomadic hunters and gatherers who lived in temporary houses known as wickiups and teepees. The Apaches had established a sizable territory in southern New Mexico by the time European explorers arrived. They fiercely defended the rights to their homeland against the encroachment of colonial settlers. Apache groups, led by Victorio and Geronimo, fought with settlers in the basin and engaged in military battles with Buffalo Soldiers. The Battle of Hembrillo Basin in 1880 was a military engagement between Victorio's warriors and the United States Army's 9th Cavalry Regiment of Buffalo Soldiers. The battleground, located on White Sands Missile Range, is the closest archaeological evidence of the Apache Wars (1849 to 1924). Conflict between the Apaches and the American settlers over their conflicting interests in the basin ultimately ended in the forceful removal of the Apaches from their homelands to the Mescalero Apache Indian Reservation. The Mescalero Apache maintain an active cultural affinity to the landscape of their ancestors.
+
+
+=== Euro-Americans ===
+While a Spanish colony was established to the north around Santa Fe, the Tularosa Basin was generally avoided until the nineteenth century. The basin lacked any reliable water sources and was the primary stronghold of local Apaches who stole livestock from Pueblo and Spanish settlements near the basin. When Spaniards did enter the basin, they traveled along established trails to the salt pan north of Alkali Flat. Spanish colonists had established the salt trails in 1647, to connect the salt deposits with the Camino Real in El Paso del Norte (present-day Ciudad Juárez) and silver mines in Durango, Mexico. Salt is a fundamental element in the processing of silver ore. Expeditionary parties using mule-drawn carts with military escorts would be formed a few times each year for the journey to the salinas (salt pans).
+Hispanic populations throughout the Spanish colonial and Mexican periods were allowed to gather salt from the salinas, which were considered public property. Texan-American settlers made private claims to the land to profit from the mining of minerals on their property. James Magoffin held a title to the salt flats north of Lake Lucero but had been unsuccessful in collecting fees for salt gathering. In 1854, using military force, he intercepted a salt gathering expedition of Hispanos from Doña Ana at the salt flats and fatally wounded three members of the party. In response to Magoffin's use of extreme force during the Magoffin Salt War, the courts dissolved his property claim to the salt flats and established a precedent for free public access to salt deposits. The first U.S. Army exploration of south-central New Mexico was led by a party of topographical engineering officers in 1849. They passed west of the San Andres Mountains and Organ Mountains. A lieutenant was dispatched east across the basin with a scouting party to map a potential military wagon route to the Sierra Blanca.
+Hispanic families started to farm communities at Tularosa in 1861 and La Luz in 1863. The villagers mixed water with gypsum sand from the dunefield to create plaster for the adobe walls of their homes. The white color was not only decorative but functional in deflecting the rays of the summer sun.
+
+In the 1880s, a brief period of heavy rainfall supported the return of lush grasslands in the Tularosa Basin, which attracted the attention of goat, sheep, and cattle grazers, predominantly from Texas. Large cattle drives pushed into the basin, and ranching became the dominant economy for the next sixty years. In 1897, the Lucero brothers, Jose, Felipe, and Estevan, began ranching on the south shore of the lake that would eventually bear their name. By 1940, Felipe consolidated the family's ranches into a 20,000-acre (31 sq mi; 81 km2) property. Shortly afterward, the National Park Service took over ownership of the Lucero family properties with their appropriation of Lake Lucero and Alkali Flat. The remnants of the Lucero family ranch include the stock pens, watering trough, a water well, and a fallen windmill, which visitors can see on a ranger-led tour to Lake Lucero once each month, in the cooler months of the year.
+At the turn of the twentieth century, the discovery of oil, coal, silver, gold, and other precious mineral deposits inspired many settlers to cover the Tularosa Basin in mining claims. By 1904, over 114 people made mineral claims to more than 10,400 acres (16.3 sq mi; 42 km2) of Lake Lucero; however, very few of the claims were developed. Eddy's Soda Prospect, developed by the same Eddy brothers who had founded the El Paso and Northeastern Railway and the town of Alamogordo, was a mineral recovery operation for glauberite salt mining along the southern shore of Lake Lucero. In 1907, J.R. Milner and Bill Fetz constructed a plaster of Paris batching plant along the southern edge of the dunes. The operation involved drilling long shafts into the dunes and extracting gypsum to cook into plaster at night. Though successful, the establishment of the national monument permanently shut down the plant.
+
+
+=== National monument ===
+
+The idea of creating a national park to protect the white sands formation dates to 1898, when a group from El Paso, Texas proposed the creation of Mescalero National Park. The plan failed as it included a game hunting preserve that conflicted with the idea of preservation held by the Department of the Interior.
+From 1912 to 1922, Albert B. Fall, a senator from New Mexico who was later appointed Secretary of the Interior and the owner of a large ranch in Three Rivers northeast of the dune field, promoted four separate bills in Congress for a national park in the Tularosa Basin. Fall's ultimate plan was called the All-Year National Park, as it would be open throughout the year, unlike more northerly parks. The bill included four geographically separate and diverse areas to be administered as one national park. The proposed areas included a 2,000-acre (3.1 sq mi; 8.1 km2) scenic portion of the Mescalero Indian reservation, 640 acres (1.0 sq mi; 2.6 km2) of the dune field, 640 acres of a volcanic area to the north named Carrizozo Malpais, and the shoreline of the Elephant Butte Reservoir to the west, beyond the San Andres Mountains. Stephen Mather, the director of the National Park Service, criticized the proposal as having "disjointed boundaries, lack of spectacular scenery, and questionable usage". The National Parks Association and the Indian Rights Association campaigned against Fall's bill, mainly because of the appropriation of Indian reservation land and the possibility of establishing a precedent of industrial usage within parks. The bill failed in Congress, and Fall resigned in 1923 during the Teapot Dome scandal.
+During the 1920s, an Alamogordo businessman named Tom Charles promoted the potential economic benefits of protecting the white sands formation. Charles mobilized enough local support for the construction of an improved state route between Las Cruces and Alamogordo (now U.S. Route 70), passing the southern edge of the dune field. He lobbied to have the dunes declared a national park, but was advised by Senator Bronson M. Cutting, who influenced President Herbert Hoover, that national monument status would be much easier to obtain.
+On January 18, 1933, President Hoover designated White Sands National Monument, acting under the authority of the Antiquities Act of 1906. The dedication and grand opening was on April 29, 1934. Tom Charles became the first custodian of the monument, and the first concessionaire in 1939, operating as White Sands Service Company. The visitor center and a nearby comfort station, three ranger residences, as well as three maintenance buildings were constructed of adobe bricks as a Works Progress Administration project starting in 1936 and completed in 1938. The original eight adobe buildings and other nearby structures were designated the White Sands National Monument Historic District when they were added to the National Register of Historic Places in 1988. The principal architects were Lyle E. Bennett and Robert W. Albers, who also designed NPS buildings together at Casa Grande and Bandelier national monuments. Bennett also designed the picnic table shelters at White Sands, the Painted Desert Inn at Petrified Forest, and buildings at Carlsbad Caverns and Mesa Verde national parks.
+
+The park is surrounded by the military installations of White Sands Missile Range and Holloman Air Force Base, and has always had an uneasy relationship with the military. The missile range and air force base were established after the bombing of Pearl Harbor in 1941, with continuing operations after World War II and throughout the Cold War. Errant missiles often fell within the park's boundaries, occasionally destroying some of the visitor areas. Overflights from Holloman disturbed the tranquility of the area. Flight training missions continue over the dunefield, and the park closes temporarily for several hours during missile tests in the adjacent range and cooperative use area on the west side of the park.
+Between 1969 and 1977, 95 oryx were released on the missile range and adjacent areas of the Tularosa Basin by the New Mexico Department of Game and Fish for hunting purposes. The oryx, having no natural predators, entered the park and competed with native species for forage. Thousands of oryx reside on the missile range presently, though annual hunts have occurred since 1974 to help control and stabilize the population. The National Park Service, concerned about the negative effects on native plants and animals within the park, erected a 67-mile (108 km) long boundary fence in 1996 to prevent oryx from entering.
+Increasingly problematic alcohol abuse by students during spring break in the 1990s led to a ban on the consumption of alcohol. The possession of alcohol or alcohol containers is banned throughout the park from February 1 to May 31.
+
+
+=== World Heritage Site controversy ===
+White Sands was placed on a tentative list of potential World Heritage Sites on January 22, 2008. The state's two U.S. Senators, Pete Domenici and Jeff Bingaman, wrote letters of support of the application. U.S. Representative Steve Pearce declined to support the application, saying, "I would guarantee that if White Sands Monument receives this designation, that there will at some point be international pressures exerted that could stop military operations as we know them today."
+The WHS application generated much controversy in Otero County, most of it taking place in meetings of the Otero County Commission. A petition with 1,200 signatures opposing the application was presented to the commission on August 16, 2007. The commission passed a resolution of opposition to the application on August 23, 2007, and passed Ordinance 07-05 on October 18, 2007, relating to any potential World Heritage Site designations within the county. The ordinance requires coordination with the county in following its environmental planning and review process through its Public Land Use Advisory Council. It states that "No world heritage site...will be located on or adjacent to any military land...within or adjacent to the boundaries of Otero County." On January 24, 2008, after the WHS tentative list was announced, the commission instructed the county attorney to write a letter to the Secretary of the Interior, demanding that WSNM be taken off the list.
+
+
+=== National park bill ===
+In May 2018, U.S. Senator Martin Heinrich (D-New Mexico) introduced a bill to designate White Sands a national park. Heinrich consulted with monument officials, the National Park Service, White Sands Missile Range, the U.S. Army, and Holloman Air Force Base before the bill was introduced in Congress. The Alamogordo City Commission supported the bill; the Las Cruces City Council; the Mescalero Apache Tribal Council; the Town of Mesilla Board of Trustees; Alamogordo Mayor Richard Boss; New Mexico Senator Ron Griggs (Republican); the Alamogordo Chamber of Commerce; the Greater Las Cruces Chamber of Commerce; the Las Cruces Green Chamber of Commerce; the National Parks Conservation Association and the Southern New Mexico Public Lands Alliance. The bill was opposed, however, by Otero County commissioners, who stated that the main argument in favor of national park status was the potential for increased visitation, while also noting that the monument is already the most-visited NPS site in the state. The commissioners were also concerned that "the change in status will affect filmmaking here either from higher fees or increased regulation". The commissioners only supported boundary adjustments and additional infrastructure, such as campgrounds and improved road access. The Doña Ana County commissioners also opposed the redesignation of White Sands as a national park. The redesignation bill was re-introduced on March 27, 2019.
+On December 11, 2019, the U.S. House of Representatives passed the National Defense Authorization Act for Fiscal Year 2020, which includes legislation redesignating White Sands National Monument as White Sands National Park. The Senate passed the act on December 16 and President Donald Trump signed the bill on December 20. The act includes the transfer of land management both to and from the missile range, as well as the protection of additional land, adding a net 2,029 acres (3.2 sq mi; 8.2 km2) to the park.
+
+
+=== Filming ===
+While White Sands was a national monument, it was used as a filming location for scenes in several westerns including Four Faces West (1948), Hang 'Em High (1968), The Hired Hand (1971), My Name Is Nobody (1973), Bite the Bullet (1975), and Young Guns II (1990). Additional feature-length films with location shooting in the park include King Solomon's Mines (1950), The Man Who Fell to Earth (1976), White Sands (1992), Independence Day (1996), Transformers (2007), Transformers 2 (2009), The Men Who Stare at Goats (2009), Year One (2009), The Book of Eli (2010). Wye Oak's video with the title track for the album The Louder I Call, the Faster It Runs (2018) was filmed at White Sands. Yoga Mind & Body (1994), featuring yoga teacher Erich Schiffmann and actress Ali MacGraw, was also filmed on the dunes.
+
+
+== Geography ==
+
+White Sands National Park is located in southern New Mexico, on the north side of U.S. Route 70 approximately 15 miles (24 km) southwest of Alamogordo and 52 miles (84 km) northeast of Las Cruces, in western Otero County and northeastern Doña Ana County. The closest commercial airport is in El Paso, Texas, about 85 miles (137 km) away. The park is situated in the Tularosa Basin with elevations ranging from 3,887 feet (1,185 m) at Lake Lucero, to 4,116 feet (1,255 m) at a former military site called NE 30.
+The park's primary feature is the field of white sand dunes composed of gypsum crystals. The gypsum dunefield is the largest of its kind on Earth. The park protects 115 mi2 (300 km2) of the 275 mi2 (710 km2) dunefield, about 42%, while the remaining 160 mi2 (410 km2) are located to the north within White Sands Missile Range. The depth of gypsum sand across the entire field is about 30 feet (9.1 m) below the interdunal surface. At the same time, the tallest dunes are about 60 feet (18 m) high. About 4.5 billion short tons (4.1 billion metric tons) of gypsum sand fill the dunefield, which formed about 7,000–10,000 years ago.
+Total park acreage is 148,588 acres (232.2 sq mi; 601.3 km2), which includes a net 4,855 acres (7.6 sq mi; 19.6 km2) added in 2019 when the national park designation modified the boundaries between the park and the missile range. The missile range borders the park on all sides, with a cooperative use area designated in the park's western portion where public access is only allowed by permit. The cooperative use area includes most of the Alkali Flat region in the park's northwestern quadrant, as well as Lake Lucero and dome dunes in the southwestern quadrant. The San Andres Mountains rise beyond the park's western boundary. At the same time, Holloman Air Force Base is a short distance to the east. A rock formation called the Twin Buttes is located to the south on land administered by the Bureau of Land Management.
+
+
+== Climate ==
+According to the Köppen climate classification system, White Sands National Park has a continental or cold semi-arid climate (BSk), bordering closely on a cold desert climate (BWk). Daily means resemble those of a humid subtropical climate (Cfa), though its relatively high elevation and low precipitation cause a higher diurnal temperature variation and shorter growing season than would be typical of such a climate. The growing season generally lasts less than six months, from April 27 to October 19 on average.
+The warmest months are April through October when the average high temperature reaches or exceeds 79 °F (26 °C) and the daily mean temperature is in the range 60–81 °F (16–27 °C). Afternoon temperatures in June and July average around 97 °F (36 °C). The highest recorded temperature is 111 °F (44 °C), set on June 22, 1981. The cooler months are November through March, when the average low temperature is below 32 °F (0 °C) and the daily mean temperature is in the range 39–52 °F (4–11 °C), with December and January being the coldest months. The lowest recorded temperature is −25 °F (−32 °C), set on January 11, 1962.
+The average annual precipitation is 9.81 inches (249 mm), with the wettest month being August at 1.88 inches (48 mm). July through October have the most rainy days, averaging four to seven days per month. The remaining months have an average of two or three days with precipitation. Snow may occur from November through March, with an average accumulation of 1.6 inches (41 mm).
+
+
+== Geology ==
+
+During the Permian Period, shallow seas covered the area that today forms White Sands National Park. The seas left behind gypsum (calcium sulfate), and subsequent tectonic activity lifted areas of the gypsum-rich seabed to form part of the San Andres and Sacramento Mountains. Over time, rain dissolved the water-soluble gypsum in the mountains, and rivers carried it to the Tularosa Basin, which has no outlet to the sea. The trapped water sank into the ground or formed shallow pools that subsequently dried out, leaving the gypsum on the surface in a crystalline form called selenite. Groundwater that flows out of the Tularosa Basin flows south into the Hueco Basin. 
+During the last ice age, a 1,600-square-mile (4,144 km2) body of water named Lake Otero covered much of the basin. When it dried out, a large flat area of selenite crystals remained, which is named the Alkali Flat.
+Lake Lucero is a dry lakebed in the southwest corner of the park, at one of the lowest points in the basin. Rain and snowmelt from the surrounding mountains and upwelling from deep groundwater within the basin periodically fill Lake Lucero with water containing dissolved gypsum. When filled, the lake covers about 10 square miles (26 km2) at a depth of 2–3 ft (0.61–0.91 m). As the water evaporates, small selenite crystals about 1 inch (2.5 cm) in diameter form on the surface of the lake. Most of the crystal formation occurs when large floods concentrate the mineralized water every ten to fourteen years. Wind and water break down the crystals into progressively smaller particles until they are fine grains of white gypsum sand.
+
+The ground in the Alkali Flat and along Lake Lucero's shore is also covered with selenite crystals that measure up to 3 ft (0.9 m) long. Weathering and erosion eventually break the crystals into sand-size grains that are carried away by the prevailing winds from the southwest, forming the white dunes. The dunes constantly change shape and slowly move downwind. Since gypsum is water-soluble, the sand that composes the dunes may dissolve and cement together after rain, forming a layer of sand that is more solid, which increases the wind resistance of the dunes.
+The increased resistance does not prevent dunes from quickly covering the plants in their path. Some species of plants can grow fast enough to avoid being buried by the dunes, while others utilize survival strategies such as the formation of a hardened pedestal around their roots to stabilize the plant amid the moving dunes.
+
+White Sands contains various forms of dunes. Dome dunes are found along the southwest margins of the field, transverse and barchan dunes in the center of the field, and parabolic dunes along the northern, southern, and northeastern margins. Scientists have surveyed a 9.3-mile (15 km) long strip of dunes with lasers; installed shallow water wells across the dunefield; looked at the chemistry and age of the water below the dunes; measured hundreds of thousands of individual sand grains from across the dunes; and used satellites to see temperature and moisture changes throughout the year.
+Toward the western side of the dunefield, the dunes are more than 50 ft (15 m) tall, and they become progressively smaller toward the eastern edge, until they come to an abrupt stop at the eastern boundary. Throughout the dunes, water is only a few feet (a meter) from the surface and very salty, but toward the western edge of the dunefield, the water is older and even saltier. The depth to groundwater also decreases from 5 ft (1.5 m) below the surface on the eastern end to only 1–2 ft (0.3–0.6 m) on the western end of the dunefield. The dunes at the western end have very little vegetation and move very quickly, while the dunes on the eastern end move very slowly and are very vegetated. Toward the western edge, the sand grains become larger and have all different shapes, while at the eastern edge, they are all very small and round. The dunefield is much cooler and wetter than the surrounding hot, desert soils based on satellite images. Scientists have discovered what appear to be old lakeshores beneath the dunes using laser scanning technology. At each of these old lakeshore terraces, the dune movement and type of dunes change greatly.
+
+
+== Ecology ==
+More than 600 invertebrates, 300 plants, 250 birds, 50 mammals, 30 reptiles, seven amphibians, and one fish species inhabit White Sands National Park. Animal species that have a white or off-white coloration include three mammals, three reptiles, one amphibian, and numerous insects. At least 45 species are endemic, living only in this park, with 40 of them being moth species, along with the Apache pocket mouse (Perognathus flavescens Apachii), White Sands woodrat (Neotoma micropus leucophaea), bleached earless lizard (Holbrookia maculata ruthveni), and two camel crickets.
+
+
+=== Flora ===
+
+The plants at White Sands National Park stabilize the leading edges of the dunes, providing both food and shelter for wildlife. Humans have made extensive use of the dunefield's native plant life, using some for food and others to create cloth and medicine. Native Americans wove mats with the thicker blades of grass, and consumed some of the grass seeds.
+The park's flora must be tough to live in the nutrient-poor alkaline soil of the dunefield. Drought-tolerant plants are able to survive in temperatures that range from sub-freezing to over 100 °F (38 °C), depending on the season. Many of these plants also tolerate the high concentrations of salt, while gypsophiles thrive in these conditions.
+The cane cholla and other cacti, as well as desert succulents like the soaptree yucca, are able to store water through the hot summers and dry winters, blooming in the spring. Desert grasses have developed a tolerance for the highly alkaline soil. Grass species like alkali sacaton and Indian rice grass provide food for many tiny animals, such as Apache pocket mice and kangaroo rats. Grass seeds produce a protein-rich kernel that dries well and fills many rodents' underground granaries.
+Native Americans used many parts of the soaptree yucca. The young flower stalks are rich in vitamin C, while the flower pods can be boiled or roasted. The leaf fibers were used for the fabrication of rope, matting, sandals, baskets, and coarse cloth. The roots were chopped and boiled to produce soap to wash hair, blankets, and rugs.
+Other plants include skunkbush sumac, Rio Grande cottonwood (Populus deltoides wislizeni), hoary rosemary mint, purple sand verbena (Abronia angustifolia), Mormon tea (also known as longleaf jointfir), and claret cup cactus whose fruit is among the sweetest of any
+desert plant. American Indians used the hoary rosemary mint for seasoning foods, and the purple sand verbena as a mild sedative. They used the skunkbush sumac's berries to make a tart drink, while the flexible stems were used for basketry and binding. The sumac's branches contain tannin, which is useful in producing dyes, and its leaves were used as an astringent to treat stings, bites, rashes, and sunburn. The cholla's fruit can be eaten raw or cooked, while its flower buds were used as a diuretic, and a hair tonic was made from its roots. Strips of the cottonwood's branches and bark were woven into baskets. The tree's buds and flowers are edible, and its bark was used for treating bruises, strains, and sprains. A tea made from cottonwood bark is an anti-inflammatory agent and mild diuretic. The Mormon tea plant contains traces of ephedrine, which is a stimulant and decongestant effective in countering symptoms of the common cold.
+
+
+=== Fauna ===
+
+More than 800 animal species inhabit the park, many of them nocturnal. Several species of animals have developed very specialized means of survival in this harsh environment, enabling them to thrive in a place with very little surface water and highly mineralized groundwater. Some species that inhabit the dunes have gradually changed color through centuries of evolution, becoming substantially lighter than their cousins elsewhere. Many of these white species are endemic to the park. The Apache pocket mouse, bleached earless lizard, sand-treader camel cricket, sand wolf spider, and moth species including Protogygia whitesandsensis and Givira delindae are among the white animals inhabiting the dunefield. Lighter colored animals blend in with their white surroundings better than darker animals, 
+
+### SOURCE S2: Peopling of the Americas
+https://en.wikipedia.org/wiki/Peopling_of_the_Americas
+
+Peopling of the Americas
+https://en.wikipedia.org/wiki/Peopling_of_the_Americas
+
+The peopling of the Americas is believed to have begun when Paleolithic hunter-gatherers (Paleo-Indians) entered North America from the North Asian Mammoth steppe via the Beringia land bridge, which had formed between northeastern Siberia and western Alaska due to the lowering of sea level during the Last Glacial Maximum (26,000 to 19,000 years ago). These populations expanded south of the Laurentide ice sheet, either by sea or land, and spread rapidly southward, occupying both North and South America no later than 14,000 years ago, and possibly before 20,000 years ago. The earliest populations in the Americas, before roughly 10,000 years ago, are known as Paleo-Indians. Indigenous peoples of the Americas have been linked to Siberian populations by the distribution of blood types, and in genetic composition as reflected by molecular data, such as DNA.
+While there is general agreement that the Americas were first settled from Asia, the migration patterns and the place(s) of origin in Eurasia of the peoples who migrated to the Americas remain unclear. The most generally accepted theory is that Ancient Beringians moved when sea levels were significantly lowered due to the Quaternary glaciation, following herds of now-extinct Pleistocene megafauna along ice-free corridors that stretched between the Laurentide and Cordilleran ice sheets. Another proposed route has them migrating down the Pacific coast to South America as far as Chile, either on foot or using boats. Any archaeological evidence of coastal occupation during the last Ice Age would now have been covered by the sea level rise, up to a hundred meters since then.
+The precise date for the peopling of the Americas is a long-standing open question. While advances in archaeology, Pleistocene geology, physical anthropology, and DNA analysis have progressively shed more light on the subject, significant questions remain unresolved. The Clovis First theory refers to the hypothesis that the Clovis culture represents the earliest human presence in the Americas about 13,000 years ago. Evidence of pre-Clovis cultures has accumulated and pushed back the possible date of the first peopling of the Americas. Academics generally believe that humans reached North America south of the Laurentide Ice Sheet at some point between 15,000 and 20,000 years ago. Current debates center around four glacial-age openings which could have allowed entry into North America: coastal around 24,000 and 15,000 years ago, inland around 14,000 years ago, and coastal around 12,000 years ago. The Swan Point Archaeological Site located in Alaska has yielded the oldest evidence of human habitation that is not disputed, with artifacts that have radiocarbon dates of 14,000 years, indicating the site was occupied around 12,000 BCE.
+
+
+== Scholarly debate ==
+
+Historically, researchers thought a single theory explained the peopling of the Americas, focusing on findings from Blackwater Draw, New Mexico, where human artifacts dated from the last ice age were found alongside the remains of extinct animals in the 1930s. This led to the widespread assent to the Clovis First theory, proposing that the first Americans migrated over the Beringia land bridge from Asia during a time when glacial passages opened. This model linked the first inhabitants to distinctive spear points, known as Clovis points, dating to 13,250 to 12,800 years ago.
+Numerous claims of earlier human presence began to challenge the Clovis first model beginning in the 1990s, culminating in significant discoveries at Monte Verde, Chile, dating back 14,500 years. At Oregon's Paisley Caves, fossilized human feces date back 14,300 years. In Texas, at Buttermilk Creek complex, stone tool fragments date back 15,500 years. At Arroyo Seco 2 in Argentina, archaeologists discovered 14,000-year-old butchered animal bones. Meadowcroft Rockshelter in Pennsylvania may have a history of at least 16,000 years. However, firm dates for key sites like Monte Verde, Chile are still an ongoing debate. The Swan Point Archaeological Site in eastern central Alaska has yielded the oldest evidence of human habitation that is not disputed. Artifacts, faunal remains, and hearths at the site have radiocarbon dates of 14,000 years, indicating the site was occupied around 12,000 BCE.
+As research progressed in the 2000s, the narrative shifted from a single migration event to multiple small, diverse groups entering the continent at various points in time. This indicates that people might have populated North and South America as early as 15,000 to 20,000 years ago, which some think supports a coastal migration route.
+The genetic history of the Indigenous peoples of the Americas has highlighted populations that adapted over tens of thousands of years. Geneticists discovered that a Beringian population split from Siberian groups about 36,000 years ago. Around 25,000 years ago, they became isolated, forming a new genetic group linked to today's Indigenous populations, which divided into two main lineages between 14,500 and 17,000 years ago reflecting the dispersal associated with the early peopling of the Americas.
+The Chiquihuite Cave in Mexico is a possible Upper Paleolithic archaeological site in the Astillero Mountains, Zacatecas State, in North-Central Mexico. Chiquihuite Cave may provide evidence of early human presence in the Western Hemisphere dating back as far as 33,000 years ago. Stones discovered here, thought to be lithic artifacts, have been dated to 26,000 years ago based on more than 50 samples of animal bone and charcoal found in association with these stones. However, there is scholarly debate over whether the stones are truly artifacts (human-made tools that are evidence of human presence) or if they were formed naturally. No evidence of human DNA or hearths has been unearthed.
+
+The potentially oldest known human footprints in North America were found at White Sands National Park in New Mexico, United States by researchers who identified approximately 60 fossilized footprints buried in layers of gypsum soil on a large playa in the Tularosa Basin. Multiple human footprints are stratigraphically constrained and bracketed by layers containing seeds of Ruppia cirrhosa that yield calibrated radiocarbon ages between 21,000 and 23,000 years ago, according to the U.S. Geological Survey. These estimates were questioned by other authors, who suggested that the dating could potentially be erroneous, due to the fact that Ruppia cirrhosa intakes carbon from the water in which it grows rather than the air, which may introduce systematic error making the seeds seem older than they actually are. A series of follow up studies supported by a variety of methods, including radiocarbon dating of pollen and optically stimulated luminescence dating of quartz grains within the footprint layers confirmed the original findings   Nonetheless, the dates are still a matter of ongoing debate in academia, centered around "physical mixing and the hard water effect on radiocarbon dates".
+Some argue that evidence points towards human presence extending back 130,000 years near San Diego, California at the Cerutti Mastodon site, though the vast majority of scholars across multiple academic fields outright rejects this. Scholars such as David J. Meltzer have emphasized the fact that there are no verified archaeological sites in the Americas older than 16,000 years accepted by the academic community at large, which questions claims of sites being 20,000, 25,000, or even 130,000 years old.
+
+
+== Environment during the latest glaciation ==
+
+
+=== Emergence and submergence of Beringia ===
+
+During the Wisconsin glaciation, the Earth's ocean water was, to varying degrees over time, stored in glacier ice. As water accumulated in glaciers, the volume of water in the oceans correspondingly decreased, resulting in a lowering of global sea level. The variation in sea level over time has been reconstructed using oxygen isotope analysis of deep-sea cores, dating of marine terraces, and high-resolution oxygen-isotope sampling from ocean basins and modern ice caps. A drop of eustatic sea level by about 60 to 120 metres (200 to 390 ft) from present-day levels, commencing around 30,000 years before present (BP), created Beringia, a durable and extensive geographic feature connecting Siberia with Alaska. With the rise of sea level after the Last Glacial Maximum (LGM), the Beringian land bridge was again submerged. Estimates of the final re-submergence of the Beringian land bridge, based solely on present bathymetry of the Bering Strait and the eustatic sea-level curve, place the event around 11,000 years BP (Figure 1). Ongoing research reconstructing Beringian paleogeography during deglaciation could change that estimate, and possible earlier submergence could further constrain models of human migration into North America.
+
+
+=== Glaciers ===
+
+The onset of the Last Glacial Maximum after 30,000 years BP saw the expansion of alpine glaciers and continental ice sheets that blocked migration routes out of Beringia. By 21,000 years BP, and possibly thousands of years earlier, the Cordilleran and Laurentide ice sheets coalesced east of the Rocky Mountains, closing off a potential migration route into the center of North America. Alpine glaciers in the coastal ranges and the Alaskan Peninsula isolated the interior of Beringia from the Pacific coast. Coastal alpine glaciers and lobes of Cordilleran ice coalesced into piedmont glaciers that covered large stretches of the coastline as far south as Vancouver Island and formed an ice lobe across the Straits of Juan de Fuca by 18,000 BP. Coastal alpine glaciers started to retreat around 19,000 BP while Cordilleran ice continued advancing in the Puget lowlands up to 16,800 BP. Even during the maximum extent of coastal ice, unglaciated refugia persisted on present-day islands, that supported terrestrial and marine mammals. As deglaciation occurred, refugia expanded until the coast became ice-free by 15,000 BP. The retreat of glaciers on the Alaskan Peninsula provided access from Beringia to the Pacific coast by around 17,000 BP. The ice barrier between interior Alaska and the Pacific coast broke up starting around 16,200 BP. The ice-free corridor to the interior of North America opened between 13,000 and 12,000 BP. Glaciation in eastern Siberia during the LGM was limited to alpine and valley glaciers in mountain ranges and did not block access between Siberia and Beringia.
+
+
+=== Climate and biological environments ===
+
+The paleoclimates and vegetation of eastern Siberia and Alaska during the Wisconsin glaciation have been deduced from high resolution oxygen isotope data and pollen stratigraphy. Prior to the Last Glacial Maximum, climates in eastern Siberia fluctuated between conditions approximating present day conditions and colder periods. The pre-LGM warm cycles in Arctic Siberia saw flourishes of megafauna. The oxygen isotope record from the Greenland Ice Cap suggests that these cycles after about 45,000 BP lasted anywhere from hundreds to between one and two thousand years, with greater duration of cold periods starting around 32,000 BP. The pollen record from Elikchan Lake, north of the Sea of Okhotsk, shows a marked shift from tree and shrub pollen to herb pollen prior to 30,000 BP, as herb tundra replaced boreal forest and shrub steppe going into the LGM. A similar record of tree/shrub pollen being replaced with herb pollen as the LGM approached was recovered near the Kolyma River in Arctic Siberia. The abandonment of the northern regions of Siberia due to rapid cooling or the retreat of game species with the onset of the LGM has been proposed to explain the lack of archaeological sites in that region dating to the LGM. The pollen record from the Alaskan side shows shifts between herb/shrub and shrub tundra prior to the LGM, suggesting less dramatic warming episodes than those that allowed forest colonization on the Siberian side. Diverse, though not necessarily plentiful, megafauna were present in those environments. Herb tundra dominated during the LGM, due to cold and dry conditions.
+Coastal environments during the Last Glacial Maximum were complex. The lowered sea level and an isostatic bulge equilibrated with the depression beneath the Cordilleran Ice Sheet, exposing the continental shelf to form a coastal plain. While much of the coastal plain was covered with piedmont glaciers, unglaciated refugia supporting terrestrial mammals have been identified on Haida Gwaii, Prince of Wales Island, and outer islands of the Alexander Archipelago. The now-submerged coastal plain has potential for more refugia. Pollen data indicate mostly herb/shrub tundra vegetation in unglaciated areas, with some boreal forest towards the southern end of the range of Cordilleran ice. The coastal marine environment remained productive, as indicated by fossils of pinnipeds. The highly productive kelp forests over rocky marine shallows may have been a lure for coastal migration. Reconstruction of the southern Beringian coastline also suggests potential for a highly productive coastal marine environment.
+
+
+=== Environmental changes during deglaciation ===
+
+Pollen data indicate a warm period culminating between 17,000 and 13,000 BP, followed by cooling between 13,000 and 11,500 BP. Coastal areas deglaciated rapidly as coastal alpine glaciers, then lobes of Cordilleran ice, retreated. The retreat accelerated as sea levels rose and glacial termini floated. It has been estimated that the coast range was fully ice-free between 16,000 and 15,000 BP. Littoral marine organisms colonized shorelines as ocean water replaced glacial meltwater. Replacement of herb/shrub tundra by coniferous forests was underway by 15,000 BP north of Haida Gwaii. Eustatic sea-level rise caused flooding, which accelerated as the rate increased.
+The inland Cordilleran and Laurentide ice sheets retreated more slowly than did the coastal glaciers. Opening of an ice-free corridor did not occur until after 13,000 to 12,000 BP. The early environment of the ice-free corridor was dominated by glacial outwash and meltwater, with ice-dammed lakes and periodic flooding from the release of ice-dammed meltwater. Biological productivity of the deglaciated landscape increased slowly. The earliest possible viability of the ice-free corridor as a human migration route has been estimated at 11,500 BP.
+Birch forests were advancing across former herb tundra in Beringia by 17,000 BP in response to climatic amelioration, indicating increased landscape productivity.
+Analyses of biomarkers and microfossils preserved in sediments from Lake E5 and Burial Lake in northern Alaska suggest early humans burned Beringian landscapes as early as 34,000 years ago. The authors of these studies suggest that fire was used as means of hunting megafauna.
+
+
+== Chronology, reasons for, and sources of migration ==
+The Indigenous peoples of the Americas have an established archaeological presence dating back to about 15,000 years ago. More recent research, however, suggests a human presence dating to between 18,000 and 26,000 years ago, during the Last Glacial Maximum.
+There remain uncertainties regarding the precise dating of individual sites and regarding conclusions drawn from population genetics studies of contemporary Native Americans.
+
+
+=== Chronology ===
+
+In the early 21st century, models of migration chronology are divided into two general approaches.
+The first is the short chronology theory, which holds that the first migration occurred after the LGM, declined after about 19,000 years ago, and was then followed by successive waves of immigrants.
+The second theory is the long chronology theory, which proposes that the first group of people entered Beringia, including ice-free parts of Alaska, at a much earlier date, possibly 40,000 years ago, followed by a much later second wave of immigrants.
+The Clovis First theory, which dominated thinking on New World anthropology for much of the 20th century, was challenged in the 2000s by the secure dating of archaeological sites in the Americas to before 13,000 years ago.
+The archaeological sites in the Americas with the oldest dates that have gained broad acceptance are all compatible with an age of about 15,000 years. This includes the Buttermilk Creek Complex in Texas, the Meadowcroft Rockshelter site in Pennsylvania and the Monte Verde site in southern Chile. Archaeological evidence of pre-Clovis people points to the South Carolina Topper Site being 16,000 years old, at a time when the glacial maximum would have theoretically allowed for lower coastlines.
+It has often been suggested that an ice-free corridor, in what is now Western Canada, would have allowed migration before the beginning of the Holocene. However, a 2016 study has argued against this, suggesting that the peopling of North America via such a corridor is unlikely to predate the earliest Clovis sites significantly. The study concludes that the ice-free corridor in what is now Alberta and British Columbia "was gradually taken over by a boreal forest dominated by spruce and pine trees" and that the "Clovis people likely came from the south, not the north, perhaps following wild animals such as bison".
+An alternative hypothesis for the peopling of America is coastal migration, which may have been feasible along the deglaciated (but now submerged) coastline of the Pacific Northwest from about 16,000 years ago.
+
+
+==== Evidence for pre-LGM human presence ====
+
+Pre-LGM migration across Beringia has been proposed to explain purported pre-LGM ages of archaeological sites in the Americas such as Bluefish Caves and Old Crow Flats in the Yukon Territory, and Meadowcroft Rock Shelter in Pennsylvania. The oldest archaeological sites on the Alaskan side of Beringia date to around 14,000 BP. A small founder population may have entered Beringia before that time. However, archaeological sites dating closer to the LGM on either the Siberian or Alaskan side of Beringia are lacking. Biomarker and microfossil analyses of sediments from Lake E5 and Burial Lake in northern Alaska suggest human presence in eastern Beringia as early as 34,000 years ago. These sedimentary analyses have been suggested to be the only possibly recoverable remnants of humans living in Alaska during the last Glacial period.
+At Old Crow Flats, mammoth bones have been found broken in distinctive ways, indicating human butchery—the radiocarbon dates for these bones range from 25,000 to 40,000 BP. Also, stone microflakes have been found in the area, indicating tool production. However, the interpretations of butcher marks and the geologic association of bones at the Bluefish Cave and Old Crow Flats sites, and the related Bonnet Plume site, have been called into question. No evidence of human remains has been discovered at these sites. In addition to disputed archaeological sites, evidence for pre-LGM human presence has been found in lake-sediment records from northern Alaska. Biomarker and microfossil analyses of sediments from Lake E5 and Burial Lake suggest human presence in eastern Beringia as early as 34,000 years ago. These analyses are indeed compelling in that they corroborate the inferences made from the Bluefish Cave and Old Crow Flats sites.
+In 2020, evidence emerged for a new pre-LGM site in North-Central Mexico. Chiquihuite cave, an archaeological site in Zacatecas State, has been dated to 26,000 years BP based on numerous lithic artifacts discovered there. However, there is scholarly debate over whether the artifacts should be considered evidence of human activity or if they were formed naturally. No evidence of human DNA or hearth has been unearthed.
+Pre-LGM human presence in South America rests partly on the chronology of the controversial Pedra Furada rock shelter in Piauí, Brazil. More recently, studies at the archaeological sites Santa Elina (27000–10000 years BP) in the midwest, and Rincão I (20000–12000 years BP) in southeastern Brazil also show associations of evidence of human presence with sediments dating from before the LGM. A 2003 study dated evidence for the controlled use of fire to before 40,000 years ago. Additional evidence has been adduced from the morphology of Luzia Woman fossil, which was described as Australo-Melanesian. This interpretation was challenged in a 2003 review, which concluded the features in question could also have arisen by genetic drift. In November 2018, scientists of the University of São Paulo and Harvard University released a study that contradicts the alleged Australo-Melanesian origin of Luzia. Using DNA sequencing, the results showed that Luzia's ancestry was entirely Native American.
+Stones described as probable tools, hammerstones and anvils, have been found in southern California, at the Cerutti Mastodon site, that are associated with a mastodon skeleton which appeared to have been processed by humans. The mastodon skeleton was dated by thorium-230/uranium radiometric analysis, using diffusion–adsorption–decay dating models, to around 130 thousand years ago. No human bones were found and expert reaction was mixed; claims of tools and bone processing were called "not plausible" by Prof. Tom Dillehay.
+The Yana River Rhino Horn site (RHS) has dated human occupation of eastern Arctic Siberia to 31,300 BP. Some have interpreted that date as evidence that migration into Beringia was imminent, lending credence to occupation of Beringia during the LGM. However, the Yana RHS date is from the beginning of the cooling period that led into the LGM. A compilation of archaeological site dates throughout eastern Siberia suggest that the cooling period caused a retreat of humans southwards. Pre-LGM lithic evidence in Siberia indicates a settled lifestyle that was based on local resources, while post-LGM lithic evidence indicates a more migratory lifestyle.
+A 2021 discovery of human footprints in relict lake sediments near White Sands National Park in New Mexico demonstrated there was a verifiable human presence in the region dating back to the LGM between 18,000 and 26,000 years ago. Later studies, reported in October 2023, confirmed that the age of the human footprints to be "up to 23,000 years old". A 2025 study based on radiocarbon dating performed by two independent labs provided an estimate for the White Sands footprints site of >23,600-17,000 calibrated years Before Present.
+Many academics have not accepted the veracity of these findings. In 2022, they said, "The oldest evidence for archaeological sites in the New World with large numbers of artifacts occurring in discrete and minimally disturbed stratigraphic contexts occurs in eastern Beringia between 13,000 and 14,200 BP. South of the ice sheets, the oldest such sites occur in association with pre Clovis complex. If humans managed to breach the continental ice sheets significantly before 13,000 BP, there should be clear evidence for it in the form of at least some stratigraphically discrete archaeological components with a relatively high artifact count. So far, no such evidence exists".
+
+
+==== Genomic age estimates ====
+
+Genetic studies have used high resolution analytical techniques applied to DNA samples from modern Native Americans and Asian populations regarded as their source populations to reconstruct the development of human Y-chromosome DNA haplogroups (yDNA haplogroups) and human mitochondrial DNA haplogroups (mtDNA haplogroups) characteristic of Native American populations. Models of molecular evolution rates were used to estimate the ages at which Native American DNA lineages branched off from their parent lineages in Asia and to deduce the ages of demographic events. One model (Tammetal 2007) based on Native American mtDNA Haplotypes (Figure 2) proposes that migration into Beringia occurred between 30,000 and 25,000 BP, with migration into the Americas occurring around 10,000 to 15,000 years after isolation of the small founding population. Another model (Kitchen et al. 2008) proposes that migration into Beringia occurred approximately 36,000 BP, followed by 20,000 years of isolation in Beringia. A third model (Nomatto et al. 2009) proposes that migration into Beringia occurred between 40,000 and 30,000 BP, with a pre-LGM migration into the Americas followed by isolation of the northern population following closure of the ice-free corridor. Evidence of Australo-Melanesian admixture in Amazonian populations was published in 2016.
+A study of the diversification of mtDNA Haplogroups C and D from southern Siberia and eastern Asia, respectively, suggests that the parent lineage (Subhaplogroup D4h) of Subhaplogroup D4h3, a lineage found among Native Americans and Han Chinese, emerged around 20,000 BP, constraining the emergence of D4h3 to post-LGM. Age estimates based on Y-chromosome micro-satellite diversity place origin of the American Haplogroup Q1a3a (Y-DNA) at around 15,000 to 10,000 BP. Greater consistency of DNA molecular evolution rate models with each other and with archaeological data may be gained by the use of dated fossil DNA to calibrate molecular evolution rates.
+
+
+==== Megafaunal migrations ====
+Although there is no direct archaeological evidence for a coastal migration route during the Last Glacial Maximum, genetic analysis has been used to support this thesis. In addition to human genetic lineage, megafaunal DNA lineage can be used to trace movements of megafauna – large mammalian – as well as the early human groups who hunted them.
+Bison, a type of megafauna, has been identified as an ideal candidate for tracing human migrations out of Europe because of its abundance in North America and its status as one of the first megafauna species for which ancient DNA has been used to trace patterns of population movement. Unlike other types of fauna that moved between the Americas and Eurasia (mammoths, horses, and lions), Bison survived the North American extinction event that occurred at the end of the Pleistocene. Their genome, however, contains evidence of a bottleneck – something that can be used to test hypotheses on migrations between the two continents. Early human groups were largely nomadic, relying on following food sources for survival. Mobility was part of what made humans successful. As nomadic groups, early humans likely followed food sources from Eurasia to the Americas – part of why tracing megafaunal DNA is so helpful for gaining insight into these migratory patterns.
+The grey wolf originated in the Americas and migrated into Eurasia before the Last Glacial Maximum, during which it is believed that remaining populations in North America faced extinction and were isolated from the rest of the population. This, however, may not be the case. Radiocarbon dating of ancient grey wolf remains found in permafrost deposits in Alaska shows a continuous exchange of populations from 12,500 radiocarbon years BP to beyond the limits of radiocarbon dating. This indicates that there was viable passage for grey wolf populations to exchange between the two continents.
+These faunas' ability to exchange populations during the Last Glacial Maximum, along with genetic evidence from early human remains in the Americas, supports pre-Clovis migrations into the Americas.
+
+
+=== Source populations ===
+The Native American source population was formed in Siberia by the mixing of two distinct populations: Ancient North Eurasians and an ancient East Asian (ESEA) population. According to Jennifer Raff, the Ancient North Eurasian population mixed with a daughter population of ancient East Asians, whom they encountered around 25,000 years ago, which led to the emergence of Native American ancestral populations. However, the exact location of the admixture is unknown, and the migratory movements that united the two populations remain a matter of debate.
+One theory posits that Ancient North Eurasians migrated south to East Asia or Southern Siberia, where they would have encountered and intermixed with ancient East Asians. Genetic evidence from Lake Baikal in Russia supports this area as the site of the admixture.
+However, a third theory, the "Beringian standstill hypothesis", suggests that East Asians instead migrated north to Northeastern Siberia, where they mixed with ANE, and later diverged in Beringia, where distinct Native American lineages formed. This theory is supported by maternal and nuclear DNA evidence. According to Grebenyuk, after 20,000 BP, a branch of Ancient East Asians migrated to Northeastern Siberia, and mixed with descendants of the ANE, leading to the emergence of Ancient Paleo-Siberian and Native American populations in Extreme Northeastern Asia.
+However, the Beringian standstill hypothesis is not supported by paternal DNA evidence, which may reflect different population histories for paternal and maternal lineages in Native Americans, which is not uncommon and has been observed in other populations.
+A 2019 study suggested that Native Americans are the closest living relatives to 10,000-year-old fossils found near the Kolyma River in northeastern Siberia.
+A study published in July 2022 suggested that people in southern China may have contributed to the Native American gene pool, based on the discovery and DNA analysis of 14,000-year-old human fossils.
+The contrast between the genetic profiles of the Hokkaido Jōmon skeletons and those of the modern Ainu illustrates another uncertainty in source models based on modern DNA samples.
+
+
+==== Mitochondrial (mtDNA) lineages ====
+
+The development of high-resolution genomic analysis has provided opportunities to define Native American subclades further and to narrow the range of Asian subclades that may be parent or sister subclades.
+The common occurrence of the mtDNA Haplogroups A, B, C, and D among eastern Asian and Native American populations has long been recognized, along with the presence of haplogroup X. As a whole, the greatest frequency of the four Native American associated haplogroups occurs in the Altai-Baikal region of southern Siberia. Some subclades of C and D closer to the Native American subclades occur among Mongolian, Amur, Japanese, Korean, and Ainu populations.
+As subclades related to Native American populations are further defined, the requirements for sampling Asian populations to identify the most closely related subclades become more specific. Subhaplogroups D1 and D4h3 have been regarded as Native American-specific because they are absent from a large sample of populations considered potential descendants of source populations across a wide area of Asia. Among the 3,764 samples, the Sakhalin–lower Amur region was represented by 61 Oroks. In another study, Subhaplogroup D1a has been identified among the Ulchis of the lower Amur River region (4 among 87 sampled, or 4.6%), along with Subhaplogroup C1a (1 among 87, or 1.1%). Subhaplogroup C1a is regarded as a close sister clade of the Native American Subhaplogroup C1b.
+Subhaplogroup D1a has also been found among ancient Jōmon skeletons from Hokkaido The modern Ainu are regarded as descendants of the Jōmon. The occurrence of the Subhaplogroups D1a and C1a in the lower Amur region suggests a source population from that region distinct from the Altai-Baikal source populations, where sampling did not reveal those two particular subclades. The conclusions regarding Subhaplogroup D1 indicating potential source populations in the lower Amur and Hokkaido areas stand in contrast to the single-source migration model.
+Subhaplogroup D4h3 has been identified among Han Chinese. Subhaplogroup D4h3 from China does not have the same geographic implication as Subhaplotype D1a from Amur-Hokkaido, so its implications for source models are more speculative. Its parent lineage, Subhaplotype D4h, is believed to have emerged in East Asia, rather than Siberia, around 20,000 BP. Subhaplo
+
+### SOURCE S3: NPS.gov Homepage (U.S. National Park Service)
+https://www.nps.gov/index.htm
+
+NPS.gov Homepage (U.S. National Park Service)
+https://www.nps.gov/index.htm
+
+Title: NPS.gov Homepage (U.S. National Park Service)
+
+URL Source: https://www.nps.gov/index.htm
+
+Markdown Content:
+![Image 1](https://www.nps.gov/common/commonspot/templates/assets/icon/us_flag_small.png)
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+![Image 2](https://www.nps.gov/common/commonspot/templates/assets/icon/icon-dot-gov.svg)
+
+**Official websites use .gov**  
+A **.gov** website belongs to an official government organization in the United States.
+
+![Image 3](https://www.nps.gov/common/commonspot/templates/assets/icon/icon-https.svg)
+
+**Secure .gov websites use HTTPS**  
+A **lock** ( ) or **https://** means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.
+
+*   [Skip to global NPS navigation](https://www.nps.gov/index.htm#GlobalNav-toggle)
+*   [Skip to the main content](https://www.nps.gov/index.htm#main)
+*   [Skip to the footer section](https://www.nps.gov/index.htm#GlobalFooter)
+
+[![Image 4](https://www.nps.gov/theme/assets/dist/images/branding/logo.png) National Park Service](https://www.nps.gov/)[Search](https://www.nps.gov/index.htm#GlobalFooterSearchInput) Search 
+
+ This Site  All NPS 
+
+Open Menu  Close Menu
+
+## Explore This Park
+
+## Explore the National Park Service
+
+*   [Plan Your Visit](https://www.nps.gov/planyourvisit/index.htm)Toggle submenu for Plan Your Visit 
+    *   [Find a Park](https://www.nps.gov/findapark/index.htm)
+    *   [Events](https://www.nps.gov/planyourvisit/event-search.htm)
+    *   [Passes](https://www.nps.gov/planyourvisit/passes.htm)
+    *   [Trip Ideas](https://www.nps.gov/planyourvisit/trip-ideas.htm)
+
+*   [Learn & Explore](https://www.nps.gov/learnandexplore/index.htm)Toggle submenu for Learn & Explore 
+    *   [About Us](https://www.nps.gov/aboutus/index.htm)
+    *   [Discover History](https://www.nps.gov/history/index.htm)
+    *   [Explore Nature](https://www.nps.gov/nature/index.htm)
+    *   [Kids](https://www.nps.gov/kids/index.htm)
+    *   [Educators](https://www.nps.gov/teachers/index.htm)
+    *   [News](https://www.nps.gov/aboutus/news/index.htm)
+    *   [Photos & Multimedia](https://www.nps.gov/aboutus/news/photosmultimedia.htm)
+    *   [Explore by Topic](https://www.nps.gov/learnandexplore/explore-by-topic.htm)
+
+*   [Get Involved](https://www.nps.gov/getinvolved/index.htm)Toggle submenu for Get Involved 
+    *   [Donate](https://www.nps.gov/getinvolved/donate.htm)
+    *   [Partner](https://www.nps.gov/getinvolved/partner.htm)
+    *   [Volunteer](https://www.nps.gov/getinvolved/volunteer.htm)
+    *   [Work for Us](https://www.nps.gov/aboutus/workwithus.htm)
+    *   [Community Resources](https://www.nps.gov/getinvolved/communities.htm)
+
+*   [![Image 5](https://www.nps.gov/common/commonspot/templates/assets/images/globalnav/GlobalNavPromo_GLAC_JacobWFrank_158x94.jpg) Search for parks by activity or topic](https://www.nps.gov/findapark/advanced-search.htm)
+
+## Exiting nps.gov
+
+Cancel
+
+A YEAR IS ENDING, A NEW ONE IS BEGINNING
+## Winter in Parks
+
+[Learn More](https://www.nps.gov/subjects/npscelebrates/winter-season.htm)
+
+[Yellowstone National Park](https://www.nps.gov/yell/index.htm)
+
+## [Find a Park](https://www.nps.gov/findapark/index.htm)
+
+ By State... 
+*   [Alabama](https://www.nps.gov/state/al/index.htm)
+*   [Alaska](https://www.nps.gov/state/ak/index.htm)
+*   [American Samoa](https://www.nps.gov/state/as/index.htm)
+*   [Arizona](https://www.nps.gov/state/az/index.htm)
+*   [Arkansas](https://www.nps.gov/state/ar/index.htm)
+*   [California](https://www.nps.gov/state/ca/index.htm)
+*   [Colorado](https://www.nps.gov/state/co/index.htm)
+*   [Connecticut](https://www.nps.gov/state/ct/index.htm)
+*   [Delaware](https://www.nps.gov/state/de/index.htm)
+*   [District of Columbia](https://www.nps.gov/state/dc/index.htm)
+*   [Florida](https://www.nps.gov/state/fl/index.htm)
+*   [Georgia](https://www.nps.gov/state/ga/index.htm)
+*   [Guam](https://www.nps.gov/state/gu/index.htm)
+*   [Hawaii](https://www.nps.gov/state/hi/index.htm)
+*   [Idaho](https://www.nps.gov/state/id/index.htm)
+*   [Illinois](https://www.nps.gov/state/il/index.htm)
+*   [Indiana](https://www.nps.gov/state/in/index.htm)
+*   [Iowa](https://www.nps.gov/state/ia/index.htm)
+*   [Kansas](https://www.nps.gov/state/ks/index.htm)
+*   [Kentucky](https://www.nps.gov/state/ky/index.htm)
+*   [Louisiana](https://www.nps.gov/state/la/index.htm)
+*   [Maine](https://www.nps.gov/state/me/index.htm)
+*   [Maryland](https://www.nps.gov/state/md/index.htm)
+*   [Massachusetts](https://www.nps.gov/state/ma/index.htm)
+*   [Michigan](https://www.nps.gov/state/mi/index.htm)
+*   [Minnesota](https://www.nps.gov/state/mn/index.htm)
+*   [Mississippi](https://www.nps.gov/state/ms/index.htm)
+*   [Missouri](https://www.nps.gov/state/mo/index.htm)
+*   [Montana](https://www.nps.gov/state/mt/index.htm)
+*   [Nebraska](https://www.nps.gov/state/ne/index.htm)
+*   [Nevada](https://www.nps.gov/state/nv/index.htm)
+*   [New Hampshire](https://www.nps.gov/state/nh/index.htm)
+*   [New Jersey](https://www.nps.gov/state/nj/index.htm)
+*   [New Mexico](https://www.nps.gov/state/nm/index.htm)
+*   [New York](https://www.nps.gov/state/ny/index.htm)
+*   [North Carolina](https://www.nps.gov/state/nc/index.htm)
+*   [North Dakota](https://www.nps.gov/state/nd/index.htm)
+*   [Northern Mariana Islands](https://www.nps.gov/state/mp/index.htm)
+*   [Ohio](https://www.nps.gov/state/oh/index.htm)
+*   [Oklahoma](https://www.nps.gov/state/ok/index.htm)
+*   [Oregon](https://www.nps.gov/state/or/index.htm)
+*   [Pennsylvania](https://www.nps.gov/state/pa/index.htm)
+*   [Puerto Rico](https://www.nps.gov/state/pr/index.htm)
+*   [Rhode Island](https://www.nps.gov/state/ri/index.htm)
+*   [South Carolina](https://www.nps.gov/state/sc/index.htm)
+*   [South Dakota](https://www.nps.gov/state/sd/index.htm)
+*   [Tennessee](https://www.nps.gov/state/tn/index.htm)
+*   [Texas](https://www.nps.gov/state/tx/index.htm)
+*   [Utah](https://www.nps.gov/state/ut/index.htm)
+*   [Vermont](https://www.nps.gov/state/vt/index.htm)
+*   [Virgin Islands](https://www.nps.gov/state/vi/index.htm)
+*   [Virginia](https://www.nps.gov/state/va/index.htm)
+*   [Washington](https://www.nps.gov/state/wa/index.htm)
+*   [West Virginia](https://www.nps.gov/state/wv/index.htm)
+*   [Wisconsin](https://www.nps.gov/state/wi/index.htm)
+*   [Wyoming](https://www.nps.gov/state/wy/index.htm)
+
+* * *
+
+OR
+
+* * *
+
+## [Explore America's Story](https://www.nps.gov/learnandexplore/explore-by-topic.htm)
+
+ By Topic... 
+*   ### Plants, Animals & More
+
+*   [Amphibians & Reptiles](https://www.nps.gov/subjects/amphibiansandreptiles/index.htm)
+*   [At-Risk Species](https://www.nps.gov/subjects/rareandendangered/index.htm)
+*   [Bats](https://www.nps.gov/subjects/bats/index.htm)
+*   [Bears](https://www.nps.gov/subjects/bears/index.htm)
+*   [Biodiversity](https://www.nps.gov/subjects/biodiversity/index.htm)
+*   [Birds](https://www.nps.gov/subjects/birds/index.htm)
+*   [Bison](https://www.nps.gov/subjects/bison/index.htm)
+*   [Dinosaurs](https://www.nps.gov/subjects/dinosaurs/index.htm)
+*   [Fish](https://www.nps.gov/subjects/fishing/fish.htm)
+*   [Iconic Trees](https://www.nps.gov/subjects/iconictrees/index.htm)
+*   [Insects & Invertebrates](https://www.nps.gov/subjects/insects/index.htm)
+*   [Invasive & Non-Native Species](https://www.nps.gov/subjects/invasive/index.htm)
+*   [Mammals](https://www.nps.gov/subjects/mammals/index.htm)
+*   [Migratory Species](https://www.nps.gov/subjects/migratoryspecies/index.htm)
+*   [Mushrooms & Fungi](https://www.nps.gov/subjects/fungi/index.htm)
+*   [Pollinators](https://www.nps.gov/subjects/pollinators/index.htm)
+*   [Urban Wildlife](https://www.nps.gov/subjects/urban/urban-wildlife.htm)
+*   [Wildflowers](https://www.nps.gov/subjects/wildflowers/index.htm)
+*   
+* * *
+
+*   ### Forces of Nature
+
+*   [Air](https://www.nps.gov/subjects/air/index.htm)
+*   [Climate Change](https://www.nps.gov/subjects/climatechange/index.htm)
+*   [Diseases & Pests](https://www.nps.gov/subjects/diseases/index.htm)
+*   [Erosion: Water, Wind & Weather](https://www.nps.gov/subjects/erosion/index.htm)
+*   [Fire](https://www.nps.gov/subjects/fire/index.htm)
+*   [Fossils & Paleontology](https://www.nps.gov/subjects/fossils/index.htm)
+*   [Geology](https://www.nps.gov/subjects/geology/index.htm)
+*   [Geothermal Processes & Features](https://www.nps.gov/subjects/geothermal/index.htm)
+*   [Glaciers](https://www.nps.gov/subjects/glaciers/index.htm)
+*   [Natural Disasters](https://www.nps.gov/subjects/disasters/natural-disasters.htm)
+*   [Natural Phenomena](https://www.nps.gov/subjects/naturalphenomena/index.htm)
+*   [Oceans](https://www.nps.gov/subjects/oceans/index.htm)
+*   [Rocks & Minerals](https://www.nps.gov/subjects/rocks/index.htm)
+*   [Volcanoes, Craters & Lava Flows](https://www.nps.gov/subjects/volcanoes/index.htm)
+*   [Watersheds](https://www.nps.gov/subjects/watersheds/index.htm)
+*   
+* * *
+
+*   ### Great American Landscapes
+
+*   [Ancient Seas](https://www.nps.gov/subjects/ancientseas/index.htm)
+*   [Arches, Buttes & Rock Formations](https://www.nps.gov/subjects/rockformations/index.htm)
+*   [The Arctic](https://www.nps.gov/subjects/arctic/index.htm)
+*   [Basin & Range](https://www.nps.gov/subjects/basinrange/index.htm)
+*   [Canyons & Canyonlands](https://www.nps.gov/subjects/canyons/index.htm)
+*   [Caves, Caverns & Karst](https://www.nps.gov/subjects/caves/index.htm)
+*   [Coasts & Seashores](https://www.nps.gov/subjects/oceans/index.htm)
+*   [Deserts](https://www.nps.gov/subjects/deserts/index.htm)
+*   [Dunes](https://www.nps.gov/subjects/dunes/index.htm)
+*   [Foothills, Plains & Valleys](https://www.nps.gov/subjects/foothillsplainsvalleys/index.htm)
+*   [Forests, Woods & Shrublands](https://www.nps.gov/subjects/forests/index.htm)
+*   [Glaciers](https://www.nps.gov/subjects/glaciers/index.htm)
+*   [Grasslands & Prairies](https://www.nps.gov/subjects/grasslands/index.htm)
+*   [Islands & Atolls](https://www.nps.gov/subjects/islands/index.htm)
+*   [Lakes](https://www.nps.gov/subjects/lakes/index.htm)
+*   [Mountains](https://www.nps.gov/subjects/mountains/index.htm)
+*   [Rivers](https://www.nps.gov/subjects/rivers/index.htm)
+*   [Trails](https://www.nps.gov/subjects/trails/index.htm)
+*   [The Tropics](https://www.nps.gov/subjects/tropics/index.htm)
+*   [Underwater Wonders](https://www.nps.gov/subjects/underwater/index.htm)
+*   [Volcanoes, Craters & Lava Flows](https://www.nps.gov/subjects/volcanoes/index.htm)
+*   [Waterfalls & Gorges](https://www.nps.gov/subjects/waterfalls/index.htm)
+*   [Wetlands, Marshes & Swamps](https://www.nps.gov/subjects/wetlands/index.htm)
+*   
+* * *
+
+*   ### America's Places
+
+*   [Abandoned Places](https://www.nps.gov/subjects/abandonedplaces/index.htm)
+*   [Accidents & Disasters](https://www.nps.gov/subjects/disasters/index.htm)
+*   [Armories](https://www.nps.gov/subjects/weapons/index.htm)
+*   [Battlefields](https://www.nps.gov/subjects/battlefields/index.htm)
+*   [Bridges](https://www.nps.gov/subjects/transportation/bridges.htm)
+*   [Buildings](https://www.nps.gov/subjects/architecture/index.htm)
+*   [Canals](https://www.nps.gov/subjects/transportation/canals.htm)
+*   [Cemeteries](https://www.nps.gov/subjects/burials/index.htm)
+*   [Courthouses](https://www.nps.gov/subjects/thelaw/courthouses.htm)
+*   [Dams](https://www.nps.gov/subjects/dams/index.htm)
+*   [Factories](https://www.nps.gov/subjects/industry/factories.htm)
+*   [Farms](https://www.nps.gov/subjects/agriculture/farms.htm)
+*   [Fire Towers & Lookouts](https://www.nps.gov/subjects/lookouts/fire-lookouts.htm)
+*   [Forts](https://www.nps.gov/subjects/forts/index.htm)
+*   [Gardens](https://www.nps.gov/subjects/landscapearchitecture/gardens.htm)
+*   [Homes](https://www.nps.gov/subjects/homes/index.htm)
+*   [Jails & Prisons](https://www.nps.gov/subjects/incarceration/index.htm)
+*   [Lighthouses](https://www.nps.gov/subjects/lookouts/lighthouses.htm)
+*   [Mills](https://www.nps.gov/subjects/industry/mills.htm)
+*   [Mines](https://www.nps.gov/subjects/mining/mines.htm)
+*   [Monuments & Memorials](https://www.nps.gov/subjects/monuments/index.htm)
+*   [National Cemeteries](https://www.nps.gov/subjects/nationalcemeteries/index.htm)
+*   [Plantations](https://www.nps.gov/subjects/agriculture/plantations.htm)
+*   [Railroads & Trains](https://www.nps.gov/subjects/transportation/railroads.htm)
+*   [Ranches](https://www.nps.gov/subjects/agriculture/ranches.htm)
+*   [Routes, Roads & Parkways](https://www.nps.gov/subjects/transportation/roads.htm)
+*   [Schools](https://www.nps.gov/subjects/schools/index.htm)
+*   [Ships & Shipwrecks](https://www.nps.gov/subjects/maritimeheritage/index.htm)
+*   [Trading Posts & Markets](https://www.nps.gov/subjects/trade/index.htm)
+*   
+* * *
+
+*   ### Arts & Culture
+
+*   [Architecture & Building](https://www.nps.gov/subjects/architecture/index.htm)
+*   [Arts in the Parks](https://www.nps.gov/subjects/arts/index.htm)
+*   [Landscape Architectcure](https://www.nps.gov/subjects/landscapearchitecture/index.htm)
+*   [Literature & Poetry](https://www.nps.gov/subjects/literature/index.htm)
+*   [Murals](https://www.nps.gov/subjects/painting/murals.htm)
+*   [Music](https://www.nps.gov/subjects/music/index.htm)
+*   [Painting](https://www.nps.gov/subjects/painting/index.htm)
+*   [Parks in Pop Culture](https://www.nps.gov/subjects/parkpop/index.htm)
+*   [Petroglyphs & Rock Art](https://www.nps.gov/subjects/petroglyphs/index.htm)
+*   [Photography](https://www.nps.gov/subjects/photography/index.htm)
+*   [Pottery & Sculpture](https://www.nps.gov/subjects/sculpture/index.htm)
+*   [Religion & Spirituality](https://www.nps.gov/subjects/spirituality/index.htm)
+*   [Schools & Education](https://www.nps.gov/subjects/schools/index.htm)
+*   
+* * *
+
+*   ### Economy, Science & Innovation
+
+*   [Agriculture & Ranching](https://www.nps.gov/subjects/agriculture/index.htm)
+*   [Archeology](h
+
+### SOURCE S4: Text - S.2797 - 115th Congress (2017-2018): White Sands National Park Establishment Act
+https://www.congress.gov/bill/115th-congress/senate-bill/2797/text
+
+Text - S.2797 - 115th Congress (2017-2018): White Sands National Park Establishment Act
+https://www.congress.gov/bill/115th-congress/senate-bill/2797/text
+
+Title: Text - S.2797 - 115th Congress (2017-2018): White Sands National Park Establishment Act
+
+URL Source: https://www.congress.gov/bill/115th-congress/senate-bill/2797/text
+
+Markdown Content:
+115th CONGRESS  
+2d Session
+
+S. 2797
+
+To establish the White Sands National Park in the State of New Mexico as a unit of the National Park System, and for other purposes.
+
+* * *
+
+IN THE SENATE OF THE UNITED STATES
+
+May 7, 2018
+
+Mr.  Heinrich (for himself and Mr.  Udall) introduced the following bill; which was read twice and referred to the Committee on Armed Services
+
+* * *
+
+**A BILL**
+
+To establish the White Sands National Park in the State of New Mexico as a unit of the National Park System, and for other purposes.
+
+_Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,_
+
+[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#S1)[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)SECTION 1.Short title; table of contents.
+
+(a) Short title.—This Act may be cited as the “White Sands National Park Establishment Act”.
+
+(b) Table of contents.—The table of contents for this Act is as follows:
+
+[Sec. 1. Short title; table of contents.](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#toc-S1)  
+[Sec. 2. Definitions.](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#toc-id7996ead076cc4ef1a593fa69af11b870)  
+[Sec. 101. Findings.](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#toc-id8329ca7a4ca54fb294371f741e96f2ab)  
+[Sec. 102. Establishment of White Sands National Park.](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#toc-ide6cf385eab77420cbcf31120d675c309)  
+[Sec. 201. Transfers of administrative jurisdiction.](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#toc-id7fcda3eaf657416a975e4fe366bba5d8)  
+[Sec. 202. Boundary modifications.](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#toc-id448186d9c0e441a381df84bdbdbf8c05)  
+[Sec. 203. Administration.](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#toc-id983af0c853064890a4caa23e39ba7984)
+
+[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#id7996ead076cc4ef1a593fa69af11b870)[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)SEC. 2. Definitions.
+
+In this Act:
+
+(1) M AP.—The term “Map” means the map entitled “White Sands National Park Proposed Boundary Revision & Transfer of Lands Between National Park Service & Department of the Army”, numbered 142/136,271, and dated February 14, 2017.
+
+(2) M ILITARY MUNITIONS.—The term “military munitions” has the meaning given the term in section 101(e) of title 10, United States Code.
+
+(3) M ISSILE RANGE.—The term “missile range” means the White Sands Missile Range, New Mexico, administered by the Secretary of the Army.
+
+(4) M ONUMENT.—The term “Monument” means the White Sands National Monument, New Mexico, established by Presidential Proclamation No. 2025 ([54 U.S.C. 320301](http://uscode.house.gov/quicksearch/get.plx?title=54&section=320301) note), dated January 18, 1933, and administered by the Secretary.
+
+(5) M UNITIONS DEBRIS.—The term “munitions debris” has the meaning given the term in volume 8 of the Department of Defense Manual Number 6055.09–M entitled “DoD Ammunitions and Explosives Safety Standards” and dated February 29, 2008 (as in effect on the date of enactment of this Act).
+
+(6) P ARK.—The term “Park” means the White Sands National Park established by section 102(a).
+
+(7) P UBLIC LAND ORDER.—The term “Public Land Order” means Public Land Order 833, dated May 21, 1952 (17 Fed. Reg. 4822).
+
+(8) S ECRETARY.—The term “Secretary” means the Secretary of the Interior.
+
+(9) S TATE.—The term “State” means the State of New Mexico.
+
+[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#id8329ca7a4ca54fb294371f741e96f2ab)[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)SEC. 101. Findings.
+
+Congress finds that—
+
+(1) White Sands National Monument was established on January 18, 1933, by President Herbert Hoover under [chapter 3203](http://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title54-chapter3203-front&num=0&edition=prelim) of title 54, United States Code (commonly known as the “Antiquities Act of 1906”);
+
+(2) President Hoover proclaimed that the Monument was established “for the preservation of the white sands and additional features of scenic, scientific, and educational interest”;
+
+(3) the Monument was expanded by Presidents Roosevelt, Eisenhower, Carter, and Clinton in 1934, 1942, 1953, 1978, and 1996, respectively;
+
+(4) the Monument contains a substantially more diverse set of nationally significant historical, archaeological, scientific, and natural resources than were known of at the time the Monument was established, including a number of recent discoveries;
+
+(5) the Monument is recognized as a major unit of the National Park System with extraordinary values enjoyed by more visitors each year since 1995 than any other unit in the State;
+
+(6) the Monument contributes significantly to the local economy by attracting tourists; and
+
+(7) designation of the Monument as a national park would increase public recognition of the diverse array of nationally significant resources at the Monument and visitation to the unit.
+
+[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#ide6cf385eab77420cbcf31120d675c309)[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)SEC. 102. Establishment of White Sands National Park.
+
+(a) Establishment.—To protect, preserve, and restore its scenic, scientific, educational, natural, geological, historical, cultural, archaeological, paleontological, hy­drol­og­i­cal, fish, wildlife, and recreational values and to enhance visitor experiences, there is established in the State the White Sands National Park as a unit of the National Park System.
+
+(b) Abolishment of White Sands National Monument.—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(1) A BOLISHMENT.—Due to the establishment of the Park, the Monument is abolished.
+
+(2) I NCORPORATION.—The land and interests in land that comprise the Monument are incorporated in, and shall be considered to be part of, the Park.
+
+(c) References.—Any reference in a law, map, regulation, document, paper, or other record of the United States to the “White Sands National Monument” shall be considered to be a reference to the “White Sands National Park”.
+
+(d) Availability of Funds.—Any funds available for the Monument shall be available for the Park.
+
+(e) Administration.—The Secretary shall administer the Park in accordance with—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(1) this title; and
+
+(2) the laws generally applicable to units of the National Park System, including section 100101(a), chapter 1003, sections 100751(a), 100752, 100753, and 102101, and [chapter 3201](http://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title54-chapter3201-front&num=0&edition=prelim) of title 54, United States Code.
+
+(f) World Heritage List nomination.—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(1) C OUNTY CONCURRENCE.—The Secretary shall not submit a nomination for the Park to be included on the World Heritage List of the United Nations Educational, Scientific and Cultural Organization unless each county in which the Park is located concurs in the nomination.
+
+(2) A RMY NOTIFICATION.—Before submitting a nomination for the Park to be included on the World Heritage List of the United Nations Educational, Scientific and Cultural Organization, the Secretary shall notify the Secretary of the Army of the intent of the Secretary to nominate the Park.
+
+(g) Effect.—Nothing in this section affects—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(1) valid existing rights (including water rights);
+
+(2) permits or contracts issued by the Monument;
+
+(3) existing agreements, including agreements with the Department of Defense;
+
+(4) the jurisdiction of the Department of Defense regarding the restricted airspace above the Park; or
+
+(5) the airshed classification of the Park under the Clean Air Act ([42 U.S.C. 7401](http://uscode.house.gov/quicksearch/get.plx?title=42&section=7401) et seq.).
+
+[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#id7fcda3eaf657416a975e4fe366bba5d8)[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)SEC. 201. Transfers of administrative jurisdiction.
+
+(a) Transfer of administrative jurisdiction to the Secretary.—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(1) I N GENERAL.—Administrative jurisdiction over the land described in paragraph (2) is transferred from the Secretary of the Army to the Secretary.
+
+(2) D ESCRIPTION OF LAND.—The land referred to in paragraph (1) is—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(A) the approximately 2,826 acres of land identified as “To NPS, lands inside current boundary” on the Map; and
+
+(B) the approximately 5,766 acres of land identified as “To NPS, new additions” on the Map.
+
+(b) Transfer of administrative jurisdiction to the Secretary of the Army.—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(1) I N GENERAL.—Administrative jurisdiction over the land described in paragraph (2) is transferred from the Secretary to the Secretary of the Army.
+
+(2) D ESCRIPTION OF LAND.—The land referred to in paragraph (1) is the approximately 3,737 acres of land identified as “To DOA” on the Map.
+
+[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#id448186d9c0e441a381df84bdbdbf8c05)[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)SEC. 202. Boundary modifications.
+
+(a) Park.—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(1) I N GENERAL.—The boundary of the Park is revised to reflect the boundary depicted on the Map.
+
+(2) M AP.—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(A) I N GENERAL.—The Secretary, in coordination with the Secretary of the Army, shall prepare and keep on file for public inspection in the appropriate office of the Secretary a map and a legal description of the revised boundary of the Park.
+
+(B) E FFECT.—The map and legal description under subparagraph (A) shall have the same force and effect as if included in this Act, except that the Secretary may correct clerical and typographical errors in the map and legal description.
+
+(3) B OUNDARY SURVEY.—As soon as practicable after the date of the establishment of the Park and subject to the availability of funds, the Secretary shall complete an official boundary survey of the Park.
+
+(b) Missile range.—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(1) I N GENERAL.—The boundary of the missile range and the Public Land Order are modified to exclude the land transferred to the Secretary under section 201(a) and to include the land transferred to the Secretary of the Army under section 201(b).
+
+(2) M AP.—The Secretary shall prepare a map and legal description depicting the revised boundary of the missile range.
+
+(c) Conforming amendment.—Section 2854 of [Public Law 104–201](https://www.gpo.gov/fdsys/pkg/PLAW-104publ201/pdf/PLAW-104publ201.pdf) ([54 U.S.C. 320301](http://uscode.house.gov/quicksearch/get.plx?title=54&section=320301) note) is repealed.
+
+[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text#id983af0c853064890a4caa23e39ba7984)[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)SEC. 203. Administration.
+
+(a) Park.—The Secretary shall administer the land transferred under section 201(a) in accordance with laws (including regulations) applicable to the Park.
+
+(b) Missile range.—Subject to subsection (c), the Secretary of the Army shall administer the land transferred to the Secretary of the Army under section 201(b) as part of the missile range.
+
+(c) Infrastructure; resource management.—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(1) R ANGE ROAD 7.—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(A) I NFRASTRUCTURE MANAGEMENT.—To the maximum extent practicable, in planning, constructing, and managing infrastructure on the land described in subparagraph (C), the Secretary of the Army shall apply low-impact development techniques and strategies to prevent impacts within the missile range and the Park from stormwater runoff from the land described in that subparagraph.
+
+(B) R ESOURCE MANAGEMENT.—The Secretary of the Army shall—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(i) manage the land described in subparagraph (C) in a manner consistent with the protection of natural and cultural resources within the missile range and the Park and in accordance with section 101(a)(1)(B) of the Sikes Act ([16 U.S.C. 670a(a)(1)(B)](http://uscode.house.gov/quicksearch/get.plx?title=16&section=670a)), division A of subtitle III of title 54, United States Code, and the Native American Graves Protection and Repatriation Act ([25 U.S.C. 3001](http://uscode.house.gov/quicksearch/get.plx?title=25&section=3001) et seq.); and
+
+(ii) include the land described in subparagraph (C) in the integrated natural and cultural resource management plan for the missile range.
+
+(C) D ESCRIPTION OF LAND.—The land referred to in subparagraphs (A) and (B) is the land that is transferred to the administrative jurisdiction of the Secretary of the Army under section 201(b) and located in the area east of Range Road 7 in—[](https://www.congress.gov/bill/115th-congress/senate-bill/2797/text)
+
+(i) T. 17 S., R. 5 E., se
+
+### SOURCE S5: White Sands Historic District - White Sands National Park (U.S. National Park Service)
+https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm
+
+White Sands Historic District - White Sands National Park (U.S. National Park Service)
+https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm
+
+Title: White Sands Historic District - White Sands National Park (U.S. National Park Service)
+
+URL Source: https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm
+
+Markdown Content:
+![Image 1](https://www.nps.gov/common/commonspot/templates/assets/icon/us_flag_small.png)
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+![Image 2](https://www.nps.gov/common/commonspot/templates/assets/icon/icon-dot-gov.svg)
+
+**Official websites use .gov**  
+A **.gov** website belongs to an official government organization in the United States.
+
+![Image 3](https://www.nps.gov/common/commonspot/templates/assets/icon/icon-https.svg)
+
+**Secure .gov websites use HTTPS**  
+A **lock** ( ) or **https://** means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.
+
+*   [Skip to global NPS navigation](https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm#GlobalNav-toggle)
+*   [Skip to this park navigation](https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm#LocalNav-desktop-nav)
+*   [Skip to the main content](https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm#main)
+*   [Skip to this park information section](https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm#ParkFooter)
+*   [Skip to the footer section](https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm#GlobalFooter)
+
+[![Image 4](https://www.nps.gov/theme/assets/dist/images/branding/logo.png) National Park Service](https://www.nps.gov/)
+
+[White Sands National Park](https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm)
+
+[Search](https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm#GlobalFooterSearchInput) Search 
+
+ This Site  All NPS 
+
+Open Menu  Close Menu
+
+## Explore This Park
+
+*   [Park Home](https://www.nps.gov/whsa/index.htm)
+*   [Plan Your Visit](https://www.nps.gov/whsa/planyourvisit/index.htm)Toggle submenu for Plan Your Visit 
+    *   [Frequently Asked Questions](https://www.nps.gov/whsa/firstvisit.htm)
+    *   [Basic Information](https://www.nps.gov/whsa/planyourvisit/basicinfo.htm)Toggle submenu for Basic Information 
+        *   [Operating Hours & Seasons](https://www.nps.gov/whsa/planyourvisit/hours.htm)
+        *   [Fees & Passes](https://www.nps.gov/whsa/planyourvisit/fees.htm)
+        *   [Current Conditions](https://www.nps.gov/whsa/planyourvisit/conditions.htm)Toggle submenu for Current Conditions 
+            *   [Military Testing Park Closures](https://www.nps.gov/whsa/planyourvisit/park-closures.htm)
+            *   [Road Conditions](https://www.nps.gov/whsa/planyourvisit/road-conditions.htm)
+            *   [Weather](https://www.nps.gov/whsa/planyourvisit/weather.htm)
+
+        *   [Leave No Trace](https://www.nps.gov/whsa/planyourvisit/leave-no-trace.htm)
+        *   [Permits & Reservations](https://www.nps.gov/whsa/planyourvisit/permitsandreservations.htm)
+        *   [Pets](https://www.nps.gov/whsa/planyourvisit/pets.htm)
+        *   [Park Regulations](https://www.nps.gov/whsa/planyourvisit/park-regulations.htm)
+        *   [Alcohol Regulations](https://www.nps.gov/whsa/planyourvisit/alcohol-regulations.htm)
+        *   [Report a Lost Item](https://www.nps.gov/whsa/planyourvisit/report-a-lost-item.htm)
+
+    *   [Directions & Transportation](https://www.nps.gov/whsa/planyourvisit/directions.htm)Toggle submenu for Directions & Transportation 
+        *   [Maps](https://www.nps.gov/whsa/planyourvisit/maps.htm)
+
+    *   [White Sands Visitor Center](https://www.nps.gov/whsa/planyourvisit/visitor-center.htm)
+    *   [Park Ranger Programs](https://www.nps.gov/whsa/planyourvisit/ranger-programs.htm)Toggle submenu for Park Ranger Programs 
+        *   [Sunset Stroll](https://www.nps.gov/whsa/planyourvisit/sunset-stroll.htm)
+        *   [Full Moon Night](https://www.nps.gov/whsa/planyourvisit/full-moon-night.htm)
+        *   [Moonlight Hike](https://www.nps.gov/whsa/planyourvisit/moonlight-hike.htm)
+        *   [Lake Lucero Tour](https://www.nps.gov/whsa/planyourvisit/lake-lucero-tour.htm)
+        *   [Drop-In Programming](https://www.nps.gov/whsa/planyourvisit/drop-in-programs.htm)
+
+    *   [Information in Other Languages](https://www.nps.gov/whsa/planyourvisit/other-languages.htm)Toggle submenu for Information in Other Languages 
+        *   [日本語](https://www.nps.gov/whsa/planyourvisit/japanese.htm)
+        *   [普通话](https://www.nps.gov/whsa/planyourvisit/mandarin.htm)
+        *   [Français](https://www.nps.gov/whsa/planyourvisit/francais.htm)
+        *   [Italiano](https://www.nps.gov/whsa/planyourvisit/italiano.htm)
+        *   [Español](https://www.nps.gov/whsa/planyourvisit/espanol.htm)
+        *   [한국어](https://www.nps.gov/whsa/planyourvisit/korean.htm)
+        *   [Deutsch](https://www.nps.gov/whsa/planyourvisit/deutsch.htm)
+
+    *   [Eating & Sleeping](https://www.nps.gov/whsa/planyourvisit/eatingsleeping.htm)
+    *   [Things To Do](https://www.nps.gov/whsa/planyourvisit/things2do.htm)Toggle submenu for Things To Do 
+        *   [Backcountry Camping](https://www.nps.gov/whsa/planyourvisit/backpackingpr.htm)Toggle submenu for Backcountry Camping 
+            *   [Backcountry Camping Tips](https://www.nps.gov/whsa/planyourvisit/backcountry-camping-tips.htm)
+
+        *   [Bicycling](https://www.nps.gov/whsa/planyourvisit/bicycling.htm)
+        *   [Driving Dunes Drive](https://www.nps.gov/whsa/planyourvisit/driving-dunes-drive.htm)
+        *   [Hiking](https://www.nps.gov/whsa/planyourvisit/trails.htm)Toggle submenu for Hiking 
+            *   [Hiking Safety Tips](https://www.nps.gov/whsa/planyourvisit/hiking-safety-tips.htm)
+
+        *   [Horses and Other Pack Animals](https://www.nps.gov/whsa/planyourvisit/horses-and-other-pack-animals.htm)
+        *   [Photography](https://www.nps.gov/whsa/planyourvisit/photography.htm)
+        *   [Picnicking](https://www.nps.gov/whsa/planyourvisit/picknicking.htm)
+        *   [Sledding](https://www.nps.gov/whsa/planyourvisit/sledding.htm)
+
+    *   [Calendar](https://www.nps.gov/whsa/planyourvisit/calendar.htm)
+    *   [Safety](https://www.nps.gov/whsa/planyourvisit/safety.htm)
+    *   [Accessibility](https://www.nps.gov/whsa/planyourvisit/accessibility.htm)Toggle submenu for Accessibility 
+        *   [Physical / Mobility](https://www.nps.gov/whsa/planyourvisit/physical-mobility.htm)
+        *   [Deaf / Hearing Loss](https://www.nps.gov/whsa/planyourvisit/deaf-hearing-loss.htm)
+        *   [Blind / Low Vision](https://www.nps.gov/whsa/planyourvisit/blind-low-vision.htm)
+
+    *   [Nearby Attractions](https://www.nps.gov/whsa/planyourvisit/nearbyattractions.htm)
+
+*   [Learn About the Park](https://www.nps.gov/whsa/learn/index.htm)Toggle submenu for Learn About the Park 
+    *   [News](https://www.nps.gov/whsa/learn/news/index.htm)Toggle submenu for News 
+        *   [News Releases](https://www.nps.gov/whsa/learn/news/newsreleases.htm)
+
+    *   [Photos & Multimedia](https://www.nps.gov/whsa/learn/photosmultimedia/index.htm)Toggle submenu for Photos & Multimedia 
+        *   [Videos](https://www.nps.gov/whsa/learn/photosmultimedia/videos.htm)
+        *   [Photo Gallery](https://www.nps.gov/whsa/learn/photosmultimedia/photogallery.htm)
+
+    *   [History & Culture](https://www.nps.gov/whsa/learn/historyculture/index.htm)Toggle submenu for History & Culture 
+        *   [People](https://www.nps.gov/whsa/learn/historyculture/people.htm)Toggle submenu for People 
+            *   [Fossilized Footprints](https://www.nps.gov/whsa/learn/nature/fossilized-footprints.htm) 
+            *   [Paleo-Indian](https://www.nps.gov/whsa/learn/historyculture/paleo-indian.htm)
+            *   [Archaic](https://www.nps.gov/whsa/learn/historyculture/archaic.htm)
+            *   [Jornada Mogollon](https://www.nps.gov/whsa/learn/historyculture/jornada-mogollon.htm)
+            *   [Apachean](https://www.nps.gov/whsa/learn/historyculture/apachean.htm)
+            *   [Spanish Colonization Exploration](https://www.nps.gov/whsa/learn/historyculture/spanish-colonization-exploration.htm)
+            *   [The Salt Trail and Magoffin Salt War](https://www.nps.gov/whsa/learn/historyculture/the-salt-trail-and-magoffin-salt-war.htm)
+            *   [Ranching and the Wild West](https://www.nps.gov/whsa/learn/historyculture/ranching-and-the-wild-west.htm)
+            *   [Historic Tourism](https://www.nps.gov/whsa/learn/historyculture/historic-tourism.htm)
+            *   [Mining History](https://www.nps.gov/whsa/learn/historyculture/mining-history.htm)
+            *   [Space History](https://www.nps.gov/whsa/learn/historyculture/space-history.htm)
+            *   [Military History](https://www.nps.gov/whsa/learn/historyculture/military-history.htm)
+
+        *   [Places](https://www.nps.gov/whsa/learn/historyculture/places.htm)Toggle submenu for Places 
+            *   [White Sands Missile Range](https://www.nps.gov/whsa/learn/historyculture/white-sands-missile-range.htm)
+            *   [Trinity Site](https://www.nps.gov/whsa/learn/historyculture/trinity-site.htm)
+            *   [White Sands Historic District](https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm)
+            *   [Place Names & Travel Routes](https://www.nps.gov/whsa/learn/historyculture/place-names-travel-routes.htm)
+            *   [White Sands National Park History](https://www.nps.gov/whsa/learn/historyculture/white-sands-national-park-history.htm)
+            *   [Cultural History of the Tularosa Basin](https://www.nps.gov/whsa/learn/historyculture/cultural-history-of-the-tularosa-basin.htm)
+
+        *   [Stories](https://www.nps.gov/whsa/learn/historyculture/stories.htm)Toggle submenu for Stories 
+            *   [Commercial Filming](https://www.nps.gov/whsa/learn/historyculture/commercial-filming.htm)
+            *   [Local Perspectives](https://www.nps.gov/whsa/learn/historyculture/local-perspectives.htm)
+            *   [NPS History and Centennial](https://www.nps.gov/whsa/learn/historyculture/nps-history-and-centennial.htm)
+            *   [New Mexico and the Suffrage Movement](https://www.nps.gov/whsa/planyourvisit/19th-amendment.htm)
+
+    *   [Nature](https://www.nps.gov/whsa/learn/nature/index.htm)Toggle submenu for Nature 
+        *   [Animals](https://www.nps.gov/whsa/learn/nature/animals.htm)Toggle submenu for Animals 
+            *   [Amphibians](https://www.nps.gov/whsa/learn/nature/amphibians.htm)
+            *   [Birds](https://www.nps.gov/whsa/learn/nature/birds.htm)
+            *   [Fish](https://www.nps.gov/whsa/learn/nature/fish.htm)
+            *   [Invertebrates](https://www.nps.gov/whsa/learn/nature/invertebrates.htm)
+            *   [Mammals](https://www.nps.gov/whsa/learn/nature/mammals.htm) 
+            *   [Reptiles](https://www.nps.gov/whsa/learn/nature/reptiles.htm) 
+            *   [Wildlife Tracks](https://www.nps.gov/whsa/learn/nature/common-tracks-and-scat.htm)
+            *   [White Species](https://www.nps.gov/whsa/learn/nature/white-species.htm) 
+
+        *   [Plants](https://www.nps.gov/whsa/learn/nature/plants.htm)Toggle submenu for Plants 
+            *   [Plant Survival Strategies](https://www.nps.gov/whsa/learn/nature/plant-survival-strategies.htm)
+            *   [Cacti / Desert Succulents](https://www.nps.gov/whsa/learn/nature/cacti.htm)
+            *   [Grasses](https://www.nps.gov/whsa/learn/nature/grasses.htm)
+            *   [Trees and Shrubs](https://www.nps.gov/whsa/learn/nature/treesandshrubs.htm)
+            *   [Wildflowers](https://www.nps.gov/whsa/learn/nature/wildflowers.htm)
+
+        *   [Geology](https://www.nps.gov/whsa/geology.htm)Toggle submenu for Geology 
+            *   [Geology of White Sands](https://www.nps.gov/whsa/learn/geology-of-white-sands.htm)
+            *   [Gypsum](https://www.nps.gov/whsa/learn/gypsum.htm)
+            *   [Sand](https://www.nps.gov/whsa/learn/sand.htm)
+
+        *   [Paleontology](https://www.nps.gov/whsa/learn/nature/paleontology.htm)Toggle submenu for Paleontology 
+            *   [American Lions](https://www.nps.gov/whsa/learn/nature/american-lions.htm)
+            *   [Ancient Camels](https://www.nps.gov/whsa/learn/nature/ancient-camels.htm)
+            *   [Columbian Mammoth](https://www.nps.gov/whsa/learn/nature/mammoth.htm)
+            *   [Dire Wolves](https://www.nps.gov/whsa/learn/nature/dire-wolves.htm)
+            *   [Harlans's Ground Sloth](https://www.nps.gov/whsa/learn/nature/ground-sloth.htm)
+            *   [Paleo Hunting](https://www.nps.gov/whsa/learn/nature/paleo-hunting.htm)
+            *   [Saber-Toothed Cats](https://www.nps.gov/whsa/learn/nature/saber-toothed-cats.htm)
+
+        *   [Environmental Factors](https://www.nps.gov/whsa/learn/nature/environmentalfactors.htm)Toggle submenu for Environmental Factors 
+            *   [Climate Change](https://www.nps.gov/whsa/learn/nature/climate-change.htm)
+            *   [Nonnative Species](https://www.nps.gov/whsa/learn/nature/nonnativespecies.htm) 
+
+        *   [Natural Features & Ecosystems](https://www.nps.gov/whsa/learn/nature/naturalfeaturesandecosystems.htm)Toggle submenu for Natural Features & Ecosystems 
+            *   [Chihuahuan Desert](https://www.nps.gov/whsa/learn/nature/chihuahuan-desert.htm)
+            *   [Cuatrociénegas](https://www.nps.gov/whsa/learn/nature/cuatrocienegas.htm)
+            *   [Hydrology and Playas](https://www.nps.gov/whsa/learn/nature/hydrology.htm)
+            *   [Lake Lucero](https://www.nps.gov/whsa/learn/nature/lake-lucero.htm)
+            *   [Soil Food Web](https://www.nps.gov/whsa/learn/nature/soil-food-web.htm)
+
+    *   [Education](https://www.nps.gov/whsa/learn/education/education.htm)Toggle submenu for Educati
+
+### SOURCE S6: acf8b109-ac4b-4934-b95a-79bcdedf2fa6
+https://npgallery.nps.gov/GetAsset/acf8b109-ac4b-4934-b95a-79bcdedf2fa6
+
+acf8b109-ac4b-4934-b95a-79bcdedf2fa6
+https://npgallery.nps.gov/GetAsset/acf8b109-ac4b-4934-b95a-79bcdedf2fa6
+
+Title: acf8b109-ac4b-4934-b95a-79bcdedf2fa6
+
+URL Source: https://npgallery.nps.gov/GetAsset/acf8b109-ac4b-4934-b95a-79bcdedf2fa6
+
+Number of Pages: 32
+
+Markdown Content:
+Form No. 10-306 (Rev. 10-74) 
+
+UNITED STATES DEPARTMENT OF THE INTERIOR NATIONAL PARK SERVICE 
+
+NATIONAL REGISTER OF HISTORIC PLACES INVENTORY - NOMINATION FORM 
+
+FOR FEDERAL PROPERTIES 
+
+SEE INSTRUCTIONS IN HOWTO COMPLETE NATIONAL REGISTER FORMS 
+
+__________TYPE ALL ENTRIES -- COMPLETE APPLICABLE SECTIONS_____ 
+
+| NAME 
+
+HISTORIC White Sands National Monument Historic District White Sands National Monument Headquarters Area 
+
+LOCATION 15 miles southwest of Alamogordo on U.S." 70/82 
+
+STREET & NUMBER 
+
+n/a_ NOT FOR PUBLICATION 
+
+CITY. TOWN 
+
+Alamogordo x_ VICINITY OF 
+
+STATE New Mexico ^
+
+CONGRESSIONAL DISTRICT 
+
+2nd 
+
+COUNTY 
+
+Otero CODE 
+
+035 
+
+## HCLASSIFICATION 
+
+CATEGORY OWNERSHIP 
+
+^.DISTRICT ?_PUBLIC _ BUILDING(S) —STRUCTURE —SITE —OBJECT —PRIVATE —BOTH 
+
+PUBLIC ACQUISITION 
+
+n^BlN PROCESS n/llBEING CONSIDERED 
+
+STATUS 
+
+?_OCCUPIED —UNOCCUPIED —WORK IN PROGRESS 
+
+ACCESSIBLE 
+
+X_YES: RESTRICTED X.YE& UNRESTRICTED —NO 
+
+PRESENT USE 
+
+—AGRICULTURE X.MUSEUM ^.COMMERCIAL —EDUCATIONAL —ENTERTAINMENT X-GOVERNMENT —INDUSTRIAL —MILITARY 
+
+XPARK 
+
+—PRIVATE RESIDENCE —RELIGIOUS —SCIENTIFIC —TRANSPORTATION —OTHER: 
+
+# •» GIONAL HEADQUARTERS: (If applicable) 
+
+'ational Park Service, Southwest Regional Office 
+
+STREET & NUMBER 
+
+P, 0. Box ?28 
+
+CITY. TOWN 
+
+Santa Pe STATE  
+
+> VICINITY OF
+
+New Mexico 8?501 
+
+LOCATION OF LEGAL DESCRIPTION 
+
+COURTHOUSE. REGISTRY OF DEEDS. ETC. Same as 
+
+STREET & NUMBER CITY. TOWN STATE 
+
+I REPRESENTATION IN EXISTING SURVEYS 
+
+TITLE List of Classified Structures Inventory 
+
+DATE 
+
+7/86 fhFEDERAL —STATE —COUNTY —LOCAL 
+
+SURVEYRECOFRDS National Park Service, Southwest Regional Office -PCH 
+
+CITY. TOWN [DESCRIPTION           
+
+> CONDITION CHECK ONE CHECK ONE
+> X.EXCELLENT —DETERIORATED —UNALTERED X.ORIGINAL SITE
+> JR300D -RUINS FALTERED _MOVED DATE.
+> —FAIR _UNEXPOSED
+> DESCRIBE THE PRESENT AND ORIGINAL (IF KNOWN) PHYSICAL APPEARANCE
+
+White Sands National Monument Historic District comprises an ensemble of buildings which serves as the monument headquarterst a visitor center with separate comfort station, flanked nn opposite sides by maintenance and employee housing complexes of four buildings each, plus several trailers and temporary metal sheds* The architectural ensemble originally consisted of eight stuccoed adobe Pueblo Revival Style buildings erected in the 1930s* The eight buildings are extant and they largely retain their original integrity* the Museum and Administration Building, comfort station, three residences and three maintenance structures* A residence and a maintenance building, both visually compatible, were added to the respective complexes in more recent years* The buildings and groups of buildings are united by stuccoed walls, roads, walkways and plant-ings, most of which were laid out in the original plans. The landscaping is with native plants and was established when the buildings were constructed on the desert site in New Mexico's Tularosa Basin* The large white gypsum dunes of the monument form a backdrop for the assemblage of buildings* SIGNIFICANCE 
+
+> PERIOD
+> —PREHISTORIC — 1400-1499 _1500-1599 — 1600-1699 — 1700-1799 _1800-1899
+> AREAS OF SIGNIFICANCE -- CHECK AND JUSTIFY BELOW
+> —ARCHEOLOGY-PREHISTORIC _ARCHEOLOGY-HISTORIC _AGRICULTURE ^-ARCHITECTURE —ART —COMMERCE —COMMUNICATIONS —COMMUNITY PLANNING —CONSERVATION —ECONOMICS —EDUCATION —ENGINEERING —EXPLORATION/SETTLEMENT —INDUSTRY _INVENTION ^.LANDSCAPE ARCHITECTURE —LAW _LITERATURE —MILITARY _JV1USIC —PHILOSOPHY —POLITICS/GOVERNMENT —RELIGION —SCIENCE —SCULPTURE —SOCIAL/HUMANITARIAN —THEATER —TRANSPORTATION X.OTHER (SPECIE
+
+WPA public work program 
+
+SPECIFIC DATES 1933-351 1936-^0 BUILDER/ARCHITECT STATEMENT OF SIGNIFICANCE 
+
+The White Sands National Monument Historic District consists of an architectural ensemble containing eight administrative* visitor, and service structures that are architecturally and historically significant under both Criteria A and i&&B£iii^ 
+
+Revival Style erected during the Depression years through the cooperative efforts of the National Park Service and the Works Progress Administration public work program. Built between 1936 and 19^0, the buildings and associated landscaped features are significant under both criteria as properties achieving significance within the past 5$ years because of exceptional importance both as illustra-tive of National Park Service stylistic architectural development prior to World War II, and as examples of public work projects, The buildings were designed by National Park Service architects, principally Lyle £• Bennett and Robert W. Albers, and constructed by relief workers as a Recreational Demonstration Project under the Civil Works Administration* They are excellent ^§cw^l,ffs adaptation of historical southwestern building styles and materials to the "rustic*1 mode popular for park architecture in the nineteenth and early twentieth centuries, and are notable for their expressive design, sensitivity to the environment, use of natural materials, and hand-crafted uniqueness of form, texture and detail. Set in a landscaping of native plants, the assemblage largely preserves the original plans of the architects and landscape architects, as well as the fine craftsmanship of the workers. the []MAJOR BIBLIOGRAPHICAL REFERENCES 
+
+See Continua*§w sheets* 
+
+GEOGRAPHICAL DATA 
+
+10 
+
+All.?! hbOHh*MBi If6 12, 7h.001 eLLjJ hlQ.Qll.8.0| h.6J2.7lLQ.Q| 
+
+ZONE EASTING NORTHING ZONE EASTING „ NORTHING 
+
+cll.31 I3l9.0l0.8.0l 13.612,71 26.Ol pll.l| 1319.0 p.ftf| |3.612.71^01 
+
+VERBAL BOUNDARY DESCRIPTION 
+
+See Continuation Sheet. 
+
+LIST ALL STATES AND COUNTIES FOR PROPERTIES OVERLAPPING STATE OR COUNTY BOUNDARIES STATE ft/a CODE COUNTY CODE STATE /CODE COUNTY CODE 
+
+n/a 
+
+FORM PREPARED BY 
+
+NAME/TITLE Betsy" Swanson. Architectural Historian 
+
+ORGANIZATION / : DATE ~~~I_ -, 
+
+n/a July, 1986 
+
+STREET & NUMBER _ .. „' _ -~~TT u- «-. ^ TELEPHONE 
+
+________825 Oalle Mejia #1223 _____ (505) 982-5698 
+
+CITY OR TOWN - "~~ ~~~STATE """ :
+
+Santa Fe New Mexico 87501 
+
+STATE HISTORIC PRESERVATION OFFICER RECOMMENDATION N0 ^
+
+Justification of exceptional significance ^X^WT C-\J /~t& _ 4*—2-is not appropriate. See letter this date. STATE HISTORIC PRESERVATION OFFICER SIGNATURE In compliance with Executive Order 1 1 593, 1 hereby nominate this property to the National Register, certifying that the State Historic Preservation Officer has been allowed 90 days in which to present the gemination to the State Review Board and to evaluate its significance. The evaluated level of significance is __ National y State __—Local. FEDERAL REPRESENTATIVE SIGNATURE fr Anki-V>A 
+
+# TlTLE ' DATE Lfr\K A t^ ______.,_____________________^iVfl ••;-*; • n'-:T^Jm-f-Vv:-"-:-:"-v;;--:---';:K-v,-y-;. ••:•';•:.;;;-~::- ":• '• •-•;••••••:•."••••:;• ••••:::•: :•••; " ••' '-' •<•:••••; .••.• •:-.- •-.;•.-••-•-;••:• ._.-••• •.• -:• -:••-;    
+
+> GPO 899-21 4NPS Form 10-900-a OMB No. 1024-0018 Exp. 10-31-84
+
+United States Department of the Interior 
+
+National Park Service 
+
+## National Register of Historic Places Inventory— Nomination Form    
+
+> Continuation sheet Item number 7Page
+
+Otero County, Alamogordo White Sands National Monument Historic District Situated in the Tularosa Basin of southern New Mexico, and ringed by the San Andres, Organ, Sierra Blanca, and Sacramento Mountains, White Sands National Monument preserves 230 square miles of the world's largest gypsum dune field, The great gleaming white dunes rise from the desert floor vegetated with saltbush, yucca and other shrubs and cacti, and populated with creatures especially adapted to the harsh environment, A 16-mile round-trip scenic drive begins on the desert plain at the visitor center on Highway U.S. 70/82 and winds into the dunes, The visitor center consists of a museum, refreshment and souvenir shop, and administrative offices in one large building, with a small adjacent building housing a comfort station, Symmetrically located on either side of the visitor center are service building complexes. To the northeast of the visitor center is the employee residential complex con-sisting of four houses, two house trailers, and a small metal shed, To the southwest of the visitor center is the mainten-ance building complex consisting of four structures and two small metal sheds. The complexes are united by roads, walk-ways, walls, and plantings, as well as by the uniformity of their architectural style and treatment, The buildings homogeneously reflect the Pueblo Revival Style, with low, flat, horizontal forms, contoured edges, plain surfaces, and a single muted color. All of eight orig-inal buildings are constructed of stuccoed adobe. Two build-ings erected in more recent years are stuccoed to resemble stuccoed adobe. The museum building forms a central mass of rectangular shapes and rises in part to two stories. It is balanced on either side by small scale buildings clustered about courts or plaza-like open spaces. The building clusters have, from a distance, the aspect of small Mexican villages, According to the original design for the layout of the buildings, the maintenance buildings face a square asphalted court partially ringed by a wall. The wall is attached to the sides of the buildings and is constructed of studdoed adobe, except for a reconstructed stuccoed concrete block portion on the s©^&@a@rt side of the court, Also according to original design, the residential buildings are located around a circular gravel drive. In the NPS Form 10-000-a 0MB No. 1024-0018 (3-82) Exp. 10-31-84 
+
+United States Department off the Interior 
+
+National Park Service 
+
+## National Register of Historic Places Inventory—Nomination Form  
+
+> Continuation sheet____________________Item number 7________Page
+
+Otero County, Alamogordo vicinity 
+
+White Sands national Monument Historic District center of the circle is a grassy plot enclosed by a post-and-rail fence. A low, stuccoed wall partially surrounds the visitor center parking lot facing the highway. This asphalt parking lot dates from the original layout of the buildings. Another asphalted parking lot was constructed at the rear of the visitor center in 1985*6, Most of the roadways and walkways date from the original building layout as shown in the original plans, A walkway from the visitor center to the residential area passes through an original carved wooden gate in an arch in the stuccoed adobe wall of the front parking lot. Also dating from the original design layout are roadways At the rear of the visitor center that lead to the maintenance and residential complexes. The monument entrance road, leading from the highway and through the headquarters area to the dunes, was originally routed through a narrow passage between the museum building and the comfort station, A log canopy or open portal originally crossed over the roadway and connected the two buildings. It was supported by a log post with zapatas (carved corbels) positioned in the center of the roadway between the entrance and exit lanes. A ranger stationed under the portal in a doorway of the visitor center greeted vehicles. Most of the portal was removed years ago. For safety reasons, the entry-exit road was rerouted from the passage between the buildings to the west side of the comfort station in 1985-6. At the same time, a concrete pedestrian walkway was constructed to replace the asphalt roadway between the buildings. Cottonwoods are native to the dunes area, occasionally taking root in the dunes singularly or in scattered groves, They were chosen by National Park Service District Landscape Architect Charles A. Richey to shade the buildings and walk-ways at White Sands. Once established, the trees grew without irrigation because of the high water table in the area. To aid the landscaping, good soil was hauled to the Headquarters area and spread over the ground. Native ground cover of the region, which had been largely destroyed during construction, was then re-established,^ A photograph of 1939 in the files of WhilSfellifcnds National Monument shows that cottonwood saplings had been planted in the residential area and near the museum build-ing, where large cottonwoods grow today,1 United States Department of the Interior 
+
+> National Park Service
+
+## National Register of Historic Places Inventory—Nomination Form  
+
+> Continuation sheet_____________________Item number______£_______Pa9e 3
+
+Otero County, Alamogordo Vicinity White Sands National Monument Historic District A photography of 19^3 in the White Sands National Monument files shows that a cactus garden had been planted in the location of the present cactus garden in front of the visitor center. The old photograph shows some of the same species of native plants growing in the garden today, such as Lechuguilla, Ocotilla, cholla, yucca, and sotol. The appearance of the buildings and landscaping of the headquarters area today largely reflects the original plans and designs of the NFS architects and landscape architects. Some small additions have been made to several of the buildings, and some of their decorative trim has been removed. The re-moval of the open wood portal that originally connected the Museum-Administration Building to the comfort station severed the horizontal relationship that unified the mass of the separate buildings. Two structures were erected in more recent years, Ahouse was built in the residential complex in 19o3-5» and a •flaWSAbles storage building was built in the maintenance complex in 1982. Their designs are simplified suggestions of -the Pueblo Revival and their exteriors are stuccoed to blend with the original stuccoed adobe buildings. The newer buildings visually contribute to the sense of enclosure in their resp
+
+### SOURCE S7: Geology of White Sands - White Sands National Park (U.S. National Park Service)
+https://www.nps.gov/whsa/learn/geology-of-white-sands.htm
+
+Geology of White Sands - White Sands National Park (U.S. National Park Service)
+https://www.nps.gov/whsa/learn/geology-of-white-sands.htm
+
+Title: Geology of White Sands - White Sands National Park (U.S. National Park Service)
+
+URL Source: https://www.nps.gov/whsa/learn/geology-of-white-sands.htm
+
+Markdown Content:
+![Image 7](https://www.nps.gov/common/commonspot/templates/assets/icon/us_flag_small.png)
+
+An official website of the United States government
+
+Here's how you know
+
+Here's how you know
+
+![Image 8](https://www.nps.gov/common/commonspot/templates/assets/icon/icon-dot-gov.svg)
+
+**Official websites use .gov**  
+A **.gov** website belongs to an official government organization in the United States.
+
+![Image 9](https://www.nps.gov/common/commonspot/templates/assets/icon/icon-https.svg)
+
+**Secure .gov websites use HTTPS**  
+A **lock** ( ) or **https://** means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.
+
+*   [Skip to global NPS navigation](https://www.nps.gov/whsa/learn/geology-of-white-sands.htm#GlobalNav-toggle)
+*   [Skip to this park navigation](https://www.nps.gov/whsa/learn/geology-of-white-sands.htm#LocalNav-desktop-nav)
+*   [Skip to the main content](https://www.nps.gov/whsa/learn/geology-of-white-sands.htm#main)
+*   [Skip to this park information section](https://www.nps.gov/whsa/learn/geology-of-white-sands.htm#ParkFooter)
+*   [Skip to the footer section](https://www.nps.gov/whsa/learn/geology-of-white-sands.htm#GlobalFooter)
+
+[![Image 10](https://www.nps.gov/theme/assets/dist/images/branding/logo.png) National Park Service](https://www.nps.gov/)
+
+[White Sands National Park](https://www.nps.gov/whsa/learn/geology-of-white-sands.htm)
+
+[Search](https://www.nps.gov/whsa/learn/geology-of-white-sands.htm#GlobalFooterSearchInput) Search 
+
+ This Site  All NPS 
+
+Open Menu  Close Menu
+
+## Explore This Park
+
+*   [Park Home](https://www.nps.gov/whsa/index.htm)
+*   [Plan Your Visit](https://www.nps.gov/whsa/planyourvisit/index.htm)Toggle submenu for Plan Your Visit 
+    *   [Frequently Asked Questions](https://www.nps.gov/whsa/firstvisit.htm)
+    *   [Basic Information](https://www.nps.gov/whsa/planyourvisit/basicinfo.htm)Toggle submenu for Basic Information 
+        *   [Operating Hours & Seasons](https://www.nps.gov/whsa/planyourvisit/hours.htm)
+        *   [Fees & Passes](https://www.nps.gov/whsa/planyourvisit/fees.htm)
+        *   [Current Conditions](https://www.nps.gov/whsa/planyourvisit/conditions.htm)Toggle submenu for Current Conditions 
+            *   [Military Testing Park Closures](https://www.nps.gov/whsa/planyourvisit/park-closures.htm)
+            *   [Road Conditions](https://www.nps.gov/whsa/planyourvisit/road-conditions.htm)
+            *   [Weather](https://www.nps.gov/whsa/planyourvisit/weather.htm)
+
+        *   [Leave No Trace](https://www.nps.gov/whsa/planyourvisit/leave-no-trace.htm)
+        *   [Permits & Reservations](https://www.nps.gov/whsa/planyourvisit/permitsandreservations.htm)
+        *   [Pets](https://www.nps.gov/whsa/planyourvisit/pets.htm)
+        *   [Park Regulations](https://www.nps.gov/whsa/planyourvisit/park-regulations.htm)
+        *   [Alcohol Regulations](https://www.nps.gov/whsa/planyourvisit/alcohol-regulations.htm)
+        *   [Report a Lost Item](https://www.nps.gov/whsa/planyourvisit/report-a-lost-item.htm)
+
+    *   [Directions & Transportation](https://www.nps.gov/whsa/planyourvisit/directions.htm)Toggle submenu for Directions & Transportation 
+        *   [Maps](https://www.nps.gov/whsa/planyourvisit/maps.htm)
+
+    *   [White Sands Visitor Center](https://www.nps.gov/whsa/planyourvisit/visitor-center.htm)
+    *   [Park Ranger Programs](https://www.nps.gov/whsa/planyourvisit/ranger-programs.htm)Toggle submenu for Park Ranger Programs 
+        *   [Sunset Stroll](https://www.nps.gov/whsa/planyourvisit/sunset-stroll.htm)
+        *   [Full Moon Night](https://www.nps.gov/whsa/planyourvisit/full-moon-night.htm)
+        *   [Moonlight Hike](https://www.nps.gov/whsa/planyourvisit/moonlight-hike.htm)
+        *   [Lake Lucero Tour](https://www.nps.gov/whsa/planyourvisit/lake-lucero-tour.htm)
+        *   [Drop-In Programming](https://www.nps.gov/whsa/planyourvisit/drop-in-programs.htm)
+
+    *   [Information in Other Languages](https://www.nps.gov/whsa/planyourvisit/other-languages.htm)Toggle submenu for Information in Other Languages 
+        *   [日本語](https://www.nps.gov/whsa/planyourvisit/japanese.htm)
+        *   [普通话](https://www.nps.gov/whsa/planyourvisit/mandarin.htm)
+        *   [Français](https://www.nps.gov/whsa/planyourvisit/francais.htm)
+        *   [Italiano](https://www.nps.gov/whsa/planyourvisit/italiano.htm)
+        *   [Español](https://www.nps.gov/whsa/planyourvisit/espanol.htm)
+        *   [한국어](https://www.nps.gov/whsa/planyourvisit/korean.htm)
+        *   [Deutsch](https://www.nps.gov/whsa/planyourvisit/deutsch.htm)
+
+    *   [Eating & Sleeping](https://www.nps.gov/whsa/planyourvisit/eatingsleeping.htm)
+    *   [Things To Do](https://www.nps.gov/whsa/planyourvisit/things2do.htm)Toggle submenu for Things To Do 
+        *   [Backcountry Camping](https://www.nps.gov/whsa/planyourvisit/backpackingpr.htm)Toggle submenu for Backcountry Camping 
+            *   [Backcountry Camping Tips](https://www.nps.gov/whsa/planyourvisit/backcountry-camping-tips.htm)
+
+        *   [Bicycling](https://www.nps.gov/whsa/planyourvisit/bicycling.htm)
+        *   [Driving Dunes Drive](https://www.nps.gov/whsa/planyourvisit/driving-dunes-drive.htm)
+        *   [Hiking](https://www.nps.gov/whsa/planyourvisit/trails.htm)Toggle submenu for Hiking 
+            *   [Hiking Safety Tips](https://www.nps.gov/whsa/planyourvisit/hiking-safety-tips.htm)
+
+        *   [Horses and Other Pack Animals](https://www.nps.gov/whsa/planyourvisit/horses-and-other-pack-animals.htm)
+        *   [Photography](https://www.nps.gov/whsa/planyourvisit/photography.htm)
+        *   [Picnicking](https://www.nps.gov/whsa/planyourvisit/picknicking.htm)
+        *   [Sledding](https://www.nps.gov/whsa/planyourvisit/sledding.htm)
+
+    *   [Calendar](https://www.nps.gov/whsa/planyourvisit/calendar.htm)
+    *   [Safety](https://www.nps.gov/whsa/planyourvisit/safety.htm)
+    *   [Accessibility](https://www.nps.gov/whsa/planyourvisit/accessibility.htm)Toggle submenu for Accessibility 
+        *   [Physical / Mobility](https://www.nps.gov/whsa/planyourvisit/physical-mobility.htm)
+        *   [Deaf / Hearing Loss](https://www.nps.gov/whsa/planyourvisit/deaf-hearing-loss.htm)
+        *   [Blind / Low Vision](https://www.nps.gov/whsa/planyourvisit/blind-low-vision.htm)
+
+    *   [Nearby Attractions](https://www.nps.gov/whsa/planyourvisit/nearbyattractions.htm)
+
+*   [Learn About the Park](https://www.nps.gov/whsa/learn/index.htm)Toggle submenu for Learn About the Park 
+    *   [News](https://www.nps.gov/whsa/learn/news/index.htm)Toggle submenu for News 
+        *   [News Releases](https://www.nps.gov/whsa/learn/news/newsreleases.htm)
+
+    *   [Photos & Multimedia](https://www.nps.gov/whsa/learn/photosmultimedia/index.htm)Toggle submenu for Photos & Multimedia 
+        *   [Videos](https://www.nps.gov/whsa/learn/photosmultimedia/videos.htm)
+        *   [Photo Gallery](https://www.nps.gov/whsa/learn/photosmultimedia/photogallery.htm)
+
+    *   [History & Culture](https://www.nps.gov/whsa/learn/historyculture/index.htm)Toggle submenu for History & Culture 
+        *   [People](https://www.nps.gov/whsa/learn/historyculture/people.htm)Toggle submenu for People 
+            *   [Fossilized Footprints](https://www.nps.gov/whsa/learn/nature/fossilized-footprints.htm) 
+            *   [Paleo-Indian](https://www.nps.gov/whsa/learn/historyculture/paleo-indian.htm)
+            *   [Archaic](https://www.nps.gov/whsa/learn/historyculture/archaic.htm)
+            *   [Jornada Mogollon](https://www.nps.gov/whsa/learn/historyculture/jornada-mogollon.htm)
+            *   [Apachean](https://www.nps.gov/whsa/learn/historyculture/apachean.htm)
+            *   [Spanish Colonization Exploration](https://www.nps.gov/whsa/learn/historyculture/spanish-colonization-exploration.htm)
+            *   [The Salt Trail and Magoffin Salt War](https://www.nps.gov/whsa/learn/historyculture/the-salt-trail-and-magoffin-salt-war.htm)
+            *   [Ranching and the Wild West](https://www.nps.gov/whsa/learn/historyculture/ranching-and-the-wild-west.htm)
+            *   [Historic Tourism](https://www.nps.gov/whsa/learn/historyculture/historic-tourism.htm)
+            *   [Mining History](https://www.nps.gov/whsa/learn/historyculture/mining-history.htm)
+            *   [Space History](https://www.nps.gov/whsa/learn/historyculture/space-history.htm)
+            *   [Military History](https://www.nps.gov/whsa/learn/historyculture/military-history.htm)
+
+        *   [Places](https://www.nps.gov/whsa/learn/historyculture/places.htm)Toggle submenu for Places 
+            *   [White Sands Missile Range](https://www.nps.gov/whsa/learn/historyculture/white-sands-missile-range.htm)
+            *   [Trinity Site](https://www.nps.gov/whsa/learn/historyculture/trinity-site.htm)
+            *   [White Sands Historic District](https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm)
+            *   [Place Names & Travel Routes](https://www.nps.gov/whsa/learn/historyculture/place-names-travel-routes.htm)
+            *   [White Sands National Park History](https://www.nps.gov/whsa/learn/historyculture/white-sands-national-park-history.htm)
+            *   [Cultural History of the Tularosa Basin](https://www.nps.gov/whsa/learn/historyculture/cultural-history-of-the-tularosa-basin.htm)
+
+        *   [Stories](https://www.nps.gov/whsa/learn/historyculture/stories.htm)Toggle submenu for Stories 
+            *   [Commercial Filming](https://www.nps.gov/whsa/learn/historyculture/commercial-filming.htm)
+            *   [Local Perspectives](https://www.nps.gov/whsa/learn/historyculture/local-perspectives.htm)
+            *   [NPS History and Centennial](https://www.nps.gov/whsa/learn/historyculture/nps-history-and-centennial.htm)
+            *   [New Mexico and the Suffrage Movement](https://www.nps.gov/whsa/planyourvisit/19th-amendment.htm)
+
+    *   [Nature](https://www.nps.gov/whsa/learn/nature/index.htm)Toggle submenu for Nature 
+        *   [Animals](https://www.nps.gov/whsa/learn/nature/animals.htm)Toggle submenu for Animals 
+            *   [Amphibians](https://www.nps.gov/whsa/learn/nature/amphibians.htm)
+            *   [Birds](https://www.nps.gov/whsa/learn/nature/birds.htm)
+            *   [Fish](https://www.nps.gov/whsa/learn/nature/fish.htm)
+            *   [Invertebrates](https://www.nps.gov/whsa/learn/nature/invertebrates.htm)
+            *   [Mammals](https://www.nps.gov/whsa/learn/nature/mammals.htm) 
+            *   [Reptiles](https://www.nps.gov/whsa/learn/nature/reptiles.htm) 
+            *   [Wildlife Tracks](https://www.nps.gov/whsa/learn/nature/common-tracks-and-scat.htm)
+            *   [White Species](https://www.nps.gov/whsa/learn/nature/white-species.htm) 
+
+        *   [Plants](https://www.nps.gov/whsa/learn/nature/plants.htm)Toggle submenu for Plants 
+            *   [Plant Survival Strategies](https://www.nps.gov/whsa/learn/nature/plant-survival-strategies.htm)
+            *   [Cacti / Desert Succulents](https://www.nps.gov/whsa/learn/nature/cacti.htm)
+            *   [Grasses](https://www.nps.gov/whsa/learn/nature/grasses.htm)
+            *   [Trees and Shrubs](https://www.nps.gov/whsa/learn/nature/treesandshrubs.htm)
+            *   [Wildflowers](https://www.nps.gov/whsa/learn/nature/wildflowers.htm)
+
+        *   [Geology](https://www.nps.gov/whsa/geology.htm)Toggle submenu for Geology 
+            *   [Geology of White Sands](https://www.nps.gov/whsa/learn/geology-of-white-sands.htm)
+            *   [Gypsum](https://www.nps.gov/whsa/learn/gypsum.htm)
+            *   [Sand](https://www.nps.gov/whsa/learn/sand.htm)
+
+        *   [Paleontology](https://www.nps.gov/whsa/learn/nature/paleontology.htm)Toggle submenu for Paleontology 
+            *   [American Lions](https://www.nps.gov/whsa/learn/nature/american-lions.htm)
+            *   [Ancient Camels](https://www.nps.gov/whsa/learn/nature/ancient-camels.htm)
+            *   [Columbian Mammoth](https://www.nps.gov/whsa/learn/nature/mammoth.htm)
+            *   [Dire Wolves](https://www.nps.gov/whsa/learn/nature/dire-wolves.htm)
+            *   [Harlans's Ground Sloth](https://www.nps.gov/whsa/learn/nature/ground-sloth.htm)
+            *   [Paleo Hunting](https://www.nps.gov/whsa/learn/nature/paleo-hunting.htm)
+            *   [Saber-Toothed Cats](https://www.nps.gov/whsa/learn/nature/saber-toothed-cats.htm)
+
+        *   [Environmental Factors](https://www.nps.gov/whsa/learn/nature/environmentalfactors.htm)Toggle submenu for Environmental Factors 
+            *   [Climate Change](https://www.nps.gov/whsa/learn/nature/climate-change.htm)
+            *   [Nonnative Species](https://www.nps.gov/whsa/learn/nature/nonnativespecies.htm) 
+
+        *   [Natural Features & Ecosystems](https://www.nps.gov/whsa/learn/nature/naturalfeaturesandecosystems.htm)Toggle submenu for Natural Features & Ecosystems 
+            *   [Chihuahuan Desert](https://www.nps.gov/whsa/learn/nature/chihuahuan-desert.htm)
+            *   [Cuatrociénegas](https://www.nps.gov/whsa/learn/nature/cuatrocienegas.htm)
+            *   [Hydrology and Playas](https://www.nps.gov/whsa/learn/nature/hydrology.htm)
+            *   [Lake Lucero](https://www.nps.gov/whsa/learn/nature/lake-lucero.htm)
+            *   [Soil Food Web](https://www.nps.gov/whsa/learn/nature/soil-food-web.htm)
+
+    *   [Education](https://www.nps.gov/whsa/learn/education/education.htm)Toggle submenu for Education 
+        *   [Academic Fee Waiver](https://www.nps.gov/whsa/planyourvisit/academic-fee-waiver.htm)
+        *   [Parks as Classrooms](https://www.nps.gov/whsa/learn/education/classrooms/parks-as-classrooms.htm
+
+### SOURCE S8: Text - S.1790 - 116th Congress (2019-2020): National Defense Authorization Act
+https://www.congress.gov/bill/116th-congress/senate-bill/1790/text
+
+Text - S.1790 - 116th Congress (2019-2020): National Defense Authorization Act
+https://www.congress.gov/bill/116th-congress/senate-bill/1790/text
+
+Title: Text - S.1790 - 116th Congress (2019-2020): National Defense Authorization Act 
+for Fiscal Year 2020
+
+URL Source: https://www.congress.gov/bill/116th-congress/senate-bill/1790/text
+
+Published Time: Fri, 01 Jan 2027 00:26:47 GMT
+
+Markdown Content:
+[skip to main content](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#content)
+
+Navigation
+
+[![Image 2: Congress.gov](https://www.congress.gov/img/svg/congress-gov-logo.svg)](https://www.congress.gov/)
+
+*   [Advanced Searches](https://www.congress.gov/advanced-search/legislation)
+*   [Browse](https://www.congress.gov/browse)
+
+*   [Legislation](https://www.congress.gov/legislation?q=%7B%22congress%22%3A119%7D)
+*   [Congressional Record](https://www.congress.gov/congressional-record)
+*   [Committees](https://www.congress.gov/committees)
+*   [Members](https://www.congress.gov/members?q=%7B%22congress%22%3A119%7D)
+
+*   [Search Tools](https://www.congress.gov/help/search-tools-overview)
+*   [Support](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#)
+    *   [Glossary](https://www.congress.gov/help/legislative-glossary)
+    *   [Help](https://www.congress.gov/help)
+    *   [Contact](https://www.congress.gov/contact-us)
+
+[Close](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#)
+## Support
+
+Search the Help Center 
+
+GO
+
+    *   Browse the [Help Center](https://www.congress.gov/help)
+    *   [Glossary](https://www.congress.gov/help/legislative-glossary)
+    *   [Guidance for Developers](https://www.congress.gov/help/using-data-offsite)
+    *   [Contact](https://www.congress.gov/contact-us)
+
+Search Within - [x]  
+
+GO
+
+*   Congressional Documents 
+*   [Legislation](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#legislation)
+*   [Legislation Text](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#legislation-text)
+*   [Committee Reports](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#committee-reports)
+*   [Congressional Record](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#congressional-record)
+*   [Nominations](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#nominations)
+*   [House Communications](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#house-communications)
+*   [Senate Communications](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#senate-communications)
+*   [Treaty Documents](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#treaty-documents)
+*   Library of Congress Documents 
+*   [CRS Products](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#crs-products)
+
+Words & Phrases 
+Examples: "Trade Relations", "Export Controls"
+
+- [x]  Include full text when available Tip
+
+- [x]  Word Variants - [x]  Case Sensitive 
+
+Search Only:- [x]  Titles - [x]  Summaries - [x]  Actions 
+
+Congress (Years)
+
+- [x] 1973-2026 Tip- [x] Historical (1799-1811, 1813-1873, 1951-1972) Tip
+
+Legislation and Law Numbers 
+Examples: hr5, h.r.5, sjres8, sa2, pl116-21, 86Stat1326
+
+Tip
+
+Legislative Actions 
+
+Sponsors/Cosponsors
+
+- [x] Sponsor 
+
+- [x] Cosponsor 
+
+Committees 
+
+Reset Form Search
+
+[About Legislation](https://www.congress.gov/help/legislation) | [Browse Legislation by Actions](https://www.congress.gov/browse#browse_actions)
+
+Words & Phrases 
+Examples: trade sanctions reform, small modular reactor
+
+Congress (Years)
+
+- [x] 1993-2026 Tip- [x] Historical (1799-1992) Tip
+
+Legislation Numbers 
+Examples: hr5, h.r.5, sjres8, s2, 90stat2495
+
+Tip
+
+Chamber of Origin
+
+- [x] House 
+
+- [x] Senate 
+
+Text Versions Tip
+
+Reset Form Search
+
+[About Legislation Text](https://www.congress.gov/help/legislation-text) | [Browse Legislation by Number](https://www.congress.gov/browse#browse_legislation)
+
+Words & Phrases 
+Examples: baseball, "standing rules"
+
+- [x] Word Variants - [x] Case Sensitive 
+
+Full Text Titles Only 
+
+Congress (Years) 
+
+Report Numbers 
+Examples: 5, 20, 37
+
+Tip
+
+Report Types
+
+- [x] Executive 
+
+- [x] House 
+
+- [x] Senate 
+
+Conference Reports 
+
+- [x] Conference Reports Only 
+
+Legislation and Law Numbers 
+Examples: hr5021, H.Res.866, sconres15, S.51, 117pl2, 117-2
+
+Tip
+
+Committees 
+
+Reset Form Search
+
+[About Committee Reports](https://www.congress.gov/help/committee-reports) | [Browse Committee Publications](https://www.congress.gov/browse#browse_committees)
+
+Words & Phrases 
+Examples: "enrolled bill signed", "leak detection dog"
+
+- [x] Word Variants - [x] Case Sensitive 
+
+Search Only:- [x] Headings 
+
+Congress (Years)
+
+- [x] Daily Edition (1995-2026) Tip- [x] Bound Edition (1873-1994) Tip
+
+Dates
+
+ Date  and
+
+Section of Congressional Record- [x] Daily Digest - [x] Senate - [x] House - [x] Extensions of Remarks 
+
+Members Remarks Tip
+
+Reset Form Search
+
+[About the Congressional Record](https://www.congress.gov/help/congressional-record) | [Browse By Date](https://www.congress.gov/congressional-record/browse-by-date) | [CR Index](https://www.congress.gov/congressional-record/congressional-record-index) | [CR Browse](https://www.congress.gov/browse#congressional_record)
+
+Words & Phrases 
+Examples: "diplomatic service", retired
+
+- [x]  Word Variants - [x] Case Sensitive 
+
+Search Only:- [x] Actions 
+
+Congress (Years)
+
+- [x] 1987-2026 Tip- [x] Historical (1981-1986) Tip
+
+Nomination Type
+
+- [x] Civilian 
+
+- [x] Military, Foreign Service, NOAA, Public Health 
+
+PN Numbers 
+Examples: PN4, pn12, pn1633-2, 118PN345
+
+Tip
+
+Nominee Names 
+Examples: Morris, Beck
+
+Positions 
+Examples: general, "deputy under secretary"
+
+Organizations 
+Examples: judiciary, "Coast Guard"
+
+Senate Committee 
+
+State or Territory Indicated 
+
+Nomination Actions 
+
+Date of Action
+
+Received in the Senate 
+
+Specified Nomination Action 
+
+and
+
+Reset Form Search
+
+[About Nominations](https://www.congress.gov/help/nominations) | [Browse Nominations](https://www.congress.gov/browse#nominations_bynumber)
+
+Words & Phrases 
+Examples: marine mammals, "5 U.S.C. 801", "Presidential Address"
+
+- [x] Word Variants - [x] Case Sensitive 
+
+Search in:Any Field Abstract Nature House Document Title or Number 
+
+Congress (Years) 
+
+Record Type
+
+- [x] Communication 
+
+- [x] Requirement 
+
+Communication Type
+
+- [x]  Any 
+
+- [x]  Presidential Message (PM) 
+
+- [x]  Executive Communication (EC) 
+
+- [x]  Petition (PT) 
+
+- [x]  Memorial (ML) 
+
+Submitted By 
+Example: peace corps
+
+Federal Rulemaking 
+
+- [x] Show only federal rulemaking regulations 
+
+Communication Numbers
+Examples: EC6228, r12313, 118pm47, PT83, 116ML160
+
+Tip
+
+Legal Authority 
+Example: 5 U.S.C. 801
+
+House Committees 
+
+States and Territories 
+
+Congressional Record Date
+
+Date and
+
+Reset Form Search
+
+[About Communications to the House](https://www.congress.gov/help/house-communications) | [Browse Communications to the House](https://www.congress.gov/browse#executive_communications)
+
+Words & Phrases 
+Examples: "trade relations", "Export Control Act"
+
+- [x] Word Variants - [x] Case Sensitive 
+
+Search in:Any Field Abstract Printed Document Number 
+
+Congress (Years) 
+
+Communication Type 
+
+- [x]  Executive Communication (EC) 
+
+- [x]  Petition or Memorial (POM) 
+
+- [x]  Presidential Message (PM) 
+
+Communication Numbers 
+Examples: EC2, PM32, POM43
+
+Tip
+
+Senate Committee 
+
+Congressional Record Date
+
+Date and
+
+Reset Form Search
+
+[About Communications to the Senate](https://www.congress.gov/help/senate-communications) | [Browse Communications to the Senate](https://www.congress.gov/browse#executive_communications)
+
+Words & Phrases 
+Examples: UNESCO, "sea turtles"
+
+- [x] Word Variants - [x] Case Sensitive 
+
+Search in:Any Field Actions Title Text of Resolution Index Term 
+
+Congress (Years)   
+ Select a Congress to see the treaty documents received, considered, or pending. 
+
+Treaty Document Numbers 
+Examples: 115-3, 114-13(A)
+
+Tip
+
+Executive Report Numbers 
+Example: 106-1
+
+Tip
+
+Treaty Topic 
+
+Reset Form Search
+
+[About Treaty Documents](https://www.congress.gov/help/treaty-documents) | [Browse Treaty Documents](https://www.congress.gov/browse#browse_treaties)
+
+Words & Phrases 
+Examples: "Foreign Affairs", displayCitation:R42843
+
+- [x]  Titles Only 
+
+CRS Product Number 
+Examples: IN11982, R45971, IF10723, IG10077, LSB11256
+
+Legislation, Law, or Committee Report Numbers 
+Examples: hr8812, h.r. 8812, sres831, 114hr5, PL114-322, S. Rept. 118-201
+
+Publication Date
+
+ Date  and
+
+CRS Product Type 
+
+CRS Product Topic 
+
+CRS Product Author 
+
+CRS Product Status 
+
+Reset Form Search
+
+CRS Products are created by Congressional Research Service | [About CRS Products](https://www.congress.gov/help/crs-products) | [Browse CRS Products](https://www.congress.gov/crs-products)
+
+[Fewer Options](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#)[More Options](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#)
+
+[Citation](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#citation)[Subscribe](https://www.congress.gov/get-alerts)[Share/Save](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#share)[Site Feedback](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#survey)
+
+[Home](https://www.congress.gov/)&gt;[Legislation](https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%7D)&gt;[116th Congress](https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22congress%22%3A116%7D)&gt; S.1790
+
+# S.1790 - National Defense Authorization Act for Fiscal Year 2020 116th Congress (2019-2020)
+
+## Law
+
+[Hide Overview](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#)
+
+| Sponsor: | [Sen. Inhofe, James M. \[R-OK\]](https://www.congress.gov/member/jim-inhofe/I000024) (Introduced 06/11/2019) |
+| --- |
+| Committees: | Senate - Armed Services |
+| Committee Reports: | [H. Rept. 116-333 (Conference Report)](https://www.congress.gov/committee-report/116th-congress/house-report/333/1); [S. Rept. 116-48](https://www.congress.gov/committee-report/116th-congress/senate-report/48/1) |
+| Latest Action: | 12/20/2019 Became [Public Law No: 116-92](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text).([All Actions](https://www.congress.gov/bill/116th-congress/senate-bill/1790/all-actions?overview=closed#tabs)) |
+| Roll Call Votes: | There have been [13 roll call votes](https://www.congress.gov/bill/116th-congress/senate-bill/1790/all-actions?overview=closed&q=%7B%22roll-call-vote%22%3A%22all%22%7D) |
+| Tracker: Tip | This bill has the status Became Law Here are the steps for Status of Legislation: 1. Introduced Array ( \[actionDate\] =&gt; 2019-06-11 \[displayText\] =&gt; Committee on Armed Services. Original measure reported to Senate by Senator Inhofe. With written report No. 116-48. \[externalActionCode\] =&gt; 14000 \[description\] =&gt; Introduced \[chamberOfAction\] =&gt; Senate ) 2. Passed Senate Array ( \[actionDate\] =&gt; 2019-06-27 \[displayText\] =&gt; Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 86 - 8. Record Vote Number: 188. \[externalActionCode\] =&gt; 17000 \[description\] =&gt; Passed Senate \[chamberOfAction\] =&gt; Senate ) 3. Passed House Array ( \[actionDate\] =&gt; 2019-09-17 \[displayText\] =&gt; Passed/agreed to in House: On passage Passed without objection. \[externalActionCode\] =&gt; 8000 \[description\] =&gt; Passed House \[chamberOfAction\] =&gt; House ) 4. Resolving Differences Array ( \[actionDate\] =&gt; 2019-12-17 \[displayText\] =&gt; Conference report agreed to in Senate: Senate agreed to conference report by Yea-Nay Vote. 86 - 8. Record Vote Number: 400. \[externalActionCode\] =&gt; 23000 \[description\] =&gt; Resolving Differences \[chamberOfAction\] =&gt; Senate ) 5. To President Array ( \[actionDate\] =&gt; 2019-12-19 \[displayText\] =&gt; Presented to President. \[externalActionCode\] =&gt; 28000 \[description\] =&gt; To President \[chamberOfAction\] =&gt; ) 6. Became Law Array ( \[actionDate\] =&gt; 2019-12-20 \[displayText\] =&gt; Became Public Law No: 116-92. \[externalActionCode\] =&gt; 36000 \[description\] =&gt; Became Law \[chamberOfAction\] =&gt; ) |
+
+### More on This Bill
+
+*   [CBO Cost Estimates \[3\]](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text#)
+
+### Subject — Policy Area:
+
+*   Armed Forces and National Security
+*   [View subjects](https://www.congress.gov/bill/116th-congress/senate-bill/1790/subjects?overview=closed)
+
+### Related CRS Products:
+
+*   [CRS Reports on S.1790](https://www.congress.gov/search?q=%7B%22search%22%3A%22crsProductBillCitation%3A%5C%22116S1790%5C%22+OR+crsProductLawCitation%3A%5C%22PL116-92%5C%22%22%7D&pageSort=dateOfIntroduction%3Adesc)
+
+*   ## [Summary (5)](https://www.congress.gov/bill/116th-congress/senate-bill/1790)
+
+*   ## [Text (6)](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text)
+
+*   ## [Actions (142)](https://www.congress.gov/bill/116th-congress/senate-bill/1790/all-actions)
+
+*   ## [Titles (105)](https://www.congress.gov/bill/116th-congress/senate-bill/1790/titles)
+
+*   ## [Amendments (648)](https://www.congress.gov/bill/116th-congress/senate-bill/1790/amendments)
+
+*   ## [Cosponsors (0)](https://www.congress.gov/bill/116th-congress/senate-bill/1790/cosponsors)
+
+*   ## [Committees (1)](https://www.congress.gov/bill/116th-congress/senate-bill/1790/committees)
+
+*   ## [Related Bills (221)](https://www.congress.gov/bill/116th-congress/senate-bill/1790/related-bills)
+
+Bill Details: 
+
+## Text: S.1790 — 116th Congress (2019-2020) [All Information](https://www.congress.gov/bill/116th-congress/senate-bill/1790/all-info) (Except Text)
+
+There are 6 versions: 
+### Text available as:
+
+*   PDF
+*   [TXT (3MB)](https://www.congress.gov/bill/116th-congress/senate-bill/1790/text/statute?format=txt)Tip
+
+### Shown Here:  
+Statute at Large 133 Stat. 1198 - Public Law No. 116-92 (12/20/2019)
+
+[Share This](https://www.congress.gov/bill/116th-congress/
