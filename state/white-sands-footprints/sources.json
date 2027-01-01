@@ -2,29 +2,44 @@
  {
   "id": "S1",
   "kind": "wikipedia",
-  "title": "White Sands National Park",
-  "url": "https://en.wikipedia.org/wiki/White_Sands_National_Park",
-  "file": "wiki-White_Sands_National_Park.txt"
+  "title": "White Sands footprints",
+  "url": "https://en.wikipedia.org/wiki/White_Sands_footprints",
+  "file": "more-116.txt"
  },
  {
   "id": "S2",
-  "kind": "wikipedia",
-  "title": "White Sands footprints",
-  "url": "https://en.wikipedia.org/wiki/White_Sands_footprints",
-  "file": "more-103.txt"
+  "kind": "web",
+  "title": "Fossilized Footprints - White Sands National Park (U.S. National Park ...",
+  "url": "https://www.nps.gov/whsa/learn/nature/fossilized-footprints.htm",
+  "file": "more-127.md"
  },
  {
   "id": "S3",
   "kind": "web",
-  "title": "lcsun-news.com/story/news/2021/09/23/white-sands-national-park-footprints-oldest-known-discovered-north-america/58313470",
-  "url": "https://www.lcsun-news.com/story/news/2021/09/23/white-sands-national-park-footprints-oldest-known-discovered-north-america/5831347001/",
-  "file": "more-111.md"
+  "title": "The \"Ghost Tracks\" of White Sands: 23,000-Year-Old Footprints Rewrite ...",
+  "url": "https://discoverwildscience.com/the-ghost-tracks-of-white-sands-23000-year-old-footprints-rewrite-human-history-4-340561/",
+  "file": "more-128.md"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "usgs.gov/programs/climate-research-and-development-program/news/discovery-ancient-human-footprints-white",
+  "title": "Study confirms age of oldest fossil human footprints in North America",
+  "url": "https://www.usgs.gov/news/national-news-release/study-confirms-age-oldest-fossil-human-footprints-north-america",
+  "file": "more-129.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "The discovery of ancient human footprints in White Sands National Park ...",
   "url": "https://www.usgs.gov/programs/climate-research-and-development-program/news/discovery-ancient-human-footprints-white",
-  "file": "more-112.md"
+  "file": "more-130.md"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "lang": "en",
+  "title": "Peopling of the Americas",
+  "url": "https://en.wikipedia.org/wiki/Peopling_of_the_Americas",
+  "file": "answer-6.txt"
  }
 ]
