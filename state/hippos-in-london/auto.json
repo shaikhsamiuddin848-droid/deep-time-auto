@@ -81,10 +81,22 @@
    "error": null
   },
   "draft": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2027-01-01T17:26:34.262Z",
+   "at": "2027-01-01T18:06:21.691Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-hippos-in-london/draft-preview.mp4",
+    "realPct": 74,
+    "aiPct": 6,
+    "warnings": 25,
+    "summary": "111 shots · 8.8 min · real 74% · AI 6% · graphics 3% · stock 17% · 16 video clips · 16 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 2386
   },
   "approve_draft": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2027-01-01T18:06:21.693Z"
   },
   "delivery": {
    "status": "todo"
@@ -198,5 +210,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 111 shots · 8.8 min · real 62% · AI 9% · graphics 2% · stock 27% · 24 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T16:46:17.787Z"
+ "updated": "2027-01-01T18:06:21.693Z"
 }
