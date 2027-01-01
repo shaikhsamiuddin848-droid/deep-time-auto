@@ -99,28 +99,47 @@
    "seconds": 5136
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T20:41:37.950Z"
+   "at": "2027-01-01T06:52:35.343Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T18:38:07.173Z"
+   "at": "2027-01-01T07:25:32.477Z",
+   "started": "2027-01-01T06:52:35.386Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/53103329161"
+   },
+   "seconds": 1976
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T18:38:07.174Z"
+   "at": "2027-01-01T07:25:32.395Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/ichthyotitan.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2026-12-31T18:38:07.176Z"
+   "at": "2027-01-01T07:25:46.940Z",
+   "started": "2027-01-01T07:25:32.479Z",
+   "result": {
+    "descriptionChars": 2203,
+    "chapters": 7,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 13
   }
  },
  "log": [
@@ -203,7 +222,17 @@
    "at": "2026-12-31T13:31:14.643Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 167 shots · 22.3 min · real 80% · AI 0% · graphics 0% · stock 20% · 23 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T06:52:35.343Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T07:25:32.395Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2026-12-31T20:41:37.950Z"
+ "updated": "2027-01-01T07:25:46.940Z"
 }
