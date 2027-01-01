@@ -170,7 +170,8 @@
     "Eemian",
     "Hippopotamus antiquus"
    ],
-   "status": "active"
+   "status": "done",
+   "doneAt": "2027-01-01"
   },
   {
    "slug": "greater-adria",

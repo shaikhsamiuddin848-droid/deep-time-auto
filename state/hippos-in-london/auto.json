@@ -100,28 +100,47 @@
    "seconds": 2069
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T23:03:10.747Z"
+   "at": "2027-01-01T23:06:13.656Z",
+   "note": "approved online"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T22:27:53.603Z"
+   "at": "2027-01-01T23:14:16.391Z",
+   "started": "2027-01-01T23:06:13.702Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/53213874285"
+   },
+   "seconds": 481
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T22:27:53.604Z"
+   "at": "2027-01-01T23:14:16.391Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/hippos-in-london.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-01T22:27:53.606Z"
+   "at": "2027-01-01T23:14:28.815Z",
+   "started": "2027-01-01T23:14:16.392Z",
+   "result": {
+    "descriptionChars": 2683,
+    "chapters": 5,
+    "pinnedComments": 2,
+    "thumbs": 3
+   },
+   "seconds": 11
   }
  },
  "log": [
@@ -224,7 +243,17 @@
    "at": "2027-01-01T16:46:17.787Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 111 shots · 8.8 min · real 62% · AI 9% · graphics 2% · stock 27% · 24 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-01T23:06:13.656Z",
+   "stage": "approve_draft",
+   "note": "approved online"
+  },
+  {
+   "at": "2027-01-01T23:14:16.391Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T23:03:10.747Z"
+ "updated": "2027-01-01T23:14:28.815Z"
 }
