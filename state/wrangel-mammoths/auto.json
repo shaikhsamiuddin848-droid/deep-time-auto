@@ -25,45 +25,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T08:01:03.109Z",
+   "at": "2027-01-01T12:54:06.021Z",
    "request": null,
    "note": "written from the sources",
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T08:01:03.112Z",
+   "at": "2027-01-01T12:54:06.023Z",
    "error": null,
-   "note": "read and approved"
+   "note": "read and approved",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T08:24:02.746Z",
-   "at": "2027-01-01T08:25:53.843Z",
+   "at": "2027-01-01T12:54:06.025Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 8.4
    },
-   "seconds": 111
+   "seconds": 111,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T08:26:48.387Z",
-   "at": "2027-01-01T08:54:14.728Z",
+   "at": "2027-01-01T12:54:06.026Z",
    "result": {
     "photos": 140,
     "searched": 48
    },
-   "seconds": 1645
+   "seconds": 1645,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T09:27:04.281Z",
-   "at": "2027-01-01T10:16:51.678Z",
+   "at": "2027-01-01T12:54:06.029Z",
    "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)",
    "result": {
     "ai": 22,
@@ -71,41 +74,45 @@
     "sheets": 9,
     "skipped": null
    },
-   "seconds": 2987
+   "seconds": 2987,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T10:42:25.907Z",
+   "at": "2027-01-01T12:54:06.030Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 105 shots · 8.4 min · real 63% · AI 22% · graphics 4% · stock 11% · 14 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T11:43:29.273Z",
-   "at": "2027-01-01T12:16:33.381Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-wrangel-mammoths/draft-preview.mp4",
-    "realPct": 73,
-    "aiPct": 20,
-    "warnings": 27,
-    "summary": "106 shots · 8.4 min · real 73% · AI 20% · graphics 2% · stock 5% · 8 video clips · 16 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 1983
+   "request": null,
+   "at": "2027-01-01T12:54:06.031Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T12:16:33.382Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T12:54:06.033Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T12:54:06.035Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T12:54:06.036Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T12:54:06.038Z"
   }
  },
  "log": [
@@ -195,5 +202,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 105 shots · 8.4 min · real 63% · AI 22% · graphics 4% · stock 11% · 14 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T12:16:33.382Z"
+ "updated": "2027-01-01T12:54:06.038Z"
 }
