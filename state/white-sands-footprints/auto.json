@@ -25,45 +25,48 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-01T08:54:17.488Z",
+   "at": "2027-01-01T15:40:04.241Z",
    "note": "written from the sources",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-01T08:54:17.491Z",
+   "at": "2027-01-01T15:40:04.246Z",
    "error": null,
-   "note": "read and approved"
+   "note": "read and approved",
+   "request": null
   },
   "voice": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T09:24:04.824Z",
-   "at": "2027-01-01T09:26:19.076Z",
+   "at": "2027-01-01T15:40:04.250Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
     "minutes": 8.9
    },
-   "seconds": 134
+   "seconds": 134,
+   "request": null
   },
   "photos": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T09:27:43.980Z",
-   "at": "2027-01-01T09:58:03.334Z",
+   "at": "2027-01-01T15:40:04.254Z",
    "result": {
     "photos": 140,
     "searched": 37
    },
-   "seconds": 1818
+   "seconds": 1818,
+   "request": null
   },
   "renders": {
    "status": "done",
    "error": null,
    "started": "2027-01-01T10:32:15.184Z",
-   "at": "2027-01-01T11:26:33.915Z",
+   "at": "2027-01-01T15:40:04.258Z",
    "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)",
    "result": {
     "ai": 16,
@@ -71,41 +74,45 @@
     "sheets": 9,
     "skipped": null
    },
-   "seconds": 3259
+   "seconds": 3259,
+   "request": null
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-01T11:56:23.387Z",
+   "at": "2027-01-01T15:40:04.260Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 118 shots · 8.9 min · real 56% · AI 20% · graphics 8% · stock 16% · 22 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
-   "started": "2027-01-01T12:39:10.152Z",
-   "at": "2027-01-01T13:12:43.216Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-white-sands-footprints/draft-preview.mp4",
-    "realPct": 73,
-    "aiPct": 18,
-    "warnings": 35,
-    "summary": "118 shots · 8.9 min · real 73% · AI 18% · graphics 7% · stock 2% · 3 video clips · 12 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 2011
+   "request": null,
+   "at": "2027-01-01T15:40:04.267Z"
   },
   "approve_draft": {
-   "status": "waiting",
-   "at": "2027-01-01T13:12:43.221Z"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:40:04.271Z"
   },
   "delivery": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:40:04.275Z"
   },
   "mix": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:40:04.280Z"
   },
   "finish": {
-   "status": "todo"
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "at": "2027-01-01T15:40:04.291Z"
   }
  },
  "log": [
@@ -215,5 +222,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 118 shots · 8.9 min · real 56% · AI 20% · graphics 8% · stock 16% · 22 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-01T13:12:43.221Z"
+ "updated": "2027-01-01T15:40:04.291Z"
 }
