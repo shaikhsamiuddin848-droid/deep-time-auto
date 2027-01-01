@@ -32,7 +32,7 @@
   },
   "approve_script": {
    "status": "waiting",
-   "at": "2027-01-01T13:42:32.057Z"
+   "at": "2027-01-01T13:43:18.456Z"
   },
   "voice": {
    "status": "todo"
@@ -119,5 +119,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.7-flash), not Claude: 1416 words · ⚠ 5 unconfirmed points, see the fact check"
   }
  ],
- "updated": "2027-01-01T13:42:32.057Z"
+ "updated": "2027-01-01T13:43:18.456Z"
 }
