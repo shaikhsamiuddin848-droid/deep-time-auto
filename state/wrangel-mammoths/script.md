@@ -1,89 +1,88 @@
 # wrangel-mammoths
 
-Channel: Deep Time (deep-time) · style: footage · 9–11 min (1,300–1,700 words)
+Channel: Deep Time (deep-time) · engine footage · 9–11 min · English
 Rules: channels/deep-time/rules.md
-Title: The Mammoths That Lived When the Pyramids Were Built
-Alt titles: "The Last Mammoths of Wrangel Island" · "We Were Wrong About Why the Mammoths Vanished" · "What the DNA of the Last Mammoths Reveals"
-Format: written + checked by a free AI (not Claude) from the raw sources (Deep Time Auto), see factcheck.md
+Title: The Mammoths That Outlived the Pyramid Builders
+Alt titles: "The Last Mammoths on Earth" · "Mammoths Were Alive When the Pyramids Were Built" · "The Island Where Mammoths Lived 6,000 Years Too Long"
+Format: written + fact-checked by Claude from the raw sources (Network Auto), see factcheck.md
 
-## Scene 1: The Last Survivors
-**VISUAL:** real: Wrangel Island Arctic landscape tundra · aerial view Arctic Ocean ice · polar bear habitat Russia | AI: lonely-island, pyramid-blocks
+## Scene 1: Two worlds at once
+**VISUAL:** real: Great Pyramid of Giza · Wrangel Island tundra · woolly mammoth skeleton museum · Arctic Ocean coast Chukotka | AI: mammoth-dawn-valley, mammoth-calf
 
-**VO:** While ancient Egyptian builders were cutting massive stone blocks to raise the Great Pyramid of Giza, a small, forgotten population of woolly mammoths was still alive and walking the earth. Long after the rest of their species had vanished from mainland Siberia and North America around ten thousand years ago, these heavy beasts clung to survival on a remote, wind-swept landmass far above the Arctic Circle. This isolated refuge, Wrangel Island, sits in the Arctic Ocean between the East Siberian and Chukchi seas, roughly the size of Crete. As global temperatures warmed and sea levels rose, these giants were trapped when the land bridges flooded, leaving a remnant group of roughly five hundred to one thousand individuals cut off from the planet. For centuries, textbooks taught that every single mammoth disappeared at the close of the Ice Age, but direct radiocarbon dating of bones found on this Russian territory tells a different story.
+**VO:** Picture two places on the same morning, about forty-five hundred years ago. In Egypt, the last stones of the Great Pyramid are up, and the sun's already hot. And far to the north, on an island in the Arctic Ocean, something large is pulling grass out of the snow. It has long brown hair, small ears and curved tusks. It's a mammoth. Not a memory of one. A living animal, with warm breath, and maybe a calf beside it. We were all taught that mammoths belong to the Ice Age. But the Ice Age had been over for thousands of years. So what was it still doing there?
 
-# LAYER I: THE ISLAND REFUGE
+# LAYER I: THE TEETH
 
-## Scene 2: The Island Sanctuary
-**VISUAL:** real: Siberian mammoth steppe landscape · prehistoric tundra vegetation · permafrost excavation site | AI: mammoth-herd
+## Scene 2: What everybody knew
+**VISUAL:** real: mammoth tooth fossil · mammoth tusk tundra Siberia · mammoth molar close up · Wrangel Island river valley | AI: tooth-in-gravel
 
-**VO:** So, how did these giants manage to stay alive when their cousins were long gone? It comes down to the island itself. While the rest of the world was locked in a deep freeze, Wrangel Island was different. It wasn't covered in ice like the mainland. Instead, the island’s central mountains acted like a shield. When winds blew over those peaks, they warmed up as they rushed down into the valleys. This created a special, milder pocket of air. Because of this, the island stayed surprisingly green. It was home to hundreds of different plants, far more than you would find in any other Arctic tundra. For the mammoths, these lush, sheltered valleys were like a time capsule. They provided the exact grasses and flowers these giants needed to keep going, long after the world around them had turned to ice.
+**VO:** For most of the twentieth century, this was settled. Mammoths were gone, everywhere, by about ninety-five hundred years ago. Then, in the early nineties, Russian scientists were working on an island that hardly anybody visits. It's called Wrangel, and they kept finding teeth. A mammoth's tooth isn't something you miss. It's the size of a brick, with ridges like the sole of a boot. They had them dated, and the answer made no sense. Seven thousand years old. Five thousand. Four thousand. In 1993 they published it, and the end of the mammoths moved forward by more than five thousand years.
 
-## Scene 3: The Survivors
-**VISUAL:** real: Woolly mammoth tusk fossil · museum mammoth skeleton exhibition · ancient bone fragments | AI: ice-age-steppe, fossilized-tooth
+## Scene 3: The place the ice forgot
+**VISUAL:** real: Wrangel Island aerial · Wrangel Island muskox · Wrangel Island polar bear · Arctic steppe wildflowers | AI: sheltered-steppe-valley, mammoths-on-slope
 
-**VO:** With such a lush home, you might wonder if these mammoths shrank to fit their small island. For years, researchers assumed they were "insular dwarfs," stunted by their isolated life. But the bones tell a different story. These were not tiny animals at all. They were actually strong, normal-sized mammoths, just as big as their cousins on the mainland. They kept their impressive survival toolkit, too. They had long, curved tusks for foraging through the snow, and a clever, two-fingered trunk tip perfect for picking delicate flowers and grasses. To survive the harsh Arctic chill, they relied on a thick, heavy coat. It featured coarse outer hairs and dense, woolly fur underneath. They even had special skin glands that produced oil to repel water, keeping that coat dry, while a deep layer of fat helped them stay warm against the relentless cold.
+**VO:** Look at where they were. Wrangel lies about ninety miles off the coast of Siberia. It's bigger than you'd think, around the size of Crete. Polar bears come here to have their cubs, more of them to the mile than anywhere else on Earth. In winter the wind can reach ninety miles an hour. But there are mountains in the middle, and in the sheltered valleys it's a little warmer and drier. Grasses grow there, and small flowers, a leftover piece of a world that once stretched from Europe to Canada. Scientists call that lost world the mammoth steppe. And on Wrangel, some of it never left.
 
-# LAYER II: THE DNA EVIDENCE
+# LAYER II: THE DOOR CLOSES
 
-## Scene 4: The Expeditions
-**VISUAL:** real: Arctic research laboratory · DNA sequencing equipment · scientist examining fossil sample | AI: rising-sea-levels, bone-fragment
+## Scene 4: How they got there
+**VISUAL:** real: Bering land bridge map · sea level rise ice age coastline · mammoth steppe painting · Siberia tundra aerial | AI: ice-age-plain, sea-over-plain, mammoth-at-new-shore
 
-**VO:** For ages, this remote land remained a complete mystery to the outside world. While local people knew of the island, it stayed hidden from distant explorers. They only had rumors to go on, stories of a mysterious land far to the north. Eventually, curiosity got the better of them. In the eighteen hundreds, a whaling captain finally spotted the island. He named it after a Russian explorer who had spent years searching for it but never actually set foot there. Once the location was known, it became a magnet for international attention. Countries began to clash over who owned the territory, turning this quiet, icy refuge into a stage for diplomatic arguments. After years of these struggles, the island was finally set aside as a strict nature reserve. This status ensured that the land would remain undisturbed, protecting the unique ecosystem that had once been the final home for the giants of the past.
+**VO:** They didn't swim. During the Ice Age, so much water was locked up in ice that the sea stood much lower, and Wrangel wasn't an island at all. It was a range of hills on a huge plain. The mammoths simply walked there, and for thousands of years, nothing about it was special. Then the ice melted. The sea came in over the plain, slowly, one low valley at a time. No animal would have noticed it in its own life. But one year, the way back to Siberia was gone. Behind the water, on the mainland, the grass was turning to wet moss and forest, and there were people with spears.
 
-## Scene 5: The DNA Evidence
-**VISUAL:** real: DNA helix graphic · genomic data visualization · molecular biology laboratory | AI: ancient-camp, genetic-helix
+## Scene 5: The mainland goes quiet
+**VISUAL:** real: cave painting mammoth · mammoth bone hut · Siberia forest tundra · mammoth skeleton excavation | AI: last-mainland-mammoth, bones-in-moss
 
-**VO:** To figure out if these isolated mammoths were truly struggling, scientists turned to the genetic code hidden in their ancient bones. They used advanced methods, similar to those used to solve crimes, to read the full instruction manual of the mammoths' DNA. By comparing the island mammoths to their cousins from the mainland, they could see the true state of their health. Many experts assumed that such a small, trapped group would inevitably suffer from inbreeding and die out. But the genetic evidence told a different story. While the mammoths did lose about thirty percent of their genetic variety when they were first cut off from the world, that loss didn't continue. Instead, their genetic diversity hit a plateau and stayed steady for thousands of years. This discovery changed everything. It showed that these giants weren't doomed by their own biology, but were actually far more resilient than anyone had imagined.
+**VO:** By about ten thousand years ago, the mammoths of the mainland were dead. We still argue about how much of it was the climate, and how much was us. Probably both. But it means something strange for the herd on Wrangel. They'd been cut off by chance, on a cold lump of rock, and the sea that trapped them was now protecting them. Out of millions of years of mammoths, in Africa, in Europe, in Asia, in America, it came down to this. A few hundred animals, on one island. And nobody in the world knew they were there.
 
-# LAYER III: THE GENETIC DEBATE
+# LAYER III: THE OTHER ISLAND
 
-## Scene 6: The Genetic Debate
-**VISUAL:** real: Wrangel Island coastline · ancient Paleoeskimo campsite Chertov Ovrag · Arctic archaeological dig | AI: laboratory-dna, research-archive
+## Scene 6: St. Paul, Alaska
+**VISUAL:** real: St. Paul Island Alaska · St. Paul Island lake · lake sediment core · Pribilof Islands aerial | AI: shrinking-lake, trampled-shore
 
-**VO:** Some scientists looked at the mammoth DNA and saw a disaster in the making. They called it a "genomic meltdown." The theory was that because these mammoths were trapped on the island, their DNA was slowly breaking down. Without new blood, harmful mutations—tiny errors in their genetic code—began to pile up. Researchers pointed to these defects as proof that the animals were doomed. They claimed these errors might have ruined the mammoths' sense of smell or even given them a strange, silky coat. It painted a picture of a species fading away from the inside out. But this idea sparked a fierce argument. Other experts took a closer look and found that the mammoths were actually fighting back. They discovered that the animals were purging those harmful mutations over time, keeping their health stable. This evidence suggested the mammoths weren't just crumbling from within. It meant their final extinction was likely caused by something else entirely, not a slow, biological failure.
+**VO:** Well, almost one island. There was a second. St. Paul is a small place in the Bering Sea, off Alaska, and mammoths had been stranded there too. We know how that story ended, because scientists drilled into the mud at the bottom of its lake, and the mud had kept a diary. The sea kept rising. The island kept shrinking. The weather grew dry. And there was hardly any fresh water, except that lake. The mammoths crowded around it, and the more they trampled the shore, the worse the water got. Fifty-six hundred years ago, they were gone. No hunters. Nobody set foot on that island before 1787. They most likely died of thirst.
 
-## Scene 7: The Purging
-**VISUAL:** real: Swedish Museum of Natural History exterior · research lab microscopes · scientific data charts | AI: scientific-data, dna-mutation-chart
+# LAYER IV: THE BLOOD
 
-**VO:** A 2024 study took a fresh look at the mammoth’s genetic data, and the results finally settled the debate. It turns out these animals were actually cleaning up their own genetic code, constantly removing the harmful mutations that researchers once thought were dooming them. This proves the mammoths weren't fading away because of some internal biological failure. Their DNA was actually holding up just fine. With the idea of a "genomic meltdown" officially off the table, we have to look for a different answer. If their own bodies weren't betraying them, then the cause of their final extinction must have been something sudden and external that struck the population. While the evidence points to a sharp, outside event, the data doesn't tell us exactly what that was. Whatever happened, it wasn't a slow, inevitable collapse from within.
+## Scene 7: Sick, or not sick?
+**VISUAL:** real: ancient DNA laboratory · mammoth bone sampling drill · mammoth hair specimen · mammoth tusk cross section | AI: satin-coat, mammoth-trunk-grass
 
-# LAYER IV: THE HUMAN ARRIVAL
+**VO:** So was it the same on Wrangel? There, the water wasn't the problem. The island has hundreds of lakes. So people looked at the animals themselves. A few hundred mammoths, with no new blood for six thousand years. In the end, everyone's a cousin. In 2017, a team read the full DNA of one of the last of them, from about forty-three hundred years ago, and compared it with one from Siberia, from the days when there were many. The island mammoth was full of broken genes. It may have lost much of its sense of smell. Its coat may have turned oddly shiny, like satin. The team called it a genomic meltdown.
 
-## Scene 8: The Human Arrival
-**VISUAL:** real: Arctic Ocean sea ice · historical Arctic expedition ship · geological strata layers | AI: stone-tools, healthy-bones
+## Scene 8: The other answer
+**VISUAL:** real: Love Dalén · Swedish Museum of Natural History · mammoth skull museum · genome sequencing machine | AI: herd-growing
 
-**VO:** Adding another layer of mystery is the arrival of the first human hunters on the island. Archaeological excavations at a site named Chertov Ovrag on the southern coast uncovered a short-term Paleoeskimo hunting camp dating back about three thousand six hundred years. Beyond the stone tools, the site yielded a toggling harpoon head crafted from walrus tusk, and the butchered remains of polar bears, walruses, seals, and various sea birds—including at least thirty-two snow geese, six long-tailed ducks, a common murre, and a snow bunting. These findings reveal that these daring humans had successfully navigated the freezing waters from the mainland, with cultural artifacts showing striking similarities to contemporaneous Paleoeskimo sites in Alaska. However, radiocarbon dates from the youngest known mammoth bones suggest the animals may have vanished from the island roughly four centuries before these hunters arrived, leaving the true cause of their final extinction an open question.
+**VO:** It's a sad, neat ending, and for a while it was the one everybody told. The last mammoths, slowly falling apart. But it's only one animal. A Swedish group led by Love Dalén had already looked at dozens of bones from the island, and seen something else: after the first drop, the numbers held. And in 2024 he and his colleagues came back with twenty-one mammoth genomes. Yes, the herd had nearly died out at the very start. But then it grew back, fast, and stayed steady for six thousand years. The worst of the broken genes had actually been weeded out. Small harm was building up, a little in every generation. But this was not a herd on its way out.
 
-## Scene 9: The Final Mystery
-**VISUAL:** real: Modern tundra landscape · sunset over Arctic Ocean · tranquil wilderness view | AI: island-coastline, tundra-flora
+# LAYER V: THE LAST WINTER
 
-**VO:** This discovery changes how we look at wildlife today. For years, people worried that small groups of animals were doomed by their own genes. They thought inbreeding would slowly destroy them from within. But these ancient giants show us the opposite. Their health stayed stable for thousands of years. They cleaned up their own genetic code instead of falling apart. This means we do not need to panic quite so much over a lack of genetic variety in small groups. Instead of worrying that their DNA will fail them, we need to focus on the real danger. We must protect vulnerable animals from sudden disasters in their environment. A group can handle a limited gene pool just fine. The real threat is a fast, outside catastrophe that can wipe them out in an instant.
+## Scene 9: Not guilty
+**VISUAL:** real: Wrangel Island Chertov Ovrag · stone harpoon Paleo-Eskimo · snow goose Wrangel Island · walrus Wrangel Island | AI: empty-beach-camp, snow-geese-beach
 
-# LAYER V: THE LAST LESSON
+**VO:** So who did it? There's an obvious suspect. People did reach Wrangel. At a place on the south coast they left a hunting camp, with stone tools, and the bones of what they'd eaten. Thirty-two snow geese. Two seals. A walrus. A polar bear. And not one mammoth. That camp is about thirty-six hundred years old, and the last mammoth we know of is a few hundred years older. So as far as anyone can tell, by the time the first people stepped onto that beach, it was already quiet. They may never have known what they'd just missed.
 
-## Scene 10: The Last Lesson
-**VISUAL:** real: Arctic research team · field work in tundra · scientific equipment in snowy landscape | AI: stable-population, sunset-horizon
+## Scene 10: Something quick
+**VISUAL:** real: Arctic storm snow · frozen tundra ice rain · mammoth bones Wrangel · Wrangel Island winter | AI: ice-crust-grass, mammoths-in-blizzard
 
-**VO:** The Wrangel Island mammoths offer a profound lesson for modern conservation. Conventional theory long held that small, isolated populations were inevitably doomed by genetic decay. However, the herd defied this expectation, maintaining stability for millennia. Their story proves that small groups can persist without immediate collapse from internal health issues, demonstrating that extinction in isolated populations is often driven by external environmental catastrophes rather than an inescapable, slow decline from within. By studying their DNA, we are not just looking at the past; we are learning how to protect endangered species today. Their resilience in the face of isolation provides a critical perspective on the fragility of existence and the conditions required to persist on the edge of oblivion. As we continue to unlock the secrets buried in the permafrost, the legacy of these final mammoths reminds us that even the most resilient survivors can be lost in an instant.
+**VO:** What's left is the uncomfortable kind of answer. Something happened, and it happened fast. Maybe one winter, rain fell on the snow and froze hard, and for weeks nobody could reach the grass. Maybe it was a disease, carried in by birds. Maybe a fire, or a string of bad summers. Those are only guesses. Nobody has found the proof. But the pattern is clear enough. A healthy herd can live through one bad year, if there's another herd over the hill. On Wrangel there was no other herd, and no other hill. They'd been lucky for six thousand years. They only had to be unlucky once.
 
-## Scene 11: Conclusion
-**VISUAL:** real: Silent arctic horizon · sunset over tundra · tranquil wilderness view | AI: stormy-tundra, silent-landscape
+# LAYER VI: THE LESSON
 
-**VO:** These master survivors, holding their ground while the rest of their kind vanished, represent the final chapter of a prehistoric saga. Their existence serves as a powerful reminder of how tenaciously life clings to survival against overwhelming odds. Their frozen remains and sequenced DNA act as a diary, recording both their stubborn endurance and the quiet toll of being alone. As we close the book on their final millennia, we are left to wonder what other secrets remain buried in the permafrost. If you want to explore more mysteries of Earth's lost past, hit subscribe and join us on the next journey into Deep Time.
+## Scene 11: The island test
+**VISUAL:** real: California condor · Arabian oryx herd · northern white rhino · black-footed ferret | AI: two-valleys
+
+**VO:** It matters, because we keep making new Wrangels. Every time we save a species from a last handful of animals, and put them in one park with a fence around it, we repeat the experiment. The mammoths tell us it can work. They came back from almost nothing. But they also carried the damage for hundreds of generations, and it never quite healed. So counting heads isn't enough. You have to ask how different those animals are from one another, and whether there's a second place for them to live. One island is a shelter. It isn't a future.
+
+## Scene 12: The last one
+**VISUAL:** real: Wrangel Island sunset · woolly mammoth reconstruction · mammoth tusk river bank · Great Pyramid sunset | AI: last-mammoth-far, tusk-riverbank
+
+**VO:** At some point, around four thousand years ago, there was one left. We'll never know if it was old or young. It walked through those valleys and called, and for the first time in several million years, no mammoth anywhere answered. In Egypt, the pyramids were already old. There were cities, and kings, and people writing letters. We could have met them. We were that close. Today the rivers on Wrangel still wash tusks out of the banks, and the grass is still there, in the same warm valleys. It's only waiting for somebody who isn't coming.
 
 ## Sources
-- V. L. Shenderov et al. 2017, PLOS Genetics (Genomic meltdown in Wrangel Island mammoths): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333797/
-- L. Dalén et al. 2012, Molecular Ecology (Genetic stability in Wrangel Island mammoths): https://www.bbc.com/news/science-environment-17457561
-- Wikipedia contributors 2024, Wrangel Island overview and history: https://en.wikipedia.org/wiki/Wrangel_Island
-- Wikipedia contributors 2024, Woolly mammoth evolution and extinction: https://en.wikipedia.org/wiki/Woolly_mammoth
-- New York Times 2017, The Woolly Mammoth's Last Stand: https://www.nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html
-- BBC News 2012, Mammoths' extinction not due to inbreeding: https://www.bbc.com/news/science-environment-17457561
-
-## Research files
-- S1 Wrangel Island: https://en.wikipedia.org/wiki/Wrangel_Island
-- S2 Woolly mammoth: https://en.wikipedia.org/wiki/Woolly_mammoth
-- S3 Mammoth: https://en.wikipedia.org/wiki/Mammoth
-- S4 Mammoths' extinction not due to inbreeding, study finds: https://www.bbc.co.uk/news/science-environment-17457561
-- S5 Excess of genomic defects in a woolly mammoth on Wrangel island: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333797
-- S6 nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html?action=click&module=RelatedLinks&pgtype=Article: https://www.nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html?action=click&module=RelatedLinks&pgtype=Article
-- S7 livescience.com/14-surviving-extinction-woolly-mammoths-endured.html: http://www.livescience.com/14-surviving-extinction-woolly-mammoths-endured.html
+- Wrangel Island, Wikipedia: https://en.wikipedia.org/wiki/Wrangel_Island
+- Woolly mammoth, Wikipedia: https://en.wikipedia.org/wiki/Woolly_mammoth
+- Holocene dwarf mammoths from Wrangel Island in the Siberian Arctic, Nature, 1993: https://doi.org/10.1038/362337a0
+- Mammoths' extinction not due to inbreeding, study finds, BBC News, 2012: https://www.bbc.co.uk/news/science-environment-17457561
+- Excess of genomic defects in a woolly mammoth on Wrangel island, PLOS Genetics, 2017: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333797
+- Temporal dynamics of woolly mammoth genome erosion prior to extinction, Cell, 2024: https://doi.org/10.1016/j.cell.2024.05.033
+- Mid-Holocene mammoth extinction on St. Paul Island, Alaska, PNAS, 2016: https://doi.org/10.1073/pnas.1604903113

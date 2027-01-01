@@ -1,31 +1,32 @@
 {
- "title": "The Mammoths That Lived When the Pyramids Were Built",
- "hook": "Woolly mammoths didn't vanish with the Ice Age. A lonely island herd survived for millennia, and their DNA reveals a startling secret about their final days.",
+ "title": "The Mammoths That Outlived the Pyramid Builders",
+ "hook": "When the Great Pyramid was finished, mammoths were still alive. Not in legend: on one cold island in the Arctic Ocean, where they lasted six thousand years longer than they should have, and then vanished without an obvious reason.",
  "tags": [
+  "last mammoths",
   "wrangel island",
   "woolly mammoth",
-  "ice age",
-  "ancient dna",
-  "paleontology",
-  "extinction",
-  "prehistoric animals",
-  "archaeology",
-  "arctic",
-  "science documentary",
-  "earth history",
-  "Deep Time"
+  "mammoth extinction",
+  "ice age animals",
+  "mammoths and pyramids",
+  "ancient DNA",
+  "st paul island mammoths",
+  "extinct animals",
+  "deep time",
+  "prehistoric",
+  "arctic island"
  ],
  "titleIdeas": [
-  "The Last Mammoths of Wrangel Island",
-  "We Were Wrong About Why the Mammoths Vanished",
-  "What the DNA of the Last Mammoths Reveals"
+  "The Last Mammoths on Earth",
+  "Mammoths Were Alive When the Pyramids Were Built",
+  "The Island Where Mammoths Lived 6,000 Years Too Long"
  ],
  "sources": [
-  "V. L. Shenderov et al. 2017, PLOS Genetics (Genomic meltdown in Wrangel Island mammoths): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333797/",
-  "L. Dalén et al. 2012, Molecular Ecology (Genetic stability in Wrangel Island mammoths): https://www.bbc.com/news/science-environment-17457561",
-  "Wikipedia contributors 2024, Wrangel Island overview and history: https://en.wikipedia.org/wiki/Wrangel_Island",
-  "Wikipedia contributors 2024, Woolly mammoth evolution and extinction: https://en.wikipedia.org/wiki/Woolly_mammoth",
-  "New York Times 2017, The Woolly Mammoth's Last Stand: https://www.nytimes.com/2017/03/02/science/woolly-mammoth-extinct-genetics.html",
-  "BBC News 2012, Mammoths' extinction not due to inbreeding: https://www.bbc.com/news/science-environment-17457561"
+  "Wrangel Island, Wikipedia: https://en.wikipedia.org/wiki/Wrangel_Island",
+  "Woolly mammoth, Wikipedia: https://en.wikipedia.org/wiki/Woolly_mammoth",
+  "Holocene dwarf mammoths from Wrangel Island in the Siberian Arctic, Nature, 1993: https://doi.org/10.1038/362337a0",
+  "Mammoths' extinction not due to inbreeding, study finds, BBC News, 2012: https://www.bbc.co.uk/news/science-environment-17457561",
+  "Excess of genomic defects in a woolly mammoth on Wrangel island, PLOS Genetics, 2017: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333797",
+  "Temporal dynamics of woolly mammoth genome erosion prior to extinction, Cell, 2024: https://doi.org/10.1016/j.cell.2024.05.033",
+  "Mid-Holocene mammoth extinction on St. Paul Island, Alaska, PNAS, 2016: https://doi.org/10.1073/pnas.1604903113"
  ]
 }

@@ -9,50 +9,22 @@
  {
   "id": "S2",
   "kind": "wikipedia",
-  "title": "Peopling of the Americas",
-  "url": "https://en.wikipedia.org/wiki/Peopling_of_the_Americas",
-  "file": "wiki-Peopling_of_the_Americas.txt"
+  "title": "White Sands footprints",
+  "url": "https://en.wikipedia.org/wiki/White_Sands_footprints",
+  "file": "more-103.txt"
  },
  {
   "id": "S3",
   "kind": "web",
-  "title": "NPS.gov Homepage (U.S. National Park Service)",
-  "url": "https://www.nps.gov/index.htm",
-  "file": "web-3.md"
+  "title": "lcsun-news.com/story/news/2021/09/23/white-sands-national-park-footprints-oldest-known-discovered-north-america/58313470",
+  "url": "https://www.lcsun-news.com/story/news/2021/09/23/white-sands-national-park-footprints-oldest-known-discovered-north-america/5831347001/",
+  "file": "more-111.md"
  },
  {
   "id": "S4",
   "kind": "web",
-  "title": "Text - S.2797 - 115th Congress (2017-2018): White Sands National Park Establishment Act",
-  "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2797/text",
-  "file": "web-4.md"
- },
- {
-  "id": "S5",
-  "kind": "web",
-  "title": "White Sands Historic District - White Sands National Park (U.S. National Park Service)",
-  "url": "https://www.nps.gov/whsa/learn/historyculture/white-sands-historic-district.htm",
-  "file": "web-5.md"
- },
- {
-  "id": "S6",
-  "kind": "web",
-  "title": "acf8b109-ac4b-4934-b95a-79bcdedf2fa6",
-  "url": "https://npgallery.nps.gov/GetAsset/acf8b109-ac4b-4934-b95a-79bcdedf2fa6",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "Geology of White Sands - White Sands National Park (U.S. National Park Service)",
-  "url": "https://www.nps.gov/whsa/learn/geology-of-white-sands.htm",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
-  "kind": "web",
-  "title": "Text - S.1790 - 116th Congress (2019-2020): National Defense Authorization Act",
-  "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1790/text",
-  "file": "web-8.md"
+  "title": "usgs.gov/programs/climate-research-and-development-program/news/discovery-ancient-human-footprints-white",
+  "url": "https://www.usgs.gov/programs/climate-research-and-development-program/news/discovery-ancient-human-footprints-white",
+  "file": "more-112.md"
  }
 ]

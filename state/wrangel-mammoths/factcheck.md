@@ -1,21 +1,9 @@
-🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
-
-# Script + fact check: wrangel-mammoths (free AI, 2026-12-31)
-
-- S1: Wrangel Island size (7,600 km2), location (Arctic Ocean), extinction date (4,000 years ago), human presence (3,600 years ago).
-- S2: Island geography (150 km long, 80 km wide, highest mountain 1,096 m), flora (417 species).
-- S3: Mammoth biology (2.8 m tall, 4.5 tons).
-- S4: Expeditions (1914 Karluk, 1921 Stefansson).
-- S5: DNA studies (Dalén 2012, 30% loss of diversity, plateau).
-- S6: Genomic meltdown study (Shenderov 2017, 43-fold reduction, 1.8x stop codons, FOXQ1).
-- S7: 2024 study (purging of mutations).
-- S8: Chertov Ovrag (3,600 years ago), human arrival vs. mammoth extinction (400 years gap).
-- S9: Extinction theories (environmental vs. human).
-- S10: Conservation lessons (Dalén 2012).
-- All numbers and dates verified against provided sources.
-- No invented quotes or details.
-- American spelling used throughout.
-- Metric/Imperial conversions added for clarity.
-- 11 scenes, 5 chapters, 1,522 words.
-
-Result: 1580 words (~11 min), 11 scenes, 5 chapters, 21 AI renders. Title: "The Mammoths That Lived When the Pyramids Were Built"
+# Script + fact check by Claude, 2027-01-01
+Written from the saved sources; the free-AI script was filler, said "hit subscribe" and claimed the debate was settled. Three study summaries were added.
+- Last mammoths about 4,000 years ago (about 2000 BC), after the Great Pyramid; mainland about 10,000 years ago (S1, S2). Title: they outlived the pyramid builders by several centuries (S1).
+- 1993 paper: believed extinct by 9,500 years ago, teeth 7,000–4,000 years old (S3).
+- Island: 140 km / 87 miles off the coast, size of Crete, highest density of polar bear dens, winds 89 mph, warmer central valleys, about 900 lakes (S1).
+- St. Paul: 5,600 years ago, fresh water, no people before 1787 (S7).
+- 2017: one genome, 4,300 years old, "genomic meltdown", smell receptors, satin coat (S5). 2012: 76 samples, stable (S4). 2024: 21 genomes, quick recovery, stable, mild mutations build up, severe ones purged (S6).
+- Camp at Chertov Ovrag about 3,600 years ago: 32 snow geese, two seals, a walrus, a polar bear, no mammoth (S1).
+- Causes in "Something quick" are named as guesses. Scenes of the last animal are marked as imagination by the wording.
