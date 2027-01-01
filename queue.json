@@ -95,8 +95,10 @@
     "Meganeura",
     "Arthropleura"
    ],
-   "status": "done",
-   "doneAt": "2026-12-31"
+   "status": "uploaded",
+   "doneAt": "2026-12-31",
+   "uploadedAt": "2027-01-01",
+   "youtube": "https://youtu.be/y5pmoE5qQwk"
   },
   {
    "slug": "oldest-ice",
