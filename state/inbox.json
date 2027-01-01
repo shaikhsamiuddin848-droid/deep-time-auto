@@ -432,5 +432,15 @@
   "url": "",
   "at": "2027-01-01T14:06:26.264Z",
   "from": "network-hq"
+ },
+ {
+  "id": "ba308786-251a-49fa-b4c5-f3b789412690",
+  "type": "approve",
+  "slug": "white-sands-footprints",
+  "gate": "approve_draft",
+  "note": "",
+  "url": "",
+  "at": "2027-01-01T16:54:46.101Z",
+  "from": "network-hq"
  }
 ]
