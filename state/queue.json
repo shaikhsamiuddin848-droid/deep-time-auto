@@ -120,8 +120,10 @@
    "wiki": [
     "Nadir crater"
    ],
-   "status": "done",
-   "doneAt": "2027-01-02"
+   "status": "uploaded",
+   "doneAt": "2027-01-02",
+   "uploadedAt": "2027-01-02",
+   "youtube": "https://youtu.be/-m9TJrgZtCo"
   },
   {
    "slug": "ichthyotitan",
