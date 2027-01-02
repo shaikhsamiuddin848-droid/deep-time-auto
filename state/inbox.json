@@ -509,5 +509,14 @@
   "url": "",
   "at": "2027-01-02T06:57:04.828Z",
   "from": "network-hq"
+ },
+ {
+  "id": "25f207e2-d803-403f-8ca4-2b82b29f30a4",
+  "type": "start",
+  "slug": "burgess-shale",
+  "note": "",
+  "url": "",
+  "at": "2027-01-02T07:05:41.588Z",
+  "from": "network-hq"
  }
 ]
