@@ -1,0 +1,62 @@
+{
+ "slug": "jack-hills-zircons",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T03:11:15.392Z",
+   "at": "2027-01-02T03:13:45.690Z",
+   "result": {
+    "sources": 5,
+    "facts": false
+   },
+   "seconds": 149
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T03:13:45.691Z",
+   "at": "2027-01-02T03:13:47.256Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T03:13:47.256Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T03:13:47.256Z"
+}

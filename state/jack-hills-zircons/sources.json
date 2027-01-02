@@ -1,0 +1,37 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Jack Hills",
+  "url": "https://en.wikipedia.org/wiki/Jack_Hills",
+  "file": "wiki-Jack_Hills.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Hadean zircon",
+  "url": "https://en.wikipedia.org/wiki/Hadean_zircon",
+  "file": "wiki-Hadean_zircon.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Evidence from detrital zircons for the existence of continental crust and oceans on the Earth 4.4 Gyr ago",
+  "url": "https://doi.org/10.1038%2F35051550",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "New thermodynamic models and revised calibrations for the Ti-in-zircon and Zr-in-rutile thermometers",
+  "url": "https://doi.org/10.1007%2Fs00410-007-0201-0",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Hadean age for a post-magma-ocean zircon confirmed by atom-probe tomography",
+  "url": "https://doi.org/10.1038%2Fngeo2075",
+  "file": "web-5.md"
+ }
+]
