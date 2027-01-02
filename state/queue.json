@@ -133,7 +133,8 @@
     "Shastasaurus",
     "Ichthyosaur"
    ],
-   "status": "active"
+   "status": "done",
+   "doneAt": "2027-01-02"
   },
   {
    "slug": "wrangel-mammoths",
