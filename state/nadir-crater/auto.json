@@ -85,16 +85,25 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-02T00:42:31.205Z"
+   "at": "2027-01-02T02:45:54.492Z",
+   "started": "2027-01-02T01:30:55.474Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-nadir-crater/draft-preview.mp4",
+    "realPct": 55,
+    "aiPct": 35,
+    "warnings": 12,
+    "summary": "111 shots · 11.1 min · real 55% · AI 35% · graphics 0% · stock 10% · 11 video clips · 16 mood shots (real ≥ 33% required)"
+   },
+   "seconds": 4498
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
-   "at": "2027-01-02T00:42:31.206Z"
+   "at": "2027-01-02T02:45:54.493Z"
   },
   "delivery": {
    "status": "todo",
@@ -257,5 +266,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 182 shots · 22.7 min · real 71% · AI 11% · graphics 1% · stock 17% · 25 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-02T00:42:31.211Z"
+ "updated": "2027-01-02T02:45:54.493Z"
 }
