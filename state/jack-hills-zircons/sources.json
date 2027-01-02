@@ -11,7 +11,7 @@
   "kind": "wikipedia",
   "title": "Hadean zircon",
   "url": "https://en.wikipedia.org/wiki/Hadean_zircon",
-  "file": "wiki-Hadean_zircon.txt"
+  "file": "more-11.txt"
  },
  {
   "id": "S3",
@@ -22,13 +22,6 @@
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "New thermodynamic models and revised calibrations for the Ti-in-zircon and Zr-in-rutile thermometers",
-  "url": "https://doi.org/10.1007%2Fs00410-007-0201-0",
-  "file": "web-4.md"
- },
- {
-  "id": "S5",
   "kind": "web",
   "title": "Hadean age for a post-magma-ocean zircon confirmed by atom-probe tomography",
   "url": "https://doi.org/10.1038%2Fngeo2075",
