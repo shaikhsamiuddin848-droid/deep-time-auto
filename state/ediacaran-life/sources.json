@@ -18,24 +18,52 @@
   "kind": "wikipedia",
   "title": "Ediacaran",
   "url": "https://en.wikipedia.org/wiki/Ediacaran",
-  "file": "more-9.txt"
+  "file": "more-25.txt"
  },
  {
   "id": "S4",
   "kind": "wikipedia",
-  "title": "Molecular paleontology",
-  "url": "https://en.wikipedia.org/wiki/Molecular_paleontology",
-  "file": "more-11.txt"
+  "title": "Animal",
+  "url": "https://en.wikipedia.org/wiki/Animal",
+  "file": "more-26.txt"
  },
  {
   "id": "S5",
   "kind": "wikipedia",
   "title": "Cholesterol",
   "url": "https://en.wikipedia.org/wiki/Cholesterol",
-  "file": "more-13.txt"
+  "file": "more-27.txt"
  },
  {
   "id": "S6",
+  "kind": "wikipedia",
+  "title": "Biomarker",
+  "url": "https://en.wikipedia.org/wiki/Biomarker",
+  "file": "more-28.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "wikipedia",
+  "title": "Cholestane",
+  "url": "https://en.wikipedia.org/wiki/Cholestane",
+  "file": "more-31.txt"
+ },
+ {
+  "id": "S8",
+  "kind": "wikipedia",
+  "title": "Proarticulata",
+  "url": "https://en.wikipedia.org/wiki/Proarticulata",
+  "file": "more-32.txt"
+ },
+ {
+  "id": "S9",
+  "kind": "wikipedia",
+  "title": "Gregory Retallack",
+  "url": "https://en.wikipedia.org/wiki/Gregory_Retallack",
+  "file": "more-35.txt"
+ },
+ {
+  "id": "S10",
   "kind": "web",
   "title": "This Enigmatic Blob Was One of Earth's Earliest Animals",
   "url": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia",
