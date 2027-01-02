@@ -1,18 +1,19 @@
-🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude
-
-## ⚠ 1 points are NOT confirmed by the sources: check them before you approve
-- Scene 2: It was a passenger on a moving plate, slowly crossing the open ocean. — Greater Adria was a microcontinent and a tectonic plate itself (the Adriatic/Apulian plate) that broke away from the African plate, not a passenger on another moving plate.
+🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude
 
 # Script + fact check: greater-adria (free AI, 2027-01-02)
 
-- S1: Greater Adria size compared to Greenland; existed 240-140 million years ago; rifted from Gondwana; Iberia separated ~200 million years ago; accreted to Laurasia 140 million years ago; subduction began 100 million years ago; remnants in Alps, Apennines, Balkans, Anatolia, Caucasus; intact strip Turin to heel of Italy; bulk 1,000 km under Europe
-- S2: Adriatic plate broke from African plate in Cretaceous; deformed in Alpine orogeny; moves NNE with counterclockwise rotation; Periadriatic Seam separates from Eurasian plate; Eurasian crust subducts below Adriatic (unusual); African oceanic crust subducts under Adriatic off Italy; Southern Calcareous Alps are Mesozoic sediments on Adriatic plate
-- S3: Neo-Tethys formed Late Triassic; Paratethys isolated Oligocene (34 million years ago) to Pliocene (~5 million years ago); Western Tethys had many small basins (Valais, Piemont-Liguria, Meliata) separated by terranes
-- S4: Alps ~1,200 km long; 82 peaks >4,000 m; formed by African-Eurasian collision starting late Cretaceous; nappe structure: European basement, Tethyan sediments, African plate rocks; Matterhorn: African gneisses at tip, European basement at base; uplift up to 2.5 mm/yr west/central, ~1 mm/yr east/southwest
-- S5: Alpide belt Atlantic to Himalayas; Alpine orogeny Oligocene-Miocene; Periadriatic Seam = main suture; north of seam: Helvetic (Europe), Penninic (between), Austroalpine (Adria); Eo-Alpine phase Cretaceous; Paleocene: Piemont-Liguria subducted, Briançonnais arrived; Oligocene-Miocene: slab breakoff, uplift, extension, Periadriatic Seam formed; Quaternary: subduction nearly stopped west/central, Adria still rotates around Ivrea, subducts in Eastern Alps
-- S6: van Hinsbergen et al. 2019 Gondwana Research; GPlates software; 2,300 paleomagnetic sites; 10+ years work; "geological mess" quote; "Forget Atlantis" quote; intact strip Turin to heel of Italy
-- S7: CNN 2019 reporting on same study; size of Greenland; broke off North Africa 240 million years ago; slid beneath Europe 100-120 million years ago; remnants across 30 countries
-- Changes from draft: Rounded "twenty-three hundred" to "twenty-three hundred" (kept as spoken); used "two thousand kilometers" not "2,000 km"; "one thousand kilometers" not "1,000 km"; "seventy kilometers" not "70 km"; "fifty million years" not "50 million"; ensured all numbers spoken aloud; removed any list-like phrasing; attributed "geological mess" and "Forget Atlantis" quotes to van Hinsbergen via S6/S7; used "evidence suggests" for slab attachment debate and rotation details; omitted specific mosasaur/pterosaur names from S3 as not directly relevant to Adria story; omitted mineral details from S4; omitted specific avalanche dates from S4; omitted glacier statistics from S4; omitted human history of Alps from S4
-- Left out: Disagreement on exact timing of Iberia separation (S1 says ~200 Mya, S5 implies Jurassic); whether Paratethys is remnant of Paleo-Tethys or Neo-Tethys (S3 notes Black Sea may be Paleo-Tethys); exact contribution of glacial rebound vs tectonic uplift (S5 says "difficult to quantify"); whether Jura Mountains are part of Alps geologically (S5 says "topic for debate"); specific radiometric ages of intrusions (S5: 320 Ma Hercynian, Permian-Triassic felsic) as not central to Adria story
+- Cold open naming Greater Adria in first 20 seconds and Greenland size: S1 states "Greater Adria's size can be compared to that of modern day Greenland." S7 / S8 note the lost continent is named Greater Adria and was revealed in 2019.
+- S1, S8: 240 million years ago rifting from North Africa / Gondwana; 200 million years ago Iberia separated (S1); collision between 120 and 100 million years ago (S8) / accreted 140 Ma and subducted 100 Ma (S1).
+- S8: Speed of collision 3 to 4 cm (about an inch or two) per year; crust about 100 km (60 mi) thick.
+- S1, S8: Slab subducted up to 1,000 km (620 mi) or 1,500 km (930 mi) into mantle (rounded as up to 900 miles).
+- S3, S4: Periadriatic Seam separates European basement from Adriatic/African units; Matterhorn summit is African gneiss, base is European basement, sandwiching marine Tethyan sediments.
+- S8: Led by Douwe van Hinsbergen, Utrecht University, with scientists from Oslo and Zurich; 10-year survey across 30 countries; used GPlates software; rocks scraped off like peeling skin to form Alps, Apennines, Balkans, Greece, Turkey.
+- S8: Ancient environment described by Van Hinsbergen as shallow shelf, tropical sea, reefs/islands resembling Florida Keys or Zealandia, "good for scuba diving".
+- S1, S8: Only intact strip runs from Turin via the Adriatic Sea to the heel of Italy.
+- S1: Mentions Po River flowed further north toward present-day Switzerland in the Cretaceous.
+- S2: Late Cretaceous fauna in Tethys included dinosaurs with insular dwarfism/gigantism and giant mosasaurs.
+- S4, S5: Adriatic plate still moves NNE with counter-clockwise rotation around an axis near Ivrea; Eurasian crust subducting beneath Adriatic plate in some spots; slab breakoff in Oligocene/Miocene; uplift rates up to 2.5 mm/year (about a tenth of an inch per year) in S3/S4.
+- S8: Practical applications include locating ore deposits and understanding earthquake/volcanic hazards.
+- Replaced draft's repetitive jigsaw, vase, and bulldozer metaphors; completely structured the narrative chronologically with specific named scientists, software, dates, and geographic markers from the raw sources.
 
-Result: 1414 words (~9 min), 11 scenes, 5 chapters, 31 AI renders. Title: "The Lost Continent Under Europe"
+Result: 1396 words (~9 min), 11 scenes, 4 chapters, 21 AI renders. Title: "The Lost Continent Under Europe"
