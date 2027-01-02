@@ -102,32 +102,49 @@
    "seconds": 2506
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2027-01-02T07:44:14.291Z"
+   "note": "approved online: checked: 11:26, title readable",
+   "at": "2027-01-02T07:58:45.021Z"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-02T06:58:52.753Z"
+   "at": "2027-01-02T08:15:07.642Z",
+   "started": "2027-01-02T07:58:45.067Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/53269325434"
+   },
+   "seconds": 981
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "note": null,
-   "at": "2027-01-02T06:58:52.754Z"
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "at": "2027-01-02T08:15:07.641Z",
+   "result": {
+    "file": "output/deep-time/oldest-ice.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-02T06:58:52.756Z"
+   "at": "2027-01-02T08:15:16.689Z",
+   "started": "2027-01-02T08:15:07.643Z",
+   "result": {
+    "descriptionChars": 2920,
+    "chapters": 6,
+    "pinnedComments": 2,
+    "thumbs": 1
+   },
+   "seconds": 8
   }
  },
  "log": [
@@ -275,7 +292,17 @@
    "at": "2026-12-31T13:36:12.508Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 165 shots · 21.1 min · real 46% · AI 24% · graphics 1% · stock 29% · 28 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-02T07:58:45.021Z",
+   "stage": "approve_draft",
+   "note": "approved online: checked: 11:26, title readable"
+  },
+  {
+   "at": "2027-01-02T08:15:07.641Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-02T07:44:14.291Z"
+ "updated": "2027-01-02T08:15:16.689Z"
 }

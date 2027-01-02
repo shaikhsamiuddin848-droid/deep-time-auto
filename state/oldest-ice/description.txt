@@ -8,10 +8,9 @@ Chapters:
 0:00 The Breath of a Million Years
 1:04 The Frozen Heartbeat
 4:20 The Goldilocks Site
-7:34 The Brittle Zone
-10:51 The Cold Chain
-14:05 The Turning Point
-17:15 The Last Breath
+6:28 Older Still
+7:38 The Cold Chain
+9:30 The Suspects
 
 Sources:
 - Barbante et al. 2025, Beyond EPICA (1.2-million-year core recovery): https://www.bas.ac.uk/news/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice-core/
@@ -23,10 +22,10 @@ Sources:
 - Australian Antarctic Program 2025, (Million Year Ice Core traverse): https://www.antarctica.gov.au/news/2025/airdrop-kick-starts-million-year-ice-core-drilling-season/
 
 Credits:
-Music: "Deep Haze", "Dark Fog", "The Descent", "Dreams Become Real", "Ossuary 1 - A Beginning" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)
-Photos: 51 real photos from Wikimedia Commons by 37 photographers and institutions (Public domain, CC BY 2.0, CC BY 4.0, CC BY-SA 4.0, CC BY-SA 2.5, CC BY 3.0); full list with links in the pinned comment.
-Stock footage: 9 clips, ryasnyansky / Pixabay, Gylfi / Pixabay, spalla67 / Pixabay, Tolmachev_Alexander / Pixabay, Roque_dg / Pixabay, AndyFaeth / Pixabay, useche360 / Pixabay, danymarique / Pixabay, Cristian-Manieri / Pixabay.
-AI reconstructions (7 stills, tagged on screen): FLUX on Kaggle, based on the papers above. No real person is AI-generated.
+Music: "Deep Haze", "Dark Fog", "The Descent", "Ossuary 1 - A Beginning", "Dreams Become Real" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)
+Photos: 53 real photos from Wikimedia Commons by 39 photographers and institutions (Public domain, CC BY-SA 4.0, CC BY 2.0, CC BY 4.0, CC BY-SA 2.5, CC BY 3.0); full list with links in the pinned comment.
+Stock footage: 9 clips, Gylfi / Pixabay, Tolmachev_Alexander / Pixabay, Roque_dg / Pixabay, Espace-Aventures / Pixabay, SciQuestYT / Pixabay, useche360 / Pixabay, danymarique / Pixabay, VariousPhotography / Pixabay, Life-Of-Vids / Pixabay.
+AI reconstructions (8 stills, tagged on screen): FLUX on Kaggle, based on the papers above. No real person is AI-generated.
 
 DEEP TIME: the Earth you never knew. Voiceover documentaries about the discoveries that rewrote our planet's past.
 
