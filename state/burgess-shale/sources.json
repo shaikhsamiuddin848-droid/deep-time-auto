@@ -1,0 +1,23 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Burgess Shale",
+  "url": "https://en.wikipedia.org/wiki/Burgess_Shale",
+  "file": "wiki-Burgess_Shale.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Hallucigenia",
+  "url": "https://en.wikipedia.org/wiki/Hallucigenia",
+  "file": "wiki-Hallucigenia.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Opabinia",
+  "url": "https://en.wikipedia.org/wiki/Opabinia",
+  "file": "wiki-Opabinia.txt"
+ }
+]
