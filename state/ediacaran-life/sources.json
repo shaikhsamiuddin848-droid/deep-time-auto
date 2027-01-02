@@ -15,41 +15,27 @@
  },
  {
   "id": "S3",
-  "kind": "web",
-  "title": "BBC Radio 4 - In Our Time, Ediacara Biota",
-  "url": "https://www.bbc.co.uk/programmes/b00lh2s3",
-  "file": "web-3.md"
+  "kind": "wikipedia",
+  "title": "Ediacaran",
+  "url": "https://en.wikipedia.org/wiki/Ediacaran",
+  "file": "more-9.txt"
  },
  {
   "id": "S4",
-  "kind": "web",
-  "title": "Ancient fossil is earliest known animal predator",
-  "url": "https://www.bbc.co.uk/news/science-environment-62291954",
-  "file": "web-4.md"
+  "kind": "wikipedia",
+  "title": "Molecular paleontology",
+  "url": "https://en.wikipedia.org/wiki/Molecular_paleontology",
+  "file": "more-11.txt"
  },
  {
   "id": "S5",
-  "kind": "web",
-  "title": "Ediacara biota flourished in oligotrophic and bacterially dominated marine environments across Baltica",
-  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5935690",
-  "file": "web-5.md"
+  "kind": "wikipedia",
+  "title": "Cholesterol",
+  "url": "https://en.wikipedia.org/wiki/Cholesterol",
+  "file": "more-13.txt"
  },
  {
   "id": "S6",
-  "kind": "web",
-  "title": "A crown-group cnidarian from the Ediacaran of Charnwood Forest, UK",
-  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9349040",
-  "file": "web-6.md"
- },
- {
-  "id": "S7",
-  "kind": "web",
-  "title": "Highly regulated growth and development of the Ediacara macrofossil Dickinsonia costata",
-  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5435172",
-  "file": "web-7.md"
- },
- {
-  "id": "S8",
   "kind": "web",
   "title": "This Enigmatic Blob Was One of Earth's Earliest Animals",
   "url": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia",

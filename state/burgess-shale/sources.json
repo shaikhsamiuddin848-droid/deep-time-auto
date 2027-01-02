@@ -19,5 +19,40 @@
   "title": "Opabinia",
   "url": "https://en.wikipedia.org/wiki/Opabinia",
   "file": "wiki-Opabinia.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Anomalocaris",
+  "url": "https://en.wikipedia.org/wiki/Anomalocaris",
+  "file": "more-39.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "Harry B. Whittington",
+  "url": "https://en.wikipedia.org/wiki/Harry_B._Whittington",
+  "file": "more-40.txt"
+ },
+ {
+  "id": "S6",
+  "kind": "wikipedia",
+  "title": "Charles Doolittle Walcott",
+  "url": "https://en.wikipedia.org/wiki/Charles_Doolittle_Walcott",
+  "file": "more-42.txt"
+ },
+ {
+  "id": "S7",
+  "kind": "wikipedia",
+  "title": "Fossils of the Burgess Shale",
+  "url": "https://en.wikipedia.org/wiki/Fossils_of_the_Burgess_Shale",
+  "file": "more-44.txt"
+ },
+ {
+  "id": "S8",
+  "kind": "wikipedia",
+  "title": "History of the Burgess Shale",
+  "url": "https://en.wikipedia.org/wiki/History_of_the_Burgess_Shale",
+  "file": "more-46.txt"
  }
 ]
