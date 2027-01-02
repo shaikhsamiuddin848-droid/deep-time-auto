@@ -25,14 +25,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-02T00:42:31.195Z",
+   "at": "2027-01-02T05:17:49.665Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 3071 words · ⚠ 1 unconfirmed points, see the fact check",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-02T00:42:31.197Z",
+   "at": "2027-01-02T05:17:49.675Z",
    "note": "approved by Claude after rewriting 18 scenes",
    "error": null,
    "request": null
@@ -41,7 +41,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T09:25:14.672Z",
-   "at": "2027-01-02T00:42:31.199Z",
+   "at": "2027-01-02T05:17:49.678Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T15:46:21.280Z",
-   "at": "2027-01-02T00:42:31.200Z",
+   "at": "2027-01-02T05:17:49.682Z",
    "result": {
     "photos": 140,
     "searched": 59
@@ -66,7 +66,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T16:24:25.967Z",
-   "at": "2027-01-02T00:42:31.202Z",
+   "at": "2027-01-02T05:17:49.686Z",
    "note": "run on the PC (repo secrets KAGGLE_USERNAME + KAGGLE_KEY missing)",
    "result": {
     "ai": 20,
@@ -79,49 +79,40 @@
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-02T00:42:31.203Z",
+   "at": "2027-01-02T05:17:49.692Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 182 shots · 22.7 min · real 71% · AI 11% · graphics 1% · stock 17% · 25 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-02T02:45:54.492Z",
-   "started": "2027-01-02T01:30:55.474Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-nadir-crater/draft-preview.mp4",
-    "realPct": 55,
-    "aiPct": 35,
-    "warnings": 12,
-    "summary": "111 shots · 11.1 min · real 55% · AI 35% · graphics 0% · stock 10% · 11 video clips · 16 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 4498
+   "at": "2027-01-02T05:17:49.696Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-02T02:45:54.493Z"
+   "at": "2027-01-02T05:17:49.700Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-02T00:42:31.208Z"
+   "at": "2027-01-02T05:17:49.704Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-02T00:42:31.209Z"
+   "at": "2027-01-02T05:17:49.707Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
-   "at": "2027-01-02T00:42:31.211Z"
+   "at": "2027-01-02T05:17:49.710Z"
   }
  },
  "log": [
@@ -266,5 +257,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 182 shots · 22.7 min · real 71% · AI 11% · graphics 1% · stock 17% · 25 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-02T02:45:54.493Z"
+ "updated": "2027-01-02T05:17:49.710Z"
 }
