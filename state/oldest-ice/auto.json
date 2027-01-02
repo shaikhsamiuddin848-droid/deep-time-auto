@@ -25,14 +25,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2026-12-31T17:53:48.666Z",
+   "at": "2027-01-02T05:57:08.153Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 3375 words",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2026-12-31T17:53:48.669Z",
+   "at": "2027-01-02T05:57:08.156Z",
    "note": "approved by Claude after a full rewrite",
    "error": null,
    "request": null
@@ -41,7 +41,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T12:25:22.558Z",
-   "at": "2026-12-31T17:53:48.671Z",
+   "at": "2027-01-02T05:57:08.157Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T13:05:01.150Z",
-   "at": "2026-12-31T17:53:48.673Z",
+   "at": "2027-01-02T05:57:08.160Z",
    "result": {
     "photos": 168,
     "searched": 60
@@ -67,7 +67,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T13:18:13.480Z",
-   "at": "2026-12-31T17:53:48.675Z",
+   "at": "2027-01-02T05:57:08.161Z",
    "note": null,
    "result": {
     "ai": 24,
@@ -80,71 +80,45 @@
   },
   "plan": {
    "status": "done",
-   "at": "2026-12-31T17:53:48.677Z",
+   "at": "2027-01-02T05:57:08.162Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 165 shots · 21.1 min · real 46% · AI 24% · graphics 1% · stock 29% · 28 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2026-12-31T20:05:33.222Z",
-   "started": "2026-12-31T18:49:45.911Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-oldest-ice/draft-preview.mp4",
-    "realPct": 85,
-    "aiPct": 7,
-    "warnings": 53,
-    "summary": "166 shots · 21.1 min · real 85% · AI 7% · graphics 1% · stock 7% · 8 video clips · 23 mood shots (real ≥ 33% required)"
-   },
-   "seconds": 4546
+   "at": "2027-01-02T05:57:08.164Z"
   },
   "approve_draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
-   "note": "approved online",
-   "at": "2027-01-01T06:52:39.207Z"
+   "note": null,
+   "at": "2027-01-02T05:57:08.165Z"
   },
   "delivery": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-01T07:32:04.773Z",
-   "started": "2027-01-01T06:52:39.255Z",
-   "result": {
-    "where": "cloud",
-    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/53103371431"
-   },
-   "seconds": 2364
+   "at": "2027-01-02T05:57:08.167Z"
   },
   "mix": {
-   "status": "done",
-   "error": null,
-   "request": null,
-   "note": "mixed in the cloud (-14 LUFS, no watermark)",
-   "at": "2027-01-01T07:32:04.772Z",
-   "result": {
-    "file": "output/deep-time/oldest-ice.mp4"
-   }
-  },
-  "finish": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-01T07:32:16.227Z",
-   "started": "2027-01-01T07:32:04.774Z",
-   "result": {
-    "descriptionChars": 2942,
-    "chapters": 7,
-    "pinnedComments": 1,
-    "thumbs": 1
-   },
-   "seconds": 10
+   "at": "2027-01-02T05:57:08.168Z"
+  },
+  "finish": {
+   "status": "todo",
+   "error": null,
+   "request": null,
+   "note": null,
+   "at": "2027-01-02T05:57:08.169Z"
   }
  },
  "log": [
@@ -292,17 +266,7 @@
    "at": "2026-12-31T13:36:12.508Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 165 shots · 21.1 min · real 46% · AI 24% · graphics 1% · stock 29% · 28 video clips (real ≥ 33% required)"
-  },
-  {
-   "at": "2027-01-01T06:52:39.207Z",
-   "stage": "approve_draft",
-   "note": "approved online"
-  },
-  {
-   "at": "2027-01-01T07:32:04.772Z",
-   "stage": "mix",
-   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-01T07:32:16.227Z"
+ "updated": "2027-01-02T05:57:08.169Z"
 }
