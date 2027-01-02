@@ -1,0 +1,23 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Greater Adria",
+  "url": "https://en.wikipedia.org/wiki/Greater_Adria",
+  "file": "wiki-Greater_Adria.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Adriatic plate",
+  "url": "https://en.wikipedia.org/wiki/Adriatic_plate",
+  "file": "wiki-Adriatic_plate.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Lost continent revealed in new reconstruction of geologic history",
+  "url": "https://www.nationalgeographic.com/science/2019/09/lost-continent-revealed-by-plate-tectonics-model-greater-adria-mediterranean/",
+  "file": "web-3.md"
+ }
+]

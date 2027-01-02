@@ -1,0 +1,62 @@
+{
+ "slug": "greater-adria",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:01:04.648Z",
+   "at": "2027-01-02T02:01:32.545Z",
+   "result": {
+    "sources": 3,
+    "facts": false
+   },
+   "seconds": 27
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T02:01:32.546Z",
+   "at": "2027-01-02T02:01:33.613Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T02:01:33.622Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T02:01:33.622Z"
+}
