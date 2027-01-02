@@ -1,0 +1,1224 @@
+You are the writer and fact checker for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs): voiceover-only films about Earth's lost past and the discoveries that revealed it.
+TOPIC: Greater Adria, the lost continent
+ANGLE: a Greenland-sized landmass that slid under southern Europe; its rocks are now in the Alps (2019 reconstruction)
+WORKING TITLE: The Lost Continent Under Europe
+Below: the channel rules, a DRAFT (the current script), and the RAW SOURCES (Wikipedia + the papers, agencies and museum pages they cite).
+
+YOUR JOB: rewrite the draft into the full narration of a 9–11 minute documentary, using ONLY facts in the RAW SOURCES.
+- 9–12 scenes (aim 11). Each scene = ONE paragraph of spoken narration, ~120–160 words; the last scene ~70 words. TOTAL 1,380–1,640 words (the voice reads ~150 words a minute; the video must stay UNDER 12 minutes). One strong story, no filler.
+- Structure: cold open (first 30 s: drop into the past world + ONE impossible true fact + the question; no greeting) → the world as it was (second person allowed: "If you stood here 90 million years ago…") → how we found out (first clue → the people/expedition → the core/fossil/scan → the paper, real scientists named) → what it changed ("we were wrong about…": old idea vs new evidence; where scientists still argue, give both sides) → today's stake → a quiet memorable last line (at most one short subscribe line).
+- A fresh question or reveal every 1–2 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
+- American spelling; miles/feet/°F first with metric after; "million years ago" spelled out; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
+- Title: ≤ 60 characters, honest curiosity ("When ___ Was ___", "We Were Wrong About ___", "What They Found Inside ___", "The ___ That Shouldn't Exist"); never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS / emoji.
+- CHAPTERS: 4–6 chapter cards ("LAYER I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (fossils, cores, ships, sites, museum specimens, maps, the real scientists' institutions; never a different site posing as this one).
+- RENDERS: 16–28 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: past landscapes, extinct animals, deep sea, cut-aways, ice-sheet interiors, the moment of an event. NEVER a real or named person (no scientists, explorers, crews' faces); anonymous prehistoric people only as silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
+- SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.
+- THE CHANNEL OWNER ASKED FOR THESE CHANGES: Rewrite from the start. The script begins in the middle of the story and never says the name Greater Adria. Open cold with one clear picture: a continent the size of Greenland lies under Europe, and say its name in the first 20 seconds. Tell it in order: what geologists could not explain in the mountains, who found the answer and how (names, years and numbers from the sources), how the land broke from Africa, sailed, sank and was scraped off, where you can stand on its rocks today, what is still moving. Every scene must add a new fact from the sources; no repeated puzzle, jigsaw, vase, dance or bulldozer comparisons. End on one strong line.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+2: …
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+1 | other-name | prompt
+(scene number | name | prompt; 16–28 lines)
+<<<SOURCES>>>
+- Author et al. YEAR, Journal (what it showed): https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: 5.96–5.33 million years ago"), what you changed from the draft and why, and what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Deep Time: channel rules
+
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
+New faceless Earth-discovery channel, set up 2026-12-09 from the niche study in `channels/_research/discovery-niche.md` (New Nature, Astrum Earth, Mr. Science: ~1M+ median views with honest curiosity titles and cinematic visuals). Read `profile.json` first.
+
+## Lane (vs. Strange Earth)
+- **Deep Time = Earth's lost past and the discoveries that revealed it**: past worlds, ancient climates, giant animals, impacts, ice ages, oldest rocks/ice/water, lost land, mass extinctions, early humans' world (never real named people).
+- **Strange Earth = strange real places as they are today.** If a topic sits on both topic lists, it is made on one channel only (check both `topics.md` before starting).
+
+## Format (fixed)
+- **Voiceover only.** No AI avatar, no presenter, no talking head, no split-screen host (user decision 2026-12-09).
+- **25–35 min**, script **3,000–5,000 words** (aim ~4,000). Never pad: if the story runs out at 22 min, add a second discovery thread, not filler.
+- 1920×1080, calm British narrator (ai33 **George**, see profile), slow premium pace, a cut every **5–7 s**.
+- One video a week at most; quality over quantity.
+
+## Script structure
+1. **Cold open (0:00–0:30)**: drop straight into the place/past world + one "impossible" true fact + the question. No "Welcome to Deep Time", no channel intro, no "in this video".
+2. **The world as it was** (immersive, second person allowed: "If you stood here 90 million years ago…").
+3. **How we found out**: the discovery story in order (first clue → the people/expedition → the drill core / fossil / scan → the paper). Real scientists are named and quoted from their papers/interviews; they are never AI-drawn.
+4. **What it changed** ("We were wrong about…"): the old idea vs the new evidence. Where scientists still argue, say so and give both sides.
+5. **Today's stake**: why it matters now (climate, sea level, a new expedition, a race, a risk). End on a quiet, memorable line, then a one-line subscribe ask at most.
+- 5–8 chapters, each with a chapter card. Every 2–3 min a fresh question or reveal to keep retention.
+- **Every claim true and sourced** (paper, agency, museum). Numbers checked twice. Use "scientists think / the evidence suggests" where it isn't settled. No made-up quotes, no invented "NASA said".
+- AI text via OmniRoute (`npm run llm`) is a draft only; Claude checks every fact and every line against these rules.
+
+## Titles
+- Honest curiosity, short (≤ ~60 chars). Winning formats:
+  - "When Antarctica Was a Jungle" / "When the Mediterranean Dried Up"
+  - "We Were Wrong About Megalodon"
+  - "What They Found Inside the Oldest Ice on Earth"
+  - "The Crater That Shouldn't Exist"
+- **Never**: NASA CONFIRMED, SHOCKING, BREAKING, UNREAL, WATCH NOW, "scientists are terrified", all caps, emoji, fake urgency, claims the video doesn't prove.
+- "(4K)" or "(No AI narration)" are not used: the visuals include AI renders and we say so.
+
+## Thumbnails
+- One big cinematic visual (a photoreal past-world render or a striking real photo), dark obsidian edges.
+- **2–4 words** in wide-spaced **Cinzel**, limestone white, one word in lichen green; optional tiny Plex Mono era tag ("66 MILLION YEARS AGO").
+- No arrows, red circles, news bars, logos (NASA/CNN/etc.), shocked faces, real people. Premium and quiet beats loud.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Visuals
+- **At least a third real material**: expedition/ship footage, fossils, cores, dig sites, NASA/NOAA/USGS/NSF imagery, museum photos, maps (`npm run archive`, agency media libraries; credits in `projects/deep-time/<video>/footage/credits.json`).
+- **AI renders** (`npm run kaggle`) for the past and the unseeable: ancient landscapes, extinct animals, cut-aways, deep sea, ice-sheet interiors. Photoreal, nature-documentary framing. Tag **AI RECONSTRUCTION** small in a corner when a render could pass for a photo.
+- **Never AI-generate real people** (scientists, explorers, any named person). Anonymous prehistoric humans only from behind/silhouette, never presented as a specific individual.
+- Stock (`npm run footage`) only when it honestly matches what is said (generic ocean/ice/rock is fine with general narration; never stock of a different site posing as the real one).
+- No fake news bars, LIVE tags, channel logos of real broadcasters or agencies over footage.
+- Vary shot types: render, real photo, map/globe, core-sample cut-away, era strip, big number, real footage — never two of the same in a row for long.
+
+## Look (must stay distinct, see `channels/STYLES.md`)
+- Colours: obsidian black, basalt grey, limestone white, **lichen green** accent, iron-oxide red only for danger/extinction moments.
+- Fonts: Cinzel (titles, wide-spaced), IBM Plex Sans (text), IBM Plex Mono (eras, numbers, data).
+- Signature graphics: **era strip** (geologic-time ribbon with sliding marker), **core sample** cut-away, **then/now globe**, **LAYER I** chapter cards with a strata wipe, Plex Mono count-ups.
+- Never reuse another channel's cards: no DOC cards, no Strange Earth pin tags/parchment, no Last Light CHAPTER cards, no Impact Desk paper.
+
+## Audio
+- Voice: ai33 George (`elevenlabs_JBFqnCBsd6RMkjVDRZzb`), speed 1.0. Check credits before voicing a 4,000-word script.
+- Music: own set in `music/deep-time/` (ambient wonder / slow cinematic / low tension), −20 dB under voice, switch per chapter with 4 s crossfades. Licensed only (Epidemic Sound or CC BY with credit).
+- Light SFX only (wind, water, distant rumble) under renders; no whooshes on every cut.
+- Final loudness −14 LUFS; captions `.srt` delivered with the video.
+
+## Publishing
+- Description: 2-line hook (no clickbait), chapters, **sources** (papers with year, agencies, museums), footage/photo credits, music credit, AI disclosure line + footer from profile.json.
+- Tick YouTube's "altered or synthetic content" box when AI renders are realistic.
+
+
+========== DRAFT ==========
+# greater-adria
+
+Channel: Deep Time (deep-time) · style: footage · 9–11 min (1,300–1,700 words)
+Rules: channels/deep-time/rules.md
+Title: The Lost Continent Under Europe
+Alt titles: "When Greenland-Sized Land Slid Under Europe" · "We Were Wrong About the Alps' Origin" · "What They Found Beneath the Mediterranean"
+Format: written + checked by a free AI (not Claude) from the raw sources (Deep Time Auto), see factcheck.md
+
+## Scene 1: Cold Open
+**VISUAL:** real: Greater Adria reconstruction map · Gondwana supercontinent · Neo-Tethys Ocean paleogeography | AI: greater-adria-neo-tethys
+
+**VO:** This descent was not a simple event; the continent did not slide down as a single, intact slab. Instead of vanishing entirely, its upper Mesozoic sedimentary strata—primarily limestones—were peeled away to create the mountain ranges we see today. These peaks are not just the skin of one lost landmass; the Alps are a complex mosaic. Mont Blanc is composed of European basement rock, the Matterhorn’s tip is gneiss from the African plate, and the Dolomites are part of the Southern Alps. Before this final, violent chapter, the paleomicrocontinent had spent a hundred million years drifting north from Africa, carrying its cargo of shallow seas and reefs. The rest of that continent is still down there, moving. How did we lose a continent? And what else is hiding under our feet?
+
+# THE LOST CONTINENT
+
+## Scene 2: The Lost Continent
+**VISUAL:** real: Adriatic plate tectonic map · Periadriatic Seam Alps · Southern Calcareous Alps limestone | AI: adria-rifting-gondwana
+
+**VO:** It all began with a deep, violent crack in the earth. Around 240 to 250 million years ago, a massive rift tore open the northern coast of Africa. This was not a simple break; it was a giant fault line, unzipping the supercontinent. A huge slab of crust broke free, setting itself loose from the mainland. It started drifting north like a slow-moving ship. It was a passenger on a moving plate, slowly crossing the open ocean. For millions of years, the landmass sailed steadily toward the northern continent of Laurasia. This voyage was the first step in a collision that would eventually reshape the entire region. The traveler was on a collision course, and its long, quiet journey was about to change everything.
+
+## Scene 3: The Collision
+**VISUAL:** real: Alps mountain range aerial · Mont Blanc Matterhorn · Alpine nappe structure diagram | AI: adria-drifting-north
+
+**VO:** The collision was not a clean stop; it was a violent, complex encounter. As the continent struck Europe, it began to dive deep into the mantle, a process known as subduction. This descent was relentless, forcing the landmass down into the earth's fiery interior. However, the entire continent didn't vanish. The intense pressure squeezed the land, and the upper layers—primarily Mesozoic sedimentary rocks and limestones—were scraped off the top. These sheets were thrust and folded, stacking up to create the mountain ranges we see today. This subduction also triggered volcanic activity deep below the surface, leaving behind a hidden, fiery legacy. While the main body of the continent was swallowed by the deep earth, these scraped-off layers remained on the surface, forever altered by the crushing force of the collision.
+
+# READING THE ROCKS
+
+## Scene 4: Reading the Rocks
+**VISUAL:** real: Alpine geology fieldwork · rock sampling Alps · paleomagnetic core drilling | AI: adria-collision-laurasia
+
+**VO:** Geologists spent centuries hiking these slopes, attempting to decipher this chaotic history. They discovered rock layers stacked like pancakes, yet the patterns defied standard expectations. While typical mountain ranges might follow a more predictable path of formation, the Alps presented a confusing mess of twisted, broken, and curved rock. It felt like trying to solve a massive jigsaw puzzle with the most critical piece missing. Researchers observed one type of rock on one side and completely different material on the other, separated by a sharp, mysterious boundary known as the Periadriatic Seam. They understood a collision had occurred, but the evidence remained fragmented and scattered across the landscape. The truth, however, was hidden in plain sight. The main body of the land had not simply vanished; it was buried deep beneath the surface, waiting for someone to look down instead of up.
+
+## Scene 5: The Reconstruction
+**VISUAL:** real: Douwe van Hinsbergen Utrecht University · GPlates software interface · Gondwana Research journal | AI: adria-subduction-100-mya
+
+**VO:** To finally solve this puzzle, researchers turned to cutting-edge technology. They used plate tectonic simulations with GPlates software to reconstruct the continent's history. By feeding data into these computer models, the team could simulate the movement of the landmass over millions of years. The simulation played out like a movie, revealing the continent rotating, drifting, and eventually colliding with the northern landmass. Most importantly, the model confirmed the final act of this geological drama. It showed the continent didn't just smash into the surface; it was slowly swallowed by it, sinking deep into the earth, where it remains today. This digital reconstruction provided the missing link, confirming how the lost world disappeared beneath the surface.
+
+# THE RECONSTRUCTION
+
+## Scene 6: The Paper
+**VISUAL:** real: Paleomagnetic data sites map · Alpine tectonic cross-section · Briançonnais microcontinent fossils | AI: alpine-nappe-stack
+
+**VO:** Imagine trying to rebuild a shattered vase when the pieces are buried under miles of rock. That was the challenge for the team. The continent had been smashed and scattered across the Mediterranean like confetti. But the researchers didn't give up. They gathered the broken rock layers from different mountain ranges. By matching the unique features of these stones, they could tell where each piece originally belonged. It was like finding the edges of a jigsaw puzzle in a pile of debris. They slowly lined up the layers, ignoring the chaos of the mountains that had grown on top. Piece by piece, the scattered fragments came together. Finally, the original shape of the lost landmass emerged, revealing the giant continent that had been hiding in the subsurface for eons.
+
+## Scene 7: What We Were Wrong About
+**VISUAL:** real: Himalayas vs Alps comparison · Mediterranean tectonic complexity · Eo-Alpine orogeny evidence | AI: periadriatic-seam-deep
+
+**VO:** The puzzle pieces didn't just look alike; they carried a secret. Researchers found that the limestone in the Southern Alps acts like a unique fingerprint. These specific rocks simply do not match the surrounding European ground. They belong to a completely different world. By mapping where this limestone appears, geologists could finally trace the path of the lost continent. It proves that these mountains were not formed here in Europe. Instead, they were carried north on the back of that drifting landmass. The data shows these layers were deposited in a warm, southern environment long before being shoved into their current home. It confirms the journey, linking these scattered peaks directly to the continent’s ancient origins. They are travelers, standing far from the place where they were born.
+
+# WHAT REMAINS
+
+## Scene 8: Where Scientists Still Argue
+**VISUAL:** real: Adriatic plate rotation GPS · Ivrea zone mantle peridotite · Eastern Alps seismic tomography | AI: adria-slab-1000km
+
+**VO:** The Alps aren't the only mountains born from this lost traveler. Think of the continent like a giant, slow-moving bulldozer. As it drifted north, it carried a massive load of rock and sediment on its back. When it finally smashed into Europe, that cargo didn't just vanish. Instead, it got squeezed and pushed up, creating a whole chain of mountain ranges across the region. You can see the same story written in the rocks of many other peaks that stretch from the Mediterranean to the east. Each of these ranges is built from the same ancient material that once sailed the ocean. It shows that this single, violent collision didn't just build one landmark. It reshaped the entire map of southern Europe and beyond, leaving a trail of rugged peaks in its wake.
+
+## Scene 9: Under Our Feet Today
+**VISUAL:** real: Tourists Dolomites Italy · Venice Adriatic Sea · Turin to heel of Italy map | AI: adria-intact-strip
+
+**VO:** The story of this collision doesn't end with the mountains we see. It is not just a simple shove where one side wins. Think of it more like a messy, slow-motion dance. The ground beneath us is still shifting and changing. Usually, we expect heavy ocean floor to sink deep into the earth. But here, something strange is happening. Even the solid continental crust is being dragged down. It is a rare, complicated puzzle. The forces at work are not a one-way street. They are multi-layered and still active today. This is not just ancient history from millions of years ago. The earth beneath our feet is still very much alive and moving, constantly reshaping the landscape in ways we are only just beginning to understand.
+
+# UNDER OUR FEET
+
+## Scene 10: The Future Beneath Us
+**VISUAL:** real: Alpine earthquake monitoring · Mount Etna volcano · future Mediterranean plate reconstruction | AI: adriatic-plate-rotation
+
+**VO:** Before the continent reached its final destination, it wasn't just sailing across a big, empty ocean. It was navigating a complicated, changing sea. This wasn't a single, open stretch of water. Instead, it was more like a complex puzzle. Imagine a scattered collection of smaller, deep basins and tiny, hidden islands of land. The continent had to weave through this maze. It was a long, winding path through a shifting landscape. Eventually, the route narrowed. The continent found itself squeezed. It was caught right in the middle, trapped between two massive landmasses that were slowly closing in on it. This wasn't just a simple journey across the water. It was a slow-motion crush. The continent was being pushed and pinned, setting the stage for the dramatic, violent collision that would eventually build the rugged mountain ranges we see today.
+
+## Scene 11: Final Line
+**VISUAL:** real: Alps sunset silhouette · quiet mountain landscape · geologist field notebook | AI: mediterranean-future
+
+**VO:** We have one final, vital clue to solve this mystery. As the continent was dragged down into the deep earth, it left behind a few rare rocks on the surface. Think of these stones as a diary of the deep. They formed under the intense pressure of the collision, capturing the exact moment the land was swallowed. By studying these specific formations, we can finally confirm how the continent disappeared underground. They are the final proof that the land didn't just crumble away. It was pulled into the earth, recycled by the same forces that built the mountains. We have finally mapped the full story of a world that vanished right beneath our feet.
+
+## Sources
+- van Hinsbergen et al. 2019, Gondwana Research (Greater Adria reconstruction from paleomagnetic data and GPlates modeling): https://doi.org/10.1016/j.gr.2019.07.001
+- National Geographic 2019, Lost continent revealed in new reconstruction of geologic history (van Hinsbergen interview and study summary): https://www.nationalgeographic.com/science/article/lost-continent-revealed-by-plate-tectonics-model-greater-adria-mediterranean
+- CNN 2019, A lost continent has been found under Europe (Ashley Strickland reporting on van Hinsbergen study): https://www.cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html
+- Wikipedia, Greater Adria (summary of paleogeography, timing, and current remnants): https://en.wikipedia.org/wiki/Greater_Adria
+- Wikipedia, Adriatic plate (tectonic setting, Periadriatic Seam, current motion): https://en.wikipedia.org/wiki/Adriatic_plate
+- Wikipedia, Geology of the Alps (Alpine orogeny phases, nappe structure, slab breakoff): https://en.wikipedia.org/wiki/Geology_of_the_Alps
+- Wikipedia, Tethys Ocean (Neo-Tethys, Paratethys, ocean basins relevant to Adria): https://en.wikipedia.org/wiki/Tethys_Ocean
+- Wikipedia, Alps (geography, structure, uplift rates): https://en.wikipedia.org/wiki/Alps
+
+## Research files
+- S1 Greater Adria: https://en.wikipedia.org/wiki/Greater_Adria
+- S2 Adriatic plate: https://en.wikipedia.org/wiki/Adriatic_plate
+- S3 Tethys Ocean: https://en.wikipedia.org/wiki/Tethys_Ocean
+- S4 Alps: https://en.wikipedia.org/wiki/Alps
+- S5 Geology of the Alps: https://en.wikipedia.org/wiki/Geology_of_the_Alps
+- S6 Lost continent revealed in new reconstruction of geologic history: https://www.nationalgeographic.com/science/2019/09/lost-continent-revealed-by-plate-tectonics-model-greater-adria-mediterranean/
+- S7 cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html: https://www.cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Greater Adria
+https://en.wikipedia.org/wiki/Greater_Adria
+
+Greater Adria
+https://en.wikipedia.org/wiki/Greater_Adria
+
+Greater Adria was a paleomicrocontinent that existed from 240 to 140 million years ago. It is named after Adria, a geologic region found in Italy, where evidence of the microcontinental fragment was first observed. Greater Adria's size can be compared to that of modern day Greenland.
+
+
+== History ==
+The continent was revealed to the public in September 2019. The continent was uncovered through simulations of plate tectonics with the GPlates software.
+
+
+== Geologic history ==
+
+The continent formed by rifting from the north Africa portion of the supercontinent of Gondwanaland 240 million years ago. It broke free into the Neo-Tethys Ocean and headed towards Laurasia. About 200 million years ago, the microcontinent of Iberia separated from the bulk of Greater Adria. The continent ended up accreting to the south Europe portion of the supercontinent of Laurasia, 140 million years ago. It then began subducting under it 100 million years ago.
+At that time the Po River flowed further north towards present-day Switzerland.
+
+
+== Current geography ==
+The former crust of Greater Adria now forms parts of the Alps, the Apennines, the Balkans, Anatolia, and the Caucasus. Including the Iberian microcontinent, it also forms Iberia, the Pyrenees, and Occitania. Excluding Iberia, the only part remaining relatively intact is a strip running from Turin and Istria to the Heel of Italy, under the Adriatic. Most of the subducted remains are some 1,000 km (620 mi) under Europe, deep in the earth.
+
+
+
+### SOURCE S2: Adriatic plate
+https://en.wikipedia.org/wiki/Adriatic_plate
+
+Adriatic plate
+https://en.wikipedia.org/wiki/Adriatic_plate
+
+The  Adriatic or Apulian plate is a small tectonic plate carrying primarily continental crust that broke away from the African plate along a large transform fault in the Cretaceous period. The name Adriatic plate is usually used when referring to the northern part of the plate. This part of the plate was deformed during the Alpine orogeny, when the Adriatic/Apulian plate collided with the Eurasian plate.
+The Adriatic/Apulian plate is thought to still move independently of the Eurasian plate in NNE direction with a small component of counter-clockwise rotation. The fault zone that separates the two is the Periadriatic Seam that runs through the Alps.  Studies indicate that in addition to deforming, the Eurasian continental crust has actually subducted to some extent below the Adriatic/Apulian plate, an unusual circumstance in plate tectonics. Oceanic crust of the African plate is also subducting under the Adriatic/Apulian plate off the western and southern coasts of the Italian Peninsula, creating a berm of assorted debris which rises from the seafloor and continues onshore. This subduction is also responsible for the volcanic interactions of southern Italy.
+The Adriatic Sea, Istria, the eastern Italian Peninsula, Malta, and the coastal part of Slovenia are on the Adriatic/Apulian Plate. Mesozoic sedimentary rocks deposited on the plate include the limestones that form the Southern Calcareous Alps.
+
+
+
+### SOURCE S3: Tethys Ocean
+https://en.wikipedia.org/wiki/Tethys_Ocean
+
+Tethys Ocean
+https://en.wikipedia.org/wiki/Tethys_Ocean
+
+The Tethys Ocean ( TEETH-iss, TETH-; Greek: Τηθύς Tēthús), also called the Tethys Sea or the Neo-Tethys, was a prehistoric ocean during much of the Mesozoic Era and early-mid Cenozoic Era. It was the predecessor to the modern Indian Ocean, the Mediterranean Sea, and the Eurasian inland marine basins (primarily represented today by the Black Sea and Caspian Sea).
+During the early Mesozoic, as Pangaea broke up, the designation "Tethys Ocean" refers to the ocean located between the ancient continents of Gondwana and Laurasia. After the opening of the Indian and Atlantic oceans during the Cretaceous Period and the breakup of these continents over the same period, it refers to the ocean bordered by the continents of Africa, Eurasia, India, and Australasia. During the early-mid Cenozoic, the Indian, African, Australian, and Arabian plates moved north and collided with the Eurasian plate, which created new borders to the ocean, a land barrier to the flow of currents between the Indian and Mediterranean basins, and the orogenies of the Alpide belt (including the Alps, Himalayas, Zagros, and Caucasus Mountains). All of these geological events, in addition to a drop in sea level from Antarctic glaciation, brought an end to the Tethys as it previously existed, fragmenting it into the Indian Ocean, the Mediterranean Sea, and the Paratethys.
+It was preceded by the Paleo-Tethys Ocean, which lasted between the Cambrian and the Early Triassic, while the Neotethys formed during the Late Triassic and lasted in some form up to the Oligocene–Miocene boundary (about 24–21 million years ago) when it completely closed. A portion known as the Paratethys was isolated during the Oligocene (34 million years ago) and lasted up to the Pliocene (about 5 million years ago), when it largely dried out. The modern inland seas of Europe and Western Asia, namely the Black Sea and Caspian Sea, are remnants of the Paratethys Sea.
+
+
+== Etymology ==
+The sea is named after Tethys, who, in ancient Greek mythology, is a water goddess, a sister and consort of Oceanus, mother of the Oceanid sea nymphs and of the world's great rivers, lakes and fountains.
+
+
+== Terminology and subdivisions ==
+The eastern part of the Tethys Ocean is sometimes referred to as Eastern Tethys. The western part of the Tethys Ocean is called Tethys Sea, Western Tethys Ocean, or Paratethys or Alpine Tethys Ocean. The Black, Caspian, and Aral seas are thought to be its crustal remains, though the Black Sea may, in fact, be a remnant of the older Paleo-Tethys Ocean. 
+The Western Tethys was not simply a single open ocean. It covered many small plates, Cretaceous island arcs, and microcontinents. Many small oceanic basins (Valais Ocean, Piemont-Liguria Ocean, Meliata Ocean) were separated from each other by continental terranes on the Alboran, Iberian, and Apulian plates. The high sea level in the Mesozoic flooded most of these continental domains, forming shallow seas.
+During the early Cenozoic, the Tethys Ocean could be divided into three sections: the Mediterranean Tethys (the direct predecessor to the Mediterranean Sea), the Peri-Tethys (a vast inland sea that covered much of eastern Europe and central Asia, and the direct predecessor to the Paratethys Sea), and the Indian Tethys (the direct predecessor to the Indian Ocean). The Turgai Strait extended out of the Peri-Tethys, connecting the Tethys with the Arctic Ocean.
+As theories have improved, scientists have extended the "Tethys" name to refer to three similar oceans that preceded it, separating the continental terranes: in Asia, the Paleo-Tethys (Devonian–Triassic), Meso-Tethys (late Early Permian–Late Cretaceous), and Ceno-Tethys (Late-Triassic–Cenozoic) are recognized. None of the Tethys oceans should be confused with the Rheic Ocean, which existed to the west of them in the Silurian Period. To the north of the Tethys, the then-land mass is called Angaraland and to the south of it, it is called Gondwanaland.
+
+
+== Modern theory ==
+
+From the Ediacaran (600 Mya) into the Devonian (360 Mya), the Proto-Tethys Ocean existed and was situated between Baltica and Laurentia to the north and Gondwana to the south.
+
+From the Silurian (440 Mya) through the Jurassic periods, the Paleo-Tethys Ocean existed between the Hunic terranes and Gondwana. Over a period of 400 million years, continental terranes intermittently separated from Gondwana in the Southern Hemisphere to migrate northward to form Asia in the Northern Hemisphere.
+
+
+=== Triassic Period ===
+About 250 Mya, during the Triassic, a new ocean began forming in the southern end of the Paleo-Tethys Ocean. A rift formed along the northern continental shelf of Southern Pangaea (Gondwana). Over the next 60 million years, that piece of shelf, known as Cimmeria, traveled north, pushing the floor of the Paleo-Tethys Ocean under the eastern end of northern Pangaea (early / proto- Laurasia). The Neo-Tethys Ocean formed between Cimmeria and Gondwana, directly over where the Paleo-Tethys formerly rested.
+
+
+=== Jurassic Period ===
+During the Jurassic period about 150 Mya, Cimmeria finally collided with Laurasia and stalled, so the ocean floor behind it buckled under, forming the Tethys Trench. Water levels rose, and the western Tethys shallowly covered significant portions of Europe, forming the first Tethys Sea. Around the same time, Laurasia and Gondwana began drifting apart, opening an extension of the Tethys Sea between them, which today is the part of the Atlantic Ocean between the Mediterranean and the Caribbean. As North and South America were still attached to the rest of Laurasia and Gondwana, respectively, the Tethys Ocean in its widest extension was part of a continuous oceanic belt running around the Earth between about latitude 30°N and the Equator. Thus, ocean currents at the time around the Early Cretaceous ran very differently from the way they do today.
+
+
+=== Late Cretaceous ===
+
+Between the Jurassic and the Late Cretaceous, which started about 100  Mya, Gondwana began breaking up, pushing Africa and India north across the Tethys and opening up the Indian Ocean. During the Late Cretaceous, the Tethys Sea was home to many different animals, including marine reptiles, bony fish, cartilaginous fish, and cephalopods. The islands that were located in the northern parts of the Tethys Sea (Europe) created biodiverse ecosystems that had animals that went through insular dwarfism and insular gigantism. The insular dwarfism process happened mostly to the dinosaurs that lived on the islands, like the sauropods and the hadrosaurs. Telmatosaurus is a good representation of the insular dwarfism process. While the insular dwarfism process happened to the dinosaurs, the pterosaurs that lived on the islands went through the process known as insular gigantism. Hatzegopteryx was a huge azhdarchid pterosaur that lived on the islands of the Tethys Sea. This giant pterosaur would have filled its ecological niche as an apex predator. During the Maastrichtian, the Tethys Sea had many different large mosasaurs that lived in the same geographical area and would have competed with each other. Europe had large mosasaurs like Prognathodon giganteus, P. saturator, P. sectorius, Mosasaurus hoffmannii, and M. lemonnieri. North Africa would have also had large mosasaurs like Prognathodon giganteus, P. currii, Thalassotitan atrox, and Mosasaurus beaugei. The competition between many different apex predators is something seen not only in the Tethys Sea, but also in the Western Interior Seaway.
+
+
+=== Cenozoic ===
+
+Throughout the Cenozoic (66 million years to the dawn of the Neogene, 23 Mya), the connections between the Atlantic and Indian Oceans across the Tethys were eventually closed off in what is now the Middle East during the Miocene, as a consequence of the northern migration of Africa/Arabia and global sea levels falling due to the concurrent formation of the Antarctic Ice Sheet. This decoupling occurred in two steps, first around 20 Mya and another around 14 Mya. The complete closure of the Tethys led to a global reorganization of currents, and is what is thought to have allowed for upwelling in the Arabian Sea and led to the establishment of the modern South Asian Monsoon. It also caused major modifications to the functioning of the AMOC and ACC.
+During the Oligocene (33.9 to 23  Mya), large parts of central and eastern Europe were covered by a northern branch of the Tethys Ocean, called the Paratethys. The Paratethys was separated from the Tethys with the formation of the Alps, Carpathians, Dinarides, Taurus, and Elburz mountains during the Alpine orogeny. During the late Miocene, the Paratethys gradually disappeared, and became an isolated inland sea. Separation from the wider Tethys during the early Miocene initially led to a boost in primary productivity for the Paratethys, but this gave way to a total ecosystem collapse during the late Miocene as a result of rapid dissolution of carbonate.
+
+
+== Historical theory ==
+In Chapter 13 of his 1845 book, Roderick Murchison described a distinctive formation extending from the Black Sea to the Aral Sea in which the creatures differed from those of the purely marine period that preceded them. The Miocene deposits of Crimea and Taman (south of the Sea of Azov) are identical with formations surrounding the present Caspian Sea, in which the univalves of freshwater origin are associated with forms of Cardiacae and Mytili that are common to partially saline or brackish waters. This distinctive fauna has been found throughout all the enormously developed Tertiary formations of the southern and south-eastern steppes.
+
+... and leads at once to the conviction, that during long periods antecedent, as will be hereafter explained, to the historic æra, a vast region of Europe and Asia was covered by a Mediterranean Sea of brackish water, of which the present Caspian is the diminished type. ... To render the distinction between these accumulations and all others clear and unambiguous, we have adopted the term Aralo-Caspian, first applied in a geographical sense, by our great precursor Humboldt, to this region of the globe. ... Judging from the recital of travellers and from specimens of the rock, we have no doubt that it extended to Khivah and the Aral Sea; beyond which the low level of the adjacent eastern deserts would lead us to infer, that it spread over wide tracts in Asia now inhabited by the Turkomans and Kirghis, and was bounded only by the mountains of the Hindoo Kusk and Chinese Tartary. ... there can be no sort of doubt, that all the masses of water now separated from each other, from the Aral to the Black Sea inclusive, were formerly united in this vast pre-historical Mediterranean; which (even if we restrict its limits to the boundaries we already know, and do not extend them eastward, amid low regions untrodden by geologists) must have exceeded in size the present Mediterranean!
+On the accompanying map, Murchison shows the Aralo-Caspian Formation extending from close to the Danube delta across Crimea, up the east side of the Volga river to Samara, then south of the Urals to beyond the Aral Sea. Brackish and upper freshwater components (OSM) of the Miocene are now known to extend through the North Alpine foreland basin and onto the Swabian Jura with thickness of up to 250 m (820 ft); these were deposited in the Paratethys when the Alpine front was still 100 km (62 mi) farther south.
+
+In 1885, the Austrian palaeontologist Melchior Neumayr deduced the existence of the Tethys Ocean from Mesozoic marine sediments and their distribution, calling his concept Zentrales Mittelmeer (lit. 'Central Mediterranean Sea') and described it as a Jurassic seaway, which extended from the Caribbean to the Himalayas.
+In 1893, the Austrian geologist Eduard Suess proposed the hypothesis that an ancient and extinct inland sea had once existed between Laurasia and the continents which formed Gondwana II. He named it the Tethys Sea after the Greek sea goddess Tethys. He provided evidence for his theory using fossil records from the Alps and Africa. He proposed the concept of Tethys in his four-volume work Das Antlitz der Erde (The Face of the Earth).
+In the following decades during the 20th century, "mobilist" geologists such as Uhlig (1911), Diener (1925), and Daque (1926) regarded Tethys as a large trough between two supercontinents which lasted from the late Palaeozoic until continental fragments derived from Gondwana obliterated it.
+After World War II, Tethys was described as a triangular ocean with a wide eastern end.
+From 1920s to the 1960s, "fixist" geologists, however, regarded Tethys as a composite trough, which evolved through a series of orogenic cycles. They used the terms 'Paleotethys', 'Mesotethys', and 'Neotethys' for the Caledonian, Variscan, and Alpine orogenies, respectively. In the 1970s and 1980s, these terms and 'Proto-Tethys', were used in different senses by various authors, but the concept of a single ocean wedging into Pangea from the east, roughly where Suess first proposed it, remained.
+In the 1960s, the theory of plate tectonics became established, and Suess's "sea" could clearly be seen to have been an ocean. Plate tectonics provided an explanation for the mechanism by which the former ocean disappeared: oceanic crust can subduct under continental crust.
+Tethys was considered an oceanic plate by Smith (1971); Dewey, Pitman, Ryan and Bonnin (1973); Laubscher and Bernoulli (1973); and Bijou-Duval, Dercourt and Pichon (1977).
+
+
+== See also ==
+
+Hațeg Island – Prehistoric island
+List of ancient oceans – List of Earth's former oceans
+Paleo-Tethys Ocean – Ocean on the margin of Gondwana between the Middle Cambrian and Late Triassic
+Pannonian Sea – Shallow ancient sea where the Pannonian Basin in Central Europe is today
+Paratethys – Prehistoric shallow inland sea in Eurasia
+Piemont-Liguria Ocean – Former piece of oceanic crust that is seen as part of the Tethys Ocean
+Ruhpolding Formation – Geologic formation in Austria and Germany
+Tethyan Trench – Ancient oceanic trench
+
+
+== References ==
+
+
+=== Notes ===
+
+
+=== Sources ===
+
+
+== External links ==
+ Media related to Tethys Ocean at Wikimedia Commons
+
+### SOURCE S4: Alps
+https://en.wikipedia.org/wiki/Alps
+
+Alps
+https://en.wikipedia.org/wiki/Alps
+
+The Alps () are some of the highest and most extensive mountain ranges in Europe, stretching approximately 1,200 km (750 mi) across several Alpine countries (from west to east): Monaco, France, Switzerland, Italy, Liechtenstein, Germany, Austria, Slovenia, and two small adjecent parts of extreme northwestern Hungary.
+The Alpine arch extends from Nice on the western Mediterranean to Trieste on the Adriatic and Vienna at the beginning of the Pannonian Basin. The mountains were formed over tens of millions of years as the African and Eurasian tectonic plates collided. Extreme shortening  caused by the event resulted in marine sedimentary rocks rising by thrusting and folding into high mountain peaks such as Mont Blanc and the Matterhorn. The Alpine region area contains 82 peaks higher than 4,000 m (13,000 ft). The altitude and size of the range affect the climate in Europe, and in the mountains, precipitation levels vary greatly and climatic conditions consist of distinct zones.
+Evidence of human habitation in the Alps goes back to the Palaeolithic era. A mummified man ("Ötzi"), determined to be 5,000 years old, was discovered on a glacier at the Austrian–Italian border in 1991. By the 6th century BC, the Celtic La Tène culture was well established. Hannibal notably crossed the Alps with a herd of elephants, and the Romans had settlements in the region. In 1800, Napoleon crossed one of the mountain passes with an army of 40,000. The 18th and 19th centuries saw an influx of naturalists, writers, and artists, in particular, the Romanticists, followed by the golden age of alpinism as mountaineers began to ascend the peaks of the Alps.
+The Alpine region has a strong cultural identity. Traditional practices such as farming, cheese making, and woodworking still thrive in Alpine villages. However, the tourist industry began to grow early in the 20th century and expanded significantly after World War II, eventually becoming the dominant industry by the end of the century. The Winter Olympic Games have been hosted in the Swiss, French, Italian, Austrian and German Alps. As of 2010, the region is home to 14 million people and has 120 million annual visitors.
+
+
+== Etymology and toponymy ==
+
+The English word Alps comes from the Latin Alpes.
+The Latin word Alpes could possibly come from the adjective albus ("white"), or could possibly come from the Greek goddess Alphito, whose name is related to alphita, the "white flour"; alphos, a dull white leprosy; and finally the Proto-Indo-European word *albʰós. Similarly, the river god Alpheus is also supposed to derive from the Greek alphos and means whitish.
+In his commentary on the Aeneid of Virgil, the late fourth-century grammarian Maurus Servius Honoratus says that all high mountains are called Alpes by Celts.
+According to the Oxford English Dictionary, the Latin Alpes might derive from a pre-Indo-European word *alb "hill"; "Albania" is a related derivation. Albania, the name of the region known as the country of Albania, has been used as a name for several mountainous areas across Europe.
+In Roman times, "Albania" was a name for the eastern Caucasus, while in the English languages "Albania" (or "Albany") was occasionally used as a name for Scotland, although it is more likely derived from the Latin word albus, the colour white.
+In modern languages the term alp, alm, albe or alpe refers to grazing pastures in the alpine regions below the glaciers, not the peaks.
+An alp refers to a high mountain pasture, typically near or above the tree line, where cows and other livestock are taken to be grazed during the summer months and where huts and hay barns can be found, sometimes constituting tiny hamlets. Therefore, the term "the Alps", as a reference to the mountains, is a misnomer. The term for the mountain peaks varies by nation and language: words such as Horn, Kogel, Kopf, Gipfel, Spitze, Stock, and Berg are used in German-speaking regions; Mont, Pic, Tête, Pointe, Dent, Roche, and Aiguille in French-speaking regions; and Monte, Picco, Corno, Punta, Pizzo, or Cima in Italian-speaking regions.
+
+
+== Geography ==
+
+The Alps are a crescent shaped geographic feature of central Europe that ranges in an 800 km (500 mi) arc (curved line) from east to west and is 200 km (120 mi) in width. The mean height of the mountain peaks is 2.5 km (1.6 mi). The range stretches from the Mediterranean Sea north above the Po basin, extending through France from Grenoble, and stretching eastward through mid and southern Switzerland. The range continues onward toward Vienna, Austria, and southeast to the Adriatic Sea and Slovenia. Depending on the definitions used, the Alpokalja foothills in western Hungary may also qualify as part of the Alps.
+To the south it dips into northern Italy and to the north extends to the southern border of Bavaria in Germany. In areas like Chiasso, Switzerland, and Allgäu, Bavaria, the demarcation between the mountain range and the flatlands is clear; in other places such as Geneva, it is less clear.
+The Alps are found in the following countries: Austria (28.7% of the range's area), Italy (27.2%), France (21.4%), Switzerland (13.2%), Germany (5.8%), Slovenia (3.6%), Liechtenstein (0.08%) and Monaco (0.001%).
+The highest portion of the range is divided by the glacial trough of the Rhône valley, from Mont Blanc to the Matterhorn and Monte Rosa on the southern side, and the Bernese Alps on the northern. The peaks in the easterly portion of the range, in Austria and Slovenia, are smaller than those in the central and western portions.
+The variances in nomenclature in the region spanned by the Alps make classification of the mountains and subregions difficult, but a general classification is that of the Eastern Alps and Western Alps with the divide between the two occurring in eastern Switzerland according to geologist Stefan Schmid, near the Splügen Pass.
+
+The highest peaks of the Western Alps and Eastern Alps, respectively, are Mont Blanc, at 4,810 m (15,780 ft), and Piz Bernina, at 4,049 m (13,284 ft). The second-highest major peaks are the Dufourspitze of the Monte Rosa massif, at 4,634 m (15,203 ft), and Ortler, at 3,905 m (12,810 ft), respectively.
+A series of lower mountain ranges run parallel to the main chain of the Alps, including the French Prealps in France and the Jura Mountains in Switzerland and France. The secondary chain of the Alps follows the watershed from the Mediterranean Sea to the Wienerwald, passing over many of the highest and most well-known peaks in the Alps. From the Colle di Cadibona to Col de Tende it runs westwards, before turning to the northwest and then, near the Colle della Maddalena, to the north. Upon reaching the Swiss border, the line of the main chain heads approximately east-northeast, a heading it follows until its end near Vienna.
+The northeast end of the Alpine arc, directly on the Danube, which flows into the Black Sea, is the Leopoldsberg near Vienna. In contrast, the southeastern part of the Alps ends on the Adriatic Sea in the area around Trieste towards Duino and Barcola.
+
+
+=== Passes ===
+
+Crossing routes by foot, road, or train are known as passes, and usually consist of depressions in the mountains in which a valley leads from the plains and hilly pre-mountainous zones.
+The Alps have been crossed for explorations, commerce (historical: salt, wine, grain, textiles, and metals), military purposes, political reasons, religious and cultural motivations, and migrations for thousands of years. For a thousands of years these routes had been footpaths only. Many had been used by explorers of pre-civilised cultures at least since Stone Ages. The oldest known human mummy, the Ötzi, has been found 1991 on the Tisenjoch on the Austrian-Italian border; he has been killed there about 5300 years ago. The Romans built several Roman Roads over several mountain passes in the Alps in order to control Roman territory west, north, north-east of their home base. Usually, they were also used by animal drawn carts.
+Merchant traffic was supported by pack animals such as mules, horses, and even elephants (c.f. Hannibal) usually on footpaths only. Already during the Roman Empire, but again in the late Middle Ages heavy carts and sleighs were in use on drivable roads over Alpine passes.
+In the medieval period, hospices were established by religious orders at the summits of many of the main passes. 
+Nowadays, the most important passes are the Col de l'Iseran (the highest), the Col Agnel, the Brenner Pass, the Mont Cenis Pass, the Great St. Bernard Pass, the Col de Tende, the Saint Gotthard Pass, the Semmering Pass, the Simplon Pass, and the Stelvio Pass.
+Crossing the Italian-Austrian border, the Brenner Pass separates the Ötztal Alps and Zillertal Alps and has been in use as a regular trading route since the Roman Times, and again since 14th century. The lowest of the Alpine passes at 984 m (3,228 ft) is the Semmering Pass crossing from Lower Austria to Styria. It has been in continuous use as a trade route since the 12th century, instead of the Roman Road over the Wechsel Pass. A railroad with a tunnel 1.434 km (0.891 mi) long was built along the route of the pass in the mid-19th century. 
+With a summit of 2,469 m (8,100 ft), the Great St Bernard Pass is one of the highest in the Alps, crossing the Italian-Swiss border east of the Pennine Alps along the flanks of Mont Blanc. The pass was already used by the Romans to control north-western provinces, and later by Napoleon Bonaparte to cross 40,000 troops in 1800.
+The Mont Cenis pass has been a major commercial and military road between Western Europe and Italy. The pass was crossed by many troops on their way to the Italian peninsula. From Constantine I, Pepin the Short and Charlemagne to Henry IV, Napoléon and more recently the German Gebirgsjägers during World War II.
+In the 19th century, the principal passes of the Alps were modernised by engineers to speed up passenger and freight transport. The Mont Cenis Pass has been supplanted by the Fréjus Rail Tunnel opening in 1871, while the Fréjus Road Tunnel opened 1980. Railway lines could not be built in the Alps without tunnels and bridges. Apart from the Mont Cenis Railway Tunnel the Semmering Railway Tunnel and the St Gotthard Railway Tunnel were built between 1872 and 1882. By the early 20th century eight trans-alpine railway lines had been put into operation.
+The Saint Gotthard Pass crosses from Central Switzerland to Ticino. In 1882 the 15 km-long (9.3 mi) Saint Gotthard Railway Tunnel was opened connecting Lucerne in Switzerland, with Milan in Italy. 98 years later followed the Gotthard Road Tunnel (16.9 km (10.5 mi) long) connecting the A2 motorway in Göschenen on the north side with Airolo on the south side, exactly like the railway tunnel.
+On 1 June 2016 the world's longest railway tunnel, the Gotthard Base Tunnel, was opened, which connects Erstfeld in canton of Uri with Bodio in canton of Ticino by two single tubes of 57.1 km (35.5 mi). It is the first tunnel that traverses the Alps on a flat route. From 11 December 2016, it has been part of the regular railway timetable and used hourly as standard ride between Basel/Lucerne/Zurich and Bellinzona/Lugano/Milan.
+
+The highest drivable pass in the alps is the Col de l'Iseran in Savoy (France) at 2,770 m (9,088 ft), followed by the Stelvio Pass in northern Italy at 2,757 m (9,045 ft); the road was built in the 1820s.
+
+
+=== Highest mountains ===
+
+The Union Internationale des Associations d'Alpinisme (UIAA) has defined a list of 82 "official" Alpine summits that reach at least 4,000 m (13,123 ft). The list includes not only mountains, but also subpeaks with little prominence that are considered important mountaineering objectives. Below are listed the 29 "four-thousanders" with at least 300 m (984 ft) of prominence.
+While Mont Blanc was first climbed in 1786 and the Jungfrau in 1811, most of the Alpine four-thousanders were climbed during the second half of the 19th century, notably Piz Bernina (1850), the Dom (1858), the Grand Combin (1859), the Weisshorn (1861) and the Barre des Écrins (1864); the ascent of the Matterhorn in 1865 marked the end of the golden age of alpinism. Karl Blodig (1859–1956) was among the first to successfully climb all the major 4,000 m peaks. He completed his series of ascents in 1911. Many of the big Alpine three-thousanders were climbed in the early 19th century, notably the Grossglockner (1800) and the Ortler (1804), although some of them were climbed only much later, such at Mont Pelvoux (1848), Monte Viso (1861) and La Meije (1877).
+The first British Mont Blanc ascent by a man was in 1788; the first ascent by a woman was in 1808. By the mid-1850s Swiss mountaineers had ascended most of the peaks and were eagerly sought as mountain guides. Edward Whymper reached the top of the Matterhorn in 1865 (after seven attempts), and in 1938 the last of the six great north faces of the Alps was climbed with the first ascent of the Eiger Nordwand (north face of the Eiger).
+
+
+=== Rivers and lakes ===
+
+The Alps provide lowland Europe with drinking water, irrigation, and hydroelectric power. Although the area is only about 11% of the surface area of Europe, the Alps provide up to 90% of water to lowland Europe, particularly to arid areas and during the summer months. Cities such as Milan depend on 80% of water from Alpine runoff. Water from the rivers is used in at least 550 hydroelectricity power plants, considering only those producing at least 10MW of electricity.
+Major European rivers flow from the Alps, such as the Rhine, the Rhône, the Ticino->Po, and the Inn->Danube, all of which have headwaters in the Alps and flow into neighbouring countries, finally emptying into the North Sea, the Mediterranean Sea, the Adriatic Sea and the Black Sea. Other rivers such as the Danube have major tributaries flowing into them that originate in the Alps.
+The Rhône is second to the Nile as a freshwater source to the Mediterranean Sea; the river begins as glacial meltwater, flows into Lake Geneva, and from there to France where one of its uses is to cool nuclear power plants. The Rhine originates in a 30 km2 (12 sq mi) area in Switzerland and represents almost 60% of water exported from the country. Tributary valleys, some of which are complicated, channel water to the main valleys which can experience flooding during the snowmelt season when rapid runoff causes debris torrents and swollen rivers.
+The rivers flow through lakes, such as Lake Geneva, a crescent-shaped lake crossing the Swiss border with Lausanne on the Swiss side and the town of Evian-les-Bains on the French side. In Germany, the medieval St. Bartholomew's chapel was built on the south side of the Königssee, accessible only by boat or by climbing over the abutting peaks.
+Additionally, the Alps have led to the creation of large lakes in Italy. For instance, the Sarca, the primary inflow of Lake Garda, originates in the Italian Alps. The Italian Lakes are a popular tourist destination since the Roman Era for their mild climate.
+Scientists have been studying the impact of climate change and water use. For example, each year more water is diverted from rivers for snowmaking in the ski resorts, the effect of which is yet unknown. Furthermore, the steady decrease of glaciated areas for about 150 years—vastly accelerated during the last 30–50 years—combined with an increasingly succession of winters with lower-than-expected precipitation (snow) due to much warmer winters will have a non-negligible future impact on the water storage in the Alps, namely glacier, and consequently on rivers in the Alps as well as an effect on the water availability to the lowlands of many European countries.
+
+
+=== Climate ===
+
+The Alps are a classic example of what happens when a temperate area at lower altitude gives way to higher-elevation terrain. Elevations around the world that have cold climates similar to those of the polar regions have been called Alpine. A rise from sea level into the upper regions of the atmosphere causes the temperature to decrease (see adiabatic lapse rate). The effect of mountain chains on prevailing winds is to carry warm air belonging to the lower region into an upper zone, where it expands in volume at the cost of a proportionate loss of temperature, often accompanied by precipitation in the form of snow or rain. The height of the Alps is sufficient to divide the weather patterns in Europe into a wet north and dry south because moisture is sucked from the air as it flows over the high peaks.
+
+The severe weather in the Alps has been studied since the 18th century; particularly the weather patterns such as the seasonal foehn wind. Numerous weather stations were placed in the mountains early in the early 20th century, providing continuous data for climatologists. Some of the valleys are quite arid such as the Aosta Valley in Italy, the Maurienne in France, the Valais in Switzerland, and northern Tyrol.
+The areas that are not arid and receive high precipitation experience periodic flooding from rapid snowmelt and runoff. The mean precipitation in the Alps ranges from a low of 2,600 mm (100 in) per year to 3,600 mm (140 in) per year, with the higher levels occurring at high altitudes. At altitudes between 1,000 and 3,000 m (3,300 and 9,800 ft), snowfall begins in November and accumulates through to April or May when the melt begins. Snow lines vary from 2,400 to 3,000 m (7,900 to 9,800 ft), above which the snow is permanent and the temperatures hover around the freezing point even during July and August. High-water levels in streams and rivers peak in June and July when the snow is still melting at the higher altitudes.
+The Alps are split into five climatic zones, each with different vegetation. The climate, plant life, and animal life vary among the different sections or zones of the mountains. The lowest zone is the colline zone, which exists between 500 and 1,000 m (1,600 and 3,300 ft), depending on the location. The montane zone extends from 800 to 1,700 m (2,600 to 5,600 ft), followed by the sub-Alpine zone from 1,600 to 2,400 m (5,200 to 7,900 ft). The Alpine zone, extending from tree line to the snow line, is followed by the glacial zone, which covers the glaciated areas of the mountain. Climatic conditions show variances within the same zones; for example, weather conditions at the head of a mountain valley, extending directly from the peaks, are colder and more severe than those at the mouth of a valley which tend to be less severe and receive less snowfall.
+
+
+==== Climate change ====
+
+Various models of climate change have been projected into the 22nd century for the Alps, with an expectation that a trend toward increased temperatures will have an effect on snowfall, snowpack, glaciation, and river runoff. Significant changes, of both natural and anthropogenic origins, have already been diagnosed from observations, including a 5.6% reduction per decade in snow cover duration over the last 50 years, which also highlights climate change adaptation needs due to impacts on the climate and regional socio-economic activities.
+
+
+== Geology ==
+
+Important geological concepts were established as naturalists began studying the rock formations of the Alps in the 18th century. In the mid-19th century, the now-defunct idea of geosynclines was used to explain the presence of "folded" mountain chains. This theory was replaced in the mid-20th century by the theory of plate tectonics.
+
+The formation of the Alps (the Alpine orogeny) was an episodic process that began about 300 million years ago. In the Paleozoic Era the Pangaean supercontinent consisted of a single tectonic plate; it broke into separate plates during the Mesozoic Era and the Tethys sea developed between Laurasia and Gondwana during the Jurassic Period. The Tethys was later squeezed between colliding plates causing the formation of mountain ranges called the Alpide belt, from Gibraltar through the Himalayas to Indonesia—a process that began at the end of the Mesozoic and continues into the present. The formation of the Alps was a segment of this orogenic process, caused by the collision between the African and the Eurasian plates that began in the late Cretaceous Period.
+Under extreme compressive stresses and pressure, marine sedimentary rocks were uplifted, forming characteristic recumbent folds, and thrust faults. As the rising peaks underwent erosion, a layer of marine flysch sediments was deposited in the foreland basin, and the sediments became involved in younger folds as the orogeny progressed. Coarse sediments from the continual uplift and erosion were later deposited in foreland areas north of the Alps. These regions in Switzerland and Bavaria are well-developed, containing classic examples of flysch, which is sedimentary rock formed during mountain building.
+The Alpine orogeny occurred in ongoing cycles through to the Paleogene causing differences in folded structures, with a late-stage orogeny causing the development of the Jura Mountains. A series of tectonic events in the Triassic, Jurassic and Cretaceous periods caused different paleogeographic regions. The Alps are subdivided by different lithology (rock composition) and nappe structures according to the orogenic events that affected them. The geological subdivision differentiates the Western, Eastern Alps, and Southern Alps: the Helveticum in the north, the Penninicum and Austroalpine system in the centre and, south of the Periadriatic Seam, the Southern Alpine system.
+
+According to geologist Stefan Schmid, because the Western Alps underwent a metamorphic event in the Cenozoic Era while the Austroalpine peaks underwent an event in the Cretaceous Period, the two areas show distinct differences in nappe formations. Flysch deposits in the Southern Alps of Lombardy probably occurred in the Cretaceous or later.
+Peaks in France, Italy and Switzerland lie in the "Houillière zone", which consists of basement with sediments from the Mesozoic Era. High "massifs" with external sedimentary cover are more common in the Western Alps and were affected by Neogene Period thin-skinned thrusting whereas the Eastern Alps have comparatively few high peaked massifs. Similarly the peaks in eastern Switzerland extending to western Austria (Helvetic nappes) consist of thin-skinned sedimentary folding that detached from former basement rock.
+In simple terms, the structure of the Alps consists of layers of rock of European, African, and oceanic (Tethyan) origin. The bottom nappe structure is of continental European origin, above which are stacked marine sediment nappes, topped off by nappes derived from the African plate. The Matterhorn is an example of the ongoing orogeny and shows evidence of great folding. The tip of the mountain consists of gneisses from the African plate; the base of the peak, below the glaciated area, consists of European basement rock. The sequence of Tethyan marine sediments and their oceanic basement is sandwiched between rock derived from the African and European plates.
+
+The core regions of the Alpine orogenic belt have been folded and fractured in such a manner that erosion produced the characteristic steep vertical peaks of the Swiss Alps that rise seemingly straight out of the foreland areas. Peaks such as Mont Blanc, the Matterhorn, and high peaks in the Pennine Alps, the Briançonnais, and Hohe Tauern consist of layers of rock from the various orogenies including exposures of basement rock.
+Due to the ever-present geologic instability, earthquakes continue in the Alps to this day. Typically, the largest earthquakes in the alps have been between magnitude 6 and 7 on the Richter scale. Geodetic measurements show ongoing topographic uplift at rates of up to about 2.5 mm per year in the North, Western and Central Alps, and at ~1 mm per year in the Eastern and South-Western Alps. The underlying mechanisms that jointly drive the present-day uplift pattern are the isostatic rebound due to the melting of the last glacial maximum ice-cap or long-term erosion, detachment of the Western Alpine subducting slab, mantle convection as well as ongoing horizontal convergence between Africa and Europe, but their relative contributions to the uplift of the Alps are difficult to quantify and likely to vary significantly in space and time.
+
+
+=== Minerals ===
+The Alps are a source of minerals that have been mined for thousands of years. In the 8th to 6th centuries, BC during the Hallstatt culture, Celtic tribes mined copper; later the Romans mined gold for coins in the Bad Gastein area. Erzberg in Styria furnishes high-quality iron ore for the steel industry. Crystals, such as cinnabar, amethyst, and quartz, are found throughout much of the Alpine region. The cinnabar deposits in Slovenia are a notable source of cinnabar pigments.
+Alpine crystals have been studied and collected for hundreds of years and began to be classified in the 18th century. Leonhard Euler studied the shapes of crystals, and by the 19th-century crystal hunting was common in Alpine regions. David Friedrich Wiser amassed a collection of 8000 crystals that he studied and documented. In the 20th century Robert Parker wrote a well-known work about the rock crystals of the Swiss Alps; at the same period a commission was established to control and standardise the naming of Alpine minerals.
+
+
+=== Glaciers ===
+
+In the Miocene Epoch the mountains underwent severe erosion because of glaciation, which was noted in the mid-19th century by naturalist Louis Agassiz who presented a paper proclaiming the Alps were covered in ice at various intervals—a theory he formed when studying rocks near his Neuchâtel home which he believed originated to the west in the Bernese Oberland. Because of his work he came to be known as the "father of the ice-age concept" although other naturalists before him put forth similar ideas.
+
+Agassiz studied glacier movement in the 1840s at the Unteraar Glacier where he found the glacier moved 100 m (328 ft) per year, more rapidly in the middle than at the edges. His work was continued by other scientists and now a permanent laboratory exists inside a glacier under the Jungfraujoch, devoted exclusively to the study of Alpine glaciers.
+Glaciers pick up rocks and sediment with them as they flow. This causes erosion and the formation of valleys over time. The Inn valley is an example of a valley carved by glaciers during the ice ages with a typical terraced structure caused by erosion. Eroded rocks from the most recent ice age lie at the bottom of the valley while the top of the valley consists of erosion from earlier ice ages. Glacial valleys have characteristically steep walls (reliefs); valleys with lower reliefs and talus slopes are remnants of glacial troughs or previously infilled valleys. Moraines, piles of rock picked up during the movement of the glacier, accumulate at edges, centre, and the terminus of glaciers.
+
+Alpine glaciers can be straight rivers of ice, long sweeping rivers, spread in a fan-like shape (Piedmont glaciers), and curtains of ice that hang from vertical slopes of the mountain peaks. The stress of the movement causes the ice to break and crack loudly, perhaps explaining why the mountains were believed to be home to dragons in the medieval period. The cracking creates unpredictable and dangerous crevasses, often invisible under new snowfall, which causes the greatest danger to mountaineers.
+Glaciers end in ice caves (the Rhône Glacier), by trailing into a lake or river, or by shedding snowmelt on a meadow. Sometimes a piece of glacier will detach or break resulting in flooding, property damage, and loss of life.
+High levels of precipitation cause the glaciers to descend to permafrost levels in some areas whereas in other, more arid regions, glaciers remain above about the 3,500 m (11,483 ft) level. The 1,817 km2 (702 sq mi) of the Alps covered by glaciers in 1876 had shrunk to 1,342 km2 (518 sq mi) by 1973, resulting in decreased river run-off levels. Forty percent of the glaciation in Austria has disappeared since 1850, and 30% of that in Switzerland.
+Although the Alpine topography shows marked glacial morphologies, the mechanisms by which glacial reshaping occurs are unclear. Numerical modelling suggests that glacial erosion propagates from low elevations to high elevations leading to an early increase of local relief followed by lowering of the mean orogen elevation.
+
+
+=== Avalanches ===
+17th-century French-Italian border avalanche: in the 17th century about 2500 people were killed by an avalanche in a village on the French-Italian border.
+19th century Zermatt avalanche: in the 19th century, 120 homes in a village near Zermatt were destroyed by an avalanche.
+13 December 1916 Marmolada-mountain-avalanche
+1950–1951 winter-of-terror avalanches
+10 February 1970 Val d'Isère avalanche
+9 February 1999 Montroc avalanche
+21 February 1999 Evolène avalanche
+23 February 1999, Galtür avalanche, the deadliest avalanche in the Alps in 40 years
+July 2014 Mont-Blanc avalanche
+13 January 2016 Les-Deux-Alpes avalanche
+18 January 2016 Valfréjus avalanche
+3 July 2022 Marmolada serac collapse
+
+
+== Ecology ==
+
+
+=== Flora ===
+
+Thirteen thousand species of plants have been identified in the Alpine regions. Alpine plants are grouped by habitat and soil type which can be limestone or non-calcareous. The habitats range from meadows, bogs, and woodland (deciduous and coniferous) areas to soil-less scree and moraines, and rock faces and ridges. A natural vegetation limit with altitude is given by the presence of the chief deciduous trees—oak, beech, ash and sycamore maple. These do not reach the same elevation, nor are they often found growing together, but their upper limit corresponds accurately enough to the change from a temperate to a colder climate that is further proved by a change in the presence of wild herbaceous vegetation. This limit usually lies about 1,200 m (3,900 ft) above the sea on the north side of the Alps, but on the southern slopes it often rises to 1,500 m (4,900 ft), sometimes even to 1,700 m (5,600 ft).
+
+Above the forestry, there is often a band of dwarf pine trees (Pinus mugo), which is in turn superseded by Alpenrosen, dwarf shrubs, typically Rhododendron ferrugineum (on acid soils) or Rhododendron hirsutum (on alkaline soils). Although Alpenrose prefers acidic soil, the plants are found throughout the region. Above the tree line is the area defined as "alpine" where in the alpine meadow plants are found that have adapted well to harsh conditions of cold temperatures, aridity, and high altitudes. The alpine area fluctuates greatly because of regional fluctuations in tree lines.
+Alpine plants such as the Alpine gentian grow in abundance in areas such as the meadows above the Lauterbrunnental. Gentians are named after the Illyrian king Gentius, and 40 species of the early-spring blooming flower grow in the Alps, in a range of 1,500 to 2,400 m (4,900 to 7,900 ft). Writing about the gentians in Switzerland D. H. Lawrence described them as "darkening the day-time, torch-like with the smoking blueness of Pluto's gloom." Gentians tend to "appear" repeatedly as the spring blooming takes place at progressively later dates, moving from the lower altitude to the higher altitude meadows where the snow melts much later than in the valleys. On the highest rocky ledges, the spring flowers bloom in the summer.
+
+At these higher altitudes, the plants tend to form isolated cushions. In the Alps, several species of flowering plants have been recorded above 4,000 m (13,000 ft), including Ranunculus glacialis, Androsace alpina and Saxifraga biflora. Eritrichium nanum, commonly known as the King of the Alps, is the most elusive of the alpine flowers, growing on rocky ridges at 2,600 to 3,750 m (8,530 to 12,300 ft). Perhaps the best known of the alpine plants is Edelweiss which grows 
+
+### SOURCE S5: Geology of the Alps
+https://en.wikipedia.org/wiki/Geology_of_the_Alps
+
+Geology of the Alps
+https://en.wikipedia.org/wiki/Geology_of_the_Alps
+
+The Alps form part of a Cenozoic orogenic belt of mountain chains, called the Alpide belt, that stretches through southern Europe and Asia from the Atlantic all the way to the Himalayas. This belt of mountain chains was formed during the Alpine orogeny. A gap in these mountain chains in central Europe separates the Alps from the Carpathians to the east. Orogeny took place continuously and tectonic subsidence has produced the gaps in between.
+The Alps arose as a result of the collision of the African and Eurasian tectonic plates, in which the Alpine Tethys, which was formerly in between these continents, disappeared. Enormous stress was exerted on sediments of the Alpine Tethys basin and its Mesozoic and early Cenozoic strata were pushed against the stable Eurasian landmass by the northward-moving African landmass. Most of this occurred during the Oligocene and Miocene epochs. The pressure formed great recumbent folds, or nappes, that rose out of what had been the Alpine Tethys and pushed northward, often breaking and sliding one over the other to form gigantic thrust faults. Crystalline basement rocks, which are exposed in the higher central regions, are the rocks forming Mont Blanc, the Matterhorn, and high peaks in the Pennine Alps and Hohe Tauern (Stampfli & Borel 2004).
+Subsequently, the formation of the Mediterranean Sea covered terranes originating within the African plate south of the mountains.
+
+
+== Geologic boundaries ==
+
+The Alps form a northward convex arc around their southeastern foreland basin, the Po river basin (to be precise the south is in fact their hinterland). Quaternary and Neogene sediments in this basin lie discordant over the southernmost thrust units. In the northeast, southward dipping and internally thrust Cenozoic foreland deposits (flysch and molasse) are found. This Bavarian and Swiss foreland basin is called the Molasse basin. The foreland basin deposits are overthrust from the south by the thrustfront of the Alpine nappes. In Switzerland the Molasse Basin is rimmed to the northwest by the Jura Mountains, an external fold-and-thrust belt, which can be seen as part of the Alps geologically. The western part of the Molasse basin forms the plateau of the Mittelland between the Alps and Jura Mountains. The Jura Mountains' location is still a topic for debate. A possible tectonic factor is the north–south extensional Upper Rhine Graben to the north.
+The Alps continue fairly smoothly into the following related Alpine mountain ranges: the Apennines to the southwest, the Dinarides to the southeast and the Carpathians to the northeast. In the east the Alps are bounded by the Viennese Basin and the Pannonian Basin, where east–west stretching of the crust takes place.
+
+
+== Geologic structure ==
+The Alps have a complex geology, but the general structure is the same as for other mountain ranges formed by continental collision.
+
+
+=== Subdivisions ===
+The Alps are often divided into Eastern, Central and Western Alps, even though the boundaries between these subdivisions are arbitrary. The division between the Eastern and Central Alps is approximately the line between St. Margrethen, Chur and Sondrio; the division between the Central and Western Alps is unclear (Pfiffner 2009, p. 25). The main suture (big shear zone) in the Alps is called the Periadriatic Seam and runs through the Alps from east to west. This is the boundary between materials from the (former) European and Adriatic plate plates. South of this line are folded and thrust units of the Southern Alps.
+North of the Periadriatic seam, rocks from three main palaeogeographic "domains" are found: the Helvetic or Dauphinois, the Penninic and the Austroalpine domains. This subdivision is made according to the paleogeographical origins of the rocks: the Helvetic zone contains material from the European plate, the Austroalpine zone material from the Adriatic plate, the Penninic zone material from the domains that existed in between the two plates.
+
+
+=== Structural geology ===
+
+Folds and thrusts north of the Periadriatic seam are generally directed to the north, the dominant vergence (direction of fold asymmetry) in these units is to the north. In the Southern Alps the thrusts are to the south so the vergence is dominantly southward.
+The rocks of the Austroalpine nappes form most of the outcrops in the Eastern Alps, while in the west these nappes are, with the exception of a few places (the Dent Blanche and Sesia units), eroded away. In the Western Alps the Helvetic nappes can be found to the north and west, sometimes still under klippes of the Penninic nappes, as in the Préalpes du Sud south of Lake Geneva.
+In many spots in the central zone north of the Periadriatic seam large antiforms called anticlinoria can be found, sometimes they are displayed in the outcrops as windows. At the level of one of these windows (the Hohe Tauern window) the Periadriatic seam curves to the north, which suggests that the Adriatic plate is more rigid in this particular spot, working as a so-called indentor. In the central part of Switzerland, uplift took place along a ductile north–south normal faultzone called the Rhône-Simplon line. The structure thus formed is called the Lepontin dome.
+
+
+=== Intrusions ===
+In older rocks from the lower crust intrusions are found that formed during or just after the Hercynian orogeny. These intrusions are older than the Alps and have nothing to do with their formation. Radiometric age determination yields ages around 320 Ma. Slightly younger felsic intrusions formed by Permian and Triassic extension can also be found.
+Intrusions from the formation of the Alps themselves are relatively rare. The largest ones can be found along the Periadriatic seam, the largest one is the Adamello granite. In the Penninic nappes migmatites and small melts can be found.
+
+
+=== Metamorphism ===
+The rocks of the Helvetic and Austroalpine nappes and the southern Alps did not experience high grade metamorphism in the major Alpine phases in the Cenozoic. Any high grade metamorphic rocks in these units will not have become metamorphic due to the formation of the Alps. Other possibilities are:
+
+they were originally from lower regions of the crust and got to the surface by uplift, which gives them amphibolite facies at most.
+in the Austroalpine nappes eclogites occur that were formed during the Cretaceous period, in an early phase of mountain building called the Eo-Alpine orogeny. These are high-grade metamorphic rocks, but their metamorphism is unrelated to the (later) formation of the Alps.
+Cenozoic eclogites do occur in the Penninic nappes, which contain material that has been through blueschist or eclogite facies. These nappes show a Barrovian field gradient. This type of metamorphism can only occur when a rock is in pressure–temperature conditions that normally occur in the Earth's mantle. This means the Penninic nappes consist of material that was subducted into the mantle and was later obducted onto the crust.
+Alpine (Cenozoic) contact- or Buchan metamorphism is rare in the Alps, because intrusions are rare.
+
+
+== Tectonic history ==
+The Alps are a fold and thrust belt.  Folding and thrusting is the expression of crustal shortening which is caused by the convergent movements of the European and Adriatic plates.
+
+
+=== Breakup of Pangaea ===
+At the end of the Carboniferous period (300 Ma), the Hercynian or Variscan orogeny, in which the supercontinent Pangaea formed from Gondwana and Laurasia, was ended. East of the terranes that now form the Alps was the Paleo-Tethys Ocean.
+The effects of wind and water were able to chemically and mechanically erode destroy the Hercynic mountain ranges. In the Permian, the main deposits in Europe were sandstone and conglomerate, products of erosion in the Hercynic mountain range.  At the same time, crustal extension took place because the mountain range was isostatically unstable (this is called orogenic collapse). Due to extension, basins formed along the axis of the mountain range and felsic volcanism occurred. This was the first phase of rifting between Europe and Africa. Due to the rising sealevel in the Triassic period, the eastern margin of Pangaea was flooded. Shallow shelf seas and epicontinental seas existed in which evaporites and limestones were deposited.
+
+
+=== Jurassic ===
+In the early Jurassic period (180 Ma), a narrow ocean began to form between the northern (North America and Eurasia) and southern (Africa and South America) parts of Pangaea.  The oceanic crust that was formed in the process is known as the Piemont-Liguria Ocean. This ocean is generally regarded as a western extension of the Tethys Ocean.  Although it was not really connected to it, a peninsular piece of continental crust of the African plate called the Adriatic plate lay in between the African and European plates and was involved in subdividing the Tethys and early Alps formation.  Sometimes the names Alpine Tethys or Western Tethys Ocean are used to describe a number of small oceanic basins that formed southwest of the European plate, to distinguish them from the Neo-Tethys Ocean in the east.  Because the Jurassic was a time with high sealevels, all these oceans were connected by shallow seas. On the continents, shallow sea deposits (limestones) were formed during the entire Mesozoic.
+In the late Jurassic the microcontinent Iberia broke away from the European plate and the Valais Ocean was formed between the two plates. Both Piemont-Liguria and Valais Oceans were never large oceans such as today's Atlantic Ocean. What they might have been like is the opening below the Red Sea, continuing down through Africa, forming the Great Rift Valley. Eventually, a new ocean will cut through east Africa as the rift develops, dividing a large section of land from the main continent.
+When at the end of the Jurassic the Adriatic plate began to move toward the European plate, oceanic trenches formed in the eastern Alps.  In these, deep marine sediments were deposited, such as radiolarites and lutites.
+
+
+=== Eo-Alpine phase in the Cretaceous ===
+The divergent movement of the European and African plates was relatively short-lived. When the Atlantic Ocean formed between Africa and South America (about 100 Ma) Africa began moving northeast.
+As a result of this process, the soft layers of ocean sediment in the Alpine Tethys Oceans were compressed and folded as they were slowly thrust upwards. Caught in the middle of the merging continents, the area of the Tethys Sea between Africa and Eurasia began to shrink as oceanic crust subducted beneath the Adriatic plate. The tremendous forces at work in the lower continental foundation caused the European base to bend downward into the hot mantle and soften. The southern (African) landmass then continued its northward movement over some 1,000 km (600 mi). The slow folding and pleating of the sediments as they rose up from the depths is believed to have initially formed a series of long east–west volcanic island arcs. Volcanic rocks produced in these island arcs are found among the ophiolites of the Penninic nappes.
+In the late Cretaceous the first continental collision took place as the northern part of the Adriatic subplate collided with Europe. This is called the Eo-Alpine phase, and is sometimes regarded as the first phase of the formation of the Alps. The part of the Adriatic plate that was deformed in this phase is the material that would later form the Austroalpine nappes and the Southern Alps. In some fragments of the Piemont-Liguria Ocean now in the Penninic nappes an Eo-Alpine deformation phase can also be recognized.
+Apart from the Eo-Alpine fold and thrust belt other regions were still in the marine domain during the Cretaceous. On the southern margins of the European continent shallow seas formed limestone deposits, that would later be (in the Alps) incorporated into the Helvetic nappes. At the same time sedimentation of anoxic clay took place in the deep-marine realms of the Piemont-Liguria and Valais Oceans. This clay would later become the Bündner slates from the Penninic nappes.
+
+
+=== Paleocene and Eocene ===
+When the Piemont-Liguria oceanic crust had completely subducted beneath the Adriatic plate in the Paleocene, the Briançonnais microcontinent, according to some a piece of the Iberian plate, arrived at the subduction zone. The Briançonnais microcontinent and Valais Ocean (with island arcs) subducted beneath the Adriatic plate. They stayed at around 70 km (45 mi) below the surface during the Eocene, reaching the eclogite facies and becoming intruded by migmatites. This material would later become the Penninic nappes, but a large part of the Briançonnais terrane subducted further into the mantle and was lost. Meanwhile, at the surface the upper crust of the Adriatic plate (the later Austroalpine nappes) was thrust over the European crust. This was the main collisional phase in the formation of the Alps.
+
+
+=== Oligocene and Miocene ===
+When the subducting slab broke off (known as slab breakoff, slab pull) and fell away, the subducted crust began moving up. This led to the uplift of the thickened continental crust which led, in the Miocene, to extension. In the case of the Alps, the extension could only take place in a west–east direction because the Adriatic plate was still converging from the south. An enormous thrustzone evolved that would later become the Periadriatic Seam. The zone also accommodated dextral shear that resulted from the west–east extension. With the exception of the allochthon Austroalpine material, this thrust evolved at the boundary of the Adriatic and European plates. The central zones of the Alps rose and were subsequently eroded. Tectonic windows and domes as the Hohe Tauern window were formed in this way.
+Meanwhile, the thrust front of the Penninic and Austroalpine nappes moved on, pushing all material in its way northward. Due to this pressure a decollement developed over which thrusting took place. The thrust material would become the Helvetic nappes.
+The Adriatic plate started rotating counterclockwise.
+
+
+=== Quaternary ===
+After subduction of oceanic crust of the European plate collision nearly completely stopped in the Western and Central Alps (See map Figure 2)., These parts are still uplifted up to 2.5 mm/year in some areas. It is thought it is mainly due to rebound after weight loss from melting ice caps after the last ice age, intensive erosion during glaciation and some processes in the lithosphere and mantle. The Adriatic plate, pushed by the African plate, still rotates counterclockwise around the axis near Ivrea in northwestern Italy and is subducted in Eastern Alps and causes tectonic uplift (thrust) there.
+
+
+== Geomorphology ==
+The formation of the Alpine landscape seen today is a recent development – only some two million years old. Since then, five known ice ages have done much to remodel the region. The tremendous glaciers that flowed out of the mountain valleys repeatedly covered all of the Swiss plain and shoved the topsoil into the low rolling hills seen today. They scooped out the lakes and rounded off the limestone hills along the northern border.
+The last great glacier advance in the Alps ended some 10,000 years ago, leaving the large lake now known as Lake Neuchatel. The ice in this region reached some 1,000 m (0.6 mi) in depth and flowed out of the region behind Lake Geneva some 100 km (60 mi) to the South. Today large granite boulders are found scattered in the forests in the region. These were carried and pushed by the glaciers that filled this part of the western plain for some 80,000 years during the last ice age. From their composition it has been possible to determine the precise area from which they began their journey. As the last ice age ended, it is believed that the climate changed so rapidly that the glaciers retreated back into the mountains in only some 200 to 300 years time.
+Besides leaving an Arctic-like wasteland of barren rock and gravel, the huge moraine of material that was dropped at the front of the glaciers blocked huge masses of melt water that poured onto the central plain during this period. A huge lake resulted, flooding the region to a depth of several hundred meters for many years. The old shoreline can be seen in some places along the low hills at the foot of the mountains – the hills actually being glacial side-moraines. As the Aare, which now drains western Switzerland into the Rhine, eventually opened the natural dam, the water levels in the plain fell to near the present levels .
+In the last 150 years humans have changed the flow and levels of all the rivers and most of the extensive wetlands and small lakes have disappeared under the effects of farming and other development.
+It has been proposed that the height of mountains in the Dauphiné Alps is limited by glacier erosion, an effect referred to as the glacial buzzsaw.
+
+
+== Geologic research ==
+The Alps were the first mountain system to be extensively studied by geologists, and many of the geologic terms associated with mountains and glaciers originated there. The term Alps has been applied to mountain systems around the world that exhibit similar traits.
+
+
+=== Geophysics ===
+In the 1980s and 1990s, a number of teams began mapping the structures in the lower crust by seismology. The result was a number of detailed geological cross-sections of the deep structures below the Alps. When seismic research is combined with insights from gravitational research and mantle tomography the subducting slab of the European plate can be mapped. Tomography also shows some older detached slabs deeper in the mantle.
+
+
+== See also ==
+
+Andean orogeny
+Swiss Plateau
+Geology of the Jura Massif
+
+
+== References ==
+
+
+== Further reading ==
+Compagnoni, R. (2003). "HP metamorphic belt of the western Alps". Episodes. 26 (3): 200–204. doi:10.18814/epiiugs/2003/v26i3/008.
+Sternai, P.; et al. (2019). "Present-day uplift of the European Alps: Evaluating mechanisms and models of their relative contributions". Earth-Science Reviews. 190: 589–604. Bibcode:2019ESRv..190..589S. doi:10.1016/j.earscirev.2019.01.005. hdl:10281/229017.
+Dal Piaz, G.V.; Bistacchi, A.; Massironi, M. (2003). "Geological outline of the Alps". Episodes. 26 (3): 175–180. doi:10.18814/epiiugs/2003/v26i3/004.
+Frisch, W.; Dunkl, I.; Kuhlemann, J. (2000). "Post-collisional large-scale extension in the Eastern Alps". Tectonophysics. 327 (3): 239. Bibcode:2000Tectp.327..239F. doi:10.1016/S0040-1951(00)00204-3.
+Pfiffner, O.A. (2009). Geologie der Alpen (in German). Bern/Stuttgart/Wien: Haupt Verlag. ISBN 978-3-8252-8416-9.
+Selverstone, Jane (27 October 2004). "Are the alps collapsing?". Annual Review of Earth and Planetary Sciences. 33 (1): 113–132. doi:10.1146/annurev.earth.33.092203.122535.
+Schmid, Stefan M. "Description of the Western and Central Alps". Geologisch-Paläontologisches Institut, University of Basel. Archived from the original on 19 December 2005.
+Schmid, Stefan M.; Fügenshuh, Bernhard; Kissling, Eduard; Schuster, Ralf (2004). "Tectonic map and overall architecture of the Alpine orogen" (PDF). Eclogae Geologicae Helvetiae. 97: 93–117. doi:10.1007/s00015-004-1113-x. S2CID 22393862. Archived from the original (PDF) on 28 November 2006.
+Schmid, S.M.; Kissling, E. (2000). "The arc of the western Alps in the light of geophysical data on deep crustal structure". Tectonics. 19 (1): 62. Bibcode:2000Tecto..19...62S. doi:10.1029/1999TC900057.
+Schmid, S.M.; Pfiffner, O.A.; Froitzheim, N.; Schönborn, G.; Kissling, E. (1996). "Geophysical-geological transect and tectonic evolution of the Swiss-Italian Alps" (PDF). Tectonics. 15 (5): 1036. Bibcode:1996Tecto..15.1036S. doi:10.1029/96TC00433.
+Stampfli, GM; Borel, GD; Marchant, R.; Mosar, J. (2002). Rosenbaum, G.; Lister, G.S. (eds.). "Western Alps geological constraints on western Tethyan reconstructions". Journal of the Virtual Explorer. 08. doi:10.3809/jvirtex.2002.00057.
+Stampfli, GM (1993). "Le Briançonnais, terrain exotique dans les Alps?". Eclogae Geologicae Helvetiae (in French). 86: 1.
+Stampfli GM, Borel GD (2004). "The TRANSMED Transects in Space and Time: Constraints on the Paleotectonic Evolution of the Mediterranean Domain". In Cavazza W, Roure F, Spakman W, Stampfli GM, Ziegler P (eds.). The TRANSMED Atlas: the Mediterranean Region from Crust to Mantle. Springer Verlag. ISBN 978-3-540-22181-4.
+Ziegler, P.A. (1988). "Evolution of the Arctic-North Atlantic and the Western Tethys". American Association of Petroleum Geologists Memoir. 43.
+
+
+== External links ==
+Geophysical research and the geology of the Alps
+The tectonic evolution of the western and central Alps and their forelands, website of prof. S.M. Schmid
+Alpine geology
+Paleoreconstructions of the Alpine Tethys region, IGCP369 project website
+Platetectonic maps of the North Atlantic (including the Mediterranean) by Peter Ziegler
+Plate tectonic reconstruction of the opening and closing of the Valais and Ligurian Oceans, website of Christian Nicollet (in French)
+
+### SOURCE S6: Lost continent revealed in new reconstruction of geologic history
+https://www.nationalgeographic.com/science/2019/09/lost-continent-revealed-by-plate-tectonics-model-greater-adria-mediterranean/
+
+Lost continent revealed in new reconstruction of geologic history
+https://www.nationalgeographic.com/science/2019/09/lost-continent-revealed-by-plate-tectonics-model-greater-adria-mediterranean/
+
+Title: Lost continent revealed in new reconstruction of geologic history
+
+URL Source: https://www.nationalgeographic.com/science/2019/09/lost-continent-revealed-by-plate-tectonics-model-greater-adria-mediterranean/
+
+Final URL: https://www.nationalgeographic.com/science/article/lost-continent-revealed-by-plate-tectonics-model-greater-adria-mediterranean
+
+Published Time: 2019-09-11T10:00:08.000Z
+
+Markdown Content:
+SKIP TO MAIN CONTENT
+
+[![Image 2: National Geographic Logo - Home](https://assets-cdn.nationalgeographic.com/natgeo/static/icons/redesign-logo.svg)](https://www.nationalgeographic.com/ "National Geographic")
+
+[Animals](https://www.nationalgeographic.com/animals)
+
+Topics—
+
+[Animal Profiles](https://www.nationalgeographic.com/animals/topic/facts-pictures)
+
+[Pets](https://www.nationalgeographic.com/animals/topic/pets)
+
+[Endangered Species](https://www.nationalgeographic.com/animals/topic/endangered-species)
+
+[Animal Behaviors](https://www.nationalgeographic.com/animals/topic/animal-behaviors)
+
+[Animal Discoveries](https://www.nationalgeographic.com/animals/topic/animal-discoveries)
+
+[All Animals](https://www.nationalgeographic.com/animals)
+
+Latest—
+
+[Arizona’s Jaguar Comeback Continues](https://www.nationalgeographic.com/animals/article/arizona-jaguar-seis-sighting)
+
+![Image 3](https://i.natgeofe.com/n/a0e624f3-b512-4848-9cc0-2270645c994f/20261221051620NoWMnourl_square.jpg?wp=1&w=96&h=96)
+
+Arizona’s Jaguar Comeback Continues
+
+[How Our Photographer Got Up Close to Peru’s ‘Billion-Dollar Birds’](https://www.nationalgeographic.com/animals/article/cormorants-peru-wildlife-photography-morgan-heim)
+
+![Image 4](https://i.natgeofe.com/n/1eb313d3-88de-44a5-86a4-88079a95f353/wpy_story_guanay-07898_square.jpg?wp=1&w=96&h=96)
+
+How Our Photographer Got Up Close to Peru’s ‘Billion-Dollar Birds’
+
+[A Fossil Hunter's Obsessive Search for One of the Biggest Skulls Ever](https://www.nationalgeographic.com/animals/article/peru-desert-world-largest-animal-perucetus-colossus-skull)
+
+![Image 5](https://i.natgeofe.com/n/fe37f29d-3ff0-4dcf-8ea0-5992466be6d5/MM10465_250812_000235_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+A Fossil Hunter's Obsessive Search for One of the Biggest Skulls Ever
+
+[Why Your Dog Doesn't Understand the Word 'No'](https://www.nationalgeographic.com/animals/article/dog-behavior-training-no-punishment)
+
+![Image 6](https://i.natgeofe.com/n/05b6868c-5d72-4d0e-859d-a7c8dc271aaa/MM10706_20261214_0012_1_square.jpg?wp=1&w=96&h=96)
+
+Why Your Dog Doesn't Understand the Word 'No'
+
+Nat Geo Recommends—
+
+[![Image 7: Here Are the 17 Best Wildlife Photos of 2026](https://i.natgeofe.com/n/c02fca23-973c-4062-9233-d77492f2e05a/NGS-112110S24_20260818_131028_00_088_4x3.jpg?w=240&h=180) Here Are the 17 Best Wildlife Photos of 2026](https://www.nationalgeographic.com/animals/article/wildlife-photos-2026)
+
+[History & Culture](https://www.nationalgeographic.com/history)
+
+Topics—
+
+[Historic Sites](https://www.nationalgeographic.com/history/topic/historic-sites)
+
+[Archaeology](https://www.nationalgeographic.com/history/topic/archaeology)
+
+[Ancient History](https://www.nationalgeographic.com/history/topic/ancient-history)
+
+[Historical Mysteries](https://www.nationalgeographic.com/history/topic/historical-mysteries)
+
+[Religion](https://www.nationalgeographic.com/culture/topic/religion)
+
+[Holidays & Traditions](https://www.nationalgeographic.com/culture/topic/holidays-and-traditions)
+
+[All History & Culture](https://www.nationalgeographic.com/history)
+
+Latest—
+
+[The 2026 Debates That Riled Up Scientists](https://www.nationalgeographic.com/newsletters/article/prehistoric-discoveries-debates-2026-stones-bones)
+
+![Image 8](https://i.natgeofe.com/n/c1b8d23f-db60-45fd-a75f-08612f47349d/9c-Spinosaurusmirabilisrivalswithcoelacanth_ynsigned_DNavarro_square.jpg?wp=1&w=96&h=96)
+
+The 2026 Debates That Riled Up Scientists
+
+[Max the Chow Chow Joins a Long Tradition of Vatican Pets](https://www.nationalgeographic.com/history/article/pope-vatican-pets-tradition)
+
+![Image 9](https://i.natgeofe.com/n/5a800e8c-9e85-464b-a327-8ae999050711/AP26363451633098_square.jpg?wp=1&w=96&h=96)
+
+Max the Chow Chow Joins a Long Tradition of Vatican Pets
+
+[Reconstructing What the Parthenon's Athena Really Looked Like](https://www.nationalgeographic.com/history/article/athena-statue-in-the-parthenon)
+
+![Image 10](https://i.natgeofe.com/n/435f68ab-df4f-4103-a1f0-c50972e97b06/Parthenon_3D_Reconstruction_diagonal_square.png?wp=1&w=96&h=96)
+
+Reconstructing What the Parthenon's Athena Really Looked Like
+
+[Nigeria’s Flamboyant Funerals are Joyous—and Hotly Debated](https://www.nationalgeographic.com/culture/article/nigeria-funeral-viewpoint)
+
+![Image 11](https://i.natgeofe.com/n/9ca57a14-e79e-406b-aa78-0a766982a437/TJ_0726_Burial4NG-25_square.jpg?wp=1&w=96&h=96)
+
+Nigeria’s Flamboyant Funerals are Joyous—and Hotly Debated
+
+Nat Geo Recommends—
+
+[![Image 12: In the Footsteps of John the Baptist, an Ancient Religion Keeps the Faith](https://i.natgeofe.com/n/9660315d-b254-40e5-a79d-d1e05bd4fc2b/NGS-99074S-23_03172025_000013335_4x3.jpg?w=240&h=180) In the Footsteps of John the Baptist, an Ancient Religion Keeps the Faith](https://www.nationalgeographic.com/culture/article/mandaeans-gnostic-john-the-baptist)
+
+[Travel](https://www.nationalgeographic.com/travel)
+
+Topics—
+
+[National Parks](https://www.nationalgeographic.com/travel/national-parks)
+
+[Destination Guides](https://www.nationalgeographic.com/travel/destination/destinations)
+
+[Travel Tips](https://www.nationalgeographic.com/travel/topic/travel-tips)
+
+[Best of the World](https://www.nationalgeographic.com/travel/topic/best-of-the-world-collection)
+
+[World Heritage](https://www.nationalgeographic.com/travel/world-heritage)
+
+[Green Travel](https://www.nationalgeographic.com/travel/topic/green-travel)
+
+[Travel with Nat Geo](https://www.nationalgeographic.com/expeditions)
+
+[All Travel](https://www.nationalgeographic.com/travel)
+
+Latest—
+
+[Learn a New Skill on These U.K. Trips–From Canoe-Building to Blacksmithing](https://www.nationalgeographic.com/travel/article/learn-a-new-skill-on-these-uk-trips-from-canoe-building-to-blacksmithing)
+
+![Image 13](https://i.natgeofe.com/n/cc874e75-d2da-4b5d-84d4-7144a84556a9/Report_ShelleyRichmond3_HR_square.jpg?wp=1&w=96&h=96)
+
+Learn a New Skill on These U.K. Trips–From Canoe-Building to Blacksmithing
+
+[From Witch Retreats to UFO Hunting—Try These Unconventional Travel Experiences](https://www.nationalgeographic.com/travel/article/worlds-most-unconventional-weird-whacky-travel-experiences)
+
+![Image 14](https://i.natgeofe.com/n/5a5d681e-0bac-4f95-ad13-aafd9ccec762/Coverstory_Osmosis-01585_HR_square.jpg?wp=1&w=96&h=96)
+
+From Witch Retreats to UFO Hunting—Try These Unconventional Travel Experiences
+
+[Abu Dhabi’s Coolest New Neighborhood Is Its Oldest Port](https://www.nationalgeographic.com/travel/article/abu-dhabi-mina-zayed-neighborhood-guide)
+
+![Image 15](https://i.natgeofe.com/n/ba581744-435a-4c9b-883e-f916d0558ce9/GettyImages-1085676060_square.jpg?wp=1&w=96&h=96)
+
+Abu Dhabi’s Coolest New Neighborhood Is Its Oldest Port
+
+[What Is Cat-Skiing and Why Is It Going Global?](https://www.nationalgeographic.com/travel/article/what-is-cat-skiing-and-why-is-it-going-global)
+
+![Image 16](https://i.natgeofe.com/n/325cbf73-8456-4a0b-af7f-65f996618427/catskiing_square.jpg?wp=1&w=96&h=96)
+
+What Is Cat-Skiing and Why Is It Going Global?
+
+Nat Geo Recommends—
+
+[![Image 17: The Best Places in the World to Travel to in 2027](https://i.natgeofe.com/n/f6c6fd86-9121-4b8a-9aad-9985e111ad9d/_STOCK_MD1226_OW_MG_9554_4x3.jpg?w=240&h=180) The Best Places in the World to Travel to in 2027](https://www.nationalgeographic.com/travel/article/best-of-the-world-2027)
+
+[Health](https://www.nationalgeographic.com/health)
+
+Topics—
+
+[Wellness](https://www.nationalgeographic.com/health/topic/wellness)
+
+[Nutrition & Exercise](https://www.nationalgeographic.com/health/topic/nutrition-and-exercise)
+
+[Longevity](https://www.nationalgeographic.com/health/topic/longevity)
+
+[Diseases & Conditions](https://www.nationalgeographic.com/health/topic/diseases-and-conditions)
+
+[Medical Breakthroughs](https://www.nationalgeographic.com/health/topic/medical-breakthroughs)
+
+[All Health](https://www.nationalgeographic.com/health)
+
+Latest—
+
+[How Your Body Benefits From Just a Few Days Without Alcohol](https://www.nationalgeographic.com/health/article/alcohol-temporary-abstinence-body-mind-health)
+
+![Image 18](https://i.natgeofe.com/n/03062cba-e27e-4807-861d-856178f7faaf/2CBW756-2_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+How Your Body Benefits From Just a Few Days Without Alcohol
+
+[Why You Should Resolve to Savor Ordinary Moments This Year](https://www.nationalgeographic.com/health/article/savoring-science-new-years-resolution-psychology)
+
+![Image 19](https://i.natgeofe.com/n/4ec07c78-c8a8-4567-a94b-91cec20f8e21/Niedz_Bite_Car_wasp_000464130024copy_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+Why You Should Resolve to Savor Ordinary Moments This Year
+
+[Want Your New Year’s Resolutions to Stick? Start a Streak.](https://www.nationalgeographic.com/health/article/streaks-motivation-habit-formation)
+
+![Image 20](https://i.natgeofe.com/n/7bab8b65-7b18-439f-8687-2cc45f07b5d5/MM10714_20261217_0020_V1_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+Want Your New Year’s Resolutions to Stick? Start a Streak.
+
+[Why Some Medications Work Differently in Women](https://www.nationalgeographic.com/health/article/women-medication-body-metabolism-differences)
+
+![Image 21](https://i.natgeofe.com/n/0592ac6b-57c6-4e73-9efa-083ffc7984a6/Pills_20261210_0027_square.jpg?wp=1&w=96&h=96)
+
+premium
+
+Why Some Medications Work Differently in Women
+
+Nat Geo Recommends—
+
+[![Image 22: Four New Longevity Hotspots Reveal the Secrets of Superagers](https://i.natgeofe.com/n/dd8eec20-918f-4969-b5eb-4ef9c5c323cf/MM10593_260925_17731_4x3.jpg?w=240&h=180) Four New Longevity Hotspots Reveal the Secrets of Superagers](https://www.nationalgeographic.com/health/article/blue-zones-health-span-marche-kyoto-vestland-kauai)
+
+[Science & Nature](https://www.nationalgeographic.com/science)
+
+Science & Nature—
+
+[Space & Astronomy](https://www.nationalgeographic.com/science/topic/space)
+
+[Climate Change](https://www.nationalgeographic.com/environment/topic/climate-change)
+
+[Dinosaurs & Fossils](https://www.nationalgeographic.com/science/topic/dinosaur-and-fossils)
+
+[Conservation](https://www.nationalgeographic.com/environment/topic/conservation)
+
+[Oceans](https://www.nationalgeographic.com/environment/topic/oceans)
+
+[Tech & Innovation](https://www.nationalgeographic.com/science/topic/technology-and-innovation)
+
+[All Science & Nature](https://www.nationalgeographic.com/science)
+
+Latest—
+
+[These Keys to the Origins of Life on Earth May Soon Disappear](https://www.nationalgeographic.com/environment/article/stromatolites-western-australia-climate-change)
+
+![Image 23](https://i.natgeofe.com/n/155a631e-a9ea-4d3d-8385-24014184caa9/GettyImages-172250653copy_square.jpg?wp=1&w=96&h=96)
+
+These Keys to the Origins of Life on Earth May Soon Disappear
+
+[7 Night Sky Events to See in January](https://www.nationalgeographic.com/science/article/january-2027-night-sky-events)
+
+![Image 24](https://i.natgeofe.com/n/3833e9d3-a412-42ae-ba06-d1b2a3288082/NewMoon_MA_NorthShore_Lynn_20_MorningCrescent_Trail_DSC4439_5000_561f_square.jpg?wp=1&w=96&h=96)
+
+7 Night Sky Events to See in January
+
+[El Niño and the Polar Vortex Are Fighting for Control of Winter](https://www.nationalgeographic.com/environment/article/super-el-nino-polar-vortex-climate-change)
+
+![Image 25](https://i.natgeofe.com/n/a73624fb-104f-4688-8c30-3d002f3d70ec/2025-01-14T143607Z_2127738613_MT1SIPA000O07WZD_RTRMADP_3_SIPA-USA_square.JPG?wp=1&w=96&h=96)
+
+El Niño and the Polar Vortex Are Fighting for Control of Winter
+
+[Will El Niño Wreck Winter Surfing on the Great Lakes?](https://www.nationalgeographic.com/environment/article/great-lakes-midwest-el-nino-surfing-winter)
+
+![Image 26](https://i.natgeofe.com/n/6314526b-a452-4f62-8d19-bf54c274c410/Ella_BethPricePhotography_square.jpg?wp=1&w=96&h=96)
+
+Will El Niño Wreck Winter Surfing on the Great Lakes?
+
+Nat Geo Recommends—
+
+[![Image 27: What Surprised the Brightest Minds in 2026—and Their 2027 Bets](https://i.natgeofe.com/n/2a47876a-8e34-425f-ad89-a8a1cf904cad/h_15597344_cropped_4x3.jpg?w=240&h=180) What Surprised the Brightest Minds in 2026—and Their 2027 Bets](https://www.nationalgeographic.com/culture/article/nat-geo-year-in-review-2026)
+
+[Shows](https://www.disneyplus.com/brand/national-geographic)
+
+Watch Nat Geo on Disney+
+
+[![Image 28: Lion](https://i.natgeofe.com/n/78a45576-8bc0-402b-a28d-ead8807621e3/LION_GLOBAL-NAV_KEY-ART_1280x720_w-NG-Logo-and-Copy_16x9.jpg?w=220&h=124) Lion](https://www.nationalgeographic.com/tv/show/bec4dd04-f555-4871-97a9-499597d9bbdc)
+
+[![Image 29: Wolves Up Close with Bertie Gregory](https://i.natgeofe.com/n/7d427228-5b0a-4ee3-8566-ab39dd32197b/GLOBAL-NAV_KEY-ART_1280x720_No-NG-Logo1_16x9.jpg?w=220&h=124) Wolves Up Close with Bertie Gregory](https://www.nationalgeographic.com/tv/movies-and-specials/5c5c3682-3ea0-4c4f-8cff-e18de61e98b4)
+
+[![Image 30: Expedition: Saving Our Seas](https://i.natgeofe.com/n/c2770523-8f8b-465c-8133-6c6f9b756280/GLOBAL-NAV_KEY-ART_1280x720_No-NG-Logo_16x9.jpg?w=220&h=124) Expedition: Saving Our Seas](https://www.nationalgeographic.com/tv/movies-and-specials/86f23ff9-3a1a-45b2-8ebd-4accd6dd715e)
+
+[![Image 31: Best of the World with Antoni Porowski](https://i.natgeofe.com/n/46cb0c99-abea-4352-88e2-b870656b1c2e/BestOfTheWorld_NetEffects_1280x720_clean_16x9.jpg?w=220&h=124) Best of the World with Antoni Porowski](https://www.nationalgeographic.com/tv/show/2737b748-75b9-473e-a066-eb21d0281482)
+
+[View All](https://www.disneyplus.com/brand/national-geographic)
+
+[More](https://www.nationalgeographic.com/science/article/lost-contine
+
+### SOURCE S7: cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html
+https://www.cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html
+
+cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html
+https://www.cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html
+
+Title: A lost continent has been found under Europe
+
+URL Source: https://www.cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html
+
+Published Time: 2019-09-23T20:30:38Z
+
+Markdown Content:
+Ad Feedback
+
+### CNN values your feedback
+
+ 1. How relevant is this ad to you? 
+
+ 2. Did you encounter any technical issues? 
+
+- [x]  No
+
+ Video player was slow to load content - [x]   Video content never loaded - [x]   Ad froze or did not finish loading - [x]   Video content did not start after ad - [x]   Audio on ad was too loud - [x]   Other issues - [x]  
+
+ Ad never loaded - [x]   Ad prevented/slowed the page from loading - [x]   Content moved around while ad loaded - [x]   Ad was repetitive to ads I've seen previously - [x]   Other issues - [x]  
+
+ Cancel  Submit 
+
+Thank You!
+
+ Your effort and contribution in providing this feedback is much appreciated. 
+
+ Close 
+
+[](https://www.cnn.com/ "CNN logo")[](https://www.cnn.com/travel)
+
+[Destinations](https://www.cnn.com/travel/destinations)
+
+[Food & Drink](https://www.cnn.com/travel/food-and-drink)
+
+[News](https://www.cnn.com/travel/news)
+
+[Stay](https://www.cnn.com/travel/stay)
+
+[Video](https://www.cnn.com/travel/videos)
+
+ More 
+
+[Destinations](https://www.cnn.com/travel/destinations)[Food & Drink](https://www.cnn.com/travel/food-and-drink)[News](https://www.cnn.com/travel/news)[Stay](https://www.cnn.com/travel/stay)[Video](https://www.cnn.com/travel/videos)
+
+[Watch](https://www.cnn.com/subscription/all-access?source=sub_web_wall-wat-nav)[Listen](https://www.cnn.com/audio)New Year's: 50% off[Download app Get app](https://cnn.onelink.me/PVpf/pf4ghgl3)
+
+ Sign in 
+
+ My Account 
+
+*   [Settings](https://www.cnn.com/account/settings)
+*   [Newsletters](https://www.cnn.com/newsletters)
+*   [Topics you follow](https://www.cnn.com/follow?iid=fw_var-nav)
+*   [Sign out](https://www.cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html#)
+
+Your CNN account Sign in to your CNN account
+
+[](https://www.cnn.com/account/log-in)
+
+ Sign in 
+
+ My Account 
+
+*   [Settings](https://www.cnn.com/account/settings)
+*   [Newsletters](https://www.cnn.com/newsletters)
+*   [Topics you follow](https://www.cnn.com/follow?iid=fw_var-nav)
+*   [Sign out](https://www.cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html#)
+
+Your CNN account Sign in to your CNN account
+
+[](https://www.cnn.com/account/log-in)
+
+* * *
+
+[Listen](https://www.cnn.com/audio)[Watch](https://www.cnn.com/subscription/all-access?source=sub_web_wall-wat-nav)
+
+* * *
+
+ Edition 
+
+[US](https://us.cnn.com/?hpt=header_edition-picker)
+
+[International](https://edition.cnn.com/?hpt=header_edition-picker)
+
+[Arabic](https://arabic.cnn.com/?hpt=header_edition-picker)
+
+[Español](https://cnnespanol.cnn.com/?hpt=header_edition-picker)
+
+ Edition
+
+*   [US](https://us.cnn.com/?hpt=header_edition-picker)
+*   [International](https://edition.cnn.com/?hpt=header_edition-picker)
+*   [Arabic](https://arabic.cnn.com/?hpt=header_edition-picker)
+*   [Español](https://cnnespanol.cnn.com/?hpt=header_edition-picker)
+
+* * *
+
+[Destinations](https://www.cnn.com/travel/destinations)
+
+[Food & Drink](https://www.cnn.com/travel/food-and-drink)
+
+[News](https://www.cnn.com/travel/news)
+
+[Stay](https://www.cnn.com/travel/stay)
+
+[Video](https://www.cnn.com/travel/videos)
+
+* * *
+
+Follow CNN Travel
+*   [](https://facebook.com/cnntravel "Visit us on Facebook")
+*   [](https://twitter.com/cnntravel "Visit us on X")
+*   [](https://instagram.com/cnntravel "Visit us on Instagram")
+
+Download the CNN App
+
+[](https://cnn.onelink.me/PVpf/q9j1odhf)[](https://cnn.onelink.me/PVpf/43qg6lsp)
+
+* * *
+
+*   [US](https://www.cnn.com/us)
+    *   [Crime & Justice](https://www.cnn.com/us/crime-and-justice)
+    *   [Immigration](https://www.cnn.com/us/immigration)
+    *   [Education](https://www.cnn.com/us/education)
+    *   [Transportation](https://www.cnn.com/us/transportation)
+    *   [Race & Identity](https://www.cnn.com/us/race-and-identity)
+
+*   [World](https://www.cnn.com/world)
+    *   [Africa](https://www.cnn.com/world/africa)
+    *   [Americas](https://www.cnn.com/world/americas)
+    *   [Asia](https://www.cnn.com/world/asia)
+    *   [Australia](https://www.cnn.com/world/australia)
+    *   [China](https://www.cnn.com/world/china)
+    *   [Europe](https://www.cnn.com/world/europe)
+    *   [India](https://www.cnn.com/world/india)
+    *   [Middle East](https://www.cnn.com/world/middle-east)
+    *   [United Kingdom](https://www.cnn.com/world/united-kingdom)
+
+*   [Politics](https://www.cnn.com/politics)
+    *   [Elections 2026](https://www.cnn.com/election/2026)
+    *   [Trump](https://www.cnn.com/politics/president-donald-trump-47)
+    *   [Facts First](https://www.cnn.com/politics/fact-check)
+    *   [CNN Polls](https://www.cnn.com/polling)
+    *   [2028 Candidate Tracker](https://www.cnn.com/interactive/politics/2028-presidential-candidates-vis/)
+    *   [Epstein Files](https://www.cnn.com/politics/epstein-files)
+
+*   [Business](https://www.cnn.com/business)
+    *   [Tech](https://www.cnn.com/business/tech)
+    *   [Media](https://www.cnn.com/business/media)
+    *   [Calculators](https://www.cnn.com/business/financial-calculators)
+    *   [Videos](https://www.cnn.com/business/videos)
+
+*   [Markets](https://www.cnn.com/markets)
+    *   [Pre-markets](https://www.cnn.com/markets/premarkets)
+    *   [After-Hours](https://www.cnn.com/markets/after-hours)
+    *   [Fear & Greed](https://www.cnn.com/markets/fear-and-greed)
+    *   [Investing](https://www.cnn.com/business/investing)
+
+*   [Health](https://www.cnn.com/health)
+    *   [Life, But Better](https://www.cnn.com/interactive/life-but-better/)
+    *   [Fitness](https://www.cnn.com/health/life-but-better/fitness)
+    *   [Food](https://www.cnn.com/health/life-but-better/food)
+    *   [Sleep](https://www.cnn.com/health/life-but-better/sleep)
+    *   [Mindfulness](https://www.cnn.com/health/life-but-better/mindfulness)
+    *   [Relationships](https://www.cnn.com/health/life-but-better/relationships)
+
+*   [CNN Underscored](https://www.cnn.com/cnn-underscored)
+    *   [Electronics](https://www.cnn.com/cnn-underscored/electronics)
+    *   [Fashion](https://www.cnn.com/cnn-underscored/fashion)
+    *   [Beauty](https://www.cnn.com/cnn-underscored/beauty)
+    *   [Health & Fitness](https://www.cnn.com/cnn-underscored/health-fitness)
+    *   [Home](https://www.cnn.com/cnn-underscored/home)
+    *   [Reviews](https://www.cnn.com/cnn-underscored/reviews)
+    *   [Deals](https://www.cnn.com/cnn-underscored/deals)
+    *   [Money](https://www.cnn.com/cnn-underscored/money)
+    *   [Gifts](https://www.cnn.com/cnn-underscored/gifts)
+    *   [Travel](https://www.cnn.com/cnn-underscored/travel)
+    *   [Outdoors](https://www.cnn.com/cnn-underscored/outdoors)
+    *   [Pets](https://www.cnn.com/cnn-underscored/pets)
+
+*   [Weather](https://www.cnn.com/weather)
+    *   [Video](https://www.cnn.com/weather/video)
+    *   [Climate](https://www.cnn.com/climate)
+
+*   [Entertainment](https://www.cnn.com/entertainment)
+    *   [Movies](https://www.cnn.com/entertainment/movies)
+    *   [Television](https://www.cnn.com/entertainment/tv-shows)
+    *   [Celebrity](https://www.cnn.com/entertainment/celebrities)
+
+*   [Tech](https://www.cnn.com/business/tech)
+    *   [Innovate](https://www.cnn.com/business/tech/innovate)
+
+*   [Style](https://www.cnn.com/style)
+    *   [Arts](https://www.cnn.com/style/arts)
+    *   [Design](https://www.cnn.com/style/design)
+    *   [Fashion](https://www.cnn.com/style/fashion)
+    *   [Architecture](https://www.cnn.com/style/architecture)
+    *   [Luxury](https://www.cnn.com/style/luxury)
+    *   [Beauty](https://www.cnn.com/style/beauty)
+    *   [Video](https://www.cnn.com/style/videos)
+
+*   [Travel](https://www.cnn.com/travel)
+    *   [Destinations](https://www.cnn.com/travel/destinations)
+    *   [Food & Drink](https://www.cnn.com/travel/food-and-drink)
+    *   [Stay](https://www.cnn.com/travel/stay)
+    *   [Videos](https://www.cnn.com/travel/videos)
+
+*   [Sports](https://www.cnn.com/sports)
+    *   [NFL](https://www.cnn.com/sport/nfl)
+    *   [NBA](https://www.cnn.com/sport/nba)
+    *   [MLB](https://www.cnn.com/sport/mlb)
+    *   [WNBA](https://www.cnn.com/sport/wnba)
+    *   [Golf](https://www.cnn.com/sport/golf)
+    *   [Soccer](https://www.cnn.com/sport/soccer)
+    *   [Tennis](https://www.cnn.com/sport/tennis)
+    *   [Motorsport](https://www.cnn.com/sport/motorsport)
+    *   [College Sports](https://www.cnn.com/sport/college-sports)
+    *   [Olympics](https://www.cnn.com/sport/milan-cortina-winter-olympics-2026)
+    *   [Bleacher Report](https://bleacherreport.com/)
+
+*   [Science](https://www.cnn.com/science)
+    *   [Space](https://www.cnn.com/science/space)
+    *   [Life](https://www.cnn.com/science/life)
+    *   [Unearthed](https://www.cnn.com/science/unearthed)
+
+*   [Climate](https://www.cnn.com/climate)
+    *   [Solutions](https://www.cnn.com/climate/solutions)
+    *   [Weather](https://www.cnn.com/weather)
+
+*   [Ukraine-Russia War](https://www.cnn.com/world/europe/ukraine)
+
+*   [Israel-Hamas War](https://www.cnn.com/world/middleeast/israel)
+
+*   [Watch](https://www.cnn.com/watch)
+    *   [Featured](https://www.cnn.com/watch)
+    *   [Shows & Films](https://www.cnn.com/watch#shows-films)
+    *   [Network TV](https://www.cnn.com/videos/live)
+    *   [Clips](https://www.cnn.com/videos)
+    *   [CNN Headlines](https://www.cnn.com/videos/fast/cnn-headlines)
+    *   [Shows A-Z](https://www.cnn.com/watch#shows-films)
+    *   [CNN 10](https://www.cnn10.com/)
+    *   [CNN TV Schedule](https://www.cnn.com/tv/schedule/cnn)
+
+*   [Listen](https://www.cnn.com/audio)
+    *   [All There Is with Anderson Cooper](https://www.cnn.com/audio/podcasts/all-there-is-with-anderson-cooper)
+    *   [Chasing Life with Dr. Sanjay Gupta](https://www.cnn.com/audio/podcasts/chasing-life)
+    *   [The Assignment with Audie Cornish](https://www.cnn.com/audio/podcasts/the-assignment)
+    *   [Terms of Service with Clare Duffy](https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy)
+    *   [CNN 5 Things](https://www.cnn.com/audio/podcasts/5-things)
+    *   [All CNN Podcasts](https://www.cnn.com/audio)
+
+*   [Games](https://www.cnn.com/games)
+    *   [Daily Crossword](https://www.cnn.com/games/play/cnn-crossword)
+    *   [Jumble Crossword](https://www.cnn.com/games/play/jumble-crossword-daily)
+    *   [Photo Shuffle](https://www.cnn.com/games/play/photo-shuffle)
+    *   [Sudoblock](https://www.cnn.com/games/play/sudoblock)
+    *   [Sudoku](https://www.cnn.com/games/play/daily-sudoku)
+    *   [5 Things Quiz](https://cnn.it/5thingsquiz)
+
+*   [About CNN](https://www.cnn.com/about)
+    *   [Subscribe](https://www.cnn.com/subscription?source=sub_web_footersubnav-link)
+    *   [Help Center](https://help.cnn.com/)
+    *   [Photos](https://www.cnn.com/world/photos)
+    *   [Investigations](https://www.cnn.com/us/cnn-investigates)
+    *   [CNN Profiles](https://www.cnn.com/profiles)
+    *   [CNN Leadership](https://www.cnn.com/profiles/cnn-leadership)
+    *   [CNN Newsletters](https://www.cnn.com/newsletters)
+    *   [Advertise With Us](https://advertising.wbd.com/)
+    *   [Work for CNN](https://careers.wbd.com/cnnjobs)
+
+* * *
+
+Download the CNN App
+
+[](https://cnn.onelink.me/PVpf/q9j1odhf)[](https://cnn.onelink.me/PVpf/43qg6lsp)
+
+[Space and Science](https://www.cnn.com/specials/space-science)
+
+Ad Feedback
+
+[Travel](https://www.cnn.com/travel)4 min read
+
+# A lost continent has been found under Europe
+
+By [![Image 1: Ashley Strickland](https://media.cnn.com/api/v1/images/stellar/prod/140926154041-ashley-strickland-profile-image.jpg?q=x_2,y_0,h_898,w_1596,c_crop/h_270,w_480/c_thumb,g_face,w_50,h_50)](https://www.cnn.com/profiles/ashley-strickland-profile)[Ashley Strickland](https://www.cnn.com/profiles/ashley-strickland-profile)
+
+Updated Sep 23, 2019
+
+Updated Sep 23, 2019, 10:49 PM ET
+
+PUBLISHED Sep 23, 2019, 4:30 PM ET
+
+Volcanoes
+
+[See all topics](https://www.cnn.com/follow)
+
+[Download app](https://cnn.onelink.me/PVpf/gnnjevm5)
+
+[Email](mailto:?subject=CNN%20content%20share&body=Check%20out%20this%20article%3A%0Ahttps%3A%2F%2Fwww.cnn.com%2F2019%2F09%2F23%2Fworld%2Flost-continent-europe-scn-trnd "Share with email")Copy link Post to X Post to Facebook Post to Threads
+
+ Link Copied! 
+
+[Add CNN on Google](https://www.google.com/preferences/favorites?q=cnn.com)
+
+![Image 2: LEORANI, NEPAL - MARCH 22:  First light hits the Himalayas as Prince Harry watches the sun rise after spending the night in the Himalayan  hilltop village of Leorani on day four of his visit to Nepal on March 22, 2016 in Leorani, Nepal. Prince Harry is on a five day visit to Nepal, his first official tour of the country.  (Photo by Chris Jackson - Pool/Getty Images)](https://media.cnn.com/api/v1/images/stellar/prod/190923224124-himalayas-beauty-shot-getty.jpg?q=x_2,y_114,h_1228,w_2182,c_crop)
+
+Video Ad Feedback
+
+Tectonic plates created some of the world's greatest wonders 
+
+ 1:15  • Source: [CNN](https://www.cnn.com/)
+
+![Image 3: LEORANI, NEPAL - MARCH 22:  First light hits the Himalayas as Prince Harry watches the sun rise after spending the night in the Himalayan  hilltop village of Leorani on day four of his visit to Nepal on March 22, 2016 in Leorani, Nepal. Prince Harry is on a five day visit to Nepal, his first official tour of the country.  (Photo by Chris Jackson - Pool/Getty Images)](https://media.cnn.com/api/v1/images/stellar/prod/190923224124-himalayas-beauty-shot-getty.jpg?q=x_2,y_114,h_1228,w_2182,c_crop/w_860)
+
+Tectonic plates created some of the world's greatest wonders
+
+ 1:15 
+
+ Let's never stop exploring 12 videos
+
+![Image 4: LEORANI, NEPAL - MARCH 22:  First light hits the Himalayas as Prince Harry watches the sun rise after spending the night in the Himalayan  hilltop village of Leorani on day four of his visit to Nepal on March 22,

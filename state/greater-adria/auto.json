@@ -24,15 +24,16 @@
    "note": "written by Claude from the sources"
   },
   "factcheck": {
-   "status": "done",
-   "at": "2027-01-02T02:23:56.760Z",
-   "request": null,
+   "status": "waiting",
+   "at": "2027-01-02T06:38:37.670Z",
+   "request": "Rewrite from the start. The script begins in the middle of the story and never says the name Greater Adria. Open cold with one clear picture: a continent the size of Greenland lies under Europe, and say its name in the first 20 seconds. Tell it in order: what geologists could not explain in the mountains, who found the answer and how (names, years and numbers from the sources), how the land broke from Africa, sailed, sank and was scraped off, where you can stand on its rocks today, what is still moving. Every scene must add a new fact from the sources; no repeated puzzle, jigsaw, vase, dance or bulldozer comparisons. End on one strong line.",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1414 words · ⚠ 1 unconfirmed points, see the fact check",
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2027-01-02T02:25:12.214Z"
+   "status": "rejected",
+   "at": "2027-01-02T06:38:37.610Z",
+   "note": "Rewrite from the start. The script begins in the middle of the story and never says the name Greater Adria. Open cold with one clear picture: a continent the size of Greenland lies under Europe, and say its name in the first 20 seconds. Tell it in order: what geologists could not explain in the mountains, who found the answer and how (names, years and numbers from the sources), how the land broke from Africa, sailed, sank and was scraped off, where you can stand on its rocks today, what is still moving. Every scene must add a new fact from the sources; no repeated puzzle, jigsaw, vase, dance or bulldozer comparisons. End on one strong line."
   },
   "voice": {
    "status": "todo"
@@ -117,7 +118,12 @@
    "at": "2027-01-02T02:23:56.760Z",
    "stage": "factcheck",
    "note": "🤖 FREE AI (openrouter/nvidia/nemotron-3-ultra-550b-a55b:free), not Claude: 1414 words · ⚠ 1 unconfirmed points, see the fact check"
+  },
+  {
+   "at": "2027-01-02T06:38:37.610Z",
+   "stage": "approve_script",
+   "note": "Rewrite from the start. The script begins in the middle of the story and never says the name Greater Adria. Open cold with one clear picture: a continent the size of Greenland lies under Europe, and say its name in the first 20 seconds. Tell it in order: what geologists could not explain in the mountains, who found the answer and how (names, years and numbers from the sources), how the land broke from Africa, sailed, sank and was scraped off, where you can stand on its rocks today, what is still moving. Every scene must add a new fact from the sources; no repeated puzzle, jigsaw, vase, dance or bulldozer comparisons. End on one strong line."
   }
  ],
- "updated": "2027-01-02T02:25:12.214Z"
+ "updated": "2027-01-02T06:38:37.670Z"
 }
