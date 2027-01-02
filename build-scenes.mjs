@@ -9,7 +9,7 @@
 //      "g:era" {era:{label,pos,left,right,title}} · "g:timeline" {timeline:[[a,b],..], hi} · "g:quote" {quote:{text,by}} · "g:num" {num} · "g:end"
 //   extras on pictures: note: "CAPTION" · num: {big, unit, note, to} (left panel over the picture) · pos: "50% 20%"
 // Chapter cards (LAYER I…) come from research/outline.json "chapters"; the title card closes scene 01.
-import { writeFileSync, mkdirSync, readFileSync, existsSync, copyFileSync, readdirSync } from "node:fs";
+import { writeFileSync, mkdirSync, readFileSync, existsSync, copyFileSync, readdirSync, rmSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, dirOf, readJson } from "./lib.mjs";
@@ -161,6 +161,7 @@ ${shots.map(shotJs).join(",\n")}
 </html>
 `;
   const lines = [];
+  if (keys.length && !only.length) for (const f of readdirSync(out)) if (/^scene-\d\d\.html$/.test(f) && !keys.includes(f.slice(6, 8))) rmSync(path.join(out, f)); // scenes no longer in the plan: else they are rendered after the ending
   for (const n of keys) {
     const b = build(n);
     lines.push(`${n}: ${b.shots.length} shots / ${b.total}s (avg ${(b.total / b.shots.length).toFixed(1)}s)`);

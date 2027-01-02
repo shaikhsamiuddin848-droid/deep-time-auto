@@ -33,6 +33,8 @@ jobs:
           # a small update from the PC (patch.tgz) that is newer than the project goes over it
           last=$(gh release view "dt-$s" -R "${{ github.repository }}" --json assets -q '[.assets[] | select(.name=="patch.tgz" or .name=="project.tgz")] | sort_by(.updatedAt) | last | .name' 2>/dev/null || true)
           if [ -n "$ok" ] && [ "$last" = patch.tgz ]; then gh release download "dt-$s" -p patch.tgz --clobber -R "${{ github.repository }}"; tar xzf patch.tgz; rm patch.tgz; echo "small update applied"; fi
+          # a shortened video: old scene files that are not in the plan any more must not be rendered
+          e=$(ls projects/*/"$s"/edit.json 2>/dev/null | head -1 || true); if [ -n "$ok" ] && [ -n "$e" ]; then node -e 'const fs=require("fs"),[e,d]=process.argv.slice(1),k=Object.keys(JSON.parse(fs.readFileSync(e,"utf8")).scenes||{});if(k.length&&fs.existsSync(d))for(const f of fs.readdirSync(d))if(/^scene-\d\d\.html$/.test(f)&&!k.includes(f.slice(6,8))){fs.rmSync(d+"/"+f);console.log("old scene removed:",f)}' "$e" "graphics/compositions/$s"; fi
       - name: Keys (only for this run, never committed)
         env:
           AI33_API_KEY: '${{ secrets.AI33_API_KEY }}'

@@ -312,7 +312,7 @@ export async function waitRender(slug, { maxHours = 5 } = {}) {
 
 // ---------------------------------------------------------------- GitHub Actions job (pipeline.yml): one video, PC off
 // small update from the PC (LIGHT=1, tools/send.mjs … light): only text files and files newer than the cloud's project.tgz; pipeline.yml unpacks patch.tgz over the project.
-// Use it when pictures already in the cloud only change places. It cannot delete files: dropped scenes need the full upload.
+// Use it when pictures already in the cloud only change places. It cannot delete files, but pipeline.yml removes scene files that are no longer in edit.json.
 function packPatch(slug) {
   const rel = release(slug), base = (gh(`/releases/${rel.id}/assets?per_page=100`) || []).find((a) => a.name === "project.tgz");
   if (!base) return false;
