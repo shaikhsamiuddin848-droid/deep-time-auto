@@ -25,14 +25,14 @@
   },
   "factcheck": {
    "status": "done",
-   "at": "2027-01-02T05:57:08.153Z",
+   "at": "2027-01-02T06:58:52.742Z",
    "note": "🤖 FREE AI (gemini/gemini-3-flash-preview), not Claude: 3375 words",
    "request": null,
    "error": null
   },
   "approve_script": {
    "status": "done",
-   "at": "2027-01-02T05:57:08.156Z",
+   "at": "2027-01-02T06:58:52.744Z",
    "note": "approved by Claude after a full rewrite",
    "error": null,
    "request": null
@@ -41,7 +41,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T12:25:22.558Z",
-   "at": "2027-01-02T05:57:08.157Z",
+   "at": "2027-01-02T06:58:52.745Z",
    "note": "run on the PC (repo secret AI33_API_KEY missing)",
    "result": {
     "credits": 0,
@@ -54,7 +54,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T13:05:01.150Z",
-   "at": "2027-01-02T05:57:08.160Z",
+   "at": "2027-01-02T06:58:52.747Z",
    "result": {
     "photos": 168,
     "searched": 60
@@ -67,7 +67,7 @@
    "status": "done",
    "error": null,
    "started": "2026-12-31T13:18:13.480Z",
-   "at": "2027-01-02T05:57:08.161Z",
+   "at": "2027-01-02T06:58:52.749Z",
    "note": null,
    "result": {
     "ai": 24,
@@ -80,54 +80,45 @@
   },
   "plan": {
    "status": "done",
-   "at": "2027-01-02T05:57:08.162Z",
+   "at": "2027-01-02T06:58:52.750Z",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 165 shots · 21.1 min · real 46% · AI 24% · graphics 1% · stock 29% · 28 video clips (real ≥ 33% required)",
    "request": null,
    "error": null
   },
   "draft": {
-   "status": "done",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-02T06:48:01.604Z",
-   "started": "2027-01-02T06:00:29.618Z",
-   "result": {
-    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-oldest-ice/draft-preview.mp4",
-    "realPct": 86,
-    "aiPct": 7,
-    "warnings": 16,
-    "summary": "133 shots · 11.4 min · real 86% · AI 7% · graphics 1% · stock 6% · 9 video clips (real ≥ 33% required)"
-   },
-   "seconds": 2851
+   "at": "2027-01-02T06:58:52.751Z"
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-02T06:48:01.605Z"
+   "at": "2027-01-02T06:58:52.752Z"
   },
   "delivery": {
    "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-02T05:57:08.167Z"
+   "at": "2027-01-02T06:58:52.753Z"
   },
   "mix": {
    "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-02T05:57:08.168Z"
+   "at": "2027-01-02T06:58:52.754Z"
   },
   "finish": {
    "status": "todo",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-02T05:57:08.169Z"
+   "at": "2027-01-02T06:58:52.756Z"
   }
  },
  "log": [
@@ -277,5 +268,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 165 shots · 21.1 min · real 46% · AI 24% · graphics 1% · stock 29% · 28 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-02T06:48:01.605Z"
+ "updated": "2027-01-02T06:58:52.756Z"
 }
