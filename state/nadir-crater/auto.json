@@ -100,28 +100,47 @@
    "seconds": 2473
   },
   "approve_draft": {
-   "status": "waiting",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-02T05:59:51.143Z"
+   "at": "2027-01-02T06:05:28.000Z",
+   "note": "approved online: checked: 11:03, pictures match, no old scenes"
   },
   "delivery": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-02T05:17:49.704Z"
+   "at": "2027-01-02T06:17:49.279Z",
+   "started": "2027-01-02T06:05:28.063Z",
+   "result": {
+    "where": "cloud",
+    "run": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/actions/runs/53257973321"
+   },
+   "seconds": 740
   },
   "mix": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-02T05:17:49.707Z"
+   "at": "2027-01-02T06:17:49.278Z",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)",
+   "result": {
+    "file": "output/deep-time/nadir-crater.mp4"
+   }
   },
   "finish": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
-   "at": "2027-01-02T05:17:49.710Z"
+   "at": "2027-01-02T06:17:53.597Z",
+   "started": "2027-01-02T06:17:49.280Z",
+   "result": {
+    "descriptionChars": 2233,
+    "chapters": 8,
+    "pinnedComments": 1,
+    "thumbs": 2
+   },
+   "seconds": 3
   }
  },
  "log": [
@@ -264,7 +283,17 @@
    "at": "2026-12-31T17:07:28.502Z",
    "stage": "plan",
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 182 shots · 22.7 min · real 71% · AI 11% · graphics 1% · stock 17% · 25 video clips (real ≥ 33% required)"
+  },
+  {
+   "at": "2027-01-02T06:05:28.000Z",
+   "stage": "approve_draft",
+   "note": "approved online: checked: 11:03, pictures match, no old scenes"
+  },
+  {
+   "at": "2027-01-02T06:17:49.278Z",
+   "stage": "mix",
+   "note": "mixed in the cloud (-14 LUFS, no watermark)"
   }
  ],
- "updated": "2027-01-02T05:59:51.143Z"
+ "updated": "2027-01-02T06:17:53.597Z"
 }

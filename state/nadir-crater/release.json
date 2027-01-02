@@ -1,5 +1,8 @@
 {
  "draftPreview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-nadir-crater/draft-preview.mp4",
  "repo": "shaikhsamiuddin848-droid/deep-time-auto",
- "tag": "dt-nadir-crater"
+ "tag": "dt-nadir-crater",
+ "renderStarted": "2027-01-02T06:06:00.520Z",
+ "quality": "delivery",
+ "final": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-nadir-crater/nadir-crater.mp4"
 }

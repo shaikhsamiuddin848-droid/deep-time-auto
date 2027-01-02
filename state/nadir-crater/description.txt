@@ -6,11 +6,13 @@ Scenes of the distant past are AI reconstructions based on the scientific papers
 
 Chapters:
 0:00 The Ghost in the Data
-1:07 The Guinea Plateau
-4:32 The Ghost In The Data
-11:39 The Moment Of Impact
-16:25 The 3d Reveal
-19:49 The Binary Hypothesis
+1:07 The Hidden Scar
+3:23 The Rock
+4:31 The Wave
+5:39 The Same Day?
+6:59 The 3d Reveal
+8:06 One Stick Of Rock
+9:15 The Missing Craters
 
 Sources:
 - Nicholson et al. 2022, Science Advances (Discovery of Nadir Crater): https://www.science.org/doi/10.1126/sciadv.abn3096
@@ -22,9 +24,9 @@ Sources:
 
 Credits:
 Music: "Dark Fog", "Deep Haze", "Dreams Become Real", "Ossuary 1 - A Beginning", "The Descent" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)
-Photos: 80 real photos from Wikimedia Commons by 60 photographers and institutions (Public domain, CC BY-SA 3.0, CC BY 4.0, CC BY-SA 4.0, CC BY-SA 2.5, CC BY 2.0); full list with links in the pinned comment.
-Stock footage: 15 clips, InOldNews / Pixabay, Felix-Mittermeier / Pixabay, adege / Pixabay, GodrayTV / Pixabay, thenickmurphy / Pixabay, Oleh_77 / Pixabay, LAWJR / Pixabay, samirsmier / Pixabay, Mario_Krimer / Pixabay, ChristianBodhi / Pixabay, NickyPe / Pixabay, useche360 / Pixabay, Gylfi / Pixabay, YakupIpek / Pixabay, Kost9n4 / Pixabay.
-AI reconstructions (15 stills, tagged on screen): FLUX on Kaggle, based on the papers above. No real person is AI-generated.
+Photos: 39 real photos from Wikimedia Commons by 34 photographers and institutions (CC BY-SA 3.0, CC BY 4.0, Public domain, CC BY-SA 2.5, CC BY-SA 4.0, CC0); full list with links in the pinned comment.
+Stock footage: 7 clips, thenickmurphy / Pixabay, Oleh_77 / Pixabay, LAWJR / Pixabay, Mario_Krimer / Pixabay, Vimeo-Free-Videos / Pixabay, Kost9n4 / Pixabay, Ronin_Studio_Munich / Pixabay.
+AI reconstructions (17 stills, tagged on screen): FLUX on Kaggle, based on the papers above. No real person is AI-generated.
 
 DEEP TIME: the Earth you never knew. Voiceover documentaries about the discoveries that rewrote our planet's past.
 
