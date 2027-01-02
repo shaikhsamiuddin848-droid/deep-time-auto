@@ -1,0 +1,62 @@
+{
+ "slug": "great-oxidation",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T06:56:25.622Z",
+   "at": "2027-01-02T06:58:16.478Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 109
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T06:58:16.478Z",
+   "at": "2027-01-02T06:58:17.759Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T06:58:17.760Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T06:58:17.760Z"
+}

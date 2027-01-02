@@ -1,0 +1,58 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Great Oxidation Event",
+  "url": "https://en.wikipedia.org/wiki/Great_Oxidation_Event",
+  "file": "wiki-Great_Oxidation_Event.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Banded iron formation",
+  "url": "https://en.wikipedia.org/wiki/Banded_iron_formation",
+  "file": "wiki-Banded_iron_formation.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Great Oxidation Event: More oxygen through multicellularity",
+  "url": "https://www.sciencedaily.com/releases/2013/01/130117084856.htm",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Evidence of Earliest Oxygen-Breathing Life on Land Discovered",
+  "url": "http://www.livescience.com/16714-oxygen-breathing-life-chromium.html",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Evolution of Minerals",
+  "url": "http://www.scientificamerican.com/article.cfm?id=evolution-of-minerals",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Oxygen oasis in Antarctic lake reflects Earth in distant past",
+  "url": "https://www.sciencedaily.com/releases/2015/09/150901140759.htm",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Breathing Easy Thanks to the Great Oxidation Event",
+  "url": "http://www.scientificamerican.com/podcast/episode/breathing-easy-thanks-to-great-oxid-09-04-13/",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Banded Iron Formation | Western Australian Museum",
+  "url": "http://museum.wa.gov.au/research/collections/earth-and-planetary-sciences/rock-collection/banded-iron-formation",
+  "file": "web-8.md"
+ }
+]
