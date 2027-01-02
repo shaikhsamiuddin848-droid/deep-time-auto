@@ -1,0 +1,1508 @@
+You are the writer and fact checker for the faceless YouTube documentary channel DEEP TIME (@DeepTimeDocs): voiceover-only films about Earth's lost past and the discoveries that revealed it.
+TOPIC: The Toba eruption and the human bottleneck
+ANGLE: the 74,000-year eruption, the bottleneck idea, and newer evidence that people came through fine
+WORKING TITLE: We Were Wrong About the Volcano That Nearly Ended Humanity
+Below: the channel rules, and the RAW SOURCES (Wikipedia + the papers, agencies and museum pages they cite).
+
+YOUR JOB: write the full narration of a 9–11 minute documentary, using ONLY facts in the RAW SOURCES.
+- 9–12 scenes (aim 11). Each scene = ONE paragraph of spoken narration, ~120–160 words; the last scene ~70 words. TOTAL 1,380–1,640 words (the voice reads ~150 words a minute; the video must stay UNDER 12 minutes). One strong story, no filler.
+- Structure: cold open (first 30 s: drop into the past world + ONE impossible true fact + the question; no greeting) → the world as it was (second person allowed: "If you stood here 90 million years ago…") → how we found out (first clue → the people/expedition → the core/fossil/scan → the paper, real scientists named) → what it changed ("we were wrong about…": old idea vs new evidence; where scientists still argue, give both sides) → today's stake → a quiet memorable last line (at most one short subscribe line).
+- A fresh question or reveal every 1–2 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
+- American spelling; miles/feet/°F first with metric after; "million years ago" spelled out; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
+- Title: ≤ 60 characters, honest curiosity ("When ___ Was ___", "We Were Wrong About ___", "What They Found Inside ___", "The ___ That Shouldn't Exist"); never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS / emoji.
+- CHAPTERS: 4–6 chapter cards ("LAYER I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (fossils, cores, ships, sites, museum specimens, maps, the real scientists' institutions; never a different site posing as this one).
+- RENDERS: 16–28 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: past landscapes, extinct animals, deep sea, cut-aways, ice-sheet interiors, the moment of an event. NEVER a real or named person (no scientists, explorers, crews' faces); anonymous prehistoric people only as silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
+- SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+2: …
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+1 | other-name | prompt
+(scene number | name | prompt; 16–28 lines)
+<<<SOURCES>>>
+- Author et al. YEAR, Journal (what it showed): https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: 5.96–5.33 million years ago"), what you changed from the draft and why, and what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Deep Time: channel rules
+
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
+New faceless Earth-discovery channel, set up 2026-12-09 from the niche study in `channels/_research/discovery-niche.md` (New Nature, Astrum Earth, Mr. Science: ~1M+ median views with honest curiosity titles and cinematic visuals). Read `profile.json` first.
+
+## Lane (vs. Strange Earth)
+- **Deep Time = Earth's lost past and the discoveries that revealed it**: past worlds, ancient climates, giant animals, impacts, ice ages, oldest rocks/ice/water, lost land, mass extinctions, early humans' world (never real named people).
+- **Strange Earth = strange real places as they are today.** If a topic sits on both topic lists, it is made on one channel only (check both `topics.md` before starting).
+
+## Format (fixed)
+- **Voiceover only.** No AI avatar, no presenter, no talking head, no split-screen host (user decision 2026-12-09).
+- **25–35 min**, script **3,000–5,000 words** (aim ~4,000). Never pad: if the story runs out at 22 min, add a second discovery thread, not filler.
+- 1920×1080, calm British narrator (ai33 **George**, see profile), slow premium pace, a cut every **5–7 s**.
+- One video a week at most; quality over quantity.
+
+## Script structure
+1. **Cold open (0:00–0:30)**: drop straight into the place/past world + one "impossible" true fact + the question. No "Welcome to Deep Time", no channel intro, no "in this video".
+2. **The world as it was** (immersive, second person allowed: "If you stood here 90 million years ago…").
+3. **How we found out**: the discovery story in order (first clue → the people/expedition → the drill core / fossil / scan → the paper). Real scientists are named and quoted from their papers/interviews; they are never AI-drawn.
+4. **What it changed** ("We were wrong about…"): the old idea vs the new evidence. Where scientists still argue, say so and give both sides.
+5. **Today's stake**: why it matters now (climate, sea level, a new expedition, a race, a risk). End on a quiet, memorable line, then a one-line subscribe ask at most.
+- 5–8 chapters, each with a chapter card. Every 2–3 min a fresh question or reveal to keep retention.
+- **Every claim true and sourced** (paper, agency, museum). Numbers checked twice. Use "scientists think / the evidence suggests" where it isn't settled. No made-up quotes, no invented "NASA said".
+- AI text via OmniRoute (`npm run llm`) is a draft only; Claude checks every fact and every line against these rules.
+
+## Titles
+- Honest curiosity, short (≤ ~60 chars). Winning formats:
+  - "When Antarctica Was a Jungle" / "When the Mediterranean Dried Up"
+  - "We Were Wrong About Megalodon"
+  - "What They Found Inside the Oldest Ice on Earth"
+  - "The Crater That Shouldn't Exist"
+- **Never**: NASA CONFIRMED, SHOCKING, BREAKING, UNREAL, WATCH NOW, "scientists are terrified", all caps, emoji, fake urgency, claims the video doesn't prove.
+- "(4K)" or "(No AI narration)" are not used: the visuals include AI renders and we say so.
+
+## Thumbnails
+- One big cinematic visual (a photoreal past-world render or a striking real photo), dark obsidian edges.
+- **2–4 words** in wide-spaced **Cinzel**, limestone white, one word in lichen green; optional tiny Plex Mono era tag ("66 MILLION YEARS AGO").
+- No arrows, red circles, news bars, logos (NASA/CNN/etc.), shocked faces, real people. Premium and quiet beats loud.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Visuals
+- **At least a third real material**: expedition/ship footage, fossils, cores, dig sites, NASA/NOAA/USGS/NSF imagery, museum photos, maps (`npm run archive`, agency media libraries; credits in `projects/deep-time/<video>/footage/credits.json`).
+- **AI renders** (`npm run kaggle`) for the past and the unseeable: ancient landscapes, extinct animals, cut-aways, deep sea, ice-sheet interiors. Photoreal, nature-documentary framing. Tag **AI RECONSTRUCTION** small in a corner when a render could pass for a photo.
+- **Never AI-generate real people** (scientists, explorers, any named person). Anonymous prehistoric humans only from behind/silhouette, never presented as a specific individual.
+- Stock (`npm run footage`) only when it honestly matches what is said (generic ocean/ice/rock is fine with general narration; never stock of a different site posing as the real one).
+- No fake news bars, LIVE tags, channel logos of real broadcasters or agencies over footage.
+- Vary shot types: render, real photo, map/globe, core-sample cut-away, era strip, big number, real footage — never two of the same in a row for long.
+
+## Look (must stay distinct, see `channels/STYLES.md`)
+- Colours: obsidian black, basalt grey, limestone white, **lichen green** accent, iron-oxide red only for danger/extinction moments.
+- Fonts: Cinzel (titles, wide-spaced), IBM Plex Sans (text), IBM Plex Mono (eras, numbers, data).
+- Signature graphics: **era strip** (geologic-time ribbon with sliding marker), **core sample** cut-away, **then/now globe**, **LAYER I** chapter cards with a strata wipe, Plex Mono count-ups.
+- Never reuse another channel's cards: no DOC cards, no Strange Earth pin tags/parchment, no Last Light CHAPTER cards, no Impact Desk paper.
+
+## Audio
+- Voice: ai33 George (`elevenlabs_JBFqnCBsd6RMkjVDRZzb`), speed 1.0. Check credits before voicing a 4,000-word script.
+- Music: own set in `music/deep-time/` (ambient wonder / slow cinematic / low tension), −20 dB under voice, switch per chapter with 4 s crossfades. Licensed only (Epidemic Sound or CC BY with credit).
+- Light SFX only (wind, water, distant rumble) under renders; no whooshes on every cut.
+- Final loudness −14 LUFS; captions `.srt` delivered with the video.
+
+## Publishing
+- Description: 2-line hook (no clickbait), chapters, **sources** (papers with year, agencies, museums), footage/photo credits, music credit, AI disclosure line + footer from profile.json.
+- Tick YouTube's "altered or synthetic content" box when AI renders are realistic.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Youngest Toba eruption
+https://en.wikipedia.org/wiki/Youngest_Toba_eruption
+
+Youngest Toba eruption
+https://en.wikipedia.org/wiki/Youngest_Toba_eruption
+
+The Toba eruption (also called the Toba supereruption and the Youngest Toba eruption) was a large volcanic eruption that occurred around 74,000 years ago during the Late Pleistocene, at the site of present-day Lake Toba in Sumatra, Indonesia. It was the last in a series of at least four caldera-forming eruptions there, the earlier known caldera having formed about 1.2 million years ago. The eruption had an estimated volcanic explosivity index of 8, making it the largest known explosive volcanic eruption in the Quaternary and one of the largest known explosive eruptions in the Earth's history.
+
+
+== Eruption ==
+
+
+=== Chronology ===
+The pattern of ash deposits suggests that the eruption occurred during the northern summer because only the summer monsoon could have deposited Toba ashfall in the South China Sea. The eruption lasted perhaps 9 to 14 days. The most recent two high-precision argon–argon datings place the eruption at 73,880 ± 320 and 73,700 ± 300 years ago. Five distinct magma bodies were activated within a few centuries before the eruption. The eruption commenced with small and limited air-fall and was directly followed by the main phase of ignimbrite flows. The ignimbrite phase is characterized by low eruption fountain, but co-ignimbrite column developed on top of pyroclastic flows reached a height of 32 km (20 mi). Petrological constraints on sulfur emission yielded a wide range from 1×1013 to 1×1015 g, depending on the existence of separate sulfur gas in the magma chamber. The lower end of the estimate is related to the low solubility of sulfur in the magma. Ice core records estimate the sulfur emission on the order of 1×1014 g.
+
+
+=== Effects ===
+Bill Rose and Craig Chesner of Michigan Technological University estimate that the total amount of material released in the eruption was at least 2,800 km3 (670 cu mi)—about 2,000 km3 (480 cu mi) of ignimbrite that flowed over the ground, and approximately 800 km3 (190 cu mi) that fell as ash mostly to the west. However, as more outcrops become available, the most recent estimate of eruptive volume is 3,800 km3 (910 cu mi) dense-rock equivalent, of which 1,800 km3 (430 cu mi) was deposited as ash fall and 2,000 km3 (480 cu mi) as ignimbrite, making the eruption the largest during the Quaternary period. Previous volume estimates have ranged from 2,000 km3 (480 cu mi) to 6,000 km3 (1,400 cu mi). Inside the caldera, the maximum thickness of pyroclastic flows is over 600 m (2,000 ft). 
+The outflow sheet originally covered an area of 20,000–30,000 km2 (7,700–11,600 sq mi) with thickness nearly 100 m (330 ft), likely reaching into the Indian Ocean and the Strait of Malacca. The air-fall blanketed the Indian subcontinent in a layer of 5 cm (2.0 in) ash, the Arabian Sea in 1 mm (0.039 in), the South China Sea in 3.5 cm (1.4 in), and Central Indian Ocean Basin in 10 cm (3.9 in). Its horizon of ashfall covered an area of more than 38,000,000 km2 (15,000,000 sq mi) in 1 cm (0.39 in) or more thickness (~7.5% of the Earth's surface). Microscopic glass shards from this eruption have been discovered on the south coast of South Africa, in northwest Ethiopia, in Lake Malawi, and in Lake Chala. In South China, tephra is found in Maar Lake.
+The subsequent collapse formed a caldera that filled with water, creating Lake Toba. The island in the center of the lake is formed by a resurgent dome.
+
+
+=== Climatic effects ===
+
+
+==== Climate at the time of the eruption ====
+Greenland stadial 20 (GS20) is a millennium-long cold event in the north Atlantic Ocean that started around the time of the Toba eruption. The initiation of GS20 is dated to 74.0–74.2 kyr, and the event lasted about 1,500 years. It is the stadial part of Dansgaard–Oeschger event 20 (DO20), commonly explained by an abrupt reduction in the strength of the Atlantic meridional overturning circulation (AMOC). A weaker AMOC caused warming in the Southern Ocean and Antarctica, and this asynchrony is known as bipolar seesaw. The start of the GS20 cooling event corresponds to the start of the Antarctic Isotope Maxima 19 warming event. GS20 was associated with iceberg discharges into the north Atlantic, thus it was also named Heinrich stadial 7a. Heinrich events tend to be longer, colder and with weaker AMOC in the Atlantic Ocean than other DO stadials.
+From 74 to 58 kyr, Earth transitioned from interglacial marine isotope stage (MIS) 5 to glacial MIS 4, experiencing cooling and glacial expansion. This transition is a part of the Pleistocene interglacial-glacial cycle driven by variations in the Earth's orbit. Ocean temperatures cooled by 0.9 °C (1.6 °F), and sea level fell 60 m (200 ft). Northern Hemisphere ice sheets embarked on significant expansion and surpassed the extent of the Last Glacial Maximum in eastern Europe, Northeast Asia and the North American Cordillera. Southern Hemisphere glaciation grew to its maximum extent during MIS 4. Australasia, Africa and Europe were characterized by increasingly cold and arid environments.
+
+
+==== Possible climate records ====
+While the Toba eruption occurred in the backdrop of the rapid climate transitions of GS20 and MIS 4, triggered by changes in ocean currents and insolation, whether the eruption played any role in accelerating these events is debated. South China Sea marine records of climate, sampled at every centennial interval, show 1 °C (1.8 °F) cooling above the Toba ash layer for a thousand years, but the authors concede that it may just be GS20. Arabian Sea marine records confirm that Toba ash occurred after the onset of GS20 but also that GS20 is not colder than GS21 in the records, from which authors conclude that the eruption did not intensify GS20 cooling. Dense sampling of environmental records at every 6–9-year interval in Lake Malawi show no cooling-induced change in lake ecology and in grassy woodlands after the deposition of Toba ash, but cooling-forced aridity killed high-elevation afromontane forests. The Lake Malawi studies suggest that the environmental effects of the eruption were mild and limited to less than a decade in East Africa, but these studies are questioned because of sediment mixing which would have diminished the cooling signal. Environmental records from a Middle Stone Age site in Ethiopia show that a severe drought occurred concurrently with the Toba ash layer, which altered early human foraging behaviours.
+Toba ash records have not been identified in ice core samples. However, four sulfate events in the ice strata are proposed to represent the deposition of aerosols from the Toba eruption. One sulfate event at 73.75–74.16 kyr, which has all the characteristics of the Toba eruption, is among the largest sulfate loadings that have ever been identified. In the ice core records, GS20 cooling was already underway by the time of sulfate deposition; however, a 110-year period of accelerated cooling followed this sulfate event. The authors interpret this acceleration as AMOC weakened by the eruption.
+
+
+==== Climate modeling ====
+The modeled climate effects of the eruption hinges on the mass of sulfurous gases and aerosol microphysical processes. Modeling on an emission of 8.5×1014 g of sulfur, which is 100 times the 1991 Pinatubo sulphur, volcanic winter has a maximum global mean cooling of 3.5 °C (6.3 °F) and returns gradually within the range of natural variability 5 years after the eruption. An initiation of a 1,000-year cold period or ice age is not supported by the model. Two other emission scenarios, 1×1014 g and 1×1015 g, were investigated using simulations provided by the Community Earth System Model, resulting in mean cooling between 2.3 °C (4.1 °F) and 4.1 °C (7.4 °F). A strong decrease in precipitation occurs in the higher emission scenario. Negative temperature anomalies return to less than 1 °C (1.8 °F) within 3 and 6 years for each emission scenario after the eruption. But so far no model can simulate aerosol microphysical processes with sufficient accuracy, empirical constraints from historical eruptions suggest that aerosol size may substantially reduce the magnitude of cooling to less than 1.5 °C (2.7 °F), no matter how much sulfur is emitted.
+
+
+== Toba catastrophe theory ==
+The Toba catastrophe theory holds that the eruption caused a severe global volcanic winter of six to ten years and contributed to a 1,000-year-long cooling episode, resulting in a genetic bottleneck in humans. However, some physical evidence disputes the association with the millennium-long cold event and genetic bottleneck, and some consider the theory disproven.
+
+
+=== History ===
+In 1972, an analysis of human hemoglobins found little variation. Natural genetic mutation would be expected to lead to significant variation within the human population over time. To account for the lack of variation, it was hypothesised that the human population must have been as low as a few thousand, within the last few hundred thousand years. More genetic studies confirmed an effective population on the order of 10,000 for much of human history. Subsequent research on the differences in human mitochondrial DNA sequences dates a rapid growth from a small effective population size of 1,000 to 10,000, sometime between 35 and 65 kyr. Recent research shows the extent of climate change was much smaller than believed by proponents of the theory.
+In 1993, science journalist Ann Gibbons posited that population growth was suppressed by the cold climate of the last Pleistocene Ice Age, possibly exacerbated by the Toba super-eruption which at the time was dated to between 73 and 75 kyr near the beginning of glacial period MIS 4. The subsequent explosive human expansion was believed to be the result of the end of the ice age. Geologist Michael R. Rampino of New York University and volcanologist Stephen Self of the University of Hawaiʻi at Mānoa support her theory. In 1998, anthropologist Stanley H. Ambrose of the University of Illinois Urbana-Champaign used coalescence evidence of some genes to hypothesize that the Toba eruption caused a human population crash to only a few thousand surviving individuals, and the subsequent recovery was suppressed by the global glacial condition of MIS 4 until the climate eventually transitioned to the warmer condition of MIS 3 about 60,000 years ago, during which rapid human population expansion occurred.
+
+
+=== Possible effects on Homo ===
+At least two other Homo lineages, H. neanderthalensis and Denisovans, survived the Toba eruption and subsequent MIS 4 ice age, as their latest presence is dated to c. 40 kyr, and c. 55 kyr. Other lineages, including H. floresiensis and H. luzonensis, may have also survived through the eruption. More recently, reconstructions of human demographic history using whole-genome sequencing and discoveries of archaeological cultures within the ash layer add further light to how humans had fared during the eruption and the following GS20 and MIS 4 ice age.
+
+
+==== Human demographic history ====
+Recent analyses apply Markov models to the complete set of genetic material to infer human population history. In non-African populations, studies recover a long-term steep decline in numbers starting 200 kyr and reaching the lowest point around 40–60 kyr. During this bottleneck non-African populations experienced 5- to 15-fold reduction, with an effective population size of 1,000–3,000 individuals by 50 kyr, consistent with the earliest mtDNA studies. This severe non-African contraction is consistent with a founder effect caused by Out-of-Africa dispersal. As a small group with a size of a few thousand people migrated from the African continent into the Near East, the drastic reduction in numbers imprinted on non-African genomic diversity. Genetic analysis identified 56 selective sweeps related to cold adaptations in non-African populations, of which 31 sweeps occurred during 72–97 kyr. This event of closely timed selections is named the "Arabian Standstill" and may have been caused by the severe cold, arid conditions from the onset of MIS 4 and exacerbated by the Toba super-eruption.
+African populations experienced a slightly earlier, milder bottleneck and recovered earlier. Estimated effective population size based on samples from the Luhya and Maasai people attained their lowest numbers around 70–80 kyr, while those from the Yoruba people reached a nadir around 50 kyr, though the long-term declining trend already started before 200 kyr. The estimated remaining effective population sizes are around 10,000 individuals, larger than the estimated non-African size during their bottleneck. Unlike the non-African populations, there is no consensus as to the cause of the African bottleneck. Proposed causes include climatic deterioration (from MIS 5, Toba eruption, GS20 and/or MIS 4), reduction in substructure across African populations, and founder effects from the dispersal within Africa.
+Earlier genetic analysis of Alu sequences across the entire human genome has shown that the effective human population size was less than 26,000 at 1.2 million years ago; possible explanations for the low population size of human ancestors may include repeated population crashes or periodic replacement events from competing Homo subspecies. Whole-genome analysis similarly recovers very low African population sizes around 1 million years ago. This 1 million year old bottleneck is thought to have been caused by severe ice age MIS 22 which marked the mid-Pleistocene climate transition with widespread aridity across Africa.
+
+
+==== Archaeological studies ====
+Other research has cast doubt on an association between the Toba eruption and a genetic bottleneck. For example, ancient stone tools at the Jurreru Valley in southern India (Andhra Pradesh) were found above and below a thick layer of ash from the eruption and were very similar across these layers, suggesting that the dust clouds from the eruption did not wipe out this local population. However, another site in India, the Middle Son Valley (in Madhya Pradesh), exhibits evidence of a major population decline, and it has been suggested that the abundant springs of the Jurreru Valley may have offered its inhabitants unique protection. 
+At the Jurreru Valley, Middle Paleolithic stone tools below the ash layer are dated by OSL to 77±4 kyr, while the age of stone tools above the ash layer is constrained to be no older than 55 kyr. This age gap is suspected to be caused by the removal of post-eruption sediments or decimation of the local population until re-occupation at 55 kyr. Additional archaeological evidence from southern and northern India also suggests a lack of evidence for effects of the eruption on local populations, causing the authors of the study to conclude, "many forms of life survived the supereruption, contrary to other research which has suggested significant animal extinctions and genetic bottlenecks". 
+However, some researchers have questioned the techniques utilized to date artifacts to the period subsequent to the supervolcano, which also coincides with the disappearance of the Skhul and Qafzeh hominins. Evidence from pollen analysis suggests prolonged deforestation in South Asia, and some researchers posit that the Toba eruption may have forced humans to adopt new adaptive strategies which may have permitted them to replace Neanderthals and "other archaic human species".
+
+
+=== Genetic bottlenecks in other mammals ===
+Some evidence indicates population crashes of other animals after the eruption. The populations of the eastern African chimpanzee, Bornean orangutan, central Indian macaque, gorillas cheetah and tiger, all expanded from very small populations around 55-70 kyr.
+
+
+
+### SOURCE S2: Youngest Toba eruption
+https://en.wikipedia.org/wiki/Youngest_Toba_eruption
+
+Youngest Toba eruption
+https://en.wikipedia.org/wiki/Youngest_Toba_eruption
+
+The Toba eruption (also called the Toba supereruption and the Youngest Toba eruption) was a large volcanic eruption that occurred around 74,000 years ago during the Late Pleistocene, at the site of present-day Lake Toba in Sumatra, Indonesia. It was the last in a series of at least four caldera-forming eruptions there, the earlier known caldera having formed about 1.2 million years ago. The eruption had an estimated volcanic explosivity index of 8, making it the largest known explosive volcanic eruption in the Quaternary and one of the largest known explosive eruptions in the Earth's history.
+
+
+== Eruption ==
+
+
+=== Chronology ===
+The pattern of ash deposits suggests that the eruption occurred during the northern summer because only the summer monsoon could have deposited Toba ashfall in the South China Sea. The eruption lasted perhaps 9 to 14 days. The most recent two high-precision argon–argon datings place the eruption at 73,880 ± 320 and 73,700 ± 300 years ago. Five distinct magma bodies were activated within a few centuries before the eruption. The eruption commenced with small and limited air-fall and was directly followed by the main phase of ignimbrite flows. The ignimbrite phase is characterized by low eruption fountain, but co-ignimbrite column developed on top of pyroclastic flows reached a height of 32 km (20 mi). Petrological constraints on sulfur emission yielded a wide range from 1×1013 to 1×1015 g, depending on the existence of separate sulfur gas in the magma chamber. The lower end of the estimate is related to the low solubility of sulfur in the magma. Ice core records estimate the sulfur emission on the order of 1×1014 g.
+
+
+=== Effects ===
+Bill Rose and Craig Chesner of Michigan Technological University estimate that the total amount of material released in the eruption was at least 2,800 km3 (670 cu mi)—about 2,000 km3 (480 cu mi) of ignimbrite that flowed over the ground, and approximately 800 km3 (190 cu mi) that fell as ash mostly to the west. However, as more outcrops become available, the most recent estimate of eruptive volume is 3,800 km3 (910 cu mi) dense-rock equivalent, of which 1,800 km3 (430 cu mi) was deposited as ash fall and 2,000 km3 (480 cu mi) as ignimbrite, making the eruption the largest during the Quaternary period. Previous volume estimates have ranged from 2,000 km3 (480 cu mi) to 6,000 km3 (1,400 cu mi). Inside the caldera, the maximum thickness of pyroclastic flows is over 600 m (2,000 ft). 
+The outflow sheet originally covered an area of 20,000–30,000 km2 (7,700–11,600 sq mi) with thickness nearly 100 m (330 ft), likely reaching into the Indian Ocean and the Strait of Malacca. The air-fall blanketed the Indian subcontinent in a layer of 5 cm (2.0 in) ash, the Arabian Sea in 1 mm (0.039 in), the South China Sea in 3.5 cm (1.4 in), and Central Indian Ocean Basin in 10 cm (3.9 in). Its horizon of ashfall covered an area of more than 38,000,000 km2 (15,000,000 sq mi) in 1 cm (0.39 in) or more thickness (~7.5% of the Earth's surface). Microscopic glass shards from this eruption have been discovered on the south coast of South Africa, in northwest Ethiopia, in Lake Malawi, and in Lake Chala. In South China, tephra is found in Maar Lake.
+The subsequent collapse formed a caldera that filled with water, creating Lake Toba. The island in the center of the lake is formed by a resurgent dome.
+
+
+=== Climatic effects ===
+
+
+==== Climate at the time of the eruption ====
+Greenland stadial 20 (GS20) is a millennium-long cold event in the north Atlantic Ocean that started around the time of the Toba eruption. The initiation of GS20 is dated to 74.0–74.2 kyr, and the event lasted about 1,500 years. It is the stadial part of Dansgaard–Oeschger event 20 (DO20), commonly explained by an abrupt reduction in the strength of the Atlantic meridional overturning circulation (AMOC). A weaker AMOC caused warming in the Southern Ocean and Antarctica, and this asynchrony is known as bipolar seesaw. The start of the GS20 cooling event corresponds to the start of the Antarctic Isotope Maxima 19 warming event. GS20 was associated with iceberg discharges into the north Atlantic, thus it was also named Heinrich stadial 7a. Heinrich events tend to be longer, colder and with weaker AMOC in the Atlantic Ocean than other DO stadials.
+From 74 to 58 kyr, Earth transitioned from interglacial marine isotope stage (MIS) 5 to glacial MIS 4, experiencing cooling and glacial expansion. This transition is a part of the Pleistocene interglacial-glacial cycle driven by variations in the Earth's orbit. Ocean temperatures cooled by 0.9 °C (1.6 °F), and sea level fell 60 m (200 ft). Northern Hemisphere ice sheets embarked on significant expansion and surpassed the extent of the Last Glacial Maximum in eastern Europe, Northeast Asia and the North American Cordillera. Southern Hemisphere glaciation grew to its maximum extent during MIS 4. Australasia, Africa and Europe were characterized by increasingly cold and arid environments.
+
+
+==== Possible climate records ====
+While the Toba eruption occurred in the backdrop of the rapid climate transitions of GS20 and MIS 4, triggered by changes in ocean currents and insolation, whether the eruption played any role in accelerating these events is debated. South China Sea marine records of climate, sampled at every centennial interval, show 1 °C (1.8 °F) cooling above the Toba ash layer for a thousand years, but the authors concede that it may just be GS20. Arabian Sea marine records confirm that Toba ash occurred after the onset of GS20 but also that GS20 is not colder than GS21 in the records, from which authors conclude that the eruption did not intensify GS20 cooling. Dense sampling of environmental records at every 6–9-year interval in Lake Malawi show no cooling-induced change in lake ecology and in grassy woodlands after the deposition of Toba ash, but cooling-forced aridity killed high-elevation afromontane forests. The Lake Malawi studies suggest that the environmental effects of the eruption were mild and limited to less than a decade in East Africa, but these studies are questioned because of sediment mixing which would have diminished the cooling signal. Environmental records from a Middle Stone Age site in Ethiopia show that a severe drought occurred concurrently with the Toba ash layer, which altered early human foraging behaviours.
+Toba ash records have not been identified in ice core samples. However, four sulfate events in the ice strata are proposed to represent the deposition of aerosols from the Toba eruption. One sulfate event at 73.75–74.16 kyr, which has all the characteristics of the Toba eruption, is among the largest sulfate loadings that have ever been identified. In the ice core records, GS20 cooling was already underway by the time of sulfate deposition; however, a 110-year period of accelerated cooling followed this sulfate event. The authors interpret this acceleration as AMOC weakened by the eruption.
+
+
+==== Climate modeling ====
+The modeled climate effects of the eruption hinges on the mass of sulfurous gases and aerosol microphysical processes. Modeling on an emission of 8.5×1014 g of sulfur, which is 100 times the 1991 Pinatubo sulphur, volcanic winter has a maximum global mean cooling of 3.5 °C (6.3 °F) and returns gradually within the range of natural variability 5 years after the eruption. An initiation of a 1,000-year cold period or ice age is not supported by the model. Two other emission scenarios, 1×1014 g and 1×1015 g, were investigated using simulations provided by the Community Earth System Model, resulting in mean cooling between 2.3 °C (4.1 °F) and 4.1 °C (7.4 °F). A strong decrease in precipitation occurs in the higher emission scenario. Negative temperature anomalies return to less than 1 °C (1.8 °F) within 3 and 6 years for each emission scenario after the eruption. But so far no model can simulate aerosol microphysical processes with sufficient accuracy, empirical constraints from historical eruptions suggest that aerosol size may substantially reduce the magnitude of cooling to less than 1.5 °C (2.7 °F), no matter how much sulfur is emitted.
+
+
+== Toba catastrophe theory ==
+The Toba catastrophe theory holds that the eruption caused a severe global volcanic winter of six to ten years and contributed to a 1,000-year-long cooling episode, resulting in a genetic bottleneck in humans. However, some physical evidence disputes the association with the millennium-long cold event and genetic bottleneck, and some consider the theory disproven.
+
+
+=== History ===
+In 1972, an analysis of human hemoglobins found little variation. Natural genetic mutation would be expected to lead to significant variation within the human population over time. To account for the lack of variation, it was hypothesised that the human population must have been as low as a few thousand, within the last few hundred thousand years. More genetic studies confirmed an effective population on the order of 10,000 for much of human history. Subsequent research on the differences in human mitochondrial DNA sequences dates a rapid growth from a small effective population size of 1,000 to 10,000, sometime between 35 and 65 kyr. Recent research shows the extent of climate change was much smaller than believed by proponents of the theory.
+In 1993, science journalist Ann Gibbons posited that population growth was suppressed by the cold climate of the last Pleistocene Ice Age, possibly exacerbated by the Toba super-eruption which at the time was dated to between 73 and 75 kyr near the beginning of glacial period MIS 4. The subsequent explosive human expansion was believed to be the result of the end of the ice age. Geologist Michael R. Rampino of New York University and volcanologist Stephen Self of the University of Hawaiʻi at Mānoa support her theory. In 1998, anthropologist Stanley H. Ambrose of the University of Illinois Urbana-Champaign used coalescence evidence of some genes to hypothesize that the Toba eruption caused a human population crash to only a few thousand surviving individuals, and the subsequent recovery was suppressed by the global glacial condition of MIS 4 until the climate eventually transitioned to the warmer condition of MIS 3 about 60,000 years ago, during which rapid human population expansion occurred.
+
+
+=== Possible effects on Homo ===
+At least two other Homo lineages, H. neanderthalensis and Denisovans, survived the Toba eruption and subsequent MIS 4 ice age, as their latest presence is dated to c. 40 kyr, and c. 55 kyr. Other lineages, including H. floresiensis and H. luzonensis, may have also survived through the eruption. More recently, reconstructions of human demographic history using whole-genome sequencing and discoveries of archaeological cultures within the ash layer add further light to how humans had fared during the eruption and the following GS20 and MIS 4 ice age.
+
+
+==== Human demographic history ====
+Recent analyses apply Markov models to the complete set of genetic material to infer human population history. In non-African populations, studies recover a long-term steep decline in numbers starting 200 kyr and reaching the lowest point around 40–60 kyr. During this bottleneck non-African populations experienced 5- to 15-fold reduction, with an effective population size of 1,000–3,000 individuals by 50 kyr, consistent with the earliest mtDNA studies. This severe non-African contraction is consistent with a founder effect caused by Out-of-Africa dispersal. As a small group with a size of a few thousand people migrated from the African continent into the Near East, the drastic reduction in numbers imprinted on non-African genomic diversity. Genetic analysis identified 56 selective sweeps related to cold adaptations in non-African populations, of which 31 sweeps occurred during 72–97 kyr. This event of closely timed selections is named the "Arabian Standstill" and may have been caused by the severe cold, arid conditions from the onset of MIS 4 and exacerbated by the Toba super-eruption.
+African populations experienced a slightly earlier, milder bottleneck and recovered earlier. Estimated effective population size based on samples from the Luhya and Maasai people attained their lowest numbers around 70–80 kyr, while those from the Yoruba people reached a nadir around 50 kyr, though the long-term declining trend already started before 200 kyr. The estimated remaining effective population sizes are around 10,000 individuals, larger than the estimated non-African size during their bottleneck. Unlike the non-African populations, there is no consensus as to the cause of the African bottleneck. Proposed causes include climatic deterioration (from MIS 5, Toba eruption, GS20 and/or MIS 4), reduction in substructure across African populations, and founder effects from the dispersal within Africa.
+Earlier genetic analysis of Alu sequences across the entire human genome has shown that the effective human population size was less than 26,000 at 1.2 million years ago; possible explanations for the low population size of human ancestors may include repeated population crashes or periodic replacement events from competing Homo subspecies. Whole-genome analysis similarly recovers very low African population sizes around 1 million years ago. This 1 million year old bottleneck is thought to have been caused by severe ice age MIS 22 which marked the mid-Pleistocene climate transition with widespread aridity across Africa.
+
+
+==== Archaeological studies ====
+Other research has cast doubt on an association between the Toba eruption and a genetic bottleneck. For example, ancient stone tools at the Jurreru Valley in southern India (Andhra Pradesh) were found above and below a thick layer of ash from the eruption and were very similar across these layers, suggesting that the dust clouds from the eruption did not wipe out this local population. However, another site in India, the Middle Son Valley (in Madhya Pradesh), exhibits evidence of a major population decline, and it has been suggested that the abundant springs of the Jurreru Valley may have offered its inhabitants unique protection. 
+At the Jurreru Valley, Middle Paleolithic stone tools below the ash layer are dated by OSL to 77±4 kyr, while the age of stone tools above the ash layer is constrained to be no older than 55 kyr. This age gap is suspected to be caused by the removal of post-eruption sediments or decimation of the local population until re-occupation at 55 kyr. Additional archaeological evidence from southern and northern India also suggests a lack of evidence for effects of the eruption on local populations, causing the authors of the study to conclude, "many forms of life survived the supereruption, contrary to other research which has suggested significant animal extinctions and genetic bottlenecks". 
+However, some researchers have questioned the techniques utilized to date artifacts to the period subsequent to the supervolcano, which also coincides with the disappearance of the Skhul and Qafzeh hominins. Evidence from pollen analysis suggests prolonged deforestation in South Asia, and some researchers posit that the Toba eruption may have forced humans to adopt new adaptive strategies which may have permitted them to replace Neanderthals and "other archaic human species".
+
+
+=== Genetic bottlenecks in other mammals ===
+Some evidence indicates population crashes of other animals after the eruption. The populations of the eastern African chimpanzee, Bornean orangutan, central Indian macaque, gorillas cheetah and tiger, all expanded from very small populations around 55-70 kyr.
+
+
+
+### SOURCE S3: Magma 'Pancakes' May Have Fueled Toba Supervolcano
+http://www.livescience.com/48545-toba-supervolcano-layered-sills-reservoir.html
+
+Magma 'Pancakes' May Have Fueled Toba Supervolcano
+http://www.livescience.com/48545-toba-supervolcano-layered-sills-reservoir.html
+
+Title: Magma 'Pancakes' May Have Fueled Toba Supervolcano
+
+URL Source: http://www.livescience.com/48545-toba-supervolcano-layered-sills-reservoir.html
+
+Final URL: https://www.livescience.com/48545-toba-supervolcano-layered-sills-reservoir.html
+
+Published Time: 2014-10-30T20:45:58+00:00
+
+Markdown Content:
+*   ![Image 2](https://cdn.mos.cms.futurecdn.net/flexiimages/udbdr0i8mn1782373796.png)  
+
+Welcome to Live Science club! 
+
+Hi, 
+
+Your membership journey starts here.
+
+Keep exploring and earning more as a member.
+
+[MY ACCOUNT](https://www.livescience.com/my-account)
+
+* * *
+
+![Image 3: Badge picture](https://cdn.mos.cms.futurecdn.net/flexiimages/we0zj6nmet1782302746.svg)
+
+ Earn your first badge 
+
+ Complete any activity to unlock your first badge. 
+
+ Keep earning badges 
+
+ Explore ways to get more involved as a member. 
+
+![Image 4: Live Science Quizzes](https://cdn.mos.cms.futurecdn.net/flexiimages/byf7s2fnsz1782302761.svg)
+
+Live Science Quizzes
+
+Play quick, fun science games
+
+[Explore](https://www.livescience.com/play)
+
+![Image 5: Animal facts](https://cdn.mos.cms.futurecdn.net/flexiimages/8gbdn3mov31782302759.svg)
+
+Animal facts
+
+Learn about the natural world
+
+[Explore](https://www.livescience.com/animals)
+
+![Image 6: Latest space news](https://cdn.mos.cms.futurecdn.net/flexiimages/ajyabqw3lb1782302763.svg)
+
+Latest space news
+
+Read about discoveries from beyond Earth
+
+[Explore](https://www.livescience.com/space)
+
+* * *
+
+ See what you’ve unlocked. 
+
+Explore your membership benefits.
+
+[Explore](https://www.livescience.com/membership)
+
+![Image 7: Go beyond the headlines](https://cdn.mos.cms.futurecdn.net/flexiimages/frnebddrwp1782302907.png)
+
+Go beyond the headlines
+
+Cancel anytime
+
+[Start Browsing](https://www.livescience.com/premium)
+
+* * *
+
+[Sign Out](https://www.livescience.com/48545-toba-supervolcano-layered-sills-reservoir.html)
+
+*   ![Image 8](https://cdn.mos.cms.futurecdn.net/flexiimages/s2qytrzyss1782302992.png)  
+
+Hi, 
+
+Keep exploring with your premium access.
+
+[START BROWSING](https://www.livescience.com/premium)
+
+* * *
+
+ Content 
+
+*   [![Image 9: Science Spotlight](https://cdn.mos.cms.futurecdn.net/flexiimages/f8hyonkiwd1782368195.svg) Science Spotlight](https://www.livescience.com/tag/science-spotlight)
+*   [![Image 10: Interviews](https://cdn.mos.cms.futurecdn.net/flexiimages/cqsxwb5zrf1782368198.svg) Book Excerpts](https://www.livescience.com/tag/book-excerpts)
+*   [![Image 11: Interviews](https://cdn.mos.cms.futurecdn.net/flexiimages/cqsxwb5zrf1782368198.svg) Interviews](https://www.livescience.com/interviews)
+*   [![Image 12: Analysis](https://cdn.mos.cms.futurecdn.net/flexiimages/hmrmsc8jin1782368202.svg) Analysis](https://www.livescience.com/tag/news-analyses)
+*   [![Image 13: Opinion](https://cdn.mos.cms.futurecdn.net/flexiimages/ggdckddshi1782368226.svg) Opinion](https://www.livescience.com/opinion)
+
+* * *
+
+*   [![Image 14: My Account](https://cdn.mos.cms.futurecdn.net/flexiimages/gnsvsxkgc61782368241.svg) My Account](https://www.livescience.com/my-account)
+
+* * *
+
+[Sign Out](https://www.livescience.com/48545-toba-supervolcano-layered-sills-reservoir.html)
+
+![Image 15:  ](https://cdn.mos.cms.futurecdn.net/flexiimages/eicsa1yjst1782286397.png)Read Science without the ads+ exclusive reporting, interviews & more![Image 16:  ](https://cdn.mos.cms.futurecdn.net/flexiimages/eicsa1yjst1782286397.png)
+
+ Discover Pro  Discover Pro 
+
+## Choose your Live Science experience
+
+### Live Science plus
+
+Read more news stories for free, receive our daily newsletter, post comments, play games and earn badges.
+
+[JOIN FREE](https://www.livescience.com/membership)
+### Live Science pro
+
+Unlimited access to our exclusive features, expert analysis and in-depth interviews, all ad-free.
+
+![Image 17](https://cdn.mos.cms.futurecdn.net/flexiimages/xtcqiyatql1786353156.svg)Unlimited, ad-free reading
+
+![Image 18](https://cdn.mos.cms.futurecdn.net/flexiimages/s4im6jpniv1786353165.svg)Exclusive, original reporting
+
+![Image 19](https://cdn.mos.cms.futurecdn.net/flexiimages/2ad9yt2yns1786353173.svg)Scientist interviews and videos
+
+![Image 20](https://cdn.mos.cms.futurecdn.net/flexiimages/2gw4h7m7lb1786353180.svg)Members-only features
+
+[See what’s in pro](https://www.livescience.com/membership)
+
+## Go beyond the headlines with Live Science Pro Go beyond the headlines with Live Science Pro
+
+Rigorously fact-checked science, expert commentary and an ad-free experience built for those who want to go beyond the headlines
+
+[See what’s in Pro](https://www.livescience.com/membership)
+Not ready for Pro? [Join Live Science Plus](https://www.livescience.com/login)
+
+![Image 21: Unlimited, ad-free reading](https://cdn.mos.cms.futurecdn.net/flexiimages/xklpt5dpzi1781856734.svg)
+### Unlimited, ad-free reading
+
+No ads on any Live Science articles. No pop-ups. Full access to everything.
+
+![Image 22: Exclusive content](https://cdn.mos.cms.futurecdn.net/flexiimages/6yz0brmufm1781856982.svg)
+### Exclusive content
+
+Trusted, in-depth, pro-science features that are available only to Pro members.
+
+![Image 23: Scientist interviews and video](https://cdn.mos.cms.futurecdn.net/flexiimages/tr9ymtbal61781856996.svg)
+### Scientist interviews and video
+
+The latest science direct from the most respected people in their fields.
+
+![Image 24: Members-only features](https://cdn.mos.cms.futurecdn.net/flexiimages/etc8kude421781857008.svg)
+### Members-only features
+
+Exclusive newsletter. Members-only area. Early access to content.
+
+1 of 4
+
+![Image 25: Unlimited, ad-free reading](https://cdn.mos.cms.futurecdn.net/flexiimages/xklpt5dpzi1781856734.svg)
+
+### Unlimited, ad-free reading
+
+![Image 26: Exclusive content](https://cdn.mos.cms.futurecdn.net/flexiimages/6yz0brmufm1781856982.svg)
+
+### Exclusive content
+
+![Image 27: Scientist interviews and video](https://cdn.mos.cms.futurecdn.net/flexiimages/tr9ymtbal61781856996.svg)
+
+### Scientist interviews and video
+
+![Image 28: Members-only features](https://cdn.mos.cms.futurecdn.net/flexiimages/etc8kude421781857008.svg)
+
+### Members-only features
+
+[See what’s in Pro](https://www.livescience.com/membership)
+Not ready for Pro? [Join Live Science Plus](https://www.livescience.com/login)
+
+[Livescience](https://www.livescience.com/)
+
+×Search
+
+Sign in
+
+*   View Profile
+*   Sign out
+
+*   [Sign up for our newsletters Newsletter](https://www.livescience.com/newsletter)
+[](https://www.facebook.com/livescience?cmpid=556687)[](https://twitter.com/LiveScience?cmpid=556688)[](https://www.instagram.com/live_science/?hl=en)[](https://www.youtube.com/user/LiveScienceVideos)[](https://flipboard.com/@LiveScience)[](https://www.tiktok.com/@livescience)[RSS](https://www.livescience.com/feeds.xml)
+
+*   [](https://www.livescience.com/)
+*   [Animals](https://www.livescience.com/animals)
+    *   [Aquatic animals](https://www.livescience.com/animals/aquatic-animals)
+        *   [Fish](https://www.livescience.com/animals/fish)
+        *   [Sharks](https://www.livescience.com/animals/fish/sharks)
+        *   [Mollusks](https://www.livescience.com/animals/mollusks)
+        *   [Octopuses](https://www.livescience.com/animals/mollusks/octopuses)
+        *   [Squids](https://www.livescience.com/animals/mollusks/squids)
+
+    *    Reptiles, amphibians, insects and arachnids 
+        *   [Reptiles](https://www.livescience.com/animals/reptiles)
+        *   [Snakes](https://www.livescience.com/animals/reptiles/snakes)
+        *   [Turtles and tortoises](https://www.livescience.com/animals/reptiles/turtles-tortoises)
+        *   [Lizards](https://www.livescience.com/animals/reptiles/lizards)
+        *   [Amphibians](https://www.livescience.com/animals/amphibians)
+        *   [Alligators and crocodiles](https://www.livescience.com/animals/reptiles/alligators-crocodiles)
+        *   [Spiders and other arachnids](https://www.livescience.com/animals/spiders-arachnids)
+        *   [Insects](https://www.livescience.com/animals/insects)
+
+    *    Mammals 
+        *   [Bears](https://www.livescience.com/animals/land-mammals/bears)
+        *   [Cats](https://www.livescience.com/animals/land-mammals/cats)
+        *   [Dogs](https://www.livescience.com/animals/land-mammals/dogs)
+        *   [Elephants](https://www.livescience.com/animals/land-mammals/elephants)
+        *   [Primates](https://www.livescience.com/animals/land-mammals/primates)
+        *   [Dolphins](https://www.livescience.com/animals/marine-mammals/dolphins)
+        *   [Orcas](https://www.livescience.com/animals/marine-mammals/dolphins/orcas)
+        *   [Whales](https://www.livescience.com/animals/marine-mammals/whales)
+
+    *   [Birds](https://www.livescience.com/animals/birds)
+    *   [Extinct species](https://www.livescience.com/animals/extinct-species)
+        *   [Dinosaurs](https://www.livescience.com/animals/extinct-species/dinosaurs)
+        *   [Mammoths](https://www.livescience.com/animals/extinct-species/mammoths)
+
+*   [Archaeology](https://www.livescience.com/archaeology)
+    *   [Human evolution](https://www.livescience.com/archaeology/human-evolution)
+        *   [Neanderthals](https://www.livescience.com/archaeology/human-evolution/neanderthals)
+
+    *    Regions 
+        *   [The Americas](https://www.livescience.com/archaeology/americas)
+        *   [Ancient China](https://www.livescience.com/archaeology/ancient-china)
+        *   [Middle East](https://www.livescience.com/archaeology/middle-east)
+
+    *    Cultures 
+        *   [Romans](https://www.livescience.com/archaeology/romans)
+        *   [Vikings](https://www.livescience.com/archaeology/vikings)
+        *   [Ancient Egyptians](https://www.livescience.com/archaeology/ancient-egyptians)
+
+*   [Health](https://www.livescience.com/health)
+    *    The human body 
+        *   [Aging](https://www.livescience.com/health/aging)
+        *   [Allergies](https://www.livescience.com/health/allergies)
+        *   [Anatomy](https://www.livescience.com/health/anatomy)
+        *   [Exercise](https://www.livescience.com/health/exercise)
+        *   [Food and drink](https://www.livescience.com/health/food-drink)
+        *   [Genetics](https://www.livescience.com/health/genetics)
+        *   [Heart and circulation](https://www.livescience.com/health/heart-circulation)
+        *   [Immune system](https://www.livescience.com/health/immune-system)
+        *   [Medicine and drugs](https://www.livescience.com/health/medicine-drugs)
+        *   [Neuroscience](https://www.livescience.com/health/neuroscience)
+        *   [Reproductive health](https://www.livescience.com/health/reproductive-health)
+        *   [Sex](https://www.livescience.com/health/sex)
+        *   [Sleep](https://www.livescience.com/health/sleep)
+        *   [Surgery](https://www.livescience.com/health/surgery)
+
+    *    Viruses, infections and disease 
+        *   [Alzheimer's and dementia](https://www.livescience.com/health/viruses-infections-disease/alzheimers-dementia)
+        *   [Bacterial and fungal infections](https://www.livescience.com/health/viruses-infections-disease/bacterial-fungal)
+        *   [Cancer](https://www.livescience.com/health/viruses-infections-disease/cancer)
+        *   [Coronavirus](https://www.livescience.com/health/viruses-infections-disease/coronavirus)
+        *   [Flu](https://www.livescience.com/health/viruses-infections-disease/flu)
+        *   [HIV](https://www.livescience.com/health/viruses-infections-disease/hiv)
+
+    *   [Human behavior](https://www.livescience.com/human-behavior)
+        *   [Arts and entertainment](https://www.livescience.com/human-behavior/arts-entertainment)
+        *   [Conspiracies and paranormal](https://www.livescience.com/human-behavior/conspiracies-paranormal)
+        *   [Education](https://www.livescience.com/human-behavior/education)
+        *   [Psychology](https://www.livescience.com/human-behavior/psychology)
+
+*    Science 
+    *   [Mathematics](https://www.livescience.com/physics-mathematics/mathematics)
+    *   [Particle physics](https://www.livescience.com/physics-mathematics/particle-physics)
+    *   [Quantum physics](https://www.livescience.com/physics-mathematics/quantum-physics)
+    *   [Chemistry](https://www.livescience.com/chemistry)
+
+*   [Planet Earth](https://www.livescience.com/planet-earth)
+    *    Earth science 
+        *   [Earthquakes](https://www.livescience.com/planet-earth/earthquakes)
+        *   [Volcanoes](https://www.livescience.com/planet-earth/volcanoes)
+        *   [Weather](https://www.livescience.com/planet-earth/weather)
+        *   [Geology](https://www.livescience.com/planet-earth/geology)
+
+    *   [Climate change](https://www.livescience.com/planet-earth/climate-change)
+        *   [Fossil fuels](https://www.livescience.com/planet-earth/energy/fossil-fuels)
+        *   [Nuclear energy](https://www.livescience.com/planet-earth/energy/nuclear-energy)
+        *   [Renewable energy](https://www.livescience.com/planet-earth/energy/renewable-energy)
+        *   [Antarctica](https://www.livescience.com/planet-earth/antarctica)
+        *   [Arctic](https://www.livescience.com/planet-earth/arctic)
+
+    *    Nature 
+        *   [Plants](https://www.livescience.com/planet-earth/plants)
+        *   [Rivers and oceans](https://www.livescience.com/planet-earth/rivers-oceans)
+        *   [Evolution](https://www.livescience.com/planet-earth/evolution)
+
+*   [Space](https://www.livescience.com/space)
+    *   [Astronomy](https://www.livescience.com/space/astronomy)
+        *   [Asteroids](https://www.livescience.com/space/astronomy/asteroids)
+        *   [Black holes](https://www.livescience.com/space/astronomy/black-holes)
+        *   [Comets](https://www.livescience.com/space/astronomy/comets)
+        *   [Cosmology](https://www.livescience.com/space/astronomy/cosmology)
+        *   [Meteoroids](https://www.livescience.com/space/astronomy/meteoroids)
+        *   [Exoplanets](https://www.livescienc
+
+### SOURCE S4: Supervolcano eruption -- in Sumatra -- deforested India 73,000 years ago
+https://www.sciencedaily.com/releases/2009/11/091123142739.htm
+
+Supervolcano eruption -- in Sumatra -- deforested India 73,000 years ago
+https://www.sciencedaily.com/releases/2009/11/091123142739.htm
+
+Title: Supervolcano eruption -- in Sumatra -- deforested India 73,000 years ago
+
+URL Source: https://www.sciencedaily.com/releases/2009/11/091123142739.htm
+
+Markdown Content:
+[Skip to main content](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#main)
+
+[![Image 1: ScienceDaily](https://www.sciencedaily.com/images/sd-logo.png)](https://www.sciencedaily.com/ "ScienceDaily")
+
+* * *
+
+Your source for the latest research news
+
+[Follow:](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)[_Facebook_](https://www.facebook.com/sciencedaily)[_X/Twitter_](https://twitter.com/sciencedaily)[Subscribe:](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)[_RSS Feeds_](https://www.sciencedaily.com/newsfeeds.htm)[_Newsletter_](https://sciencedaily.substack.com/)
+
+**New!** Sign up for our free **[email newsletter](https://sciencedaily.substack.com/#)**.
+
+Science News
+
+from research organizations
+
+* * *
+
+# Supervolcano eruption -- in Sumatra -- deforested India 73,000 years ago
+
+Date:November 24, 2009 Source:University of Illinois at Urbana-Champaign Summary:A new study provides "incontrovertible evidence" that the volcanic super-eruption of Toba on the island of Sumatra about 73,000 years ago deforested much of central India, some 3,000 miles from the epicenter, researchers report.Share:
+
+[Facebook](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)[Twitter](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)[Pinterest](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)[LinkedIN](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)[Email](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)
+
+FULL STORY
+
+* * *
+
+A new study provides "incontrovertible evidence" that the volcanic super-eruption of Toba on the island of Sumatra about 73,000 years ago deforested much of central India, some 3,000 miles from the epicenter, researchers report.
+
+The volcano ejected an estimated 800 cubic kilometers of ash into the atmosphere, leaving a crater (now the world's largest volcanic lake) that is 100 kilometers long and 35 kilometers wide. Ash from the event has been found in India, the Indian Ocean, the Bay of Bengal and the South China Sea.
+
+The bright ash reflected sunlight off the landscape, and volcanic sulfur aerosols impeded solar radiation for six years, initiating an "Instant Ice Age" that -- according to evidence in ice cores taken in Greenland -- lasted about 1,800 years.
+
+During this instant ice age, temperatures dropped by as much as 16 degrees centigrade (28 degrees Fahrenheit), said University of Illinois anthropology professor Stanley Ambrose, a principal investigator on the new study with professor Martin A.J. Williams, of the University of Adelaide. Williams, who discovered a layer of Toba ash in central India in 1980, led the research.
+
+The climactic effects of Toba have been a source of controversy for years, as is its impact on human populations.
+
+In 1998, Ambrose proposed in the _Journal of Human Evolution_ that the effects of the Toba eruption and the Ice Age that followed could explain the apparent bottleneck in human populations that geneticists believe occurred between 50,000 and 100,000 years ago. The lack of genetic diversity among humans alive today suggests that during this time period humans came very close to becoming extinct.
+
+To address the limited evidence of the terrestrial effects of Toba, Ambrose and his colleagues pursued two lines of research: They analyzed pollen from a marine core in the Bay of Bengal that included a layer of ash from the Toba eruption, and they looked at carbon isotope ratios in fossil soil carbonates taken from directly above and below the Toba ash in three locations in central India.
+
+Carbon isotopes reflect the type of vegetation that existed at a given locale and time. Heavily forested regions leave carbon isotope fingerprints that are distinct from those of grasses or grassy woodlands.
+
+Both lines of evidence revealed a distinct change in the type of vegetation in India immediately after the Toba eruption, the researchers report. The pollen analysis indicated a shift to a "more open vegetation cover and reduced representation of ferns, particularly in the first 5 to 7 centimeters above the Toba ash," they wrote in the journal _Palaeogeography, Palaeoclimatology, Palaeoecology_. The change in vegetation and the loss of ferns, which grow best in humid conditions, they wrote, "would suggest significantly drier conditions in this region for at least one thousand years after the Toba eruption."
+
+The dryness probably also indicates a drop in temperature, Ambrose said, "because when you turn down the temperature you also turn down the rainfall."
+
+The carbon isotope analysis showed that forests covered central India when the eruption occurred, but wooded to open grassland predominated for at least 1,000 years after the eruption.
+
+"This is unambiguous evidence that Toba caused deforestation in the tropics for a long time," Ambrose said. This disaster may have forced the ancestors of modern humans to adopt new cooperative strategies for survival that eventually permitted them to replace neandertals and other archaic human species, he said.
+
+*   [RELATED TOPICS](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)
+    *   [Earth & Climate](https://www.sciencedaily.com/news/earth_climate/)
+        *   [Volcanoes](https://www.sciencedaily.com/news/earth_climate/volcanoes/)
+        *   [Natural Disasters](https://www.sciencedaily.com/news/earth_climate/natural_disasters/)
+        *   [Global Warming](https://www.sciencedaily.com/news/earth_climate/global_warming/)
+        *   [Forest](https://www.sciencedaily.com/news/earth_climate/forests/)
+
+    *   [Fossils & Ruins](https://www.sciencedaily.com/news/fossils_ruins/)
+        *   [Evolution](https://www.sciencedaily.com/news/fossils_ruins/evolution/)
+        *   [Early Climate](https://www.sciencedaily.com/news/fossils_ruins/early_climate/)
+        *   [Early Humans](https://www.sciencedaily.com/news/fossils_ruins/early_humans/)
+        *   [Origin of Life](https://www.sciencedaily.com/news/fossils_ruins/origin_of_life/)
+
+*   [RELATED TERMS](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)
+    *   [Toba catastrophe theory](https://www.sciencedaily.com/terms/toba_catastrophe_theory.htm)
+    *   [Krakatoa](https://www.sciencedaily.com/terms/krakatoa.htm)
+    *   [Hurricane Katrina](https://www.sciencedaily.com/terms/hurricane_katrina.htm)
+    *   [Attribution of recent climate change](https://www.sciencedaily.com/terms/attribution_of_recent_climate_change.htm)
+    *   [Caldera](https://www.sciencedaily.com/terms/caldera.htm)
+    *   [Volcano](https://www.sciencedaily.com/terms/volcano.htm)
+    *   [Volcanic ash](https://www.sciencedaily.com/terms/volcanic_ash.htm)
+    *   [Mount St. Helens](https://www.sciencedaily.com/terms/mount_st._helens.htm)
+
+* * *
+
+**Story Source:**
+
+Materials provided by [**University of Illinois at Urbana-Champaign**](http://www.uiuc.edu/). _Note: Content may be edited for style and length._
+
+* * *
+
+**Cite This Page**:
+
+*   [MLA](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#citation_mla)
+*   [APA](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#citation_apa)
+*   [Chicago](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#citation_chicago)
+
+University of Illinois at Urbana-Champaign. "Supervolcano eruption -- in Sumatra -- deforested India 73,000 years ago." ScienceDaily. ScienceDaily, 24 November 2009. &lt;www.sciencedaily.com/releases/2009/11/091123142739.htm&gt;.
+
+University of Illinois at Urbana-Champaign. (2009, November 24). Supervolcano eruption -- in Sumatra -- deforested India 73,000 years ago. _ScienceDaily_. Retrieved January 1, 2027 from www.sciencedaily.com/releases/2009/11/091123142739.htm
+
+University of Illinois at Urbana-Champaign. "Supervolcano eruption -- in Sumatra -- deforested India 73,000 years ago." ScienceDaily. www.sciencedaily.com/releases/2009/11/091123142739.htm (accessed January 1, 2027).
+
+  
+
+## Explore More
+
+from ScienceDaily
+
+* * *
+
+RELATED STORIES
+
+* * *
+
+[The End of Humanity? What Would Happen If the Yellowstone Supervolcano Erupted Now](https://www.sciencedaily.com/releases/2026/09/260922005655.htm)
+
+Sep. 22, 2026  A Yellowstone super-eruption would begin not with a sudden surprise, but with weeks of increasingly alarming warning signs such as migrating earthquake swarms, rapid ground uplift, changing geysers, ... 
+
+[Eruption Loading: New Approaches to Earthquake Monitoring at Ontake Volcano, Japan](https://www.sciencedaily.com/releases/2025/05/250501122438.htm)
+
+May 1, 2025  A new study has investigated the use of a new monitoring technique for early warning of a volcanic eruption. The research team compared the earthquake signals during two eruptions of Ontake Volcano ... 
+
+[Satellite Data Identifies Warning Signs Ahead of 2018 Volcanic Eruption, Tsunami](https://www.sciencedaily.com/releases/2025/02/250211134301.htm)
+
+Feb. 11, 2025  In 2018, the side of the Anak Krakatau volcano collapsed in a powerful eruption and produced a tsunami that killed hundreds and injured thousands on nearby Java and Sumatra in Indonesia. A new ... 
+
+[Last Surviving Woolly Mammoths Were Inbred but Not Doomed to Extinction](https://www.sciencedaily.com/releases/2024/06/240627172101.htm)
+
+June 27, 2024  The last population of woolly mammoths was isolated on Wrangel Island off the coast of Siberia 10,000 years ago, when sea levels rose and cut the mountainous island off from the mainland. A new ... 
+
+[Toba Supereruption Unveils New Insights Into Early Human Migration](https://www.sciencedaily.com/releases/2024/03/240320122617.htm)
+
+Mar. 20, 2024  Working in the Horn of Africa, researchers have uncovered evidence showing how early modern humans survived in the wake of the eruption of Toba, one of the largest supervolcanoes in history, some ... 
+
+[Ice-Capped Volcanoes Slower to Erupt, Study Finds](https://www.sciencedaily.com/releases/2022/05/220509162452.htm)
+
+May 9, 2022  The Westdahl Peak volcano in Alaska last erupted in 1992, and continued expansion hints at another eruption soon. Experts previously forecasted the next blast to occur by 2010, but the volcano -- ... 
+
+* * *
+
+TRENDING AT [SCITECHDAILY.com](https://scitechdaily.com/)
+
+* * *
+
+[A Nearby Star Could Fool Astronomers Into Thinking They’ve Found Life](https://scitechdaily.com/a-nearby-star-could-fool-astronomers-into-thinking-theyve-found-life/)
+
+[Scientists Find a Compelling Reason To Consider Statins Before 40](https://scitechdaily.com/scientists-find-a-compelling-reason-to-consider-statins-before-40/)
+
+[L.A. Wildfires Left Behind Alarmingly High Levels of Forever Chemicals](https://scitechdaily.com/l-a-wildfires-left-behind-alarmingly-high-levels-of-forever-chemicals/)
+
+[Scientists Studied 34,000 Amazon Trees and Uncovered a Surprising Pattern](https://scitechdaily.com/scientists-studied-34000-amazon-trees-and-uncovered-a-surprising-pattern/)
+
+[Print](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)[Email](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)[Share](https://www.sciencedaily.com/releases/2009/11/091123142739.htm#)
+
+* * *
+
+## [Breaking](https://www.sciencedaily.com/breaking/)
+
+this hour
+
+* * *
+
+*   [James Webb Uncovers a Dying Star’s Secrets](https://www.sciencedaily.com/releases/2026/12/261215010430.htm)
+*   [New “Blind Snake” Discovered in Brazil](https://www.sciencedaily.com/releases/2026/12/261216074032.htm)
+*   [Rare Cancer-Fighting Plant Compound Decoded](https://www.sciencedaily.com/releases/2026/12/261222011751.htm)
+*   [Australia’s Lost World of Crocodiles](https://www.sciencedaily.com/releases/2026/12/261222065132.htm)
+*   [Webb’s Bright Galaxies May Finally Make Sense](https://www.sciencedaily.com/releases/2026/12/261214215238.htm)
+*   [The Secret Machinery of Deadly Parasites](https://www.sciencedaily.com/releases/2026/12/261212075354.htm)
+*   [A “Crazy” Idea Advances Aging Research](https://www.sciencedaily.com/releases/2026/12/261221080228.htm)
+*   [Where Life Could Be Hiding on Mars](https://www.sciencedaily.com/releases/2026/12/261230080907.htm)
+*   [Do New Year’s Resolutions Really Work?](https://www.sciencedaily.com/releases/2026/12/261230080910.htm)
+*   [Strawberry Leaves May Fight Parkinson’s](https://www.sciencedaily.com/releases/2026/12/261230080901.htm)
+
+## Trending Topics
+
+this week
+
+* * *
+
+[PLANTS & ANIMALS](https://www.sciencedaily.com/news/plants_animals/)
+
+[Food](https://www.sciencedaily.com/news/plants_animals/food/)
+
+[Food and Agriculture](https://www.sciencedaily.com/news/plants_animals/food_and_agriculture/)
+
+[Endangered Animals](https://www.sciencedaily.com/news/plants_animals/endangered_animals/)
+
+[EARTH & CLIMATE](https://www.sciencedaily.com/news/earth_climate/)
+
+[Geography](https://www.sciencedaily.com/news/earth_climate/geography/)
+
+[Geology](https://www.sciencedaily.com/news/earth_climate/geology/)
+
+[Ice Ages](https://www.sciencedaily.com/news/earth_climate/ice_ages/)
+
+[FOSSILS & RUINS](https://www.sciencedaily.com/news/fossils_ruins/)
+
+[Fossils](https://www.sciencedaily.com/news/fossils_ruins/fossils/)
+
+## Strange & Offbeat
+
+* * *
+
+[PLANTS & ANIMALS](https://www.sciencedaily.com/news/strange_offbeat/plants_animals/)
+
+[This Mysterious “blind Snake” Has Been Hiding in Plain Sight for Over 120 Years](https://www.sciencedaily.com/releases/2026/12/261216074032.htm)
+
+[Bizarre Crocodiles Ruled Australia for 50 Million Years. What Happened to Them?](https://www.sciencedaily.com/releases/2026/12/261222065132.htm)
+
+[The Zombie Fungus That Inspired “The Last of Us” Has a Disturbing New Secret](https://www.sciencedaily.com/releases/2026/12/261229020627.htm)
+
+[EARTH & CLIMATE](https:/
+
+### SOURCE S5: Geography Predicts Human Genetic Diversity
+https://www.sciencedaily.com/releases/2005/03/050310103042.htm
+
+Geography Predicts Human Genetic Diversity
+https://www.sciencedaily.com/releases/2005/03/050310103042.htm
+
+Title: Geography Predicts Human Genetic Diversity
+
+URL Source: https://www.sciencedaily.com/releases/2005/03/050310103042.htm
+
+Markdown Content:
+[Skip to main content](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#main)
+
+[![Image 1: ScienceDaily](https://www.sciencedaily.com/images/sd-logo.png)](https://www.sciencedaily.com/ "ScienceDaily")
+
+* * *
+
+Your source for the latest research news
+
+[Follow:](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)[_Facebook_](https://www.facebook.com/sciencedaily)[_X/Twitter_](https://twitter.com/sciencedaily)[Subscribe:](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)[_RSS Feeds_](https://www.sciencedaily.com/newsfeeds.htm)[_Newsletter_](https://sciencedaily.substack.com/)
+
+**New!** Sign up for our free **[email newsletter](https://sciencedaily.substack.com/#)**.
+
+Science News
+
+from research organizations
+
+* * *
+
+# Geography Predicts Human Genetic Diversity
+
+Date:March 17, 2005 Source:Cell Press Summary:By analyzing the relationship between the geographic location of current human populations in relation to East Africa and the genetic variability within these populations, researchers have found new evidence for an African origin of modern humans.Share:
+
+[Facebook](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)[Twitter](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)[Pinterest](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)[LinkedIN](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)[Email](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)
+
+FULL STORY
+
+* * *
+
+By analyzing the relationship between the geographic location of current human populations in relation to East Africa and the genetic variability within these populations, researchers have found new evidence for an African origin of modern humans.
+
+The origin of modern humans is a topic that is hotly debated. A leading theory, known as "Recent African Origin" (RAO), postulates that the ancestors of all modern humans originated in East Africa, and that around 100,000 years ago some modern humans left the African continent and subsequently colonized the entire world, supplanting previously established hominids such as Neanderthals in Europe and Homo erectus in Asia.
+
+In the new work reported this week, researchers Franck Prugnolle, Andrea Manica, and François Balloux of the University of Cambridge show that geographic distance from East Africa along ancient colonization routes is an excellent predictor for the genetic diversity of present human populations, with those farther from Ethiopia being characterized by lower genetic variability. This result implies that information regarding the geographic coordinates of present populations alone is sufficient for predicting their genetic diversity. This finding adds compelling evidence for the RAO model. Such a relationship between location and genetic diversity is indeed only compatible with an African origin of modern humans and subsequent spread throughout the world, accompanied by a progressive loss of neutral genetic diversity as new areas were colonized. The loss of genetic diversity along colonization routes is smooth, with no obvious genetic discontinuity, thus suggesting that humans cannot be accurately classified in discrete ethnic groups or races on a genetic basis.
+
+\###
+
+Franck Prugnolle, Andrea Manica and François Balloux: "Geography predicts neutral genetic diversity of human populations"
+
+The other members of the research team include Franck Prugnolle, Andrea Manica, and François Balloux from the University of Cambridge. The research was supported by the BBSRC and a Lavoisier Fellowship from the Ministère Français des Affaires Etrangères (F.P.).
+
+Publishing in Current Biology, Volume 15, Number 5, March 8, 2005, pages R159-R160. [http://www.current-biology.com](http://www.current-biology.com/)
+
+*   [RELATED TOPICS](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)
+    *   [Earth & Climate](https://www.sciencedaily.com/news/earth_climate/)
+        *   [Geography](https://www.sciencedaily.com/news/earth_climate/geography/)
+        *   [Earth Science](https://www.sciencedaily.com/news/earth_climate/earth_science/)
+
+    *   [Fossils & Ruins](https://www.sciencedaily.com/news/fossils_ruins/)
+        *   [Early Humans](https://www.sciencedaily.com/news/fossils_ruins/early_humans/)
+        *   [Human Evolution](https://www.sciencedaily.com/news/fossils_ruins/human_evolution/)
+        *   [Cultures](https://www.sciencedaily.com/news/fossils_ruins/cultures/)
+        *   [Ancient Civilizations](https://www.sciencedaily.com/news/fossils_ruins/ancient_civilizations/)
+
+*   [RELATED TERMS](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)
+    *   [Homo heidelbergensis](https://www.sciencedaily.com/terms/homo_heidelbergensis.htm)
+    *   [Evolution](https://www.sciencedaily.com/terms/evolution.htm)
+    *   [Recent single-origin hypothesis](https://www.sciencedaily.com/terms/recent_single-origin_hypothesis.htm)
+    *   [Temperature record of the past 1000 years](https://www.sciencedaily.com/terms/temperature_record_of_the_past_1000_years.htm)
+    *   [Anthropology](https://www.sciencedaily.com/terms/anthropology.htm)
+    *   [Homo ergaster](https://www.sciencedaily.com/terms/homo_ergaster.htm)
+    *   [Attribution of recent climate change](https://www.sciencedaily.com/terms/attribution_of_recent_climate_change.htm)
+    *   [Genetic code](https://www.sciencedaily.com/terms/genetic_code.htm)
+
+* * *
+
+**Story Source:**
+
+Materials provided by [**Cell Press**](http://www.cell.com/). _Note: Content may be edited for style and length._
+
+* * *
+
+**Cite This Page**:
+
+*   [MLA](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#citation_mla)
+*   [APA](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#citation_apa)
+*   [Chicago](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#citation_chicago)
+
+Cell Press. "Geography Predicts Human Genetic Diversity." ScienceDaily. ScienceDaily, 17 March 2005. &lt;www.sciencedaily.com/releases/2005/03/050310103042.htm&gt;.
+
+Cell Press. (2005, March 17). Geography Predicts Human Genetic Diversity. _ScienceDaily_. Retrieved January 1, 2027 from www.sciencedaily.com/releases/2005/03/050310103042.htm
+
+Cell Press. "Geography Predicts Human Genetic Diversity." ScienceDaily. www.sciencedaily.com/releases/2005/03/050310103042.htm (accessed January 1, 2027).
+
+  
+
+## Explore More
+
+from ScienceDaily
+
+* * *
+
+RELATED STORIES
+
+* * *
+
+[Ancient Ape Fossil in Egypt Could Rewrite the Story of Human Origins](https://www.sciencedaily.com/releases/2026/10/261031011638.htm)
+
+Nov. 1, 2026  A 17- to 18-million-year-old ape fossil discovered in Egypt is challenging long-held beliefs about where the ancestors of humans and other modern apes first evolved. Scientists now suspect that North ... 
+
+[Ancient Ape Fossil in Egypt Challenges the Story of Human Origins](https://www.sciencedaily.com/releases/2026/07/260723084852.htm)
+
+July 24, 2026  A newly identified fossil ape from northern Egypt is reshaping ideas about where the ancestors of modern apes first emerged. Analyses place it closer to living apes than any known East African ... 
+
+[DNA Research Just Rewrote the Origin of Human Species](https://www.sciencedaily.com/releases/2026/04/260426012255.htm)
+
+Apr. 26, 2026  Scientists have uncovered a surprising new picture of human origins that challenges the long-held idea of a single ancestral population in Africa. By analyzing genetic data from diverse modern ... 
+
+[Persian Plateau Unveiled as Crucial Hub for Early Human Migration out of Africa](https://www.sciencedaily.com/releases/2024/03/240325114147.htm)
+
+Mar. 25, 2024  A new study combining genetic, palaeoecological, and archaeological evidence has unveiled the Persian Plateau as a pivotal geographic location serving as a hub for Homo sapiens during the early ... 
+
+[Toba Supereruption Unveils New Insights Into Early Human Migration](https://www.sciencedaily.com/releases/2024/03/240320122617.htm)
+
+Mar. 20, 2024  Working in the Horn of Africa, researchers have uncovered evidence showing how early modern humans survived in the wake of the eruption of Toba, one of the largest supervolcanoes in history, some ... 
+
+[Modern Humans Generate More Brain Neurons Than Neanderthals](https://www.sciencedaily.com/releases/2022/09/220908172244.htm)
+
+Sep. 8, 2022  The question of what makes modern humans unique has long been a driving force for researchers. Comparisons with our closest relatives, the Neanderthals, therefore provide fascinating insights. The ... 
+
+* * *
+
+TRENDING AT [SCITECHDAILY.com](https://scitechdaily.com/)
+
+* * *
+
+[New Research Reveals the Hidden Reason Why All Living Things Produce Heat](https://scitechdaily.com/new-research-reveals-the-hidden-reason-why-all-living-things-produce-heat/)
+
+[A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions](https://scitechdaily.com/a-star-racing-at-14-the-speed-of-light-may-explain-mysterious-cosmic-eruptions/)
+
+[Even Protected Waters May Not Be Safe for Caribbean Manta Rays](https://scitechdaily.com/even-protected-waters-may-not-be-safe-for-caribbean-manta-rays/)
+
+[Scientists Reveal How Many People Actually Keep Their New Year’s Resolutions](https://scitechdaily.com/scientists-reveal-how-many-people-actually-keep-their-new-years-resolutions/)
+
+[Print](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)[Email](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)[Share](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)
+
+* * *
+
+## [Breaking](https://www.sciencedaily.com/breaking/)
+
+this hour
+
+* * *
+
+*   [Where Life Could Be Hiding on Mars](https://www.sciencedaily.com/releases/2026/12/261230080907.htm)
+*   [Do New Year’s Resolutions Really Work?](https://www.sciencedaily.com/releases/2026/12/261230080910.htm)
+*   [Strawberry Leaves May Fight Parkinson’s](https://www.sciencedaily.com/releases/2026/12/261230080901.htm)
+*   [Zombie Ants Have a 10-Month Death Grip](https://www.sciencedaily.com/releases/2026/12/261229020627.htm)
+*   [Popular Sweetener May Increase Stroke Risk](https://www.sciencedaily.com/releases/2026/12/261220230338.htm)
+*   [Moon Rocks Challenge Earth’s Water Origins](https://www.sciencedaily.com/releases/2026/12/261217201322.htm)
+*   [Velociraptor’s Hidden Species Revealed](https://www.sciencedaily.com/releases/2026/12/261219225150.htm)
+*   [The Earth Didn’t Just Crack, It Curved](https://www.sciencedaily.com/releases/2026/12/261221234750.htm)
+*   [Chimpanzee Empire Descends Into Violence](https://www.sciencedaily.com/releases/2026/12/261219225159.htm)
+*   [Cosmic Light Could Unmask Dark Matter](https://www.sciencedaily.com/releases/2026/12/261222065127.htm)
+
+## Trending Topics
+
+this week
+
+* * *
+
+[PLANTS & ANIMALS](https://www.sciencedaily.com/news/plants_animals/)
+
+[Cats](https://www.sciencedaily.com/news/plants_animals/cats/)
+
+[Endangered Animals](https://www.sciencedaily.com/news/plants_animals/endangered_animals/)
+
+[Fungus](https://www.sciencedaily.com/news/plants_animals/fungus/)
+
+[EARTH & CLIMATE](https://www.sciencedaily.com/news/earth_climate/)
+
+[Geography](https://www.sciencedaily.com/news/earth_climate/geography/)
+
+[Earthquakes](https://www.sciencedaily.com/news/earth_climate/earthquakes/)
+
+[Ice Ages](https://www.sciencedaily.com/news/earth_climate/ice_ages/)
+
+[FOSSILS & RUINS](https://www.sciencedaily.com/news/fossils_ruins/)
+
+[Early Humans](https://www.sciencedaily.com/news/fossils_ruins/early_humans/)
+
+[Human Evolution](https://www.sciencedaily.com/news/fossils_ruins/human_evolution/)
+
+## Strange & Offbeat
+
+* * *
+
+[PLANTS & ANIMALS](https://www.sciencedaily.com/news/strange_offbeat/plants_animals/)
+
+[This Mysterious “blind Snake” Has Been Hiding in Plain Sight for Over 120 Years](https://www.sciencedaily.com/releases/2026/12/261216074032.htm)
+
+[Bizarre Crocodiles Ruled Australia for 50 Million Years. What Happened to Them?](https://www.sciencedaily.com/releases/2026/12/261222065132.htm)
+
+[The Zombie Fungus That Inspired “The Last of Us” Has a Disturbing New Secret](https://www.sciencedaily.com/releases/2026/12/261229020627.htm)
+
+[EARTH & CLIMATE](https://www.sciencedaily.com/news/strange_offbeat/earth_climate/)
+
+[A Single Volcanic Eruption Could Plunge Earth Into Centuries of Cold](https://www.sciencedaily.com/releases/2026/12/261212075405.htm)
+
+[How Prehistoric Poop May Have Changed Life on Earth Forever](https://www.sciencedaily.com/releases/2026/12/261214013835.htm)
+
+[Deep Beneath Australia, Hidden Caves Could Unlock the Secrets of Alien Worlds](https://www.sciencedaily.com/releases/2026/11/261124055901.htm)
+
+[FOSSILS & RUINS](https://www.sciencedaily.com/news/strange_offbeat/fossils_ruins/)
+
+[The Mummy’s Curse May Be Real, but It’s Not Supernatural](https://www.sciencedaily.com/releases/2026/12/261215075915.htm)
+
+[Ancient Romans May Have Loved This Mysterious Plant Into Extinction](https://www.sciencedaily.com/releases/2026/12/261213004709.htm)
+
+[Ancient “penis Worms” Hold Genetic Secrets from the Dawn of Animal Life](https://www.sciencedaily.com/releases/2026/12/261217005629.htm)
+
+  
+
+Toggle navigation Menu [S D](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)
+*   [S D](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)
+    *   [Home Page](https://www.sciencedaily.com/)
+
+    *   [Top Science News](https://www.sciencedaily.com/news/top/science/)
+
+    *   [Latest News](https://www.sciencedaily.com/news/)
+
+*   [Home](https://www.sciencedaily.com/releases/2005/03/050310103042.htm#)
+    *   [Home Page](https://www.sciencedaily.com/)
+
+    *   [Top Science News](https://www.sciencedaily.com/news/top/science/)
+
+    *   [Latest News](https://www.sciencedaily.com/news/)
+
+*   [Health](ht
+
+### SOURCE S6: Out Of Africa -- Bacteria, As Well: Homo Sapiens And H. Pylori Jointly Spread Across The Globe
+https://www.sciencedaily.com/releases/2007/02/070215134529.htm
+
+Out Of Africa -- Bacteria, As Well: Homo Sapiens And H. Pylori Jointly Spread Across The Globe
+https://www.sciencedaily.com/releases/2007/02/070215134529.htm
+
+Title: Out Of Africa -- Bacteria, As Well: Homo Sapiens And H. Pylori Jointly Spread Across The Globe
+
+URL Source: https://www.sciencedaily.com/releases/2007/02/070215134529.htm
+
+Markdown Content:
+[Skip to main content](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#main)
+
+[![Image 1: ScienceDaily](https://www.sciencedaily.com/images/sd-logo.png)](https://www.sciencedaily.com/ "ScienceDaily")
+
+* * *
+
+Your source for the latest research news
+
+[Follow:](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)[_Facebook_](https://www.facebook.com/sciencedaily)[_X/Twitter_](https://twitter.com/sciencedaily)[Subscribe:](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)[_RSS Feeds_](https://www.sciencedaily.com/newsfeeds.htm)[_Newsletter_](https://sciencedaily.substack.com/)
+
+**New!** Sign up for our free **[email newsletter](https://sciencedaily.substack.com/#)**.
+
+Science News
+
+from research organizations
+
+* * *
+
+# Out Of Africa -- Bacteria, As Well: Homo Sapiens And H. Pylori Jointly Spread Across The Globe
+
+Date:February 16, 2007 Source:Max-Planck-Gesellschaft Summary:When man made his way out of Africa some 60,000 years ago to populate the world, he was not alone: He was accompanied by the bacterium Helicobacter pylori, which causes gastritis in many people today. Together, man and the bacterium spread throughout the entire world. This is the conclusion reached by an international team of scientists led by Mark Achtman from the Max Planck Institute for Infection Biology in Berlin, Germany.Share:
+
+[Facebook](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)[Twitter](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)[Pinterest](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)[LinkedIN](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)[Email](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)
+
+FULL STORY
+
+* * *
+
+When man made his way out of Africa some 60,000 years ago to populate the world, he was not alone: He was accompanied by the bacterium Helicobacter pylori, which causes gastritis in many people today. Together, man and the bacterium spread throughout the entire world. This is the conclusion reached by an international team of scientists led by Mark Achtman from the Max Planck Institute for Infection Biology in Berlin, Germany. The researchers also discovered that differences developed in the genetic makeup of the bacteria populations, just as it did in that of the various peoples of the world. This has also given scientists new insight into the paths taken by man as he journeyed across the Earth (Nature online, February 7, 2007).
+
+More than half of all human beings are infected with Helicobacter pylori, a bacterium that can cause stomach ulcers. Like humans, the bacteria are also split up into numerous regional populations. A team of scientists led by Mark Achtman at the Max Planck Institute for Infection Biology, François Balloux at the University of Cambridge and Sebastian Suerbaum at Hanover Medical University have found signs of the parallel evolution of man and H. pylori. Using mathematical simulations, the researchers demonstrated that H. pylori must have left East Africa at the same time as man - around 60,000 years ago. This astonishing conformity was uncovered by scientists when they compared the nucleotide sequencing patterns in the DNA of human and H. pylori populations.
+
+In order to characterise the individual populations, the scientists employed the principle of isolation by distance. According to this principle, the genetic distance between two populations has a linear correlation with the length of the migration paths taken since they were separated. "It's actually quite logical," explains Dr. Mark Achtman, "because in the time that elapses after a population leaves its point of origin, the number of mutations in its genetic makeup continually increases."
+
+However, while man was spreading throughout the world, human populations had to repeatedly pass through what scientists call genetic bottlenecks: when a population shrinks, the gene pool also becomes smaller. These losses in genetic diversity linger, even when the population starts once again to increase in number. Since the Homo sapiens populations usually had to pass through several genetic bottlenecks on their way across the globe, their genetic diversity declined the further they journeyed from their origin in East Africa.
+
+Scientists have now uncovered similar signs of historical population migration in the genetic makeup of H. pylori. However, the genetic diversity of the bacteria is larger than that of man. This paves the way for researchers to use H. pylori data to work out the migratory movements of modern man. "The parallels between the spread of man and of H. pylori are truly astonishing," says Achtman. "This bacterium could help us attain further information on aspects of human history that are still hotly disputed today if we analyzed H. pylori in conjunction with human data." For example, after leaving East Africa, the H. pylori population spread through limited localities in southern Africa, West Africa, Northeast Africa, India and East Asia. The genes of bacteria isolated in Europe, for instance, reveal influences from Central Asia - an indication that human immigrants came to Europe from Asia.
+
+Original work:
+
+Bodo Linz, Francois Balloux, Yoshan Moodley, Andrea Manica, Hua Liu, Philippe Roumagnac, Daniel Falush, Christiana Stamer, Franck Prugnolle, Schalk W. van der Merwe, Yoshio Yamaoka, David Y. Graham, Emilio Perez-Trallero, Torkel Wadstrom, Sebastian Suerbaum, Mark Achtman
+
+An African origin for the intimate association between humans and Helicobacter pylori
+
+Nature online, February 7, 2007
+
+*   [RELATED TOPICS](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)
+    *   [Health & Medicine](https://www.sciencedaily.com/news/health_medicine/)
+        *   [Genes](https://www.sciencedaily.com/news/health_medicine/genes/)
+        *   [Gastrointestinal Problems](https://www.sciencedaily.com/news/health_medicine/gastrointestinal_problems/)
+        *   [Workplace Health](https://www.sciencedaily.com/news/health_medicine/workplace_health/)
+
+    *   [Plants & Animals](https://www.sciencedaily.com/news/plants_animals/)
+        *   [New Species](https://www.sciencedaily.com/news/plants_animals/new_species/)
+        *   [Evolutionary Biology](https://www.sciencedaily.com/news/plants_animals/evolution/)
+        *   [Nature](https://www.sciencedaily.com/news/plants_animals/nature/)
+
+    *   [Fossils & Ruins](https://www.sciencedaily.com/news/fossils_ruins/)
+        *   [Human Evolution](https://www.sciencedaily.com/news/fossils_ruins/human_evolution/)
+        *   [Early Humans](https://www.sciencedaily.com/news/fossils_ruins/early_humans/)
+        *   [Evolution](https://www.sciencedaily.com/news/fossils_ruins/evolution/)
+
+*   [RELATED TERMS](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)
+    *   [Homo heidelbergensis](https://www.sciencedaily.com/terms/homo_heidelbergensis.htm)
+    *   [Molecular biology](https://www.sciencedaily.com/terms/molecular_biology.htm)
+    *   [Biology](https://www.sciencedaily.com/terms/biology.htm)
+    *   [Homo ergaster](https://www.sciencedaily.com/terms/homo_ergaster.htm)
+    *   [Peptic ulcer](https://www.sciencedaily.com/terms/peptic_ulcer.htm)
+    *   [Stomach cancer](https://www.sciencedaily.com/terms/stomach_cancer.htm)
+    *   [Black Rhinoceros](https://www.sciencedaily.com/terms/black_rhinoceros.htm)
+    *   [Antibiotic resistance](https://www.sciencedaily.com/terms/antibiotic_resistance.htm)
+
+* * *
+
+**Story Source:**
+
+[Materials](http://goto.mpg.de/mpg/news/20070214/) provided by [**Max-Planck-Gesellschaft**](http://www.mpg.de/). _Note: Content may be edited for style and length._
+
+* * *
+
+**Cite This Page**:
+
+*   [MLA](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#citation_mla)
+*   [APA](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#citation_apa)
+*   [Chicago](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#citation_chicago)
+
+Max-Planck-Gesellschaft. "Out Of Africa -- Bacteria, As Well: Homo Sapiens And H. Pylori Jointly Spread Across The Globe." ScienceDaily. ScienceDaily, 16 February 2007. &lt;www.sciencedaily.com/releases/2007/02/070215134529.htm&gt;.
+
+Max-Planck-Gesellschaft. (2007, February 16). Out Of Africa -- Bacteria, As Well: Homo Sapiens And H. Pylori Jointly Spread Across The Globe. _ScienceDaily_. Retrieved January 2, 2027 from www.sciencedaily.com/releases/2007/02/070215134529.htm
+
+Max-Planck-Gesellschaft. "Out Of Africa -- Bacteria, As Well: Homo Sapiens And H. Pylori Jointly Spread Across The Globe." ScienceDaily. www.sciencedaily.com/releases/2007/02/070215134529.htm (accessed January 2, 2027).
+
+  
+
+## Explore More
+
+from ScienceDaily
+
+* * *
+
+RELATED STORIES
+
+* * *
+
+[Why Women Live Longer Than Men, Explained by Evolution](https://www.sciencedaily.com/releases/2025/10/251027225628.htm)
+
+Oct. 28, 2025  An international team of researchers led by scientists from the Max Planck Institute for Evolutionary Anthropology in Leipzig, working with 15 collaborators around the world, has conducted the most ... 
+
+[Oldest Modern Human Genomes Sequenced](https://www.sciencedaily.com/releases/2024/12/241212145718.htm)
+
+Dec. 12, 2024  Few genomes have been sequenced from early modern humans, who first arrived in Europe when the region was already inhabited by Neanderthals. An international team has now sequenced the oldest modern ... 
+
+[New Guideline for Helicobacter Pylori Includes Change to Primary Treatment Recommendation](https://www.sciencedaily.com/releases/2024/09/240904184524.htm)
+
+Sep. 4, 2024  The American Journal of Gastroenterology has published a new guideline on the treatment of Helicobacter pylori (H. pylori) infection. The number one recommendation for treatment-naive patients is ... 
+
+[Infection With Stomach Bacteria May Increase Risk of Alzheimer's Disease](https://www.sciencedaily.com/releases/2023/12/231213112516.htm)
+
+Dec. 13, 2023  Infection with the stomach bacterium Helicobacter pylori could increase the risk of developing Alzheimer's disease: In people over the age of 50, the risk following a symptomatic infection can ... 
+
+[Ludwig Van Beethoven's Genome Sheds Light on Chronic Health Problems and Cause of Death](https://www.sciencedaily.com/releases/2023/03/230322140929.htm)
+
+Mar. 22, 2023  In 1802, Ludwig van Beethoven asked his brothers to request that his doctor, J.A. Schmidt, describe his malady -- his progressive hearing loss -- to the world upon his death so that 'as far as ... 
+
+[Gastric Inflammation: How a Bacterial Infection Causes Tissue Changes](https://www.sciencedaily.com/releases/2022/04/220420133546.htm)
+
+Apr. 20, 2022  When the bacterium Helicobacter pylori infects the stomach, it causes gastric inflammation and increases the risk of stomach cancer. Researchers have been able to elucidate characteristic changes ... 
+
+* * *
+
+TRENDING AT [SCITECHDAILY.com](https://scitechdaily.com/)
+
+* * *
+
+[A “Weird Quantum Magic Trick” Could Make Quantum Computers More Reliable](https://scitechdaily.com/a-weird-quantum-magic-trick-could-make-quantum-computers-more-reliable/)
+
+[A Nearby Star Could Fool Astronomers Into Thinking They’ve Found Life](https://scitechdaily.com/a-nearby-star-could-fool-astronomers-into-thinking-theyve-found-life/)
+
+[Scientists Find a Compelling Reason To Consider Statins Before 40](https://scitechdaily.com/scientists-find-a-compelling-reason-to-consider-statins-before-40/)
+
+[L.A. Wildfires Left Behind Alarmingly High Levels of Forever Chemicals](https://scitechdaily.com/l-a-wildfires-left-behind-alarmingly-high-levels-of-forever-chemicals/)
+
+[Print](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)[Email](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)[Share](https://www.sciencedaily.com/releases/2007/02/070215134529.htm#)
+
+* * *
+
+## [Breaking](https://www.sciencedaily.com/breaking/)
+
+this hour
+
+* * *
+
+*   [James Webb Uncovers a Dying Star’s Secrets](https://www.sciencedaily.com/releases/2026/12/261215010430.htm)
+*   [New “Blind Snake” Discovered in Brazil](https://www.sciencedaily.com/releases/2026/12/261216074032.htm)
+*   [Rare Cancer-Fighting Plant Compound Decoded](https://www.sciencedaily.com/releases/2026/12/261222011751.htm)
+*   [Australia’s Lost World of Crocodiles](https://www.sciencedaily.com/releases/2026/12/261222065132.htm)
+*   [Webb’s Bright Galaxies May Finally Make Sense](https://www.sciencedaily.com/releases/2026/12/261214215238.htm)
+*   [The Secret Machinery of Deadly Parasites](https://www.sciencedaily.com/releases/2026/12/261212075354.htm)
+*   [A “Crazy” Idea Advances Aging Research](https://www.sciencedaily.com/releases/2026/12/261221080228.htm)
+*   [Where Life Could Be Hiding on Mars](https://www.sciencedaily.com/releases/2026/12/261230080907.htm)
+*   [Do New Year’s Resolutions Really Work?](https://www.sciencedaily.com/releases/2026/12/261230080910.htm)
+*   [Strawberry Leaves May Fight Parkinson’s](https://www.sciencedaily.com/releases/2026/12/261230080901.htm)
+
+## Trending Topics
+
+this week
+
+* * *
+
+[PLANTS & ANIMALS](https://www.sciencedaily.com/news/plants_animals/)
+
+[Food](https://www.sciencedaily.com/news/plants_animals/food/)
+
+[Food and Agriculture](https://www.sciencedaily.com/news/plants_animals/food_and_agriculture/)
+
+[Endangered Animals](https://www.sciencedaily.com/news/plants_animals/endangered_animals/)
+
+[EARTH & CLIMATE](https://www.sciencedaily.com/news/earth_climate/)
+
+[Geography](https://www.sciencedaily.com/news/earth_climate/geography/)
+
+[Geology](https://www.sciencedaily.com/news/earth_climate/geology/)
+
+[Ice Ages](https://www.sciencedaily.
+
+### SOURCE S7: Phylogeography and Genetic Ancestry of Tigers (Panthera tigris)
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810
+
+Phylogeography and Genetic Ancestry of Tigers (Panthera tigris)
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810
+
+Title: Phylogeography and Genetic Ancestry of Tigers (Panthera tigris)
+
+URL Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810
+
+Markdown Content:
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810)Abstract
+
+Eight traditional subspecies of tiger _(Panthera tigris),_ of which three recently became extinct, are commonly recognized on the basis of geographic isolation and morphological characteristics. To investigate the species' evolutionary history and to establish objective methods for subspecies recognition, voucher specimens of blood, skin, hair, and/or skin biopsies from 134 tigers with verified geographic origins or heritage across the whole distribution range were examined for three molecular markers: (1) 4.0 kb of mitochondrial DNA (mtDNA) sequence; (2) allele variation in the nuclear major histocompatibility complex class II _DRB_ gene; and (3) composite nuclear microsatellite genotypes based on 30 loci. Relatively low genetic variation with mtDNA, _DRB,_ and microsatellite loci was found, but significant population subdivision was nonetheless apparent among five living subspecies. In addition, a distinct partition of the Indochinese subspecies _P. t. corbetti_ into northern Indochinese and Malayan Peninsula populations was discovered. Population genetic structure would suggest recognition of six taxonomic units or subspecies: (1) Amur tiger _P. t. altaica;_ (2) northern Indochinese tiger _P. t. corbetti;_ (3) South China tiger _P. t. amoyensis;_ (4) Malayan tiger _P. t. jacksoni_, named for the tiger conservationist Peter Jackson; (5) Sumatran tiger _P. t. sumatrae;_ and (6) Bengal tiger _P. t. tigris_. The proposed South China tiger lineage is tentative due to limited sampling. The age of the most recent common ancestor for tiger mtDNA was estimated to be 72,000–108,000 y, relatively younger than some other _Panthera_ species. A combination of population expansions, reduced gene flow, and genetic drift following the last genetic diminution, and the recent anthropogenic range contraction, have led to the distinct genetic partitions. These results provide an explicit basis for subspecies recognition and will lead to the improved management and conservation of these recently isolated but distinct geographic populations of tigers.
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810)Abstract
+
+Genetic analysis provides the basis for subspecies recognition among tigers, and will lead to improved conservation strategies for these endangered animals
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810)Introduction
+
+The tiger _(Panthera tigris)_ is the largest felid species and a widely recognized symbol of wildlife conservation. Historically tigers inhabited much of Asia, including the regions between the Caspian and Aral Seas, southeastern Russia, and the Sunda islands ([Mazak 1981](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Mazak1); [Hemmer 1987](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Hemmer1); [Herrington 1987](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Herrington1)). Since the early 1900s, however, habitat loss, fragmentation, and human persecution have reduced tiger populations from probably over 100,000 in 1900 to fewer than 7,000 free-ranging individuals ([Nowell and Jackson 1996](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Nowell1); [Dinerstein et al. 1997](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Dinerstein1); [Kitchener and Dugmore 2000](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Kitchener2)). Most populations consist of less than 120 animals, increasing the risk of local extirpation due to demographic and genetic factors ([Smith and McDougal 1991](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Smith1); [Dinerstein et al. 1997](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Dinerstein1)).
+
+There are eight generally accepted tiger subspecies in accordance with their geographic distribution ([Figure 1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-g001)). Bali _(P. t. balica),_ Caspian _(P. t. virgata),_ and Javan (_P. t. sondaica_) tiger subspecies were eradicated by the 1940s, 1970s, and 1980s respectively ([Nowell and Jackson 1996](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Nowell1)). Today an estimated 3,200–4,500 Indian or Bengal tigers _(P. t. tigris)_ exist in Bangladesh, Bhutan, western China, India, western Myanmar, and Nepal ([Seidensticker et al. 1999](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Seidensticker1)). Fewer than 500 Amur or Siberian tigers _(P. t. altaica)_ survive in eastern Russia, northeastern China, and Korea ([Matyushkin et al. 1999](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Matyushkin1); [Miquelle and Pikunov 2003](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Miquelle1)), while approximately 50 Amoy or South China tigers _(P. t. amoyensis)_ now exist in captivity only ([Tilson et al. 2004](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Tilson2)). An estimated 400–500 Sumatran tigers _(P. t. sumatrae)_ occur in Sumatra ([Seidensticker et al. 1999](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Seidensticker1)); and 1,200–1,800 Indochinese tigers _(P. t. corbetti)_ live in Cambodia, China, Laos, Malaysia, east Myanmar, Thailand, and Vietnam ([Seidensticker et al. 1999](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Seidensticker1)) ([Figure 1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-g001)).
+
+Figure 1. Historic and Current Geographic Distribution of Tigers Corresponding to the Eight Traditional Subspecies Designation
+[![Image 1: Figure 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC534810.1/pbio.0020442.g001.jpg)](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=534810_pbio.0020442.g001.jpg)
+
+Geographic origin of samples and sample size (circles or squares) from each location are indicated (see [Table 3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-t301) for sources). Three-letter codes (TIG, ALT, etc.) are indicated subspecies abbreviations. Dotted lines are approximate boundaries between tiger subspecies studied here. The Isthmus of Kra divides the traditional Indochinese tigers into the northern Indochinese tigers _P. t. corbetti_ I and the Malayan tigers _P. t. corbetti_ II based on the present study. We propose the Malayan tiger subspecies, COR II, be named _P. t. jacksoni,_ to honor Peter Jackson, the former Chair of the IUCN's Cat Specialist Group who has contributed significantly to worldwide tiger conservation.
+
+Table 3. Samples of Panthera tigris Used in the Study
+
+a Birth Status of each tiger: W, wild-born, C, captive-born; U, status unknown
+
+b Identification number of tiger individuals as they are listed in the database at the Laboratory of Genomic Divesity, National Cancer Institute, Frederick, Maryland, United States
+
+c MtDNA haplotype assigned to each sample sequenced in the study
+
+d MHC ClassII _DRB_ allele genotypes
+
+e Samples of pelt or hair
+
+f Red samples represent samples with microsatellite data from 30 loci
+
+g Tigers individuals classified as South China tiger originally
+
+Subspecies of tigers are traditionally defined by body size, skull characters, pelage coloration, and striping patterns ([Mazak 1981](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Mazak1); [Herrington 1987](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Herrington1)). It is generally believed that the largest tigers occur in the Russian Far East, and the smallest are found in the Sunda Islands. The shape of the occiput in the skull is characteristically narrow in the Javan and Bali tigers and much broader in Caspian tigers ([Mazak 1996](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Mazak2)). However, the adequacy of these traditional subspecies designations is tentative at best, since morphological distinctions in many cases have been based on a few specimens, and because subsequent studies have failed to affirm these distinctions. [Herrington (1987)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Herrington1) and [Kitchener (1999)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Kitchener1) have revealed a wide range of morphological variations within the subspecies and, to some extent, overlapping among the subspecies. A previous molecular genetic assessment of 28 tigers has indicated a low level of genetic variation, revealing little evidence for subspecies distinctiveness ([Wentzel et al. 1999](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Wentzel1)). Moreover, ecological analyses of tiger habitat ([Kitchener and Dugmore 2000](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Kitchener2)) indicate that there have been few geographic barriers (e.g., mountain ranges and deserts) to migration and gene flow that would have been sufficient for subspecies isolation. One ecology-based conservation approach emphasizes protection of about 160 continuous habitat patches or tiger conservation units regardless of subspecies designation ([Dinerstein et al. 1997](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Dinerstein1)). Although this strategy may be desirable, optimal tiger conservation may also require additional interventions such as establishing corridors and buffer zones and/or implementing reintroduction programs ([Tilson et al. 2001](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Tilson1)). To this end, an assessment of population genetic structure of living tigers interpreted in the context of traditional intraspecific taxonomy and the species' evolutionary history would benefit both in situ and ex situ conservation management design.
+
+Molecular genetic markers have been increasingly applied to assess genetic partitions among geographically isolated populations, to define the evolutionary significant unit below the species level for conservation management purposes, and to revise the traditional species and subspecies designations ([Avise and Ball 1990](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Avise1); [Moritz 1994](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Moritz1); [Fraser and Bernatchez 2001](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Fraser1)). Subspecies recognition is particularly relevant for tigers, because the current conservation strategy for this species has been inextricably bound to knowledge of its subspecific taxonomy. In this study we adhere to the subspecies concept as defined by [Avise and Ball (1990)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Avise1) and [O'Brien and Mayr (1991)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-OaBrien2), to include populations below the species level that share a distinct geographic distribution, a group of phylogenetically concordant characters, and a unique natural history relative to other subdivisions of the species.
+
+Here we attempt to overcome several factors that have complicated previous efforts to fully describe patterns of genetic variation in tigers. Foremost among these has been the limited sample size of “voucher specimens” (defined as individuals that were verified as wild-born from a specific geographic locale or captive-born from geographically verified wild-born parents). In addition, the presence of Numt, a nuclear pseudogene insertion of cytoplasmic mitochondrial DNA (mtDNA) in tiger autosomes ([Lopez et al. 1994](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Lopez2); [Johnson et al. 1996](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Johnson1); [Cracraft et al. 1998](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Cracraft1); J. H. Kim, A. Antunes, S.-J. Luo, J. Menninger, W. G. Nash, et al., personal communication) has made it difficult to utilize universal mammalian primer sets for mitochondrial genes, because they will coamplify Numt. Furthermore, paucity of genetic diversity across tigers, especially in mtDNA ([Wentzel et al. 1999](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-Wentzel1)), has made it necessary to sequence a large portion of the mtDNA genome and to assess genetic variation in multiple rapidly evolving microsatellite loci.
+
+To establish proper biological reference specimens, samples from 134 tigers of known geographic origin were collected. Three genetic markers were examined: (1) 4 kb of mtDNA sequence derived from primer pairs that excluded Numt amplification, (2) allele variation in the major histocompatibility complex (MHC) _DRB_ gene; and (3) allele size variation of 30 hypervariable short tandem repeat loci or microsatellites. Observed patterns of population genetic variation replicated with different gene families form the basis of interpretation of the tiger's evolutionary history and recommendations for its management.
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810)Results
+
+### Phylogenetic Analysis of mtDNA and Microsatellites
+
+Mitochondrial gene fragments were amplified and sequenced from DNA extracted from 72 blood or tissue specimens using 10 cytoplasmic mitochondria (Cymt)-specific primer pairs ([Figure 2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-g002) and [Table 1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810#pbio-0020442-t001)). The fragments were concatenated in a 4,078-bp contiguous sequence. Additional mtDNA sequences were gen
+
+### SOURCE S8: New insights into the  ∼ 74 ka Toba eruption from sulfur isotopes of polar ice cores
+https://cp.copernicus.org/articles/17/2119/2021/
+
+New insights into the  ∼ 74 ka Toba eruption from sulfur isotopes of polar ice cores
+https://cp.copernicus.org/articles/17/2119/2021/
+
+Title: New insights into the  ∼ 74 ka Toba eruption from sulfur isotopes of polar ice cores
+
+URL Source: https://cp.copernicus.org/articles/17/2119/2021/
+
+Markdown Content:
+![Image 1](https://www.climate-of-the-past.net/graphic_egu_claim_logo_blue.png)
+
+[![Image 2](https://www.climate-of-the-past.net/graphic_egu_claim_logo_blue.png)](https://www.egu.eu/)
+
+[Climate of the Past](https://www.climate-of-the-past.net/)
+
+[Climate of the Past](https://www.climate-of-the-past.net/)
+
+[CP](https://www.climate-of-the-past.net/)
+
+*   [](https://www.climate-of-the-past.net/home.html)
+*   [Articles & preprints](https://cp.copernicus.org/#)Browse [Recent](https://cp.copernicus.org/) [By topics](https://cp.copernicus.org/by_topics.html) [Preprints](https://cp.copernicus.org/preprints/preprints.html) [Journal volumes](https://cp.copernicus.org/articles/volumes.html) Highlights [Editor's choice](https://cp.copernicus.org/editors_choice.html) Articles [Research articles](https://cp.copernicus.org/research_article.html) [Review articles](https://cp.copernicus.org/review_article.html) [Technical notes](https://cp.copernicus.org/technical_note.html)  Special issues [Published SIs](https://cp.copernicus.org/special_issues.html) [Scheduled SIs](https://www.climate-of-the-past.net/articles_and_preprints/scheduled_sis.html) [How to apply for an SI](https://www.climate-of-the-past.net/articles_and_preprints/how_to_apply_for_an_si.html) Collections [How to add an article to a collection](https://www.climate-of-the-past.net/articles_and_preprints/how_to_add_an_article_to_a_collection.html) EGU Compilations [Encyclopedia of Geosciences](https://encyclopedia-of-geosciences.net/) [EGUsphere](https://egusphere.net/)  Popular [Most downloaded](https://cp.copernicus.org/most_downloaded.html) [Most commented](https://cp.copernicus.org/most_commented.html) Alerts [Subscribe to alerts](https://www.climate-of-the-past.net/articles_and_preprints/subscribe_to_alerts.html)     
+*   [Medallist papers](https://www.clim-past.net/special_issue24.html)
+*   [Submission](https://www.climate-of-the-past.net/submission.html)
+*   [Policies](https://cp.copernicus.org/#)[Licence & copyright](https://www.climate-of-the-past.net/policies/licence_and_copyright.html) [General terms](https://www.climate-of-the-past.net/policies/general_terms.html) [Publication policy](https://www.climate-of-the-past.net/policies/publication_policy.html) [AI policy](https://www.climate-of-the-past.net/policies/ai_policy.html) [Data policy](https://www.climate-of-the-past.net/policies/data_policy.html) [Publication ethics](https://www.climate-of-the-past.net/policies/publication_ethics.html) [Inclusivity in global research](https://www.climate-of-the-past.net/policies/inclusivity_in_global_research.html) [Competing interests policy](https://www.climate-of-the-past.net/policies/competing_interests_policy.html) [Appeals & complaints](https://www.climate-of-the-past.net/policies/appeals_and_complaints.html) [Proofreading guidelines](https://www.climate-of-the-past.net/policies/proofreading_guidelines.html) [Obligations for authors](https://www.climate-of-the-past.net/policies/obligations_for_authors.html) [Obligations for editors](https://www.climate-of-the-past.net/policies/obligations_for_editors.html) [Obligations for referees](https://www.climate-of-the-past.net/policies/obligations_for_referees.html) [Inclusive author name-change policy](https://www.climate-of-the-past.net/policies/author_name_change.html)     
+*   [Peer review](https://cp.copernicus.org/#)[Interactive review process](https://www.climate-of-the-past.net/peer_review/interactive_review_process.html) [Finding an editor](https://www.climate-of-the-past.net/peer_review/finding_an_editor.html) [Review criteria](https://www.climate-of-the-past.net/peer_review/review_criteria.html) [Manuscript tracking](https://editor.copernicus.org/CP/my_manuscript_overview) [Reviewer recognition](https://www.climate-of-the-past.net/peer_review/reviewer_recognition.html)     
+*   [Editorial board](https://www.climate-of-the-past.net/editorial_board.html)
+*   [About](https://cp.copernicus.org/#)[Aims & scope](https://www.climate-of-the-past.net/about/aims_and_scope.html) [Subject areas](https://www.climate-of-the-past.net/about/subject_areas.html) [Manuscript types](https://www.climate-of-the-past.net/about/manuscript_types.html) [Article processing charges](https://www.climate-of-the-past.net/about/article_processing_charges.html) [Financial support](https://www.climate-of-the-past.net/about/financial_support.html) [News & press](https://www.climate-of-the-past.net/about/news_and_press.html)[Snapshots of mean ocean temperature over the last 700 000 years using noble gases in the EPICA Dome C ice core](https://www.climate-of-the-past.net/about/news_and_press/2021-04-14_snapshots-of-mean-ocean-temperature-over-the-last-700000-years-using-noble-gases-in-the-epica-dome-c-ice-core.html) [A smooth change among the co-editors-in-chief](https://www.climate-of-the-past.net/about/news_and_press/2020-10-08_a-smooth-change-among-the-co-editors-in-chief.html)      [EGU resources](https://www.climate-of-the-past.net/about/egu_resources.html) [Promote your work](https://www.climate-of-the-past.net/about/promote_your_work.html) [Journal statistics](https://www.climate-of-the-past.net/about/journal_statistics.html) [Journal metrics](https://www.climate-of-the-past.net/about/journal_metrics.html) [Abstracted & indexed](https://www.climate-of-the-past.net/about/abstracted_and_indexed.html) [Article level metrics](https://www.climate-of-the-past.net/about/article_level_metrics.html) [FAQs](https://www.climate-of-the-past.net/about/faqs.html) [Contact](https://www.climate-of-the-past.net/about/contact.html) [XML harvesting & OAI-PMH](https://www.climate-of-the-past.net/about/xml_harvesting_and_oai-pmh.html)     
+*   [CP webinars](https://www.climate-of-the-past.net/about/egu_resources.html)
+*   [EGU publications](https://www.climate-of-the-past.net/egu_publications.html)
+*   [](https://editor.copernicus.org/CP/)
+
+# Article
+
+1.   [Articles](https://cp.copernicus.org/)
+2.   [Volume 17, issue 5](https://cp.copernicus.org/articles/17/issue5.html)
+3.   CP, 17, 2119–2137, 2021
+
+[](https://cp.copernicus.org/)
+
+Multiple terms: term1 term2  
+_red apples_  
+ returns results with all terms like:  
+_Fructose levels in **red** and **green** apples_
+
+Precise match in quotes: "term1 term2"  
+_"red apples"_  
+ returns results matching exactly like:  
+_Anthocyanin biosynthesis in **red apples**_
+
+Exclude a term with -: term1 -term2  
+_apples -red_  
+ returns results containing _**apples**_ but not _**red**_:  
+_Malic acid in green **apples**_
+
+# hit s for
+
+[](javascript:void%280%29)
+
+Close
+
+Refine your search Hide refinement
+
+There are no results for your search term.
+
+# Network problems
+
+We are sorry, but your search could not be completed due to network problems. Please try again later.
+
+# Server timeout
+
+We are sorry, but your search could not be completed due to server timeouts. Please try again later.
+
+# Empty search term
+
+You have applied the search with an empty search term. Please revisit and try again.
+
+# Too many requests
+
+We are sorry, but we have received too many parallel search requests. Please try again later.
+
+Searching
+
+[Articles](https://cp.copernicus.org/) | [Volume 17, issue 5](https://cp.copernicus.org/articles/17/issue5.html)
+
+*   [Article](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021.html)
+*   [Assets](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-assets.html)
+*   [Peer review](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-discussion.html)
+*   [Metrics](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-metrics.html)
+*   [Related articles](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-relations.html)
+
+[Articles](https://cp.copernicus.org/) | [Volume 17, issue 5](https://cp.copernicus.org/articles/17/issue5.html)
+
+https://doi.org/10.5194/cp-17-2119-2021
+
+© Author(s) 2021. This work is distributed under   
+the Creative Commons Attribution 4.0 License.
+
+Special issue:
+
+*   [Interdisciplinary studies of volcanic impacts on climate and...](https://cp.copernicus.org/articles/special_issue1060.html "Interdisciplinary studies of volcanic impacts on climate and society")
+
+https://doi.org/10.5194/cp-17-2119-2021
+
+© Author(s) 2021. This work is distributed under   
+the Creative Commons Attribution 4.0 License.
+
+[Articles](https://cp.copernicus.org/) | [Volume 17, issue 5](https://cp.copernicus.org/articles/17/issue5.html)
+
+*   [Article](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021.html)
+*   [Assets](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-assets.html)
+*   [Peer review](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-discussion.html)
+*   [Metrics](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-metrics.html)
+*   [Related articles](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-relations.html)
+
+ Research article 
+
+|**Highlight paper**
+
+|[![Image 3](https://www.climate-of-the-past.net/licenceSVG_16.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+18 Oct 2021
+
+ Research article|**Highlight paper** | [![Image 4](https://www.climate-of-the-past.net/licenceSVG_16.svg)](https://creativecommons.org/licenses/by/4.0/)|18 Oct 2021
+
+[![Image 5](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-avatar-thumb150.png)](https://cp.copernicus.org/articles/17/2119/2021/cp-17-2119-2021-avatar-web.png)
+# New insights into the ∼ 74 ka Toba eruption from sulfur isotopes of polar ice cores
+
+New insights into the ∼ 74 ka Toba eruption from sulfur isotopes of polar ice cores New insights into the ∼ 74 ka Toba eruption from sulfur isotopes of polar ice cores Laura Crick et al.
+
+[](https://cp.copernicus.org/articles/17/2119/2021/#top)
+
+Laura Crick[](mailto:lc258@st-andrews.ac.uk),Andrea Burke,William Hutchison,Mika Kohno,Kathryn A. Moore,Joel Savarino,Emily A. Doyle,Sue Mahony,Sepp Kipfstuhl,James W. B. Rae,Robert C. J. Steele,R. Stephen J. Sparks,and Eric W. Wolff
+
+### Laura Crick
+
+CORRESPONDING AUTHOR
+
+[lc258@st-andrews.ac.uk](mailto:lc258@st-andrews.ac.uk)
+
+[https://orcid.org/0000-0003-1843-4678](https://orcid.org/0000-0003-1843-4678)
+
+×
+
+ School Of Earth And Environmental Sciences, University Of St Andrews, St Andrews, United Kingdom 
+
+### Andrea Burke
+
+[https://orcid.org/0000-0002-3754-1498](https://orcid.org/0000-0002-3754-1498)
+
+×
+
+ School Of Earth And Environmental Sciences, University Of St Andrews, St Andrews, United Kingdom 
+
+### William Hutchison
+
+[https://orcid.org/0000-0002-5456-3277](https://orcid.org/0000-0002-5456-3277)
+
+×
+
+ School Of Earth And Environmental Sciences, University Of St Andrews, St Andrews, United Kingdom 
+
+### Mika Kohno
+
+×
+
+ Geoscience Center (GZG), Department of Geochemistry, Georg August Universität Göttingen, Göttingen, Germany 
+
+### Kathryn A. Moore
+
+[https://orcid.org/0000-0002-9242-5422](https://orcid.org/0000-0002-9242-5422)
+
+×
+
+ Department Of Atmospheric Science, Colorado State University, Fort Collins, Colorado, USA 
+
+### Joel Savarino
+
+[https://orcid.org/0000-0002-6708-9623](https://orcid.org/0000-0002-6708-9623)
+
+×
+
+ Institut Des Géosciences De L'environnement, Grenoble, France 
+
+### Emily A. Doyle
+
+×
+
+ Department Of Earth Sciences, University Of Cambridge, Cambridge, United Kingdom 
+
+### Sue Mahony
+
+×
+
+ School Of Earth Sciences, University Of Bristol, Bristol, United Kingdom 
+
+### Sepp Kipfstuhl
+
+×
+
+ Alfred Wegener Institute, Bremerhaven, Germany 
+
+### James W. B. Rae
+
+[https://orcid.org/0000-0003-3904-2526](https://orcid.org/0000-0003-3904-2526)
+
+×
+
+ School Of Earth And Environmental Sciences, University Of St Andrews, St Andrews, United Kingdom 
+
+### Robert C. J. Steele
+
+×
+
+ School Of Earth And Environmental Sciences, University Of St Andrews, St Andrews, United Kingdom 
+
+### R. Stephen J. Sparks
+
+×
+
+ School Of Earth Sciences, University Of Bristol, Bristol, United Kingdom 
+
+### Eric W. Wolff
+
+[https://orcid.org/0000-0002-5914-8531](https://orcid.org/0000-0002-5914-8531)
+
+×
+
+ Department Of Earth Sciences, University Of Cambridge, Cambridge, United Kingdom 
+
+Abstract
+
+The ∼74 ka Toba eruption was one of the largest volcanic events of the Quaternary. There is much interest in determining the impact of such a large event, particularly on the climate and hominid populations at the time. Although the Toba eruption has been identified in both land and marine archives as the Youngest Toba Tuff, its precise place in the ice core record is ambiguous. Several volcanic sulfate signals have been identified in both Antarctic and Greenland ice cores and span the Toba eruption 40 Ar/39 Ar$^{40} Ar /^{39} Ar$ age uncertainty. Here, we measure sulfur isotope compositions in Antarctic ice samples from the Dome C (EDC) and Dronning Maud Land (EDML) ice cores at high temporal resolution across 11 of these potential Toba sulfate peaks to identify candidates with sulfur mass-independent fractionation (S-MIF), indicative of an eruption whose plume reached altitudes at or above the stratospheric ozone layer. Using this method, we identify several candidate sulfate peaks that contain stratospheric sulfur. We further narrow down potential candidates based on the isotope signatures by identifying sulfate peaks that are due to a volcanic event at tropical latitudes. In one of these sulfate peaks at 73.67 ka, we find the largest ever reported magnitude of S-MIF in volcanic sulfate in polar ice, with a Δ 33 S value of −4.75 ‰. As there is a positive correlation between the magnitude of the S-MIF signal recorded in ice cores and eruptive plume height, this could be a likely candidate for the Toba super-eruption, with a plume top height in excess of 45 km. These results suppo

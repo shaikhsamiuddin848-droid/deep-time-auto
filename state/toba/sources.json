@@ -1,0 +1,58 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Youngest Toba eruption",
+  "url": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "file": "wiki-Youngest_Toba_eruption.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Youngest Toba eruption",
+  "url": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "file": "wiki-Youngest_Toba_eruption.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "web",
+  "title": "Magma 'Pancakes' May Have Fueled Toba Supervolcano",
+  "url": "http://www.livescience.com/48545-toba-supervolcano-layered-sills-reservoir.html",
+  "file": "web-3.md"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "Supervolcano eruption -- in Sumatra -- deforested India 73,000 years ago",
+  "url": "https://www.sciencedaily.com/releases/2009/11/091123142739.htm",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Geography Predicts Human Genetic Diversity",
+  "url": "https://www.sciencedaily.com/releases/2005/03/050310103042.htm",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Out Of Africa -- Bacteria, As Well: Homo Sapiens And H. Pylori Jointly Spread Across The Globe",
+  "url": "https://www.sciencedaily.com/releases/2007/02/070215134529.htm",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "Phylogeography and Genetic Ancestry of Tigers (Panthera tigris)",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC534810",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "New insights into the  ∼ 74 ka Toba eruption from sulfur isotopes of polar ice cores",
+  "url": "https://cp.copernicus.org/articles/17/2119/2021/",
+  "file": "web-8.md"
+ }
+]

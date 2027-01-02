@@ -1,0 +1,62 @@
+{
+ "slug": "toba",
+ "stages": {
+  "research": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T08:26:06.642Z",
+   "at": "2027-01-02T08:28:16.820Z",
+   "result": {
+    "sources": 8,
+    "facts": false
+   },
+   "seconds": 129
+  },
+  "script": {
+   "status": "done",
+   "error": null,
+   "started": "2027-01-02T08:28:16.820Z",
+   "at": "2027-01-02T08:28:17.897Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
+  },
+  "factcheck": {
+   "status": "waiting",
+   "at": "2027-01-02T08:28:17.897Z"
+  },
+  "approve_script": {
+   "status": "todo"
+  },
+  "voice": {
+   "status": "todo"
+  },
+  "photos": {
+   "status": "todo"
+  },
+  "renders": {
+   "status": "todo"
+  },
+  "plan": {
+   "status": "todo"
+  },
+  "draft": {
+   "status": "todo"
+  },
+  "approve_draft": {
+   "status": "todo"
+  },
+  "delivery": {
+   "status": "todo"
+  },
+  "mix": {
+   "status": "todo"
+  },
+  "finish": {
+   "status": "todo"
+  }
+ },
+ "log": [],
+ "updated": "2027-01-02T08:28:17.898Z"
+}
