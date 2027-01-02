@@ -15,9 +15,37 @@
  },
  {
   "id": "S3",
+  "kind": "wikipedia",
+  "title": "Tethys Ocean",
+  "url": "https://en.wikipedia.org/wiki/Tethys_Ocean",
+  "file": "more-4.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "wikipedia",
+  "title": "Alps",
+  "url": "https://en.wikipedia.org/wiki/Alps",
+  "file": "more-5.txt"
+ },
+ {
+  "id": "S5",
+  "kind": "wikipedia",
+  "title": "Geology of the Alps",
+  "url": "https://en.wikipedia.org/wiki/Geology_of_the_Alps",
+  "file": "more-7.txt"
+ },
+ {
+  "id": "S6",
   "kind": "web",
   "title": "Lost continent revealed in new reconstruction of geologic history",
   "url": "https://www.nationalgeographic.com/science/2019/09/lost-continent-revealed-by-plate-tectonics-model-greater-adria-mediterranean/",
   "file": "web-3.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html",
+  "url": "https://www.cnn.com/2019/09/23/world/lost-continent-europe-scn-trnd/index.html",
+  "file": "more-14.md"
  }
 ]
