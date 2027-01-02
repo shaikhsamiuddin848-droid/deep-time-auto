@@ -86,18 +86,27 @@
    "error": null
   },
   "draft": {
-   "status": "todo",
+   "status": "done",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-02T05:57:08.164Z"
+   "at": "2027-01-02T06:48:01.604Z",
+   "started": "2027-01-02T06:00:29.618Z",
+   "result": {
+    "preview": "https://github.com/shaikhsamiuddin848-droid/deep-time-auto/releases/download/dt-oldest-ice/draft-preview.mp4",
+    "realPct": 86,
+    "aiPct": 7,
+    "warnings": 16,
+    "summary": "133 shots · 11.4 min · real 86% · AI 7% · graphics 1% · stock 6% · 9 video clips (real ≥ 33% required)"
+   },
+   "seconds": 2851
   },
   "approve_draft": {
-   "status": "todo",
+   "status": "waiting",
    "error": null,
    "request": null,
    "note": null,
-   "at": "2027-01-02T05:57:08.165Z"
+   "at": "2027-01-02T06:48:01.605Z"
   },
   "delivery": {
    "status": "todo",
@@ -268,5 +277,5 @@
    "note": "🤖 FREE AI (gemini/gemini-3.5-flash-lite), not Claude: 165 shots · 21.1 min · real 46% · AI 24% · graphics 1% · stock 29% · 28 video clips (real ≥ 33% required)"
   }
  ],
- "updated": "2027-01-02T05:57:08.169Z"
+ "updated": "2027-01-02T06:48:01.605Z"
 }
